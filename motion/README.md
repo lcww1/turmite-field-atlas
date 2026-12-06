@@ -4,6 +4,7 @@ Open a player to step through the trace in a browser. The HTML files also work o
 
 | Study | Interactive replay | Film |
 |---|---|---|
+| LLRR · A lap in the mirror | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/llrr-mirrored-discoveries/LLRR-Mirrored-Discoveries.mp4) |
 | Plate 36 · The last shared square before P | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Road-to-P-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-road-to-p/Plate-36-Road-to-P.mp4) |
 | Plate 36 · The first mark at P | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-P-History-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-p-history/Plate-36-P-History.mp4) |
 | Plate 36 · The first fork after C | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Forward-C-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-forward-c/Plate-36-Forward-C.mp4) |

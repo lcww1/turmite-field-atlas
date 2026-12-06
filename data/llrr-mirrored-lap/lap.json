@@ -1,0 +1,20 @@
+{
+  "rule": "LLRR",
+  "checkpoint": 40000000000000,
+  "relativeLap": 325876,
+  "start": 40000324406632,
+  "end": 40000329465124,
+  "initialPose": [
+    0,
+    0,
+    "N"
+  ],
+  "terminalPose": [
+    0,
+    0,
+    "N"
+  ],
+  "nativeTraceSha256": "d8818e3795db93091fc2be4e272b9cf62fe22fbcbc933038b86dd1614e69b6d7",
+  "turnsSha256": "fabde00c0b21a4d31fb850a8d0bb701588abf22c027b7dfcdd0ee9b58dd7afce",
+  "firstReadsCsvSha256": "5ec3b59e9f2111db152aca558aa11f506420711a8e30af457f2a7ea27f5b223e"
+}
