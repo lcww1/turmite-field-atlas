@@ -51,6 +51,10 @@ At C+30 the 1,888-move ant reads the original blank at its physical P, (−1354,
 
 The rewind shows both paths on the same scale and the symbol held at P throughout. A fresh blank-start replay recorded every occupation of each target through C+30 and matched both archived period prefixes pose by pose. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-P-History-Player.html) · [Download the film](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-p-history/Plate-36-P-History.mp4) · [Inspect the three visits](data/late-highways/p-history.csv)
 
+## The square before the first mark at P
+
+At C−122 the two heads arrive at (1, 1) from opposite directions and leave along the same edge. At C−121 both reach (0, 1) facing left. They follow four left turns around a square. Back at (0, 1) at C−117, the 1,888-move ant reads 1 and turns down, while the 6,244-move ant reads 2 and turns up. At C−112 they again turn opposite ways. At C−110 the longer-period ant reaches P at (−1, 3) and the shorter-period ant reaches (1, 3). [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Road-to-P-Player.html) · [Inspect every read and turn](data/late-highways/road-to-p.csv)
+
 ## Using the collection
 
 The [captioned plates](plates/) and [unlettered image panels](images/) are paired by number. The [plate catalogue](data/plate-catalogue.json) records the literal rules, captions and research source fingerprints. The two [PDF editions](editions/) can be read offline. Download an [interactive player](motion/) and open it locally to step through a walk. The MP4s are attached to the [gallery releases](https://github.com/lcww1/turmite-field-atlas/releases).

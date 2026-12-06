@@ -13,6 +13,7 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 | [square-captures/](square-captures/) | Blank-start capture records and coordinates with their persistent symbol pairs, including the 66-cell case in Plate 32. |
 | [late-highways/](late-highways/) | Certified-rule summary, the ranked 352-rule survey, five complete periods and the measurements for Plate 36's comparison series. |
 | [late-highways/proof-audit-receipts.json](late-highways/proof-audit-receipts.json) | Five archived Lean proof-audit receipts, including theorem names, replay-block counts and SHA-256 fingerprints of the checker and compiled root. |
+| [late-highways/road-to-p.csv](late-highways/road-to-p.csv) | Paired physical and registered poses from C−123 to C−110. Each row includes the original read, successor and turn. The film stops on the last row before departure. |
 | [late-highways/p-history.csv](late-highways/p-history.csv) | All occupations of the two physical P cells from blank through the pre-departure read at C+30. Columns give the absolute clock, period phase, offset from C, physical pose and symbol. An empty write marks the terminal read. |
 | [late-highways/forward-from-c.csv](late-highways/forward-from-c.csv) | The two period traces registered forward from the read of 2 at C. Offsets +0 through +40 are the 41 animated departures. Row +41 is the terminal arrival and records the next operation for reference. |
 | [proof-check-scope.json](proof-check-scope.json) | Toolchain and scope of the formal checks behind the plates. |

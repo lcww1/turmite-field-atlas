@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The last shared square before P · Turmite Field Atlas</title><style>
+:root{color-scheme:light;font:16px/1.45 "Avenir Next",Arial,sans-serif;color:#18313a;background:#e4e7dc}*{box-sizing:border-box}body{margin:0;padding:12px}main{margin:auto;max-width:1680px;background:#f5f2e9}canvas{width:100%;height:auto;display:block}.plate{overflow:auto}.controls{padding:16px clamp(14px,3vw,38px) 24px;border-top:1px solid #bdc9bf}.row{display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}button,select{font:inherit;color:inherit;background:transparent;border:1px solid #8ca094;border-radius:3px;padding:6px 11px}button{cursor:pointer}button:disabled{opacity:.45}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #a96d3f;outline-offset:3px}#play{color:white;background:#184943;min-width:85px}input{accent-color:#27695e}#scrub{width:100%}#status{display:block;font:14px ui-monospace,Menlo,monospace;margin:.55rem 0}#detail{margin:.3rem 0 1rem;color:#405b60}details{margin-top:1rem}details p{max-width:88ch}a{color:#195f57}summary{cursor:pointer}.sr{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}.fit{display:none}@media(max-width:850px){body{padding:0}.fit{display:inline-block}.magnified canvas{min-width:1040px}.row{gap:6px}button,select{font-size:14px}}
+</style></head><body><main><h1 class="sr">The last shared square before P</h1><div class="plate"><canvas width="1680" height="1080"></canvas></div>
+<section class="controls" aria-label="Replay controls"><div class="row"><button id="play">Play</button><button id="prev">−1 move</button><button id="next">+1 move</button><label>Inspect <select id="moment"><option value="0">Before write</option><option value="43">After turn and write</option><option value="64">During step</option></select></label><label>Speed <select id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label><label class="fit"><input type="checkbox" id="fit"> Enlarge figure</label></div>
+<label for="scrub">Film position</label><input type="range" min="0" step="1" id="scrub"><output id="status"></output><p id="detail"></p><div class="row"><button data-at="rewind">Rewind from C−110</button><button data-at="meeting">Meet · C−122</button><button data-at="join">Fall into step · C−121</button><button data-at="fork">Split · C−117</button><button data-at="turn">Opposite turns · C−112</button><button data-at="arrival">Reach P · C−110</button></div>
+<details><summary>Coordinates, clocks and evidence</summary><p>The maps use the orientation of the earlier Plate 36 comparisons. Each square has C at (0, 0), B directly below C and D to its left. The N arrows show geographic north in each panel. P is the registered site (−1, 3). Each offset refers to the pose before departure. The read at C−110 ends this film.</p><p>The two periods are aligned at their C reads, phases 1,639 and 4,801. Searching the synchronized poses backward from C−110 gives a last common incoming pose at C−117. Four earlier shared departures trace the square from C−121. The solid line shows the path travelled since C−123 and the dotted line shows the complete segment. Turn labels give the original forward operation on both legs of the film.</p><p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/late-highways/road-to-p.csv">Paired departure ledger</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/late-highways">Complete period traces</a></p></details><p><a href="Plate-36-P-History-Player.html">Follow the mark at P to C+30</a> · <a href="https://lcww1.github.io/turmite-field-atlas/#motion">Gallery replays</a></p></section></main>
+<script type="application/json" id="trace">{"start":-123,"stop":-110,"join":-121,"fork":-117,"cases":[{"period":1888,"phase":1639,"north":3,"word":"LLRLLLLRLLRLRR"},{"period":6244,"phase":4801,"north":1,"word":"LLRLLLLRLLRRRR"}],"rows":[[[1,2,3,5,6,"L"],[1,0,1,0,1,"L"]],[[1,1,2,2,3,"R"],[1,1,0,3,4,"L"]],[[0,1,3,0,1,"L"],[0,1,3,1,2,"L"]],[[0,0,2,0,1,"L"],[0,0,2,1,2,"L"]],[[1,0,1,0,1,"L"],[1,0,1,1,2,"L"]],[[1,1,0,3,4,"L"],[1,1,0,4,5,"L"]],[[0,1,3,1,2,"L"],[0,1,3,2,3,"R"]],[[0,0,2,1,2,"L"],[0,2,0,2,3,"R"]],[[1,0,1,1,2,"L"],[1,2,1,6,7,"L"]],[[1,1,0,4,5,"L"],[1,3,0,5,6,"L"]],[[0,1,3,2,3,"R"],[0,3,3,2,3,"R"]],[[0,2,0,2,3,"R"],[0,4,0,1,2,"L"]],[[1,2,1,6,7,"L"],[-1,4,3,0,1,"L"]],[[1,3,0,5,6,"L"],[-1,3,2,0,1,"L"]]]}
+</script><script>'use strict';
+const W=1680,H=1080,fps=30,canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false});
+const {start,stop:limit,join,fork,cases,rows}=JSON.parse(document.querySelector('#trace').textContent);
+const end=(limit-start)*100,originToIndex=t=>t-start,at=t=>100*originToIndex(t);
+const back=q=>-1-q,position=v=>v<0?-1-v:v;
+const poster=at(fork)+76;
+const paper='#f5f2e9',ink='#17343b',muted='#52686c',hair='#c1cbc1',night='#102b36',mint='#82ddc5',cream='#fff6e6';
+const colors=['#9cc6ff','#f2c67d'],dark=['#3d668f','#805426'],sage='#216c60';
+const book='Georgia,serif',sans='"Avenir Next",Arial,sans-serif',mono='Menlo,Consolas,monospace',fmt=n=>n.toLocaleString('en-GB');
+const names=['up','right','down','left'],arrows=['↑','→','↓','←'],signed=t=>t===0?'C':t>0?'C+'+t:'C−'+Math.abs(t);
+const movie=[];
+function hold(v,count){for(let i=0;i<count;i++)movie.push(v);}
+function sweep(from,to,count,rewind){for(let i=1;i<=count;i++){const q=Math.round(from+(to-from)*i/count);movie.push(rewind?back(q):q);}}
+hold(back(end),48);
+for(let t=limit-1;t>=start;t--){
+ const q=at(t),focus=[-122,join,fork,-112].includes(t);sweep(q+100,q,focus?18:8,true);
+ if(focus)hold(back(q),22);
+}
+hold(0,22);
+for(let t=start;t<limit;t++){
+ const q=at(t),focus=[-122,join,fork,-112].includes(t);
+ if(focus)hold(q,33);
+ sweep(q,q+43,focus?14:6,false);
+ if(focus)hold(q+43,18);
+ sweep(q+43,q+76,focus?14:5,false);
+ if(t===fork)hold(q+76,23);
+ sweep(q+76,q+100,focus?14:6,false);
+}
+hold(end,64);
+function nearest(v){
+ let best=Infinity,index=0;
+ for(let i=0;i<movie.length;i++){if((v<0)!==(movie[i]<0))continue;const d=Math.abs(v-movie[i]);if(d<best){best=d;index=i;}}
+ return index;
+}
+function sampleFrames(){
+ const stages=[0,...[-122,join,-120,-118,fork,-116,-115,-114,-113,-112,-111,limit].map(at),at(fork)+43,poster];
+ return [...new Set([0,26,...stages.flatMap(v=>[nearest(v),nearest(back(v))]),movie.length-1])].sort((a,b)=>a-b);
+}
+function text(g,s,x,y,sz,face=sans,color=ink,align='left',weight=400){g.fillStyle=color;g.font=weight+' '+sz+'px '+face;g.textAlign=align;g.textBaseline='alphabetic';g.fillText(String(s),x,y);}
+function rect(g,x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h);}
+function line(g,pts,c,w=1,dash=[]){if(pts.length<2)return;g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.strokeStyle=c;g.lineWidth=w;g.setLineDash(dash);g.stroke();g.setLineDash([]);}
+function dot(g,[x,y],r,fill,stroke=null,w=1.5){g.beginPath();g.arc(x,y,r,0,2*Math.PI);if(fill){g.fillStyle=fill;g.fill();}if(stroke){g.lineWidth=w;g.strokeStyle=stroke;g.stroke();}}
+function state(i,v){
+ const q=position(v),n=Math.floor(q/100),t=start+n,f=q%100/100,p=rows[n][i],next=rows[Math.min(n+1,rows.length-1)][i];
+ const rot=Math.max(0,Math.min(1,(f-.18)/.20)),move=Math.max(0,Math.min(1,(f-.50)/.50)),u=move*move*(3-2*move);
+
+ return {q,n,t,f,p,point:[p[0]+u*(next[0]-p[0]),p[1]+u*(next[1]-p[1])],h:p[2]+rot*(p[5]==='R'?1:-1)};
+}
+function head(g,xy,h,color){g.save();g.translate(...xy);g.rotate(h*Math.PI/2);dot(g,[0,0],10,night);
+ g.beginPath();g.moveTo(0,-12);g.lineTo(8,7);g.lineTo(0,4);g.lineTo(-8,7);g.closePath();g.fillStyle=cream;g.fill();g.strokeStyle=color;g.lineWidth=1.7;g.stroke();g.restore();}
+const left=i=>38+509*i,point=(i,p)=>[left(i)+192+p[0]*69,535-p[1]*69];
+const paths=cases.map((_,i)=>rows.map(r=>point(i,r[i])));
+function map(g,i,s){
+ const {t,n,p}=s,x=left(i),w=489,top=206,ht=403,c=cases[i],xy=point(i,s.point);
+ dot(g,[x+6,165],5.5,dark[i]);text(g,fmt(c.period)+'-move highway',x+22,175,28,book);
+ text(g,c.word,x,197,14,mono,muted);text(g,'PERIOD MOVE '+fmt(c.phase+t),x+w,197,14,mono,muted,'right');
+ rect(g,x,top,w,ht,night);g.save();g.lineJoin='round';g.lineCap='round';
+ for(let u=-2;u<=4;u++){const xx=point(i,[u,0])[0];line(g,[[xx,top+12],[xx,top+ht-18]],u?'#2c4953':'#46636b',u?.9:1.3);text(g,u,xx,top+ht-5,12,mono,'#b6c9c9','center');}
+ for(let v=0;v<=4;v++){const yy=point(i,[0,v])[1];line(g,[[x+12,yy],[x+w-12,yy]],v?'#2c4953':'#46636b',v?.9:1.3);text(g,v,x+12,yy-4,12,mono,'#b6c9c9');}
+ const nw=point(i,[0,1]);rect(g,nw[0],nw[1],69,69,'#22474a');
+ line(g,[[0,1],[0,0],[1,0],[1,1],[0,1]].map(p=>point(i,p)),'#6cae9b',2);
+ line(g,paths[i],'#6a838b',2,[3,5]);
+ const trail=paths[i].slice(0,n+1);trail.push(xy);line(g,trail,colors[i],4);line(g,trail.slice(-3),cream,2.5);
+ const pp=point(i,[-1,3]),other=point(i,[1,3]),corner=point(i,[0,0]);
+ dot(g,pp,9,null,mint,2);text(g,'P',pp[0]-14,pp[1]-10,16,mono,mint,'right',700);
+ dot(g,other,8,null,'#e9ba72',2);text(g,'P + (2, 0)',other[0]+12,other[1]-12,13,mono,'#f2ce97');
+ text(g,'C',corner[0]-9,corner[1]+20,15,mono,'#c8d3cc','right');
+ head(g,xy,s.h,colors[i]);text(g,'N '+arrows[c.north],x+w-12,top+22,14,mono,'#cbdad4','right');g.restore();
+ const terminal=t===limit;
+ text(g,terminal?'Arrival · read '+p[3]:'Read '+p[3]+'   →   write '+p[4],x,654,30,book);
+ text(g,'('+p[0]+', '+p[1]+')   ·   arrives '+names[p[2]],x+w,650,14,mono,muted,'right');
+ const out=(p[2]+(p[5]==='R'?1:3))%4;
+ text(g,terminal?(i?'At P, facing down.':'Two cells right of P, facing up.'):(p[5]==='L'?'Left':'Right')+' turn   ·   leaves '+names[out],x+1,684,18,sans,muted);
+}
+function record(g,t){
+ const x=1064,w=578;text(g,'How the paths separate',x,174,29,book);
+ text(g,'ALIGNED SQUARES  /  P = (−1, 3)',x,197,14,mono,muted);
+ const cards=[
+ [-122,-122,'C−122','One edge from opposite headings','At (1, 1), a 2 turns right and a 3 turns left.','Both departures go one cell to the left.'],
+ [-121,-118,'C−121','Four shared left turns','They arrive at (0, 1) facing left, circle one','unit square and return with that same heading.'],
+ [-117,-113,'C−117','The square opens in two directions','Back at (0, 1), a 1 sends the 1,888-move ant','down. A 2 sends the 6,244-move ant up.'],
+ [-112,-110,'C−112','One final pair of opposite turns','Both face up. A 2 turns right and a 1 turns left.','Both then read left turns on the last approach.']];
+ cards.forEach(([a,b,time,title,l1,l2],k)=>{
+   const y=213+k*117,active=t>=a&&t<=b;rect(g,x,y,w,107,active?'#dae8dd':'#e9ece2');if(active)rect(g,x,y,4,107,sage);
+   text(g,time,x+15,y+27,17,mono,sage);text(g,title,x+104,y+29,21,book);
+   text(g,l1,x+16,y+62,17,sans,muted);text(g,l2,x+16,y+86,17,sans,muted);
+ });
+}
+function ledger(g,s){
+ line(g,[[38,708],[1642,708]],hair);text(g,'Every read and turn on the approach',38,751,29,book);
+ text(g,'Green marks the four departures around the shared square.',1642,747,16,sans,muted,'right');
+ const x0=265,dx=102,ys=[807,851,901];
+ text(g,'OFFSET FROM C',38,ys[0],14,mono,muted);
+ for(let i=0;i<2;i++){dot(g,[44,ys[i+1]-6],5,dark[i]);text(g,fmt(cases[i].period)+'-move ant',59,ys[i+1],21,book);}
+ rows.forEach((pair,k)=>{
+    const t=start+k,xx=x0+dx*k,active=s.t===t;
+    if(t>=join&&t<fork)rect(g,xx-47,781,94,138,'#dce8dd');else if(t===fork||t===-112)rect(g,xx-47,781,94,138,'#f1dfc3');
+    if(t===limit)line(g,[[xx-50,780],[xx-50,920]],hair,1.5);
+    if(active){g.strokeStyle=sage;g.lineWidth=2;g.strokeRect(xx-46,781,92,138);}
+    text(g,'−'+Math.abs(t),xx,ys[0],15,mono,muted,'center');
+    for(let i=0;i<2;i++)text(g,pair[i][3]+(t===limit?'':(' '+pair[i][5])),xx,ys[i+1],22,mono,ink,'center',active?700:400);
+ });
+ const note=s.t<=-122?'At C−122 the heads occupy one cell with opposite headings. They take the same edge and arrive facing left at C−121.':
+ s.t<fork?'The two ants read different symbols at each corner of the shared lap. All four departures turn left on both lattices.':
+ s.t===fork?'Each ant reads the value it wrote four moves ago at (0, 1). The 1 selects left, while the 2 selects right.':
+ s.t<=-113?'The 1,888-move ant loops back round the lower square. The 6,244-move ant traces the upper route.':
+ s.t<limit?'At C−112 both heads face up at different cells. Their next edges run in opposite horizontal directions.':
+ 'At C−110 the heads are two cells apart. The 6,244-move ant reads the original 0 at P. The 1,888-move ant reads 5.';
+ line(g,[[38,935],[1642,935]],hair);text(g,note,38,980,20,book);
+ text(g,'Each entry gives the symbol read and the turn. The final column stops on arrival, before the next departure.',38,1039,16,sans,muted);
+}
+
+function render(v,g=ctx,scale=1){const s=state(0,v);
+ g.save();g.setTransform(scale,0,0,scale,0,0);rect(g,0,0,W,H,paper);
+ text(g,'TURMITE FIELD ATLAS',38,33,16,sans,ink,'left',700);line(g,[[228,28],[272,28]],hair);
+ text(g,'HIGHWAY GEOMETRY',285,33,14,sans,muted);text(g,'PLATE 36  /  THE ROAD TO P',1642,33,14,mono,muted,'right');
+ text(g,'The last shared square before P',35,91,50,book);text(g,signed(s.t),1642,88,35,book,sage,'right');
+ text(g,'Rewind from C−110 to the shared square, then follow the two departures that open it.',39,124,19,sans,muted);
+ text(g,(v<0?'REWIND':'FORWARD')+'   /   '+(s.t===limit?'ARRIVAL READ':s.f<.38?'BEFORE WRITE':s.f<.5?'AFTER WRITE':'STEP'),1642,122,14,mono,muted,'right');
+ line(g,[[38,143],[1642,143]],hair);cases.forEach((_,i)=>map(g,i,state(i,v)));record(g,s.t);ledger(g,s);g.restore();
+}
+
+</script><script>const el=id=>document.getElementById(id),play=el('play'),slider=el('scrub'),moment=el('moment');
+let value=null,frame=0,playing=false,previousTime=null,raf=0;
+slider.max=movie.length-1;
+function pause(){cancelAnimationFrame(raf);playing=false;previousTime=null;play.textContent='Play';}
+function show(v){
+ slider.value=Math.floor(frame);if(v===value)return;value=v;render(v);
+ const s=state(0,v),terminal=s.t===limit;
+ const label=(v<0?'Rewind':'Forward')+' · '+signed(s.t)+' · '+(terminal?'arrival read':s.f<.38?'before write':s.f<.5?'after write':'step');
+ el('status').textContent=label+' · period moves '+cases.map(c=>fmt(c.phase+s.t)).join(' / ');
+ const explain=cases.map((c,i)=>{const p=state(i,v).p;return fmt(c.period)+' at ('+p[0]+', '+p[1]+'), facing '+names[p[2]]+', reads '+p[3]+(terminal?'':', writes '+p[4]+' and turns '+(p[5]==='L'?'left':'right'));}).join('. ')+'.';
+ el('detail').textContent=explain;canvas.setAttribute('aria-label',label+'. '+explain);slider.setAttribute('aria-valuetext',label);
+ moment.disabled=terminal;moment.value=s.f<.38?'0':s.f<.50?'43':'64';
+ el('prev').disabled=s.q===0;el('next').disabled=s.q===end;
+}
+function seek(v){pause();frame=nearest(v);show(v);}
+function seekFrame(k){pause();frame=Math.max(0,Math.min(movie.length-1,k));show(movie[frame]);}
+function step(dir){const n=position(value)/100,k=100*(dir>0?Math.floor(n)+1:Math.ceil(n)-1),q=Math.max(0,Math.min(end,k));seek(value<0?back(q):q);}
+function tick(t){if(!playing)return;if(previousTime!==null)frame+=(t-previousTime)*fps*Number(el('speed').value)/1000;previousTime=t;if(frame>=movie.length-1){seekFrame(movie.length-1);return;}show(movie[Math.floor(frame)]);raf=requestAnimationFrame(tick);}
+play.onclick=()=>{if(playing){pause();return;}if(frame>=movie.length-1)seekFrame(0);playing=true;previousTime=null;play.textContent='Pause';raf=requestAnimationFrame(tick);};
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);moment.onchange=()=>{const q=100*Math.floor(position(value)/100)+Number(moment.value);seek(value<0?back(q):q);};slider.oninput=()=>seekFrame(Number(slider.value));
+const jumps={rewind:back(end),meeting:at(-122),join:at(join),fork:at(fork),turn:at(-112),arrival:end};
+document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>seek(jumps[b.dataset.at]));
+document.addEventListener('keydown',e=>{if(e.altKey||e.metaKey||e.ctrlKey||(e.target instanceof Element&&e.target.matches('input,select')))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1);}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
+el('fit').onchange=e=>document.querySelector('.plate').classList.toggle('magnified',e.target.checked);
+seekFrame(0);const ready=Promise.resolve(true);
+</script></body></html>

@@ -69,6 +69,36 @@ def verify_p_ledger(forward, certificates):
             == [('30','0',''),('-110','0','1'),('30','1','')], 'P symbols and 140-move return')
 
 
+def verify_road_to_p(forward, certificates):
+    ledger = rows(HIGH/'road-to-p.csv')
+    offsets = [int(r['offset_from_C']) for r in ledger]
+    require(offsets == list(range(-123,-109)), 'road to P window')
+    paths = {}
+    for p,path in forward.items():
+        phase,_,_,heading,_,_,_,cx,cy,physical = path[0]
+        rotation = (heading-physical)%4
+        word = certificates[p]['rule']
+        packet = rows(HIGH/f'period-{p}.csv')
+        poses = []
+        for t in offsets:
+            n = phase+t
+            x,y,h,s = (int(packet[n][k]) for k in ('x','y','incoming_heading','read'))
+            u,v = x-cx,y-cy
+            for _ in range(rotation):
+                u,v = v,-u
+            poses.append((n,u,v,(h+rotation)%4,s,(s+1)%len(word),word[s],x,y,h))
+        paths[p] = poses
+    matches = []
+    for t,r,a,b in zip(offsets,ledger,paths[1888],paths[6244]):
+        check_paired_row(r,a,b)
+        if a[1:4]==b[1:4]:
+            matches.append(t)
+    require(matches==list(range(-121,-116)), 'last common pose run before C-110')
+    for path in paths.values():
+        require(all(path[t-offsets[0]][6]=='L' for t in range(-121,-117)), 'shared left-turn square')
+        require(path[2][5]==path[6][4], 'write on entry becomes read at fork')
+
+
 def main():
     survey=rows(DATA/'blank-start-100000.csv')
     require(len({r['rule'] for r in survey})==len(survey)==65535,'survey population')
@@ -126,7 +156,9 @@ def main():
         t=int(row['moves_to_C'])
         check_paired_row(row,a[-1-t],b[-1-t])
     verify_forward(forward)
-    verify_p_ledger(forward,{int(row['least_period']):row for row in rows(HIGH/'certified-rules.csv')})
+    certificates = {int(row['least_period']):row for row in rows(HIGH/'certified-rules.csv')}
+    verify_p_ledger(forward,certificates)
+    verify_road_to_p(forward,certificates)
     print('Verified 65,535 survey records, 9,404 physical departures, 23 C visits and the comparisons at C and P.')
 
 if __name__=='__main__':main()
