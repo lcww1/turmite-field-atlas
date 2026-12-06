@@ -1,0 +1,978 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>When two walks fall into step · Turmite Field Atlas</title><style>
+:root{color-scheme:light;font:16px "Avenir Next",Arial,sans-serif;color:#18313a;background:#e3e6db}*{box-sizing:border-box}body{margin:0;padding:12px}main{max-width:1680px;margin:auto;background:#f5f2e9}canvas{display:block;width:100%;height:auto}.controls{padding:16px clamp(14px,3vw,38px) 25px;border-top:1px solid #c0cabf}.row{display:flex;align-items:center;gap:9px 12px;flex-wrap:wrap;margin-bottom:12px}button,select{font:inherit;background:transparent;color:#173740;border:1px solid #84988d;border-radius:3px;padding:6px 11px}button{cursor:pointer}button:disabled{opacity:.45}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ae784b;outline-offset:2px}#play{color:white;background:#1b494b;min-width:85px}#scrub{width:100%;accent-color:#286f64}#status{display:block;font:14px Menlo,monospace;margin:10px 0}details{color:#455c61;margin-top:15px}details p{max-width:96ch}summary{cursor:pointer}.sr{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}@media(max-width:750px){body{padding:0}.plate{overflow:auto}.plate canvas{width:960px;min-width:100%}.row{gap:6px}button,select{font-size:14px}}
+</style></head><body><main><h1 class="sr">When two walks fall into step</h1><div class="plate"><canvas width="1680" height="1080"></canvas></div>
+<section class="controls" aria-label="Replay controls"><div class="row"><button id="play">Play</button><button id="prev">−1 move</button><button id="next">+1 move</button><label>Inspect <select id="moment"><option value="0">Before write</option><option value="44">After turn and write</option><option value="76">During step</option></select></label><label>Speed <select id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label></div>
+<label for="scrub">Film position</label><input type="range" id="scrub" min="0" step="1"><output id="status"></output><div class="row"><button data-at="rewind">Rewind from C</button><button data-at="before">Before the join</button><button data-at="position">Positions meet</button><button data-at="heading">Headings agree</button><button data-at="symbols">Symbols agree</button><button data-at="return">Read at C</button></div>
+<details><summary>Coordinates, move counts and evidence</summary><p>Each map places C at (0, 0), B one cell below C and D one cell to its left. Translation and quarter-turn rotation align the squares. Directions such as “down” refer to that view. The N arrows show geographic north. The path drawn faintly behind each ant is the shared 34-edge approach.</p><p>Each row in the source trace gives the stationary head position, incoming heading and old symbol before a departure. The ant turns according to its rule, writes the successor modulo the word length and moves one cell. The read and write labels always describe the original forward operation. The rewind runs the physical states in reverse order.</p><p>The final common edge ends at C. The symbols under the ants there are both 2. The 2 → 3 writes in the last ledger column belong to the next departure. Matching future rows were checked through this return. The four earlier poses establish where the common suffix begins.</p></details></section></main>
+<script id="trace" type="application/json">{
+  "cases": [
+    {
+      "p": 1888,
+      "word": "LLRLLLLRLLRLRR",
+      "C": [
+        -1357,
+        676
+      ],
+      "north": 3,
+      "stop": 1639
+    },
+    {
+      "p": 6244,
+      "word": "LLRLLLLRLLRRRR",
+      "C": [
+        388,
+        -105
+      ],
+      "north": 1,
+      "stop": 4801
+    }
+  ],
+  "rows": [
+    {
+      "remaining": 38,
+      "pair": [
+        [
+          5,
+          3,
+          0,
+          10,
+          11,
+          "R"
+        ],
+        [
+          3,
+          1,
+          0,
+          7,
+          8,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 37,
+      "pair": [
+        [
+          6,
+          3,
+          1,
+          11,
+          12,
+          "L"
+        ],
+        [
+          4,
+          1,
+          1,
+          8,
+          9,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 36,
+      "pair": [
+        [
+          6,
+          4,
+          0,
+          8,
+          9,
+          "L"
+        ],
+        [
+          4,
+          2,
+          0,
+          7,
+          8,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 35,
+      "pair": [
+        [
+          5,
+          4,
+          3,
+          11,
+          12,
+          "L"
+        ],
+        [
+          5,
+          2,
+          1,
+          8,
+          9,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 34,
+      "pair": [
+        [
+          5,
+          3,
+          2,
+          11,
+          12,
+          "L"
+        ],
+        [
+          5,
+          3,
+          0,
+          10,
+          11,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 33,
+      "pair": [
+        [
+          6,
+          3,
+          1,
+          12,
+          13,
+          "R"
+        ],
+        [
+          6,
+          3,
+          1,
+          11,
+          12,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 32,
+      "pair": [
+        [
+          6,
+          2,
+          2,
+          10,
+          11,
+          "R"
+        ],
+        [
+          6,
+          2,
+          2,
+          10,
+          11,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 31,
+      "pair": [
+        [
+          5,
+          2,
+          3,
+          9,
+          10,
+          "L"
+        ],
+        [
+          5,
+          2,
+          3,
+          9,
+          10,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 30,
+      "pair": [
+        [
+          5,
+          1,
+          2,
+          7,
+          8,
+          "R"
+        ],
+        [
+          5,
+          1,
+          2,
+          7,
+          8,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 29,
+      "pair": [
+        [
+          4,
+          1,
+          3,
+          9,
+          10,
+          "L"
+        ],
+        [
+          4,
+          1,
+          3,
+          9,
+          10,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 28,
+      "pair": [
+        [
+          4,
+          0,
+          2,
+          5,
+          6,
+          "L"
+        ],
+        [
+          4,
+          0,
+          2,
+          5,
+          6,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 27,
+      "pair": [
+        [
+          5,
+          0,
+          1,
+          2,
+          3,
+          "R"
+        ],
+        [
+          5,
+          0,
+          1,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 26,
+      "pair": [
+        [
+          5,
+          -1,
+          2,
+          0,
+          1,
+          "L"
+        ],
+        [
+          5,
+          -1,
+          2,
+          0,
+          1,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 25,
+      "pair": [
+        [
+          6,
+          -1,
+          1,
+          0,
+          1,
+          "L"
+        ],
+        [
+          6,
+          -1,
+          1,
+          0,
+          1,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 24,
+      "pair": [
+        [
+          6,
+          0,
+          0,
+          0,
+          1,
+          "L"
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          1,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 23,
+      "pair": [
+        [
+          5,
+          0,
+          3,
+          3,
+          4,
+          "L"
+        ],
+        [
+          5,
+          0,
+          3,
+          3,
+          4,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 22,
+      "pair": [
+        [
+          5,
+          -1,
+          2,
+          1,
+          2,
+          "L"
+        ],
+        [
+          5,
+          -1,
+          2,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 21,
+      "pair": [
+        [
+          6,
+          -1,
+          1,
+          1,
+          2,
+          "L"
+        ],
+        [
+          6,
+          -1,
+          1,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 20,
+      "pair": [
+        [
+          6,
+          0,
+          0,
+          1,
+          2,
+          "L"
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 19,
+      "pair": [
+        [
+          5,
+          0,
+          3,
+          4,
+          5,
+          "L"
+        ],
+        [
+          5,
+          0,
+          3,
+          4,
+          5,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 18,
+      "pair": [
+        [
+          5,
+          -1,
+          2,
+          2,
+          3,
+          "R"
+        ],
+        [
+          5,
+          -1,
+          2,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 17,
+      "pair": [
+        [
+          4,
+          -1,
+          3,
+          2,
+          3,
+          "R"
+        ],
+        [
+          4,
+          -1,
+          3,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 16,
+      "pair": [
+        [
+          4,
+          0,
+          0,
+          6,
+          7,
+          "L"
+        ],
+        [
+          4,
+          0,
+          0,
+          6,
+          7,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 15,
+      "pair": [
+        [
+          3,
+          0,
+          3,
+          4,
+          5,
+          "L"
+        ],
+        [
+          3,
+          0,
+          3,
+          4,
+          5,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 14,
+      "pair": [
+        [
+          3,
+          -1,
+          2,
+          2,
+          3,
+          "R"
+        ],
+        [
+          3,
+          -1,
+          2,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 13,
+      "pair": [
+        [
+          2,
+          -1,
+          3,
+          0,
+          1,
+          "L"
+        ],
+        [
+          2,
+          -1,
+          3,
+          0,
+          1,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 12,
+      "pair": [
+        [
+          2,
+          -2,
+          2,
+          0,
+          1,
+          "L"
+        ],
+        [
+          2,
+          -2,
+          2,
+          0,
+          1,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 11,
+      "pair": [
+        [
+          3,
+          -2,
+          1,
+          0,
+          1,
+          "L"
+        ],
+        [
+          3,
+          -2,
+          1,
+          0,
+          1,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 10,
+      "pair": [
+        [
+          3,
+          -1,
+          0,
+          3,
+          4,
+          "L"
+        ],
+        [
+          3,
+          -1,
+          0,
+          3,
+          4,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 9,
+      "pair": [
+        [
+          2,
+          -1,
+          3,
+          1,
+          2,
+          "L"
+        ],
+        [
+          2,
+          -1,
+          3,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 8,
+      "pair": [
+        [
+          2,
+          -2,
+          2,
+          1,
+          2,
+          "L"
+        ],
+        [
+          2,
+          -2,
+          2,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 7,
+      "pair": [
+        [
+          3,
+          -2,
+          1,
+          1,
+          2,
+          "L"
+        ],
+        [
+          3,
+          -2,
+          1,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 6,
+      "pair": [
+        [
+          3,
+          -1,
+          0,
+          4,
+          5,
+          "L"
+        ],
+        [
+          3,
+          -1,
+          0,
+          4,
+          5,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 5,
+      "pair": [
+        [
+          2,
+          -1,
+          3,
+          2,
+          3,
+          "R"
+        ],
+        [
+          2,
+          -1,
+          3,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 4,
+      "pair": [
+        [
+          2,
+          0,
+          0,
+          1,
+          2,
+          "L"
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          2,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 3,
+      "pair": [
+        [
+          1,
+          0,
+          3,
+          2,
+          3,
+          "R"
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    },
+    {
+      "remaining": 2,
+      "pair": [
+        [
+          1,
+          1,
+          0,
+          5,
+          6,
+          "L"
+        ],
+        [
+          1,
+          1,
+          0,
+          5,
+          6,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 1,
+      "pair": [
+        [
+          0,
+          1,
+          3,
+          3,
+          4,
+          "L"
+        ],
+        [
+          0,
+          1,
+          3,
+          3,
+          4,
+          "L"
+        ]
+      ]
+    },
+    {
+      "remaining": 0,
+      "pair": [
+        [
+          0,
+          0,
+          2,
+          2,
+          3,
+          "R"
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          3,
+          "R"
+        ]
+      ]
+    }
+  ]
+}
+</script><script>'use strict';
+const W=1680,H=1080,fps=30;
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false});
+const {cases,rows}=JSON.parse(document.querySelector('#trace').textContent);
+const last=38,finish=3800,poster=3801,join=4;
+const paper='#f5f2e9',ink='#18313a',muted='#4c6369',hair='#bfcac2',night='#102a36',snow='#f9f6e8',mint='#81ddc4',gold='#efc478';
+const colours=['#94bdff','#f7c573'],dark=['#426c9a','#875b2d'],names=['up','right','down','left'],arrows=['↑','→','↓','←'];
+const book='Georgia, serif',sans='"Avenir Next", Arial, sans-serif',mono='Menlo, Consolas, monospace',fmt=n=>n.toLocaleString('en-GB');
+const movie=[];function hold(v,n){for(let i=0;i<n;i++)movie.push(v);}
+function sweep(a,b,n,rev){for(let i=1;i<=n;i++){let k=Math.round(100*(a+(b-a)*i/n));movie.push(rev?-1-k:k);}}
+hold(-1-finish,46);
+for(let t=38;t>0;t--){sweep(t,t-1,t<=8?12:5,true);if([6,5,4].includes(t-1))hold(-1-(t-1)*100,27);}
+hold(0,31);
+for(let t=0;t<38;t++){
+ if([4,5,6].includes(t))hold(t*100,45);
+ sweep(t,t+.44,t<8?10:3,false);
+ if([4,5,6].includes(t))hold(t*100+44,20);
+ sweep(t+.44,t+1,t<8?18:t>=36?16:6,false);
+}
+hold(finish,56);hold(poster,85);
+function decode(v){return {reverse:v<0,summary:v===poster,q:(v===poster?finish:v<0?-1-v:v)/100};}
+function nearest(v){let best=1e8,j=0;movie.forEach((k,i)=>{if((v<0)!==(k<0))return;const d=Math.abs(k-v);if(d<best){best=d;j=i;}});return j;}
+function text(g,s,x,y,sz,face=sans,c=ink,align='left',weight=400){g.font=weight+' '+sz+'px '+face;g.textAlign=align;g.textBaseline='alphabetic';g.fillStyle=c;g.fillText(String(s),x,y);}
+function rect(g,x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h);}
+function line(g,p,c,w=1,d=[]){if(!p.length)return;g.beginPath();p.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.strokeStyle=c;g.lineWidth=w;g.setLineDash(d);g.stroke();g.setLineDash([]);}
+function dot(g,p,r,fill,stroke,w=1.3){g.beginPath();g.arc(...p,r,0,2*Math.PI);if(fill){g.fillStyle=fill;g.fill();}if(stroke){g.lineWidth=w;g.strokeStyle=stroke;g.stroke();}}
+function state(i,q){
+ const n=Math.floor(q+1e-8),f=q-n,p=rows[n].pair[i],next=rows[Math.min(last,n+1)].pair[i],end=n===last;
+ const r=end?0:Math.min(1,Math.max(0,(f-.23)/.16)),t=end?0:Math.min(1,Math.max(0,(f-.48)/.52)),u=t*t*(3-2*t);
+ return {p,n,f,head:[p[0]+(next[0]-p[0])*u,p[1]+(next[1]-p[1])*u],h:p[2]+(p[5]==='R'?1:-1)*r,written:!end&&f>=.23,end};
+}
+function head(g,p,h,c){g.save();g.translate(...p);g.rotate(h*Math.PI/2);dot(g,[0,0],11,night);
+ g.beginPath();g.moveTo(0,-12);g.lineTo(8,7);g.lineTo(0,4);g.lineTo(-8,7);g.closePath();g.fillStyle=snow;g.fill();g.strokeStyle=c;g.lineWidth=1.7;g.stroke();g.restore();}
+const lx=i=>38+i*505;
+// The registered lattice has identical horizontal and vertical pitch.
+const point=(i,p)=>[lx(i)+77+49*p[0],434-49*p[1]];
+function map(g,i,t,s){
+ const x=lx(i),w=490,top=210,ht=365,p=s.p,k=s.n,joinPoint=point(i,[5,3]),center=point(i,[0,0]);rect(g,x,top,w,ht,night);
+ g.save();g.lineCap='round';g.lineJoin='round';
+ for(let a=-1;a<=8;a++){
+  const u=point(i,[a,0])[0];line(g,[[u,top+10],[u,top+ht-18]],a===0?'#48616b':'#29434f',a===0?1.2:.7);
+  if(a>=0&&a<=7)text(g,a,u,top+ht-5,11,mono,'#a9bec4','center');
+ }
+ for(let b=-2;b<=4;b++){const v=point(i,[0,b])[1];line(g,[[x+12,v],[x+w-10,v]],b===0?'#48616b':'#29434f',b===0?1.2:.7);text(g,b,x+14,v-4,11,mono,'#a9bec4');}
+ // Offsets start four moves before the first shared position.
+ const path=rows.map(r=>point(i,r.pair[i]));
+ line(g,path.slice(join),'#4c6870',2.5,[3,4]);line(g,path.slice(0,join+1),colours[i],1.8,[4,5]);
+ const trace=path.slice(0,k+1);trace.push(point(i,s.head));line(g,trace,colours[i],3.4);
+ const recent=path.slice(Math.max(0,k-3),k+1);recent.push(point(i,s.head));line(g,recent,night,4);line(g,recent,snow,2.2);
+ dot(g,joinPoint,8,null,mint,1.7);text(g,'join',joinPoint[0]-13,joinPoint[1]+20,13,mono,mint,'right');
+ dot(g,center,7,night,gold,2);text(g,'C',center[0]-13,center[1]+17,15,mono,gold,'center',700);
+ head(g,point(i,s.head),s.h,colours[i]);g.restore();
+ text(g,'N '+arrows[cases[i].north],x+w-12,top+21,13,mono,'#d0dbd5','right');
+ dot(g,[x+7,166],5.8,dark[i]);text(g,fmt(cases[i].p)+'-move highway',x+22,174,26,book);
+ text(g,cases[i].word,x,199,15,mono,muted);text(g,'PERIOD MOVE '+fmt(cases[i].stop-rows[k].remaining),x+w,198,13,mono,muted,'right');
+ text(g,'('+p[0]+', '+p[1]+')   ·   arrives '+names[p[2]],x+2,602,16,mono,muted);
+ text(g,s.end?'Read '+p[3]+' at C':'Read '+p[3]+'   →   write '+p[4],x,640,28,book,ink);
+ text(g,s.end?'Next departure writes '+p[4]:(p[5]==='L'?'Left':'Right')+' turn   ·   leaves '+names[(p[2]+(p[5]==='L'?3:1))%4],x+2,665,16,sans,muted);
+}
+function milestones(g,n){
+ const x=1062;text(g,'Three points of agreement',x,175,26,book);
+ text(g,'MOVES TO C',x,202,13,mono,muted);
+ const blocks=[
+  [34,'The positions meet','(5, 3)','Down and up on arrival. Opposite turns','send both ants one cell to the right.'],
+  [33,'The headings agree','(6, 3)','Both arrive facing right and turn right.','They still read different symbols, 12 and 11.'],
+  [32,'The symbols agree','(6, 2)','Both read 10, write 11 and turn right.','Every later approach read and write matches.']
+ ];
+ blocks.forEach(([r,title,coord,a,b],i)=>{
+  const y=223+127*i;rect(g,x,y,574,112,n===38-r?'#dce7dc':'#eaece2');
+  text(g,r,x+16,y+43,31,book,ink);text(g,title,x+79,y+34,23,book);text(g,coord,x+554,y+31,14,mono,muted,'right');
+  text(g,a,x+80,y+65,17,sans,muted);text(g,b,x+80,y+89,17,sans,muted);
+ });
+ text(g,'Coordinates are relative to C in the aligned squares.',x,632,16,sans,muted);
+ text(g,'The N arrows preserve geographic north for each walk.',x,656,16,sans,muted);
+}
+function ledger(g,n){
+ line(g,[[38,686],[1642,686]],hair);text(g,'Every read and write on the common path',38,722,26,book);
+ text(g,'Amber columns mark different symbols.',1642,717,16,sans,muted,'right');
+ const x0=245,dx=39.25,ys=[806,838,885,917];
+ for(let i=0;i<35;i++){const r=34-i,x=x0+dx*i,active=n===38-r;
+  if(i<2)rect(g,x-18,747,36,181,'#f2e1c7');
+  if(active){g.strokeStyle='#428575';g.lineWidth=1.7;g.strokeRect(x-18,747,36,181);}
+  if(!r)line(g,[[x-22,746],[x-22,930]],'#9caa9d',1);
+  text(g,r?r:'C',x,769,r?13:15,mono,muted,'center',r?400:700);
+  const a=rows[38-r].pair;
+  [a[0][3],a[0][4],a[1][3],a[1][4]].forEach((z,j)=>text(g,z,x,ys[j],17,mono,i<2?'#864d1e':ink,'center',active?700:400));
+ }
+ text(g,'MOVES TO C',38,768,13,mono,muted);
+ for(const [i,c] of cases.entries()){const y=ys[2*i];dot(g,[44,y-5],5,dark[i]);text(g,fmt(c.p),58,y,21,book);text(g,'read',210,y,16,sans,muted,'right');text(g,'write',210,ys[2*i+1],16,sans,muted,'right');}
+ line(g,[[38,853],[1642,853]],hair,.8);
+ text(g,'C is the arrival read. Its write belongs to the following departure.',39,957,16,sans,muted);
+}
+function render(value,g=ctx,scale=1){
+ const t=decode(value),n=Math.floor(t.q+1e-8),r=38-n;
+ g.save();g.setTransform(scale,0,0,scale,0,0);rect(g,0,0,W,H,paper);
+ text(g,'TURMITE FIELD ATLAS',38,33,16,sans,ink,'left',700);line(g,[[228,28],[272,28]],hair);
+ text(g,'HIGHWAY GEOMETRY',285,33,14,sans,muted);text(g,'PLATE 36  /  THE SHARED APPROACH',1642,33,14,mono,muted,'right');
+ text(g,'When two walks fall into step',35,92,47,book);text(g,t.summary?'34 shared edges':r?r+' moves to C':'At corner C',1642,86,24,mono,'#286e64','right');
+ text(g,'Two period traces, aligned at their return to C. The maps share one cell scale and orientation.',39,124,19,sans,muted);text(g,t.summary?'COMPARISON':t.reverse?'REWIND':'FORWARD REPLAY',1642,122,13,mono,muted,'right');
+ line(g,[[38,143],[1642,143]],hair);cases.forEach((c,i)=>map(g,i,t,state(i,t.q)));milestones(g,n);ledger(g,n);
+ line(g,[[38,985],[1642,985]],hair);
+ let note=r>34?'One move before the join, the ants occupy different cells on opposite sides of (5, 3).':r===34?'At the first common cell the 1,888-move ant reads 11 and turns left. The 6,244-move ant reads 10 and turns right.':r===33?'The first shared edge has brought both ants to (6, 3) facing right. Their next writes are still different.':r===32?'The read and write now match as well. Both ants change 10 to 11 and continue along the same lattice edge.':'After the two mismatches, the remaining 32 departures agree on both symbols. The two ants also read the same 2 when they reach C.';
+ text(g,note,38,1039,20,book);
+ g.restore();
+}
+
+</script><script>const el=id=>document.getElementById(id),play=el('play'),slider=el('scrub'),moment=el('moment');let value=NaN,frame=0,playing=false,prevTime=null,raf=0;
+slider.max=movie.length-1;
+function stop(){cancelAnimationFrame(raf);playing=false;prevTime=null;play.textContent='Play';}
+function show(v){slider.value=Math.floor(frame);if(value===v)return;value=v;render(v);
+ const t=decode(v),n=Math.floor(t.q+1e-8),a=rows[n],f=t.q-n;
+ const s=(t.summary?'Comparison':t.reverse?'Rewind':'Forward')+' · '+a.remaining+' moves before C · period moves '+cases.map(c=>fmt(c.stop-a.remaining)).join(' / ');
+ el('status').textContent=s;slider.setAttribute('aria-valuetext',s);el('prev').disabled=t.q<=0;el('next').disabled=t.q>=38;moment.disabled=n===38;moment.value=f<.23?'0':f<.48?'44':'76';
+ canvas.setAttribute('aria-label',s+'. '+a.pair.map((d,i)=>fmt(cases[i].p)+'-move highway, ('+d[0]+', '+d[1]+'), incoming '+names[d[2]]+', read '+d[3]+', write '+d[4]).join('. '));
+}
+function seek(v){stop();frame=nearest(v);show(v);}
+function seekFrame(n){stop();frame=Math.max(0,Math.min(movie.length-1,n));show(movie[frame]);}
+function step(dir){const q=decode(value).q;seek(Math.max(0,Math.min(last,dir>0?Math.floor(q+1e-8)+1:Math.ceil(q-1e-8)-1))*100);}
+function tick(now){if(!playing)return;if(prevTime!==null)frame+=(now-prevTime)*fps/1000*Number(el('speed').value);prevTime=now;
+ if(frame>=movie.length-1){seekFrame(movie.length-1);return;}show(movie[Math.floor(frame)]);raf=requestAnimationFrame(tick);}
+play.onclick=()=>{if(playing){stop();return;}if(frame>=movie.length-1)seekFrame(0);playing=true;prevTime=null;play.textContent='Pause';raf=requestAnimationFrame(tick);};
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);moment.onchange=()=>seek(Math.floor(decode(value).q)*100+Number(moment.value));slider.oninput=()=>seekFrame(Number(slider.value));
+const jumps={rewind:-1-finish,before:300,position:400,heading:500,symbols:600,return:finish};document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>seek(jumps[b.dataset.at]));
+document.addEventListener('keydown',e=>{if((e.target instanceof Element&&e.target.matches('input,select'))||e.altKey||e.metaKey||e.ctrlKey)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1);}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop();});seekFrame(0);const ready=Promise.resolve(true);
+
+</script></body></html>

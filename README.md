@@ -4,7 +4,7 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 **[Browse the gallery](https://lcww1.github.io/turmite-field-atlas/) · [Read the illustrated atlas](editions/Turmite-Field-Atlas.pdf) · [Explore the data](data/) · [Download the films](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1)**
 
-[![Thirty-six captioned plates from the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
+[![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
 ## Where to start
 
@@ -25,6 +25,10 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 ## The final approach to corner C
 
+[Open the interactive replay](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Shared-34-Player.html) · [Watch the 42-second film](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Shared-34.mp4)
+
+[![The registered approaches and both symbol traces](motion/Plate-36-Shared-34.png)](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Shared-34-Player.html)
+
 Two of the late highways share their final **34 lattice edges** when their squares and return times are aligned. Their incoming headings agree from 33 moves before C. The symbols read and written agree from 32 moves before C. The two exceptions occur on the first two departures of the shared path. [Move-by-move comparison](data/late-highways/shared-final-34.csv)
 
 | Moves remaining | Registered cell | 1,888-move highway | 6,244-move highway |
@@ -33,7 +37,7 @@ Two of the late highways share their final **34 lattice edges** when their squar
 | 33 | (6, 3) | Arrives right, reads 12, turns right, writes 13 | Arrives right, reads 11, turns right, writes 12 |
 | 32 | (6, 2) | Arrives down, reads 10, turns right, writes 11 | Arrives down, reads 10, turns right, writes 11 |
 
-Both ants read 2 at C. Counting only the 34 edges ending at C gives 32 matching read/write operations and two mismatches. The arrival read at C is tabulated separately. This comparison covers a finite stretch of two different highways.
+Their first shared departure is period move 1,605 for the shorter highway and 4,767 for the longer one. Both ants read 2 at C. Counting only the 34 edges ending at C gives 32 matching read/write operations and two mismatches. The arrival read at C is tabulated separately. This comparison covers a finite stretch of two different highways.
 
 ## Using the collection
 

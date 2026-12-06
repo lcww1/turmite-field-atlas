@@ -1,0 +1,117 @@
+[
+  {
+    "source_sha256": "e47c7c6ff8bf0929b11abd532e4bee5d84306970d61b1f6c4ed6ccbf826c644a",
+    "rule": "LLRLLLLRLRL",
+    "from_blank": "TurmiteLean.Highways.EastHighways.LLRLLLLRLRL.fromBlank",
+    "start": 2128421619,
+    "period": 332,
+    "displacement": [
+      -2,
+      2
+    ],
+    "contiguous_replay_blocks": 4060,
+    "compiled_applications": 4060,
+    "stock_inputs": 1419,
+    "checks_by_kind": {
+      "replays_and_joins": 1353,
+      "application_groups": 64,
+      "entrance": 1,
+      "all_translations": 1
+    },
+    "checker_sha256": "bdb68f7f23cb213e26db2f37a3f2f3823d656ebe7b543f048de3b1fd67a2c706",
+    "root_olean_sha256": "4dfa00e441b79e0343fae46558607d811f7f89fbbdcf3cbc1540973c68f7789b",
+    "fresh_export_table_sha256": "1c99bb8011cc0d2676ac2a682f291506a7baa6b9dc7af0064961112e21b98d07"
+  },
+  {
+    "source_sha256": "3c36f4dace350f5dd1780a7b6d15a73457482dacdbd0e6707d3fad906bc65fc6",
+    "rule": "LLRLLLLLLLRLLLLR",
+    "from_blank": "TurmiteLean.Highways.EastHighways.LLRLLLLLLLRLLLLR.fromBlank",
+    "start": 3724160642,
+    "period": 440,
+    "displacement": [
+      2,
+      -2
+    ],
+    "contiguous_replay_blocks": 7104,
+    "compiled_applications": 7104,
+    "stock_inputs": 2481,
+    "checks_by_kind": {
+      "replays_and_joins": 2368,
+      "application_groups": 111,
+      "entrance": 1,
+      "all_translations": 1
+    },
+    "checker_sha256": "bdb68f7f23cb213e26db2f37a3f2f3823d656ebe7b543f048de3b1fd67a2c706",
+    "root_olean_sha256": "9e34dd590d86ced3b6a5461b8a618458a33ef43149a1676d07f7e3d8bd310c7b",
+    "fresh_export_table_sha256": "0824006a8e81d71d4c5840be392999c7d4a2cefb2251380c906704448412d9dd"
+  },
+  {
+    "source_sha256": "a56dc72af68da903e983cc05826da615780ffddeaab22bb78bdbf31120a7df7b",
+    "rule": "LLRLLLLRLLRRRL",
+    "from_blank": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRL.fromBlank",
+    "start": 2459482392,
+    "period": 500,
+    "displacement": [
+      2,
+      2
+    ],
+    "contiguous_replay_blocks": 4692,
+    "compiled_applications": 4692,
+    "stock_inputs": 1640,
+    "checks_by_kind": {
+      "replays_and_joins": 1564,
+      "application_groups": 74,
+      "entrance": 1,
+      "all_translations": 1
+    },
+    "checker_sha256": "bdb68f7f23cb213e26db2f37a3f2f3823d656ebe7b543f048de3b1fd67a2c706",
+    "root_olean_sha256": "5bff535e62092ee6ea6e4ad4c13ae989e34ddcb44b33cd25b144232c80bf491c",
+    "fresh_export_table_sha256": "c62774d30fe3d54e9b809b7187e9aec3370ef08710b8148388322aa6e9f55eda"
+  },
+  {
+    "source_sha256": "c77d21662adefa6dcb682e80029e28bafb0b5a996ae56f539bc77525e6ee2a29",
+    "rule": "LLRLLLLRLLRLRR",
+    "from_blank": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLRR.fromBlank",
+    "start": 3250037234,
+    "period": 1888,
+    "displacement": [
+      -10,
+      10
+    ],
+    "contiguous_replay_blocks": 6199,
+    "compiled_applications": 6199,
+    "stock_inputs": 2165,
+    "checks_by_kind": {
+      "replays_and_joins": 2066,
+      "application_groups": 97,
+      "entrance": 1,
+      "all_translations": 1
+    },
+    "checker_sha256": "bdb68f7f23cb213e26db2f37a3f2f3823d656ebe7b543f048de3b1fd67a2c706",
+    "root_olean_sha256": "4117a3097c3f5288ead2869af577644b765dda2c9053bebc63de4cf61742abda",
+    "fresh_export_table_sha256": "7b3c8a100ade02a77090a31424afaace9639592df1961ddb04b9688e391c2128"
+  },
+  {
+    "source_sha256": "42a8b3d5211e6c1686c0c720d1f5e47da5af8d8c44b2fcf437850887a4819858",
+    "rule": "LLRLLLLRLLRRRR",
+    "from_blank": "TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRR.fromBlank",
+    "start": 2743486042,
+    "period": 6244,
+    "displacement": [
+      12,
+      -12
+    ],
+    "contiguous_replay_blocks": 5233,
+    "compiled_applications": 5233,
+    "stock_inputs": 1828,
+    "checks_by_kind": {
+      "replays_and_joins": 1744,
+      "application_groups": 82,
+      "entrance": 1,
+      "all_translations": 1
+    },
+    "checker_sha256": "bdb68f7f23cb213e26db2f37a3f2f3823d656ebe7b543f048de3b1fd67a2c706",
+    "root_olean_sha256": "988ca9bb9a29ee7dc66cfe64c88297cf7d44fd4d8ea32a1bf6e5ec7c1b927f10",
+    "fresh_export_table_sha256": "f779de68d297368989ad6dc3df4f9565189639acfb1e8625c3d21098c53a1a36"
+  }
+]

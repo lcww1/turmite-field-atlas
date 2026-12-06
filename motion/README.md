@@ -1,0 +1,23 @@
+# Replays and films
+
+Open a player to step through the trace in a browser. The HTML files also work offline. The MP4 editions are in the [gallery release](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1).
+
+| Study | Interactive replay | Film |
+|---|---|---|
+| Plate 36 · When two walks fall into step | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Shared-34-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Shared-34.mp4) |
+| Plate 36 · Four detours between visits to C | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-C-Detours-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Four-C-Detours.mp4) |
+| Plate 36 · Who left which symbol at C? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Corner-C-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Corner-C.mp4) |
+| Plate 36 · A four-move loop at the farthest cell | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Farthest-Loops-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Farthest-Loops.mp4) |
+| Plate 36 · Five excursions measured against their shifts | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Five-Excursions-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Five-Excursions.mp4) |
+| Plate 36 · The entrance to the 6,244-move highway | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-6244-Entrance-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-6244-Entrance.mp4) |
+| Plate 36 · The entrance to the 1,888-move highway | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-Entrances-Player.html#period-1888) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-1888-Entrance.mp4) |
+| Plate 36 · The entrance to the 500-move highway | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-Entrances-Player.html#period-500) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-500-Entrance.mp4) |
+| Plate 36 · The entrance to the 440-move highway | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-Entrances-Player.html#period-440) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-440-Entrance.mp4) |
+| Plate 36 · The entrance to the 332-move highway | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-Entrances-Player.html#period-332) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-332-Entrance.mp4) |
+| Plate 36 · The five early-start projections | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Five-Highways-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Five-Highways.mp4) |
+| Plate 36 · Rewinding the 332-move rhythm | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Early-Rhythm.mp4) |
+| Plate 35 · One period and the translated half-plane | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-35-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-35-Repeating-Highway.mp4) |
+| Plate 32 · A shared path with 66 persistent differences | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-32-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-32-Shared-Path.mp4) |
+| Plate 30 · Three equal footprints on one clock | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-30-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-30-Three-Walks.mp4) |
+| Plate 21 · A stripe for a single tick | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Turmite-Stripe-Player.html) | [GIF](Turmite-Stripe-Replay.gif) |
+| Plate 20 · The frozen tour | | [GIF](Turmite-Frozen-Tour.gif) |

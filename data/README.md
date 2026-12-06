@@ -12,6 +12,7 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 | [stripe/](stripe/) | Fixed stripe runs, changes in agreement, individual cell events and the burst head paths. The accompanying phases file identifies the burst windows. |
 | [square-captures/](square-captures/) | Blank-start capture records and coordinates with their persistent symbol pairs, including the 66-cell case in Plate 32. |
 | [late-highways/](late-highways/) | Certified-rule summary, the ranked 352-rule survey, five complete periods and the measurements for Plate 36's comparison series. |
+| [late-highways/proof-audit-receipts.json](late-highways/proof-audit-receipts.json) | Five archived Lean proof-audit receipts, including theorem names, replay-block counts and SHA-256 fingerprints of the checker and compiled root. |
 | [proof-check-scope.json](proof-check-scope.json) | Toolchain and scope of the formal checks behind the plates. |
 
 ### Reproducing the highway comparison
