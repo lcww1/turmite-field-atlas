@@ -2,7 +2,7 @@
 
 A turmite reads the symbol under its head, turns left or right, writes the next symbol in its rule cycle and moves one cell. This atlas follows what those local updates build on an unbounded square lattice, from a stripe that lasts one tick to a highway that repeats forever.
 
-**[Browse the gallery](https://lcww1.github.io/turmite-field-atlas/) · [Read the illustrated atlas](editions/Turmite-Field-Atlas.pdf) · [Explore the data](data/) · [Download the films](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1)**
+**[Browse the gallery](https://lcww1.github.io/turmite-field-atlas/) · [Read the illustrated atlas](editions/Turmite-Field-Atlas.pdf) · [Explore the data](data/) · [Download the films](https://github.com/lcww1/turmite-field-atlas/releases)**
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
@@ -39,9 +39,15 @@ Two of the late highways share their final **34 lattice edges** when their squar
 
 Their first shared departure is period move 1,605 for the shorter highway and 4,767 for the longer one. Both ants read 2 at C. Counting only the 34 edges ending at C gives 32 matching read/write operations and two mismatches. The arrival read at C is tabulated separately. This comparison covers a finite stretch of two different highways.
 
+## Forward from C
+
+The two ants leave C with matching reads, writes and turns on the first 30 departures. At C+30 both reach (−1, 3) facing up. The 1,888-move ant reads 0 and leaves 1. The 6,244-move ant reads 1 and leaves 2. Both turn left. Four left turns carry them around the same square and back to this cell at C+34.
+
+On the second visit each ant reads its own earlier write. Symbol 1 sends the first ant left, while symbol 2 sends the second ant right. They share 34 edges from C and occupy different cells at C+35. The film continues to C+41, including the meeting at C+38 from opposite directions. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Forward-C-Player.html) · [Download the film](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-forward-c/Plate-36-Forward-C.mp4) · [Inspect the paired trace](data/late-highways/forward-from-c.csv)
+
 ## Using the collection
 
-The [captioned plates](plates/) and [unlettered image panels](images/) are paired by number. The [plate catalogue](data/plate-catalogue.json) records the literal rules, captions and research source fingerprints. The two [PDF editions](editions/) can be read offline. Download an [interactive player](motion/) and open it locally to step through a walk. The MP4s are attached to the [gallery release](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1).
+The [captioned plates](plates/) and [unlettered image panels](images/) are paired by number. The [plate catalogue](data/plate-catalogue.json) records the literal rules, captions and research source fingerprints. The two [PDF editions](editions/) can be read offline. Download an [interactive player](motion/) and open it locally to step through a walk. The MP4s are attached to the [gallery releases](https://github.com/lcww1/turmite-field-atlas/releases).
 
 Positions in the original traces use positive x east, positive y north. Each trace row describes the state **before departure**. A footprint counts every cell occupied by the head, including the starting cell and terminal arrival. A finite survey label describes its observation window. The [data guide](data/README.md) gives the conventions, proof scope and reproducibility check.
 

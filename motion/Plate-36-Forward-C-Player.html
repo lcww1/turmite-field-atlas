@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The first fork after C · Turmite Field Atlas</title><style>
+:root{color-scheme:light;font:16px/1.45 "Avenir Next",Arial,sans-serif;color:#18313a;background:#e4e7dc}*{box-sizing:border-box}body{margin:0;padding:12px}main{margin:auto;max-width:1680px;background:#f5f2e9}canvas{width:100%;height:auto;display:block}.plate{overflow:auto}.controls{padding:16px clamp(14px,3vw,38px) 24px;border-top:1px solid #bdc9bf}.row{display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}button,select{font:inherit;color:inherit;background:transparent;border:1px solid #8ca094;border-radius:3px;padding:6px 11px}button{cursor:pointer}button:disabled{opacity:.45}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #a96d3f;outline-offset:3px}#play{color:white;background:#184943;min-width:85px}input{accent-color:#27695e}#scrub{width:100%}#status{display:block;font:14px ui-monospace,Menlo,monospace;margin:.55rem 0}#detail{margin:.3rem 0 1rem;color:#405b60}details{margin-top:1rem}details p{max-width:88ch}a{color:#195f57}summary{cursor:pointer}.sr{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}.fit{display:none}@media(max-width:850px){body{padding:0}.fit{display:inline-block}.magnified canvas{min-width:1040px}.row{gap:6px}button,select{font-size:14px}}
+</style></head><body><main><h1 class="sr">The first fork after C</h1><div class="plate"><canvas width="1680" height="1080"></canvas></div>
+<section class="controls" aria-label="Replay controls"><div class="row"><button id="play">Play</button><button id="prev">−1 move</button><button id="next">+1 move</button><label>Inspect <select id="moment"><option value="0">Before write</option><option value="44">After turn and write</option><option value="76">During step</option></select></label><label>Speed <select id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label><label class="fit"><input type="checkbox" id="fit"> Enlarge figure</label></div>
+<label for="scrub">Film position</label><input type="range" min="0" step="1" id="scrub"><output id="status"></output><p id="detail"></p><div class="row"><button data-at="start">Leave C</button><button data-at="read">First different read · +30</button><button data-at="turn">First different turn · +34</button><button data-at="apart">Separate cells · +35</button><button data-at="rejoin">Back at P · +38</button></div>
+<details><summary>Coordinates, symbols and source traces</summary><p>C+0 is the return at period moves 1,639 and 4,801. Each panel places corner C at (0, 0), B one cell below and D one cell to the left. The north arrows show the original geographic directions. P marks the cell at (−1, 3). The maps keep the same scale throughout.</p><p>Each departure reads the old symbol, turns according to that rule letter, writes the successor modulo 14 and advances one cell. A small map numeral records the latest symbol observed in this segment. An unlabelled site has yet to be read in this replay. The bright line follows the most recent edges. The intermediate animation frames separate the stages of a single lattice update.</p><p>The first 30 departures agree in both symbols and turn. At +30 the reads and writes differ. The turns still agree through +33, giving 34 shared edges. The first different turn occurs at +34, and +35 is the first arrival at separate cells. The replay continues through +41 to show their brief reunion. The CSV includes the next operation at the terminal pose as context.</p><p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/late-highways/forward-from-c.csv">Paired trace with registered and physical coordinates</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/late-highways">Complete period records</a></p></details><p><a href="Plate-36-Shared-34-Player.html">Rewind the approach to C</a> · <a href="https://lcww1.github.io/turmite-field-atlas/#motion">Gallery replays</a></p></section></main>
+<script type="application/json" id="trace">{"cases":[{"period":1888,"word":"LLRLLLLRLLRLRR","phase":1639,"north":3},{"period":6244,"word":"LLRLLLLRLLRRRR","phase":4801,"north":1}],"rows":[[[0,0,2,2,3,"R"],[0,0,2,2,3,"R"]],[[-1,0,3,0,1,"L"],[-1,0,3,0,1,"L"]],[[-1,-1,2,0,1,"L"],[-1,-1,2,0,1,"L"]],[[0,-1,1,0,1,"L"],[0,-1,1,0,1,"L"]],[[0,0,0,3,4,"L"],[0,0,0,3,4,"L"]],[[-1,0,3,1,2,"L"],[-1,0,3,1,2,"L"]],[[-1,-1,2,1,2,"L"],[-1,-1,2,1,2,"L"]],[[0,-1,1,1,2,"L"],[0,-1,1,1,2,"L"]],[[0,0,0,4,5,"L"],[0,0,0,4,5,"L"]],[[-1,0,3,2,3,"R"],[-1,0,3,2,3,"R"]],[[-1,1,0,0,1,"L"],[-1,1,0,0,1,"L"]],[[-2,1,3,0,1,"L"],[-2,1,3,0,1,"L"]],[[-2,0,2,0,1,"L"],[-2,0,2,0,1,"L"]],[[-1,0,1,3,4,"L"],[-1,0,1,3,4,"L"]],[[-1,1,0,1,2,"L"],[-1,1,0,1,2,"L"]],[[-2,1,3,1,2,"L"],[-2,1,3,1,2,"L"]],[[-2,0,2,1,2,"L"],[-2,0,2,1,2,"L"]],[[-1,0,1,4,5,"L"],[-1,0,1,4,5,"L"]],[[-1,1,0,2,3,"R"],[-1,1,0,2,3,"R"]],[[0,1,1,4,5,"L"],[0,1,1,4,5,"L"]],[[0,2,0,3,4,"L"],[0,2,0,3,4,"L"]],[[-1,2,3,0,1,"L"],[-1,2,3,0,1,"L"]],[[-1,1,2,3,4,"L"],[-1,1,2,3,4,"L"]],[[0,1,1,5,6,"L"],[0,1,1,5,6,"L"]],[[0,2,0,4,5,"L"],[0,2,0,4,5,"L"]],[[-1,2,3,1,2,"L"],[-1,2,3,1,2,"L"]],[[-1,1,2,4,5,"L"],[-1,1,2,4,5,"L"]],[[0,1,1,6,7,"L"],[0,1,1,6,7,"L"]],[[0,2,0,5,6,"L"],[0,2,0,5,6,"L"]],[[-1,2,3,2,3,"R"],[-1,2,3,2,3,"R"]],[[-1,3,0,0,1,"L"],[-1,3,0,1,2,"L"]],[[-2,3,3,0,1,"L"],[-2,3,3,0,1,"L"]],[[-2,2,2,0,1,"L"],[-2,2,2,0,1,"L"]],[[-1,2,1,3,4,"L"],[-1,2,1,3,4,"L"]],[[-1,3,0,1,2,"L"],[-1,3,0,2,3,"R"]],[[-2,3,3,1,2,"L"],[0,3,1,4,5,"L"]],[[-2,2,2,1,2,"L"],[0,4,0,6,7,"L"]],[[-1,2,1,4,5,"L"],[-1,4,3,1,2,"L"]],[[-1,3,0,2,3,"R"],[-1,3,2,3,4,"L"]],[[0,3,1,3,4,"L"],[0,3,1,5,6,"L"]],[[0,4,0,5,6,"L"],[0,4,0,7,8,"R"]],[[-1,4,3,0,1,"L"],[1,4,1,9,10,"L"]]],"firsts":{"read":30,"write":30,"turn":34,"position":35,"heading":35}}
+</script><script>'use strict';
+const W=1680,H=1080,fps=30,canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false});
+const {cases,rows,firsts}=JSON.parse(document.getElementById('trace').textContent);
+const last=rows.length-1,poster=firsts.turn*100+76;
+const paper='#f5f2e9',ink='#18313a',muted='#4c6369',hair='#bec9bf',night='#102a36',snow='#fff9e8',mint='#88ddc7',gold='#f8ce7b';
+const colors=['#96c2ff','#f6c47b'],dark=['#426994','#855322'],dirs=[[0,1],[1,0],[0,-1],[-1,0]],names=['up','right','down','left'],arrows=['↑','→','↓','←'];
+const book='Georgia, serif',sans='"Avenir Next", Arial, sans-serif',mono='Menlo, Consolas, monospace',fmt=n=>n.toLocaleString('en-GB');
+const movie=[];
+function hold(v,n){for(let i=0;i<n;i++)movie.push(v);}
+function glide(a,b,n){for(let j=1;j<=n;j++)movie.push(Math.round(a+(b-a)*j/n));}
+hold(0,47);
+for(let n=0;n<last;n++){
+ const z=100*n,focus=n===30||n===34,slow=n>=28&&n<=35, pace=focus?18:slow?7:n===38||n===40?9:3;
+ if(focus)hold(z,50);
+ if(n===35||n===38)hold(z,25);
+ glide(z,z+44,pace);
+ if(focus)hold(z+44,31);
+ glide(z+44,z+76,pace);
+ if(focus)hold(z+76,21);
+ glide(z+76,z+100,pace);
+}
+hold(last*100,80);
+function nearest(value){
+ let lo=0,hi=movie.length-1;
+ while(lo<hi){const mid=Math.floor((lo+hi)/2);if(movie[mid]<value)lo=mid+1;else hi=mid;}
+ return lo>0&&Math.abs(movie[lo-1]-value)<Math.abs(movie[lo]-value)?lo-1:lo;
+}
+function text(g,s,x,y,sz,face=sans,color=ink,align='left',weight=400){g.fillStyle=color;g.font=weight+' '+sz+'px '+face;g.textAlign=align;g.textBaseline='alphabetic';g.fillText(String(s),x,y);}
+function rect(g,x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h);}
+function line(g,points,c,w=1,dash=[]){if(points.length<2)return;g.beginPath();points.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.strokeStyle=c;g.lineWidth=w;g.setLineDash(dash);g.stroke();g.setLineDash([]);}
+function circle(g,[x,y],r,fill,stroke=null,w=1.5){g.beginPath();g.arc(x,y,r,0,2*Math.PI);if(fill){g.fillStyle=fill;g.fill();}if(stroke){g.strokeStyle=stroke;g.lineWidth=w;g.stroke();}}
+function state(i,value){
+ const n=Math.floor(value/100),f=(value%100)/100,p=rows[n][i],next=rows[Math.min(last,n+1)][i];
+ const turn=Math.min(1,Math.max(0,(f-.23)/.16)),move=Math.min(1,Math.max(0,(f-.48)/.52)),t=move*move*(3-2*move);
+ return {p,n,f,head:[p[0]+(next[0]-p[0])*t,p[1]+(next[1]-p[1])*t],h:p[2]+(p[5]==='R'?1:-1)*turn,written:f>=.23};
+}
+function ant(g,pt,h,c){g.save();g.translate(...pt);g.rotate(h*Math.PI/2);circle(g,[0,0],12,night);
+ g.beginPath();g.moveTo(0,-14);g.lineTo(9,8);g.lineTo(0,4);g.lineTo(-9,8);g.closePath();g.fillStyle=snow;g.fill();g.strokeStyle=c;g.lineWidth=1.8;g.stroke();g.restore();}
+const panelX=i=>38+513*i,point=(i,p)=>[panelX(i)+267+p[0]*64,508-p[1]*64];
+function map(g,i,s){
+ const {p,n,head,h,written}=s,x=panelX(i),y=210,w=494,ht=409,c=cases[i];
+ circle(g,[x+7,167],5.7,dark[i]);text(g,fmt(c.period)+'-move highway',x+22,177,27,book);
+ text(g,c.word,x,199,15,mono,muted);text(g,'PERIOD MOVE '+fmt(c.phase+n),x+w,199,14,mono,muted,'right');
+ rect(g,x,y,w,ht,night);g.save();g.lineJoin='round';g.lineCap='round';
+ for(let u=-3;u<=3;u++){const xx=point(i,[u,0])[0];line(g,[[xx,y+15],[xx,y+ht-20]],u?'#29454e':'#47636a',u?.8:1.3);text(g,u,xx,y+ht-5,12,mono,'#b6cac9','center');}
+ for(let v=-1;v<=4;v++){const yy=point(i,[0,v])[1];line(g,[[x+16,yy],[x+w-15,yy]],v?'#29454e':'#47636a',v?.8:1.3);text(g,v,x+12,yy-5,12,mono,'#b6cac9');}
+ const center=point(i,[0,0]),site=point(i,[-1,3]),square=point(i,[-1,0]);
+ rect(g,square[0],square[1],64,64,'#203e45');
+ line(g,[center,point(i,[-1,0]),point(i,[-1,-1]),point(i,[0,-1]),center],'#5c7776',1.5);
+ const trail=rows.slice(0,n+1).map(row=>point(i,row[i]));trail.push(point(i,head));
+ line(g,trail,colors[i],4.1);line(g,trail.slice(-4),snow,2.1);
+ if(n===30||n===34){
+   const loop=rows.slice(30,Math.min(35,n+1)).map(row=>point(i,row[i]));
+   line(g,loop,mint,2.2,[3,5]);
+ }
+ // Record only symbols actually read or written on this forward segment.
+ const field=new Map();
+ for(let k=0;k<n;k++){const r=rows[k][i];field.set(r[0]+','+r[1],[r[0],r[1],r[4]]);}
+ field.set(p[0]+','+p[1],[p[0],p[1],written?p[4]:p[3]]);
+ for(const [u,v,symbol] of field.values()){
+    const [xx,yy]=point(i,[u,v]);text(g,symbol,xx+10,yy-10,14,mono,'#bbd1cf');
+ }
+ circle(g,center,8,null,gold,2);text(g,'C',center[0]+11,center[1]+19,16,mono,gold,'left',700);
+ circle(g,site,13,null,mint,2);text(g,'P',site[0]+12,site[1]+23,16,mono,mint,'left',700);
+ ant(g,point(i,head),h,colors[i]);text(g,'N '+arrows[c.north],x+w-13,y+23,14,mono,'#c4d4d2','right');g.restore();
+ const outgoing=(p[2]+(p[5]==='R'?1:3))%4,terminal=n===last;
+ text(g,'('+p[0]+', '+p[1]+')   ·   arrives '+names[p[2]],x+1,645,16,mono,muted);
+ text(g,terminal?'Arrival · reads '+p[3]:'Read '+p[3]+'   →   write '+p[4],x,683,30,book);
+ const action=written?'Turned '+(p[5]==='L'?'left':'right'):'Turn '+(p[5]==='L'?'left':'right');
+ text(g,terminal?'The two heads are two cells apart.':action+'   ·   leaves '+names[outgoing],x+1,708,17,sans,muted);
+}
+function memory(g,n){
+ const x=1073,w=569;
+ text(g,'Two visits to the same cell',x,177,30,book);
+ text(g,'P = (−1, 3) IN THE ALIGNED SQUARES',x,200,14,mono,muted);
+ const visits=[firsts.read,firsts.turn];
+ for(const [j,t] of visits.entries()){
+  const y=217+j*151,active=n===t;
+  rect(g,x,y,w,139,active?'#d9e7dc':'#e8eae0');if(active)rect(g,x,y,5,139,'#347a6b');
+  text(g,'C+'+t,x+17,y+36,29,book);text(g,j?'First different turn':'First different read',x+120,y+35,25,book);
+  for(let i=0;i<2;i++){
+   const r=rows[t][i],yy=y+77+i*35;
+   circle(g,[x+24,yy-5],5,dark[i]);text(g,fmt(cases[i].period),x+37,yy,18,mono,dark[i]);
+   text(g,r[3]+' → '+r[4],x+161,yy,21,mono);text(g,r[5]==='L'?'turn left':'turn right',x+295,yy,20,sans);
+  }
+ }
+ text(g,'What survives the loop?',x,562,26,book);
+ text(g,'Both ants take four left turns and return to P',x,596,18,sans,muted);
+ text(g,'facing up. Each reads the symbol it left there.',x,622,18,sans,muted);
+ text(g,'Both rules send 0 and 1 left, and 2 right.',x,663,19,sans,ink);
+ text(g,'Map numerals show the latest observed symbol.',x,702,15,sans,muted);
+}
+function ledger(g,n){
+ line(g,[[38,730],[1642,730]],hair);
+ text(g,'Departures around the fork',38,770,29,book);
+ text(g,'Each entry gives the symbol read and the turn taken.',1642,766,17,sans,muted,'right');
+ const start=27,end=40,dx=92,x0=342;
+ const labels=[817,862,906];text(g,'MOVES SINCE C',38,labels[0],14,mono,muted);
+ for(let i=0;i<2;i++){circle(g,[44,labels[i+1]-6],5,dark[i]);text(g,fmt(cases[i].period)+'-move ant',58,labels[i+1],22,book);}
+ for(let k=start;k<=end;k++){
+  const xx=x0+dx*(k-start),fill=k===30?'#f3e3c7':k===34?'#d5e5d8':null;
+  if(fill)rect(g,xx-41,789,82,134,fill);
+  if(n===k){g.strokeStyle='#377666';g.lineWidth=2;g.strokeRect(xx-41,789,82,134);}
+  text(g,'+'+k,xx,labels[0],15,mono,muted,'center');
+  for(let i=0;i<2;i++){const r=rows[k][i];text(g,r[3]+' '+r[5],xx,labels[i+1],23,mono,ink,'center',n===k?700:400);}
+ }
+ line(g,[[38,934],[1642,934]],hair);
+ const note=n<30?'From C through departure +29, every read, write and turn agrees. The ants have travelled 30 edges together at +30.':
+ n===30?'The 1,888-move ant changes 0 to 1. The 6,244-move ant changes 1 to 2. Both turn left and enter the same loop.':
+ n<34?'The two writes remain at P while the ants visit the other three corners. Their paths still coincide.':
+ n===34?'Back at P, the 1 selects left and the 2 selects right. This departure sends the ants along different edges for the first time.':
+ n<38?'The 35th move from C reaches different cells. The ants now trace squares on opposite sides of P.':
+ n===38?'The ants meet at P again, arriving from opposite directions. One turns right and one left, sending both to (0, 3).':
+ n<40?'Both heads reach (0, 3) facing right at +39. They read different symbols there and take the next edge together.':
+ 'The brief reunion ends on departure +40. Opposite turns again bring the heads to different cells at +41.';
+ text(g,note,38,983,21,book);
+ text(g,'C+0 is the read of 2 at corner C. C+n is the state after n moves, before the next departure.',38,1038,16,sans,muted);
+}
+function render(value,g=ctx,scale=1){
+ const n=Math.floor(value/100),f=value%100;
+ g.save();g.setTransform(scale,0,0,scale,0,0);rect(g,0,0,W,H,paper);
+ text(g,'TURMITE FIELD ATLAS',38,33,16,sans,ink,'left',700);line(g,[[228,28],[271,28]],hair);
+ text(g,'HIGHWAY GEOMETRY',285,33,14,sans,muted);text(g,'PLATE 36  /  FORWARD FROM C',1642,33,14,mono,muted,'right');
+ text(g,'The first fork after C',35,91,50,book);text(g,'C+'+n,1642,88,38,book,'#226b60','right');
+ text(g,'The 1,888- and 6,244-move walks on a common clock. The marked cell P lies one cell left and three above C.',39,124,19,sans,muted);
+ text(g,n===last?'ARRIVAL':f<23?'BEFORE WRITE':f<48?'TURN AND WRITE':'STEP',1642,122,14,mono,muted,'right');
+ line(g,[[38,144],[1642,144]],hair);cases.forEach((c,i)=>map(g,i,state(i,value)));memory(g,n);ledger(g,n);g.restore();
+}
+
+</script><script>const el=id=>document.getElementById(id);
+const play=el('play'),slider=el('scrub'),moment=el('moment');
+let value=-1,frame=0,playing=false,previousTime=null,raf=0;
+slider.max=movie.length-1;
+function stop(){cancelAnimationFrame(raf);playing=false;previousTime=null;play.textContent='Play';}
+function show(v){
+ slider.value=Math.floor(frame);if(v===value)return;value=v;render(v);
+ const n=Math.floor(v/100),f=v%100;
+ const label='C+'+n+' · '+(n===last?'arrival':f<23?'before write':f<48?'turn and write':'step');
+ el('status').textContent=label+' · period moves '+cases.map(c=>fmt(c.phase+n)).join(' / ');
+ const explanation=rows[n].map((p,i)=>fmt(cases[i].period)+' at ('+p[0]+', '+p[1]+'), facing '+names[p[2]]+', reads '+p[3]+(n===last?'':', writes '+p[4]+' and turns '+(p[5]==='L'?'left':'right'))).join('. ')+'.';
+ el('detail').textContent=explanation;
+ canvas.setAttribute('aria-label',label+'. '+explanation);
+ slider.setAttribute('aria-valuetext',label);moment.disabled=n===last;moment.value=f<23?'0':f<48?'44':'76';
+ el('prev').disabled=v<=0;el('next').disabled=n>=last;
+}
+function seek(v){stop();frame=nearest(v);show(v);}
+function seekFrame(k){stop();frame=Math.min(Math.max(k,0),movie.length-1);show(movie[frame]);}
+function step(dir){const k=value/100,n=dir>0?Math.floor(k)+1:Math.ceil(k)-1;seek(Math.max(0,Math.min(last,n))*100);}
+function tick(t){if(!playing)return;if(previousTime!==null)frame+=(t-previousTime)*fps*Number(el('speed').value)/1000;previousTime=t;
+ if(frame>=movie.length-1){seekFrame(movie.length-1);return;}show(movie[Math.floor(frame)]);raf=requestAnimationFrame(tick);}
+play.onclick=()=>{if(playing){stop();return;}if(frame>=movie.length-1)seekFrame(0);playing=true;previousTime=null;play.textContent='Pause';raf=requestAnimationFrame(tick);};
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);moment.onchange=()=>seek(100*Math.floor(value/100)+Number(moment.value));slider.oninput=()=>seekFrame(Number(slider.value));
+const jumps={start:0,read:100*firsts.read,turn:100*firsts.turn,apart:100*firsts.position,rejoin:3800};
+document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>seek(jumps[b.dataset.at]));
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||(e.target instanceof Element&&e.target.matches('input,select')))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1);}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
+el('fit').onchange=e=>document.querySelector('.plate').classList.toggle('magnified',e.target.checked);
+seekFrame(0);const ready=Promise.resolve(true);
+</script></body></html>

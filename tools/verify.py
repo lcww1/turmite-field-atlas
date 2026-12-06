@@ -18,6 +18,34 @@ def require(condition, message):
 def shared_tail(a,b,key):
     return len(list(takewhile(lambda z:key(z[0])==key(z[1]),zip(reversed(a),reversed(b)))))
 
+def check_paired_row(row, a, b):
+    keys=('period_move','u','v','incoming_registered','read','write','turn','physical_x','physical_y','incoming_physical')
+    for p,expected in ((1888,a),(6244,b)):
+        require(all(row[f'{k}_{p}']==str(v) for k,v in zip(keys,expected)), 'registered and physical trace')
+    equal = [a[1:3]==b[1:3]] + [a[i]==b[i] for i in range(3,7)]
+    flags = ('position_equal','heading_equal','read_equal','write_equal','turn_equal')
+    require([int(v) for v in equal] == [int(row[k]) for k in flags], 'comparison flags')
+
+
+def verify_forward(paths):
+    a,b = paths[1888],paths[6244]
+    ledger = rows(HIGH/'forward-from-c.csv')
+    require([int(row['moves_from_C']) for row in ledger]==list(range(42)), 'forward window')
+    for offset,row in enumerate(ledger):
+        check_paired_row(row,a[offset],b[offset])
+    def first_difference(start,stop):
+        return next(i for i,(x,y) in enumerate(zip(a,b)) if x[start:stop]!=y[start:stop])
+    require([first_difference(lo,hi) for lo,hi in ((4,5),(5,6),(6,7),(1,3),(3,4))]
+            == [30,30,34,35,35], 'first different read, write, turn, cell and heading')
+    for path in (a,b):
+        require(path[30][1:4] == path[34][1:4] == (-1,3,0), 'return to P facing up')
+        require(all(row[6]=='L' for row in path[30:34]), 'four left turns')
+        require(all(row[1:3]!=(-1,3) for row in path[31:34]), 'no intervening visit to P')
+        require(path[30][5]==path[34][4], 'earlier write becomes the later read')
+    require(a[38][1:3]==b[38][1:3] and a[38][3]!=b[38][3], 'reunion at +38')
+    require(a[39][1:4]==b[39][1:4] and a[40][6]!=b[40][6], 'second fork')
+
+
 def main():
     survey=rows(DATA/'blank-start-100000.csv')
     require(len({r['rule'] for r in survey})==len(survey)==65535,'survey population')
@@ -30,6 +58,7 @@ def main():
 
     histories=rows(HIGH/'corner-c-visits.csv')
     runs={}
+    forward={}
     total=0
     for entry in rows(HIGH/'certified-rules.csv'):
         p=int(entry['least_period']);word=entry['rule']
@@ -56,10 +85,13 @@ def main():
             require((read,(read+1)%len(word),word[read])==(int(record['read']),int(record['write']),record['turn']),'C read and write')
         if p in (1888,6244):
             group=[]
-            for n in range(visits[1],k-1):
+            c_phase=k-2
+            for n in range(visits[1],c_phase+42):
                 x,y,h,s=poses[n]
                 group.append((n,*projected(x-cx,y-cy),DIR.index(projected(*DIR[h])),s,(s+1)%len(word),word[s],x,y,h))
-            runs[p]=group
+            pivot=c_phase-visits[1]
+            runs[p]=group[:pivot+1]
+            forward[p]=group[pivot:]
     a,b=runs[1888],runs[6244]
     require(total==9404 and len(histories)==23,'archived records')
     require(shared_tail(a,b,lambda r:r[1:3])==35,'34 shared edges')
@@ -68,16 +100,10 @@ def main():
     ledger=rows(HIGH/'shared-final-34.csv')
     require([int(r['moves_to_C']) for r in ledger]==list(range(38,-1,-1)),'comparison window')
     for row in ledger:
-        t=int(row['moves_to_C']);paired=[]
-        keys=('period_move','u','v','incoming_registered','read','write','turn','physical_x','physical_y','incoming_physical')
-        for p in (1888,6244):
-            expected=runs[p][-1-t]
-            require(all(row[f'{k}_{p}']==str(v) for k,v in zip(keys,expected)),'paired trace')
-            paired.append(expected)
-        x,y=paired
-        checks=[x[1:3]==y[1:3]]+[x[i]==y[i] for i in range(3,7)]
-        require([int(c) for c in checks]==[int(row[k+'_equal']) for k in ('position','heading','read','write','turn')],'comparison flags')
-    print('Verified 65,535 survey records, 9,404 physical departures, 23 C visits and the final-34 comparison.')
+        t=int(row['moves_to_C'])
+        check_paired_row(row,a[-1-t],b[-1-t])
+    verify_forward(forward)
+    print('Verified 65,535 survey records, 9,404 physical departures, 23 C visits and both comparisons at C.')
 
 if __name__=='__main__':main()
 

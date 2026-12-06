@@ -1,9 +1,10 @@
 # Replays and films
 
-Open a player to step through the trace in a browser. The HTML files also work offline. The MP4 editions are in the [gallery release](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1).
+Open a player to step through the trace in a browser. The HTML files also work offline. The MP4 editions are in the [gallery releases](https://github.com/lcww1/turmite-field-atlas/releases).
 
 | Study | Interactive replay | Film |
 |---|---|---|
+| Plate 36 · The first fork after C | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Forward-C-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-forward-c/Plate-36-Forward-C.mp4) |
 | Plate 36 · When two walks fall into step | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Shared-34-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Shared-34.mp4) |
 | Plate 36 · Four detours between visits to C | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-C-Detours-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Four-C-Detours.mp4) |
 | Plate 36 · Who left which symbol at C? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Corner-C-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Corner-C.mp4) |

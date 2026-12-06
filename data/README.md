@@ -13,11 +13,12 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 | [square-captures/](square-captures/) | Blank-start capture records and coordinates with their persistent symbol pairs, including the 66-cell case in Plate 32. |
 | [late-highways/](late-highways/) | Certified-rule summary, the ranked 352-rule survey, five complete periods and the measurements for Plate 36's comparison series. |
 | [late-highways/proof-audit-receipts.json](late-highways/proof-audit-receipts.json) | Five archived Lean proof-audit receipts, including theorem names, replay-block counts and SHA-256 fingerprints of the checker and compiled root. |
+| [late-highways/forward-from-c.csv](late-highways/forward-from-c.csv) | The two period traces registered forward from the read of 2 at C. Offsets +0 through +40 are the 41 animated departures. Row +41 is the terminal arrival and records the next operation for reference. |
 | [proof-check-scope.json](proof-check-scope.json) | Toolchain and scope of the formal checks behind the plates. |
 
 ### Reproducing the highway comparison
 
-From the repository root run `python3 tools/verify.py`. It uses Python's standard library. It checks all 9,404 archived period departures, the visit counts at C and both rotations used in the final-34 comparison. It also checks the two prefix populations in Plate 18.
+From the repository root run `python3 tools/verify.py`. It uses Python's standard library. It checks all 9,404 archived period departures, the visit counts at C and the registered approaches and the first different reads, turns and arrivals after C. It also checks the two prefix populations in Plate 18.
 
 In the period CSVs, `phase = 0` is the certified entrance. Headings 0, 1, 2 and 3 mean north, east, south and west. The last departure lands at the initial position plus the certified displacement. In the registered comparison, C is (0, 0), B is (0, −1) and D is (−1, 0). The coordinates come from quarter-turn rotations and translations of the original walks. A registered heading uses up, right, down and left in the same numerical order. The physical headings are retained alongside them in [shared-final-34.csv](late-highways/shared-final-34.csv).
 
