@@ -45,6 +45,12 @@ The two ants leave C with matching reads, writes and turns on the first 30 depar
 
 On the second visit each ant reads its own earlier write. Symbol 1 sends the first ant left, while symbol 2 sends the second ant right. They share 34 edges from C and occupy different cells at C+35. The film continues to C+41, including the meeting at C+38 from opposite directions. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Forward-C-Player.html) · [Download the film](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-forward-c/Plate-36-Forward-C.mp4) · [Inspect the paired trace](data/late-highways/forward-from-c.csv)
 
+## Where the unequal symbols at P came from
+
+At C+30 the 1,888-move ant reads the original blank at its physical P, (−1354, 677). This is its first visit in 3,250,038,903 moves. The 6,244-move ant first reached its corresponding P, (385, −106), at C−110. It read 0, wrote 1 and stepped away. Its next visit came exactly 140 moves later, when it read that 1 at C+30. Only the squares and clocks have been registered. These are two independent lattices.
+
+The rewind shows both paths on the same scale and the symbol held at P throughout. A fresh blank-start replay recorded every occupation of each target through C+30 and matched both archived period prefixes pose by pose. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-P-History-Player.html) · [Download the film](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-p-history/Plate-36-P-History.mp4) · [Inspect the three visits](data/late-highways/p-history.csv)
+
 ## Using the collection
 
 The [captioned plates](plates/) and [unlettered image panels](images/) are paired by number. The [plate catalogue](data/plate-catalogue.json) records the literal rules, captions and research source fingerprints. The two [PDF editions](editions/) can be read offline. Download an [interactive player](motion/) and open it locally to step through a walk. The MP4s are attached to the [gallery releases](https://github.com/lcww1/turmite-field-atlas/releases).

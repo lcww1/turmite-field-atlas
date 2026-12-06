@@ -46,6 +46,29 @@ def verify_forward(paths):
     require(a[39][1:4]==b[39][1:4] and a[40][6]!=b[40][6], 'second fork')
 
 
+def verify_p_ledger(forward, certificates):
+    ledger = rows(HIGH/'p-history.csv')
+    expected = []
+    for period, path in sorted(forward.items()):
+        target = path[30]
+        last_phase = target[0]
+        x,y = target[7:9]
+        packet = rows(HIGH/f'period-{period}.csv')
+        phase_c = path[0][0]
+        word = certificates[period]['rule']
+        entrance = int(certificates[period]['certified_from'])
+        for r in packet[:last_phase+1]:
+            if (int(r['x']),int(r['y'])) != (x,y):
+                continue
+            phase,heading,symbol = (int(r[k]) for k in ('phase','incoming_heading','read'))
+            write = '' if phase==last_phase else str((symbol+1)%len(word))
+            expected.append([str(v) for v in (period,entrance+phase,phase,phase-phase_c,x,y,heading,symbol,write)])
+    keys = ('period','absolute_move','period_move','offset_from_C','x','y','incoming_heading','read','write')
+    require([[r[k] for k in keys] for r in ledger]==expected, 'P visits against certified period prefixes')
+    require([(r['offset_from_C'],r['read'],r['write']) for r in ledger]
+            == [('30','0',''),('-110','0','1'),('30','1','')], 'P symbols and 140-move return')
+
+
 def main():
     survey=rows(DATA/'blank-start-100000.csv')
     require(len({r['rule'] for r in survey})==len(survey)==65535,'survey population')
@@ -103,7 +126,8 @@ def main():
         t=int(row['moves_to_C'])
         check_paired_row(row,a[-1-t],b[-1-t])
     verify_forward(forward)
-    print('Verified 65,535 survey records, 9,404 physical departures, 23 C visits and both comparisons at C.')
+    verify_p_ledger(forward,{int(row['least_period']):row for row in rows(HIGH/'certified-rules.csv')})
+    print('Verified 65,535 survey records, 9,404 physical departures, 23 C visits and the comparisons at C and P.')
 
 if __name__=='__main__':main()
 

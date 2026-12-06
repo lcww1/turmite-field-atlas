@@ -13,6 +13,7 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 | [square-captures/](square-captures/) | Blank-start capture records and coordinates with their persistent symbol pairs, including the 66-cell case in Plate 32. |
 | [late-highways/](late-highways/) | Certified-rule summary, the ranked 352-rule survey, five complete periods and the measurements for Plate 36's comparison series. |
 | [late-highways/proof-audit-receipts.json](late-highways/proof-audit-receipts.json) | Five archived Lean proof-audit receipts, including theorem names, replay-block counts and SHA-256 fingerprints of the checker and compiled root. |
+| [late-highways/p-history.csv](late-highways/p-history.csv) | All occupations of the two physical P cells from blank through the pre-departure read at C+30. Columns give the absolute clock, period phase, offset from C, physical pose and symbol. An empty write marks the terminal read. |
 | [late-highways/forward-from-c.csv](late-highways/forward-from-c.csv) | The two period traces registered forward from the read of 2 at C. Offsets +0 through +40 are the 41 animated departures. Row +41 is the terminal arrival and records the next operation for reference. |
 | [proof-check-scope.json](proof-check-scope.json) | Toolchain and scope of the formal checks behind the plates. |
 
@@ -26,3 +27,13 @@ The joint trace begins 38 moves before the return so the first common edge can b
 
 The late-highway summary names the Lean theorems for the certified entrances, least periods and onset bounds. The portable numerical check replays the supplied finite traces. The original Lean proof campaign established the all-future claims. The 352-word survey describes the then-open subset of the 1,017-rule east-frontier cohort. After these five certifications that cohort had 654 certified expanding squares, 16 certified highways and 347 open rules.
 
+
+### Reproducing the history of P from blank
+
+Run the following from the repository root with a C++17 compiler. The two blank-start walks total 5,993,529,776 moves. The verifier records every hit at the specified physical coordinates and checks every archived position, incoming heading and read from each certified entrance through C+30. Its finite allocation checks the lattice bounds on every move. The shorter Python check compares the event ledger with the period tables.
+
+```sh
+c++ -O3 -std=c++17 tools/verify_p_history.cpp -o /tmp/turmite-verify-p-history
+/tmp/turmite-verify-p-history > /tmp/turmite-p-history.csv
+cmp /tmp/turmite-p-history.csv data/late-highways/p-history.csv
+```

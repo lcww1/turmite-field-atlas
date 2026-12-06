@@ -4,6 +4,7 @@ Open a player to step through the trace in a browser. The HTML files also work o
 
 | Study | Interactive replay | Film |
 |---|---|---|
+| Plate 36 · The first mark at P | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-P-History-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-p-history/Plate-36-P-History.mp4) |
 | Plate 36 · The first fork after C | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Forward-C-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-forward-c/Plate-36-Forward-C.mp4) |
 | Plate 36 · When two walks fall into step | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Shared-34-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Shared-34.mp4) |
 | Plate 36 · Four detours between visits to C | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Four-C-Detours-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-36-Four-C-Detours.mp4) |
