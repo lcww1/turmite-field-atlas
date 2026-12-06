@@ -1,0 +1,216 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plate 36 · Four moves back to the farthest cell</title><style>
+:root{color-scheme:light;font:16px "Avenir Next",Arial,sans-serif;background:#e4e7de;color:#172f39}*{box-sizing:border-box}body{margin:0;padding:12px}main{max-width:1680px;margin:auto;background:#f5f2e9}canvas{display:block;width:100%;height:auto}
+.controls{padding:15px clamp(12px,3vw,38px) 25px;border-top:1px solid #bcc8c1}.row{display:flex;gap:9px 12px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+button,select{font:inherit;color:#193942;background:transparent;border:1px solid #93a399;border-radius:3px;padding:6px 10px}button{cursor:pointer}button:disabled{opacity:.48;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a26242;outline-offset:2px}#play{min-width:80px;background:#19464a;color:#fffaf1}#scrub{width:100%;accent-color:#276f65}
+#status{font:14px Menlo,monospace;margin:.8em 0;display:block;color:#35545b}.jumps button{border-color:#b0bcb3}summary{cursor:pointer}details{color:#425e62;margin-top:14px}details p{max-width:102ch}
+.scroll{overflow:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:4px 12px;text-align:left;border-bottom:1px solid #c4cec6;white-space:nowrap}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:760px){body{padding:0}.row{gap:6px}button,select{font-size:14px}.plate{overflow-x:auto}.plate canvas{width:900px;min-width:100%}}
+</style></head><body><main><h1 class="sr">Four moves back to the farthest cell</h1>
+<div class="plate"><canvas width="1680" height="1080" aria-label="Five north-up tape windows with exact reads, writes and turns"></canvas></div>
+<section class="controls" aria-label="Replay controls"><div class="row">
+<button id="play">Play</button><button id="prev">−1 move</button><button id="next">+1 move</button>
+<label>Inspect <select id="moment"><option value="0">Read</option><option value="48">After turn and write</option><option value="81">Step</option></select></label>
+<label>Speed <select id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label></div>
+<label class="sr" for="scrub">Replay position</label><input id="scrub" type="range" min="0" max="1200" value="0" step="1">
+<output id="status" aria-live="off"></output>
+<div class="row jumps" aria-label="Replay landmarks"><button data-offset="-4">Approach</button><button data-offset="0">First visit to A</button><button data-offset="4">Return to A</button><button data-offset="6">332 turns out at C</button><button data-offset="7">Four turn out at D</button><button data-offset="8">All five outside</button></div>
+<details><summary>Reading the boards and checking the moves</summary>
+<p>A, B, C and D are the four cells in first-circuit order, with A at the greatest straight-line distance from the highway entrance. Each five-by-five window has A at its centre and north at the top. The white pointer shows the ant’s heading. A numeral at the upper right of each cell gives its stored symbol, including zero. The faint outline joins the centres of the four cells.</p>
+<p>Offset 0 is the first arrival at A, and offset +4 is the return. A row describes the departure from the named offset. The ant reads its cell, turns according to the corresponding letter in its rule (index 0 is the first letter), writes the successor modulo the rule length, and moves one cell. Rotation and travel are slowed for inspection. At the end, the five boards show offset +8 and the readouts recall each ant’s exit departure.</p>
+<div class="scroll"><table><thead><tr><th>Period</th><th>Rule</th><th>Farthest cell (absolute)</th><th>First visit, period move</th><th>First visit, blank-start move</th><th>Exit departure</th></tr></thead><tbody><tr><td>332</td><td>LLRLLLLRLRL</td><td>(-1244, 948)</td><td>205</td><td>2,128,421,824</td><td>+6</td></tr><tr><td>440</td><td>LLRLLLLLLLRLLLLR</td><td>(1103, -1086)</td><td>395</td><td>3,724,161,037</td><td>+7</td></tr><tr><td>500</td><td>LLRLLLLRLLRRRL</td><td>(1223, 2443)</td><td>298</td><td>2,459,482,690</td><td>+7</td></tr><tr><td>1,888</td><td>LLRLLLLRLLRLRR</td><td>(-1358, 677)</td><td>1,641</td><td>3,250,038,875</td><td>+7</td></tr><tr><td>6,244</td><td>LLRLLLLRLLRRRR</td><td>(389, -106)</td><td>4,803</td><td>2,743,490,845</td><td>+7</td></tr></tbody></table></div>
+<p>The board windows are reconstructed from the certified entrance replays. Each displayed departure agrees with the archived first-period trace, and its written symbol was checked against the following board. The arrow keys step between moves. The Inspect menu holds a departure before or after its write.</p></details>
+</section></main><script type="application/json" id="loop-data">{"lo":-4,"hi":8,"cases":[{"p":332,"word":"LLRLLLLRLRL","T":2128421619,"k":205,"far":[-1244,948],"corners":[[0,0],[1,0],[1,1],[0,1]],"steps":[{"x":2,"y":0,"h":0,"s":4,"w":5,"turn":"L","out":3},{"x":1,"y":0,"h":3,"s":2,"w":3,"turn":"R","out":0},{"x":1,"y":1,"h":0,"s":0,"w":1,"turn":"L","out":3},{"x":0,"y":1,"h":3,"s":0,"w":1,"turn":"L","out":2},{"x":0,"y":0,"h":2,"s":0,"w":1,"turn":"L","out":1},{"x":1,"y":0,"h":1,"s":3,"w":4,"turn":"L","out":0},{"x":1,"y":1,"h":0,"s":1,"w":2,"turn":"L","out":3},{"x":0,"y":1,"h":3,"s":1,"w":2,"turn":"L","out":2},{"x":0,"y":0,"h":2,"s":1,"w":2,"turn":"L","out":1},{"x":1,"y":0,"h":1,"s":4,"w":5,"turn":"L","out":0},{"x":1,"y":1,"h":0,"s":2,"w":3,"turn":"R","out":1},{"x":2,"y":1,"h":1,"s":1,"w":2,"turn":"L","out":0}],"terminal":[2,2,0,2],"boards":[[0,0,0,0,2,0,0,0,0,1,0,0,0,2,4,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,0,0,1,0,0,0,2,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,0,0,1,0,0,0,3,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,0,1,1,0,0,0,3,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,1,1,1,0,0,0,3,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,1,1,1,0,0,1,3,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,1,1,1,0,0,1,4,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,1,2,1,0,0,1,4,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,2,2,1,0,0,1,4,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,2,2,1,0,0,2,4,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,2,2,1,0,0,2,5,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,2,3,1,0,0,2,5,5,0,0,0,3,7,0,0,0,3,5],[0,0,0,0,2,0,0,2,3,2,0,0,2,5,5,0,0,0,3,7,0,0,0,3,5]],"enters":-3,"leaves":7},{"p":440,"word":"LLRLLLLLLLRLLLLR","T":3724160642,"k":395,"far":[1103,-1086],"corners":[[0,0],[0,1],[-1,1],[-1,0]],"steps":[{"x":-2,"y":2,"h":1,"s":10,"w":11,"turn":"R","out":2},{"x":-2,"y":1,"h":2,"s":5,"w":6,"turn":"L","out":1},{"x":-1,"y":1,"h":1,"s":2,"w":3,"turn":"R","out":2},{"x":-1,"y":0,"h":2,"s":0,"w":1,"turn":"L","out":1},{"x":0,"y":0,"h":1,"s":0,"w":1,"turn":"L","out":0},{"x":0,"y":1,"h":0,"s":0,"w":1,"turn":"L","out":3},{"x":-1,"y":1,"h":3,"s":3,"w":4,"turn":"L","out":2},{"x":-1,"y":0,"h":2,"s":1,"w":2,"turn":"L","out":1},{"x":0,"y":0,"h":1,"s":1,"w":2,"turn":"L","out":0},{"x":0,"y":1,"h":0,"s":1,"w":2,"turn":"L","out":3},{"x":-1,"y":1,"h":3,"s":4,"w":5,"turn":"L","out":2},{"x":-1,"y":0,"h":2,"s":2,"w":3,"turn":"R","out":3}],"terminal":[-2,0,3,2],"boards":[[10,2,0,0,0,5,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,5,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,3,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,3,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,3,0,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,3,1,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,4,1,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,4,1,0,0,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,4,1,0,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,4,2,0,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,5,2,0,0,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0],[11,2,0,0,0,6,5,2,0,0,2,3,2,0,0,0,0,0,0,0,0,0,0,0,0]],"enters":-2,"leaves":8},{"p":500,"word":"LLRLLLLRLLRRRL","T":2459482392,"k":298,"far":[1223,2443],"corners":[[0,0],[-1,0],[-1,-1],[0,-1]],"steps":[{"x":-2,"y":-2,"h":2,"s":6,"w":7,"turn":"L","out":1},{"x":-1,"y":-2,"h":1,"s":4,"w":5,"turn":"L","out":0},{"x":-1,"y":-1,"h":0,"s":2,"w":3,"turn":"R","out":1},{"x":0,"y":-1,"h":1,"s":0,"w":1,"turn":"L","out":0},{"x":0,"y":0,"h":0,"s":0,"w":1,"turn":"L","out":3},{"x":-1,"y":0,"h":3,"s":0,"w":1,"turn":"L","out":2},{"x":-1,"y":-1,"h":2,"s":3,"w":4,"turn":"L","out":1},{"x":0,"y":-1,"h":1,"s":1,"w":2,"turn":"L","out":0},{"x":0,"y":0,"h":0,"s":1,"w":2,"turn":"L","out":3},{"x":-1,"y":0,"h":3,"s":1,"w":2,"turn":"L","out":2},{"x":-1,"y":-1,"h":2,"s":4,"w":5,"turn":"L","out":1},{"x":0,"y":-1,"h":1,"s":2,"w":3,"turn":"R","out":2}],"terminal":[0,-2,2,1],"boards":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,0,0,0,6,4,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,0,0,0,7,4,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,0,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,1,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,3,3,1,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,3,3,1,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,3,4,1,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,3,4,2,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,3,4,2,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,3,4,2,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,3,5,2,0,0,7,5,1,2,2],[0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,3,5,3,0,0,7,5,1,2,2]],"enters":-2,"leaves":8},{"p":1888,"word":"LLRLLLLRLLRLRR","T":3250037234,"k":1641,"far":[-1358,677],"corners":[[0,0],[0,-1],[1,-1],[1,0]],"steps":[{"x":2,"y":-2,"h":1,"s":5,"w":6,"turn":"L","out":0},{"x":2,"y":-1,"h":0,"s":3,"w":4,"turn":"L","out":3},{"x":1,"y":-1,"h":3,"s":2,"w":3,"turn":"R","out":0},{"x":1,"y":0,"h":0,"s":0,"w":1,"turn":"L","out":3},{"x":0,"y":0,"h":3,"s":0,"w":1,"turn":"L","out":2},{"x":0,"y":-1,"h":2,"s":0,"w":1,"turn":"L","out":1},{"x":1,"y":-1,"h":1,"s":3,"w":4,"turn":"L","out":0},{"x":1,"y":0,"h":0,"s":1,"w":2,"turn":"L","out":3},{"x":0,"y":0,"h":3,"s":1,"w":2,"turn":"L","out":2},{"x":0,"y":-1,"h":2,"s":1,"w":2,"turn":"L","out":1},{"x":1,"y":-1,"h":1,"s":4,"w":5,"turn":"L","out":0},{"x":1,"y":0,"h":0,"s":2,"w":3,"turn":"R","out":1}],"terminal":[2,0,1,0],"boards":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,0,0,3,5],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,3,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,3,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,3,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,4,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,0,1,4,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,1,4,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,2,4,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,2,5,4,0,0,0,3,6],[0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,0,0,2,5,4,0,0,0,3,6]],"enters":-2,"leaves":8},{"p":6244,"word":"LLRLLLLRLLRRRR","T":2743486042,"k":4803,"far":[389,-106],"corners":[[0,0],[0,1],[-1,1],[-1,0]],"steps":[{"x":-2,"y":2,"h":3,"s":5,"w":6,"turn":"L","out":2},{"x":-2,"y":1,"h":2,"s":3,"w":4,"turn":"L","out":1},{"x":-1,"y":1,"h":1,"s":2,"w":3,"turn":"R","out":2},{"x":-1,"y":0,"h":2,"s":0,"w":1,"turn":"L","out":1},{"x":0,"y":0,"h":1,"s":0,"w":1,"turn":"L","out":0},{"x":0,"y":1,"h":0,"s":0,"w":1,"turn":"L","out":3},{"x":-1,"y":1,"h":3,"s":3,"w":4,"turn":"L","out":2},{"x":-1,"y":0,"h":2,"s":1,"w":2,"turn":"L","out":1},{"x":0,"y":0,"h":1,"s":1,"w":2,"turn":"L","out":0},{"x":0,"y":1,"h":0,"s":1,"w":2,"turn":"L","out":3},{"x":-1,"y":1,"h":3,"s":4,"w":5,"turn":"L","out":2},{"x":-1,"y":0,"h":2,"s":2,"w":3,"turn":"R","out":3}],"terminal":[-2,0,3,0],"boards":[[5,3,0,0,0,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,3,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,3,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,3,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,4,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,4,1,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,4,1,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,4,2,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,5,2,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0],[6,3,0,0,0,4,5,2,0,0,0,3,2,0,0,0,0,0,0,0,0,0,0,0,0]],"enters":-2,"leaves":8}]}</script><script>'use strict';
+const data=JSON.parse(document.getElementById('loop-data').textContent);
+const {cases,lo,hi}=data,W=1680,H=1080,PITCH=54,END=(hi-lo)*100;
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false});
+const paper='#f5f2e9',ink='#172f39',muted='#4b6268',hair='#c3cdc4',night='#102a36',snow='#f3f3e5',fog='#afc7cc',gold='#f4be6f';
+const colors=['#c6a7f1','#f398a0','#72d9c1','#88b7ff','#f6c477'],accents=['#76599d','#a64f60','#207461','#406fa9','#8d5b27'];
+const names=['north','east','south','west'],letters='ABCD',mono='Menlo, Consolas, monospace',sans='"Avenir Next", Arial, sans-serif',serif='Georgia, serif';
+const fmt=n=>n.toLocaleString('en-GB'),num=n=>String(n).replace('-','−'),offset=n=>n>0?'+'+n:num(n),left=i=>38+323*i;
+function text(g,s,x,y,sz,face=sans,c=ink,align='left',weight=400){
+ g.font=weight+' '+sz+'px '+face;g.textAlign=align;g.textBaseline='alphabetic';g.fillStyle=c;g.fillText(String(s),x,y);
+}
+function stroke(g,pts,c,w=1,dash=[]){
+ g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.strokeStyle=c;g.lineWidth=w;g.setLineDash(dash);g.stroke();g.setLineDash([]);
+}
+function rect(g,x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h);}
+function circle(g,x,y,r,c){g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fill();}
+function classify(tick){
+ const k=Math.min(hi-lo,Math.floor(tick/100)),f=(tick%100)/100;
+ const phase=k===hi-lo?'end':f<.30?'read':f<.60?'write':'move';
+ return {k,f,phase,relative:lo+k};
+}
+function state(c,t){
+ const e=t.phase==='end';const a=c.steps[e?c.steps.length-1:t.k];
+ const b=t.k<c.steps.length-1?c.steps[t.k+1]:{x:c.terminal[0],y:c.terminal[1],h:c.terminal[2]};
+ const moved=t.phase==='move'?Math.min(1,(t.f-.60)/.40):0;
+ const blend=moved*moved*(3-2*moved);
+ const xy=e?c.terminal.slice(0,2):[a.x+(b.x-a.x)*blend,a.y+(b.y-a.y)*blend];
+ const turn=t.phase==='read'?0:t.phase==='write'?Math.min(1,(t.f-.30)/.14):1;
+ const heading=e?c.terminal[2]:a.h+(a.turn==='R'?1:-1)*turn;
+ const board=c.boards[t.k+(t.phase==='write'||t.phase==='move'?1:0)];
+ return {a,xy,heading,board,display:e?c.steps[c.leaves-1-lo]:a};
+}
+function corner(c,x,y){
+ const n=c.corners.findIndex(p=>p[0]===x&&p[1]===y);return n<0?'—':letters[n];
+}
+function coord(i,x,y){return [left(i)+155.5+x*PITCH,365-y*PITCH];}
+function head(g,xy,h,c){
+ g.save();g.translate(...xy);g.rotate(h*Math.PI/2);circle(g,0,0,11,'#0d2029');
+ g.beginPath();g.moveTo(0,-11);g.lineTo(8.2,7.6);g.lineTo(0,4);g.lineTo(-8.2,7.6);g.closePath();
+ g.fillStyle=snow;g.fill();g.strokeStyle=c;g.lineWidth=1.5;g.stroke();g.restore();
+}
+function chevron(g,a,b,color){
+ const dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy);
+ if(len<28)return;
+ const u=[dx/len,dy/len],m=[a[0]+dx*.54,a[1]+dy*.54];
+ const arm=s=>[m[0]-u[0]*4.6-u[1]*3.5*s,m[1]-u[1]*4.6+u[0]*3.5*s];
+ stroke(g,[arm(-1),m,arm(1)],color,1.8);
+}
+function trail(g,c,i,t,st){
+ const n=t.k,points=c.steps.map(a=>[a.x,a.y]).concat([c.terminal.slice(0,2)]);
+ for(let j=0;j<=Math.min(n,c.steps.length-1);j++){
+  if(j===n&&t.phase!=='move')break;
+  const a=coord(i,...points[j]),b=j===n?coord(i,...st.xy):coord(i,...points[j+1]),off=lo+j;
+  const color=off<0?'#bacbd9':off<4?colors[i]:gold;
+  if(off<0){stroke(g,[a,b],color,2.6,[3,4]);}
+  else if(off<4){stroke(g,[a,b],colors[i],4.8);}
+  else{stroke(g,[a,b],'#1e3339',3.9);stroke(g,[a,b],gold,2.8,[5,3]);}
+  chevron(g,a,b,color);
+ }
+}
+function drawMap(g,c,i,t){
+ const x=left(i),st=state(c,t),current=st.a;
+ rect(g,x,218,311,292,night);
+ const o=coord(i,0,0);
+ for(let y=2;y>=-2;y--)for(let a=-2;a<=2;a++){
+  const [px,py]=coord(i,a,y),edge=PITCH/2,here=corner(c,a,y),v=st.board[(2-y)*5+a+2];
+  const active=t.phase!=='end'&&a===current.x&&y===current.y;
+  rect(g,px-edge+.8,py-edge+.8,PITCH-1.6,PITCH-1.6,here==='—'?'#17323e':here==='A'?'#36515b':'#274650');
+  if(active){
+   g.strokeStyle=t.phase==='read'?colors[i]:gold;g.lineWidth=2.3;g.strokeRect(px-edge+2,py-edge+2,PITCH-4,PITCH-4);
+  }
+  if(here!=='—')text(g,here,px-edge+5,py-edge+14,12,mono,here==='A'?snow:colors[i],'left',650);
+  text(g,v,px+edge-5,py-edge+18,16,mono,active&&t.phase!=='read'?gold:here!=='—'?snow:v?'#c1d1d3':'#738f98','right',active?650:400);
+ }
+ g.save();g.lineCap='round';g.lineJoin='round';
+ const sq=c.corners.map(p=>coord(i,...p));stroke(g,sq.concat([sq[0]]),'#71888e',1.3);
+ trail(g,c,i,t,st);g.restore();
+ const [ox,oy]=o;
+ g.save();g.lineWidth=1.5;g.strokeStyle=snow;g.strokeRect(ox-4.5,oy-4.5,9,9);g.restore();
+ head(g,coord(i,...st.xy),st.heading,colors[i]);
+}
+const signs=['N','E','S','W'];
+function panel(g,c,i,t){
+ const x=left(i);circle(g,x+6,173,5.5,accents[i]);text(g,fmt(c.p)+' moves',x+20,181,26,serif);
+ text(g,c.word,x,205,15,mono,muted);text(g,'A at '+fmt(c.k),x+310,205,13,mono,muted,'right');
+ drawMap(g,c,i,t);
+ const finished=t.phase==='end',a=state(c,t).display,off=finished?c.leaves-1:t.relative;
+ const place=corner(c,a.x,a.y);
+ text(g,finished?'EXIT FROM '+place:place==='—'?'OUTSIDE THE SQUARE':'CORNER '+place,x+2,535,13,sans,muted,'left',650);
+ text(g,'MOVE '+fmt(c.k+off)+' → '+fmt(c.k+off+1),x+309,535,13,mono,muted,'right');
+ text(g,'Read '+a.s+'  →  write '+a.w,x,571,26,serif);
+ text(g,(a.turn==='L'?'Left':'Right')+' turn   ·   '+names[a.h]+' → '+names[a.out],x+2,596,16,sans,muted);
+}
+const rowY=701,rowPitch=22;
+function ledger(g,t){
+ stroke(g,[[38,612],[1642,612]],hair);
+ text(g,'The twelve departures',38,644,26,serif);
+ text(g,'Corner letters follow the walk from A. A dash marks a cell outside the square.',1642,642,16,sans,muted,'right');
+ text(g,'OFFSET',38,674,12,mono,muted);
+ for(let i=0;i<5;i++){
+  const x=left(i);for(const [s,xx] of [['CELL',93],['READ → WRITE',172],['TURN',247],['TO',292]])text(g,s,x+xx,674,12,mono,muted,'center');
+ }
+ for(let j=0;j<hi-lo;j++){
+  const r=lo+j,y=rowY+j*rowPitch,live=r===t.relative;
+  if([0,4].includes(r))stroke(g,[[38,y-16],[1642,y-16]],hair,.85);
+  if(live)rect(g,38,y-15,1604,21,'#e5e9dd');
+  text(g,offset(r),39,y,15,mono,live?ink:muted,'left',live?650:400);
+  for(const [i,c] of cases.entries()){
+   const a=c.steps[j],x=left(i),isExit=r===c.leaves-1;
+   if((t.phase==='end'&&isExit)||live)rect(g,x+62,y-15,4,19,accents[i]);
+   const color=j>t.k?'#596c70':ink;
+   const col=(live||t.phase==='end'&&isExit)?accents[i]:color;
+   text(g,corner(c,a.x,a.y),x+93,y,15,mono,col,'center',live?650:400);
+   text(g,a.s+' → '+a.w,x+172,y,16,mono,col,'center',live?650:400);
+   text(g,a.turn,x+247,y,15,mono,col,'center',isExit?650:400);
+   text(g,signs[a.out],x+292,y,15,mono,col,'center',live?650:400);
+  }
+ }
+}
+function commentary(t){
+ if(t.phase==='end')return 'All five left on a right turn from symbol 2. The 332-move ant left from C, one move before the others left from D.';
+ const q=t.relative;
+ if(q<=-3)return 'The ants approach their four corners from different directions. The small white arrow shows the heading, and each numeral is the symbol stored in that cell.';
+ if(q<0)return 'The approach already touches the square. The 332-move ant first enters at B. Each of the other four first enters at C.';
+ if(q===0)return 'First visit to A. Every ant reads 0, turns left and leaves 1 on the farthest cell.';
+ if(q===1)return 'At B the 332-move ant reads 3. The other four read 0. Both symbols give a left turn here.';
+ if(q===2)return 'At C the reads differ again. All five still turn left toward D.';
+ if(q===3)return 'At D every ant reads 1, writes 2 and turns left. This fourth edge brings each ant back to A with its original heading.';
+ if(q===4)return 'Back at A with the same heading, every ant now reads 1. Each writes 2 and takes the first edge again.';
+ if(q===5)return 'All five take the second edge again. The 332-move ant reads 4 at B, while the other four read 1.';
+ if(q===6)return 'The paths split at C. The 332-move ant reads 2 and turns right out of the square. The other four read 4 and turn left toward D.';
+ return 'At D the other four now read 2 and turn right out of the square. The 332-move ant is already one cell outside.';
+}
+const stageTitles={'-4':'Approach','-3':'Approach','-2':'Approach','-1':'Into A','0':'First visit','1':'First circuit','2':'First circuit','3':'Closing edge','4':'Return to A','5':'Revisiting B','6':'Split at C','7':'Exit from D','8':'All five outside'};
+function render(tick,g=ctx,scale=1){
+ const t=classify(tick);
+ g.save();g.setTransform(scale,0,0,scale,0,0);rect(g,0,0,W,H,paper);
+ text(g,'TURMITE FIELD ATLAS',38,35,16,sans,ink,'left',700);stroke(g,[[225,29],[271,29]],hair);
+ text(g,'HIGHWAY GEOMETRY',286,35,14,sans,muted,'left',600);text(g,'PLATE 36   /   THE FARTHEST CELL',1642,35,14,mono,muted,'right');
+ text(g,'Four moves back to the farthest cell',35,91,46,serif);
+ text(g,'Offset '+offset(t.relative)+'   ·   '+stageTitles[t.relative],1642,88,24,mono,'#266d65','right');
+ text(g,'Five first-period walks aligned on their first arrival at A. North is up in every panel.',38,125,20,sans,muted);
+ const stage=t.phase==='end'?'EXIT DEPARTURES BELOW':{read:'READ THE CELL',write:'TURN AND WRITE',move:'STEP ONE CELL'}[t.phase];
+ text(g,stage,1642,124,14,mono,muted,'right');stroke(g,[[38,145],[1642,145]],hair);
+ cases.forEach((c,i)=>panel(g,c,i,t));ledger(g,t);
+ stroke(g,[[38,959],[1642,959]],hair);
+ const ly=982;stroke(g,[[40,ly],[73,ly]],'#8191a0',2.6,[3,4]);text(g,'Approach',82,ly+5,15,sans,muted);
+ stroke(g,[[200,ly],[233,ly]],'#347d70',3.8);text(g,'First four edges in each highway’s colour',242,ly+5,15,sans,muted);
+ stroke(g,[[602,ly],[635,ly]],'#a46c28',2.8,[5,3]);text(g,'Path after the return',644,ly+5,15,sans,muted);
+ text(g,'L = left   ·   R = right   ·   TO = outgoing heading',1642,ly+5,14,mono,muted,'right');
+ text(g,commentary(t),38,1039,20,serif,ink);
+ g.restore();
+}
+const movie=[];
+for(let j=0;j<hi-lo;j++){
+ const r=lo+j,hold=r===0||r===4||r===6||r===7?23:9;
+ movie.push(...Array(hold+(j===0?21:0)).fill(j*100));
+ for(let t=3;t<30;t+=3)movie.push(j*100+t);
+ movie.push(...Array(hold).fill(j*100+30));
+ for(let t=31;t<60;t++)movie.push(j*100+t);
+ for(let t=60;t<100;t+=2)movie.push(j*100+t);
+}
+movie.push(...Array(95).fill(END));
+
+</script><script>const el=id=>document.getElementById(id),slider=el('scrub'),play=el('play'),moment=el('moment');
+let value=-1,frame=0,playing=false,previous=null,raf=0;
+function index(v){let a=0,b=movie.length-1;while(a<b){const m=(a+b)>>1;if(movie[m]<v)a=m+1;else b=m;}return a;}
+function stop(){cancelAnimationFrame(raf);previous=null;playing=false;play.textContent='Play';}
+function show(v){
+ if(value===v)return;value=v;render(v);const t=classify(v);
+ slider.value=v;const str='Offset '+offset(t.relative)+' · '+stageTitles[t.relative]+(t.phase==='end'?'':' · '+({read:'read the symbol',write:'turn and write',move:'step to the next cell'}[t.phase]));
+ slider.setAttribute('aria-valuetext',str);el('status').textContent=str;moment.disabled=t.phase==='end';
+ moment.value=t.phase==='read'?'0':t.phase==='write'?'48':t.phase==='move'?'81':'0';
+ el('prev').disabled=v===0;el('next').disabled=v===END;
+ canvas.setAttribute('aria-label',str+'. '+cases.map(c=>{const s=state(c,t),a=s.display;return fmt(c.p)+'-move highway, '+(t.phase==='end'?'exit departure, ':'')+'read '+a.s+', write '+a.w+', '+a.turn+' turn to '+names[a.out];}).join('. '));
+}
+function seek(v){stop();v=Math.max(0,Math.min(END,Math.round(v)));frame=index(v);show(v);}
+function step(dir){const n=Math.floor(value/100);seek((n+dir)*100);}
+function tick(now){
+ if(!playing)return;if(previous!==null)frame+=(now-previous)*.03*Number(el('speed').value);previous=now;
+ if(frame>=movie.length-1){seek(END);return;}
+ show(movie[Math.floor(frame)]);raf=requestAnimationFrame(tick);
+}
+play.onclick=()=>{if(playing){stop();return;}if(value===END)seek(0);playing=true;previous=null;play.textContent='Pause';raf=requestAnimationFrame(tick);};
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);
+moment.onchange=()=>seek(Math.floor(value/100)*100+Number(moment.value));
+slider.oninput=()=>seek(Number(slider.value));document.querySelectorAll('[data-offset]').forEach(b=>b.onclick=()=>seek((Number(b.dataset.offset)-lo)*100));
+document.addEventListener('keydown',e=>{if((e.target instanceof Element&&e.target.matches('select,input'))||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1);}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop();});
+seek(0);const ready=Promise.resolve(true);
+
+</script></body></html>

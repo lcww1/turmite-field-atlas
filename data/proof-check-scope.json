@@ -1,0 +1,28 @@
+{
+  "formal_checks": {
+    "toolchain": "Lean 4.34.1",
+    "new_isolated_checks": [
+      "TurmiteLean.JoinSplitExamples",
+      "TurmiteLean.Highways.Atlas",
+      "TurmiteLean.Highways.LayerGrowth",
+      "TurmiteLean.BoundingBoxExamples",
+      "TurmiteLean.BoundingBoxCounterexamples",
+      "BothFailures",
+      "Recovery4096"
+    ],
+    "other_declarations": "Reviewed original source and retained kernel verification records; the entire project was not rebuilt."
+  },
+  "geometry": {
+    "plates": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "fresh_checks": "Thirteen declarations imported against compiled Lean 4.34.1 projects. Image data were independently replayed or decoded and compared with the cited source tables.",
+    "deep_highways": "The five literal late highways use their archived stock proof-audit receipts.",
+    "chapter": "Geometry-of-Turmite-Proofs.pdf"
+  }
+}

@@ -1,0 +1,26 @@
+# Research data
+
+All clocks count physical moves. A literal L/R word indexes turns from symbol zero. The ant increments the stored symbol modulo the word length, then moves one lattice cell in its new heading.
+
+| File or directory | Contents |
+|---|---|
+| [blank-start-100000.csv](blank-start-100000.csv) | Endpoint position, heading, nonzero cells and visited cells after 100,000 moves for all 65,535 L-first words of lengths 1–16. Plate 18 selects the 32,768 words of length 16. |
+| [behaviour-cohorts.json](behaviour-cohorts.json) | Class counts for the 236 primitive L-first rules of lengths 1–8 and 747 of lengths 9–10, with five mapped examples. |
+| [plate-catalogue.json](plate-catalogue.json) | Captions, literal words, image descriptions and source-record names with SHA-256 digests for all 36 plates. Source references identify the research records behind each plate. |
+| [independent-replay-checks.json](independent-replay-checks.json) | Recorded pose, symbol-field hashes, and available visited counts. Golly corroborates the field and head at the recorded checkpoints. Visited history comes from physical traces or the recorded CPU comparison. |
+| [long-run-checkpoints.json](long-run-checkpoints.json) | Plate 9's theorem-based footprint transfers, including the 80-trillion-move endpoint. Fields identify the base checkpoint, additional simulation and resulting visited footprint. |
+| [stripe/](stripe/) | Fixed stripe runs, changes in agreement, individual cell events and the burst head paths. The accompanying phases file identifies the burst windows. |
+| [square-captures/](square-captures/) | Blank-start capture records and coordinates with their persistent symbol pairs, including the 66-cell case in Plate 32. |
+| [late-highways/](late-highways/) | Certified-rule summary, the ranked 352-rule survey, five complete periods and the measurements for Plate 36's comparison series. |
+| [proof-check-scope.json](proof-check-scope.json) | Toolchain and scope of the formal checks behind the plates. |
+
+### Reproducing the highway comparison
+
+From the repository root run `python3 tools/verify.py`. It uses Python's standard library. It checks all 9,404 archived period departures, the visit counts at C and both rotations used in the final-34 comparison. It also checks the two prefix populations in Plate 18.
+
+In the period CSVs, `phase = 0` is the certified entrance. Headings 0, 1, 2 and 3 mean north, east, south and west. The last departure lands at the initial position plus the certified displacement. In the registered comparison, C is (0, 0), B is (0, −1) and D is (−1, 0). The coordinates come from quarter-turn rotations and translations of the original walks. A registered heading uses up, right, down and left in the same numerical order. The physical headings are retained alongside them in [shared-final-34.csv](late-highways/shared-final-34.csv).
+
+The joint trace begins 38 moves before the return so the first common edge can be located. The row for zero moves remaining identifies the read at C and the successor it writes on the next departure. The 34 approach moves run from the row for 34 moves remaining through the row for one.
+
+The late-highway summary names the Lean theorems for the certified entrances, least periods and onset bounds. The portable numerical check replays the supplied finite traces. The original Lean proof campaign established the all-future claims. The 352-word survey describes the then-open subset of the 1,017-rule east-frontier cohort. After these five certifications that cohort had 654 certified expanding squares, 16 certified highways and 347 open rules.
+

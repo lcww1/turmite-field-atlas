@@ -1,0 +1,104 @@
+[
+  {
+    "slowPhysicalStep": 20000000000000,
+    "baseCheckpoint": 10000000000000,
+    "baseSHA256": "2f23c359cac7b2f9961d8bb0266aba0da7814d1b2ef038705a7edd9b8139cc20",
+    "baseAreaAtCheckpoint": 84203316,
+    "baseBoxAtCheckpoint": [
+      -6144,
+      -5531,
+      3210,
+      5530
+    ],
+    "previousHome": 9999999909336,
+    "nextHome": 10000003348508,
+    "baseEquivalentStep": 10000000090664,
+    "forwardStepsContributing": 90664,
+    "newArrivals": 0,
+    "area": 84203316,
+    "box": [
+      -6144,
+      -5531,
+      3210,
+      5530
+    ],
+    "footprintSHA256": "7b6ff00d5248910275965468b798baa0037094d163032cfed0cd3511d1e00c60",
+    "directSHA256": "7fe4fbff451a1be97e5119e415069ae6db2b62f67b5486f9c63937a7cad062c7",
+    "directMatch": "all signed tile keys and every visited bit, bounding box and count"
+  },
+  {
+    "slowPhysicalStep": 40000000000000,
+    "baseCheckpoint": 20000000000000,
+    "baseSHA256": "95db06292146bda71dad62c6a6279cde99d5e9a55851bfbdd528163d52643935",
+    "baseAreaAtCheckpoint": 126047432,
+    "baseBoxAtCheckpoint": [
+      -7523,
+      -6768,
+      3926,
+      6767
+    ],
+    "previousHome": 19999998251756,
+    "nextHome": 20000000882552,
+    "baseEquivalentStep": 20000000882552,
+    "forwardStepsContributing": 882552,
+    "newArrivals": 0,
+    "area": 126047432,
+    "box": [
+      -7523,
+      -6768,
+      3926,
+      6767
+    ],
+    "footprintSHA256": "23dc9230cac7b1d875422a32a2035c06b65a33aeb9d6f086045e716763052df4"
+  },
+  {
+    "slowPhysicalStep": 60000000000000,
+    "baseCheckpoint": 30000000000000,
+    "baseSHA256": "b92b9185774ef28c64ed0759549aabcd282e4c721c3ed2d7c3ed501517f67542",
+    "baseAreaAtCheckpoint": 159584592,
+    "baseBoxAtCheckpoint": [
+      -8471,
+      -7614,
+      4415,
+      7613
+    ],
+    "previousHome": 29999999810100,
+    "nextHome": 30000000892544,
+    "baseEquivalentStep": 30000000189900,
+    "forwardStepsContributing": 189900,
+    "newArrivals": 0,
+    "area": 159584592,
+    "box": [
+      -8471,
+      -7614,
+      4415,
+      7613
+    ],
+    "footprintSHA256": "526225407b31c97e904dc3e499a33fe06a2c8f41aa6c532c64a0ad6c0c43086d"
+  },
+  {
+    "slowPhysicalStep": 80000000000000,
+    "baseCheckpoint": 40000000000000,
+    "baseSHA256": "e94fa8fbe20bb40c59153602dcc359fae17148c8850d23255724d5147a35ed4b",
+    "baseAreaAtCheckpoint": 188724200,
+    "baseBoxAtCheckpoint": [
+      -9214,
+      -8276,
+      4803,
+      8275
+    ],
+    "previousHome": 39999996837972,
+    "nextHome": 40000002489040,
+    "baseEquivalentStep": 40000002489040,
+    "forwardStepsContributing": 2489040,
+    "newArrivals": 0,
+    "area": 188724200,
+    "box": [
+      -9214,
+      -8276,
+      4803,
+      8275
+    ],
+    "footprintSHA256": "3e7034311479001e95d8488b4d8b3c6419dc9d5abe2c16c711c72743dc120746"
+  }
+]

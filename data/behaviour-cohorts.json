@@ -1,0 +1,64 @@
+{
+  "class_counts": [
+    {
+      "confined": 54,
+      "highway": 38,
+      "compact-2/3": 112,
+      "square-shell": 30,
+      "sprawl": 2
+    },
+    {
+      "highway": 111,
+      "compact-2/3": 397,
+      "confined": 90,
+      "other": 3,
+      "square-shell": 134,
+      "sprawl": 8,
+      "filler": 4
+    }
+  ],
+  "class_scope": "Historical blank-start classification of 236 and 747 primitive L-first words of lengths 1–8 and 9–10 respectively, reconciled to the sealed 983-row labelled subset of the 65,535-word atlas.",
+  "temporal_colour": "Time of first visit divided by labelled endpoint. When aggregated, keep the latest first arrival in each occupied bin.",
+  "map_anchors": {
+    "LR": {
+      "word": "LRLRLRLRLRLRLRLR",
+      "xy": [
+        255,
+        0
+      ],
+      "visited": 20423
+    },
+    "LRRR": {
+      "word": "LRRRLRRRLRRRLRRR",
+      "xy": [
+        255,
+        85
+      ],
+      "visited": 3895
+    },
+    "LRRL": {
+      "word": "LRRLLRRLLRRLLRRL",
+      "xy": [
+        170,
+        85
+      ],
+      "visited": 5888
+    },
+    "LLRRLRLL": {
+      "word": "LLRRLRLLLLRRLRLL",
+      "xy": [
+        102,
+        68
+      ],
+      "visited": 3112
+    },
+    "LLLLLLRR": {
+      "word": "LLLLLLRRLLLLLLRR",
+      "xy": [
+        17,
+        17
+      ],
+      "visited": 146
+    }
+  }
+}

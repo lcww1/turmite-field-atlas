@@ -1,0 +1,43 @@
+# Turmite Field Atlas
+
+A turmite reads the symbol under its head, turns left or right, writes the next symbol in its rule cycle and moves one cell. This atlas follows what those local updates build on an unbounded square lattice, from a stripe that lasts one tick to a highway that repeats forever.
+
+**[Browse the gallery](https://lcww1.github.io/turmite-field-atlas/) · [Read the illustrated atlas](editions/Turmite-Field-Atlas.pdf) · [Explore the data](data/) · [Download the films](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1)**
+
+[![Thirty-six captioned plates from the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
+
+## Where to start
+
+| Plates | Subject |
+|---|---|
+| [1–9](editions/Turmite-Field-Atlas.pdf) | Starting phase, highways, moving boundaries and long-run footprints |
+| [10–17](plates/16-labelled-ports.png) | Local switches, unused rule letters, labelled ports and return tests |
+| [18–22](plates/18-rule-space.png) | A map of 32,768 rules, nested footprints and the lifetime of a stripe |
+| [23–30](plates/23-behaviour-guide.png) | Deep portraits of five behaviours and three equal-size footprints |
+| [31–36](editions/Geometry-of-Turmite-Proofs.pdf) | Geometric explanations of Lean results for growing squares, permanent symbols and late highways |
+
+## Four findings to inspect
+
+- **One letter changes a region of the atlas.** At 100,000 moves, all 1,024 length-16 rules beginning with `LLRLLR` have visited exactly 27,780 cells. The neighbouring prefix `LLRLLL` produces 861 different counts, from 368 to 24,001. The highway certificate for the first prefix explains why its unseen suffix letters cannot change the walk. [Plate 18](plates/18-rule-space.png) · [Survey data](data/blank-start-100000.csv)
+- **Fifty-two cells agree for one tick.** During a perimeter circuit of `LRLLRRLLLLLLRL`, all 52 cells of stripe 77 hold symbol 4 at offset +5,048. The next write changes one cell to 5. Offsets count from physical move 10,569,132,422,582. [Plate 21](plates/21-stripe-in-time.png) · [Stripe events](data/stripe/)
+- **The same future path can coexist with different tapes.** Two blank-start rules reach the same position and heading at moves 844 and 668. The formal capture result gives identical subsequent head paths, while 66 sites retain different symbols. [Plate 32](plates/32-permanent-symbols.png) · [Capture census](data/square-captures/)
+- **Five highways have onset lower bounds beyond a billion moves.** Lean certificates give a sufficient entrance, least period and displacement for each rule. The exact earliest entrance can lie between the lower bound and the certified start. One period reproduces the translated tape on the forward half-plane containing the path. [Plate 35](plates/35-forward-half-plane.png) · [Certificate summary](data/late-highways/certified-rules.csv) · [Five period traces](data/late-highways/)
+
+## The final approach to corner C
+
+Two of the late highways share their final **34 lattice edges** when their squares and return times are aligned. Their incoming headings agree from 33 moves before C. The symbols read and written agree from 32 moves before C. The two exceptions occur on the first two departures of the shared path. [Move-by-move comparison](data/late-highways/shared-final-34.csv)
+
+| Moves remaining | Registered cell | 1,888-move highway | 6,244-move highway |
+|---:|---|---|---|
+| 34 | (5, 3) | Arrives down, reads 11, turns left, writes 12 | Arrives up, reads 10, turns right, writes 11 |
+| 33 | (6, 3) | Arrives right, reads 12, turns right, writes 13 | Arrives right, reads 11, turns right, writes 12 |
+| 32 | (6, 2) | Arrives down, reads 10, turns right, writes 11 | Arrives down, reads 10, turns right, writes 11 |
+
+Both ants read 2 at C. Counting only the 34 edges ending at C gives 32 matching read/write operations and two mismatches. The arrival read at C is tabulated separately. This comparison covers a finite stretch of two different highways.
+
+## Using the collection
+
+The [captioned plates](plates/) and [unlettered image panels](images/) are paired by number. The [plate catalogue](data/plate-catalogue.json) records the literal rules, captions and research source fingerprints. The two [PDF editions](editions/) can be read offline. Download an [interactive player](motion/) and open it locally to step through a walk. The MP4s are attached to the [gallery release](https://github.com/lcww1/turmite-field-atlas/releases/tag/atlas-v1).
+
+Positions in the original traces use positive x east, positive y north. Each trace row describes the state **before departure**. A footprint counts every cell occupied by the head, including the starting cell and terminal arrival. A finite survey label describes its observation window. The [data guide](data/README.md) gives the conventions, proof scope and reproducibility check.
+

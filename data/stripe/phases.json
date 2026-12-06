@@ -1,0 +1,52 @@
+{
+  "phases": [
+    {
+      "name": "quiet-1",
+      "kind": "quiet",
+      "group": 1,
+      "start": 10468974314373,
+      "end": 10569132422582
+    },
+    {
+      "name": "perimeter-1",
+      "kind": "perimeter",
+      "group": 1,
+      "start": 10569132422582,
+      "end": 10569132447016
+    }
+  ],
+  "groups": [
+    {
+      "group": 1,
+      "first": 10569132422583,
+      "last": 10569132447016,
+      "new_cells": 3624,
+      "net_open_crossings": 1,
+      "chord": 0,
+      "net_winding": 1,
+      "sides": "ESWN",
+      "perimeter": 1,
+      "closed_at": 10569133447016
+    }
+  ],
+  "poses": [
+    [
+      10468974314373,
+      -7,
+      448,
+      3
+    ],
+    [
+      10569132422582,
+      1,
+      445,
+      0
+    ],
+    [
+      10569132447016,
+      -4,
+      446,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "rule": "LLR",
+    "step": 4096,
+    "pose": [
+      -224,
+      -228,
+      2
+    ],
+    "visited": 1140,
+    "nonzero": 463,
+    "canonical_state_sha256": "8d3867278bc8a719b5d6e8ac5c395502696f7bfc4f6321232fb6f2927d8f77fc",
+    "Golly": "full endpoint symbols and head",
+    "CPU": "full endpoint symbols and head",
+    "visited_source": "literal head positions including origin and final arrival"
+  },
+  {
+    "rule": "LRL",
+    "step": 4096,
+    "pose": [
+      -4,
+      -2,
+      0
+    ],
+    "visited": 539,
+    "nonzero": 340,
+    "canonical_state_sha256": "0550d6ca1b17ae413d6c6b2e47497167c4988dbe338ed1f777f2a93ac6e626b9",
+    "Golly": "full endpoint symbols and head",
+    "CPU": "full endpoint symbols and head",
+    "visited_source": "literal head positions including origin and final arrival"
+  },
+  {
+    "rule": "RLL",
+    "step": 4096,
+    "pose": [
+      8,
+      2,
+      0
+    ],
+    "visited": 487,
+    "nonzero": 343,
+    "canonical_state_sha256": "64b3fbe1b0fe5c9e652b5aa219b3d98931935cc4ce91c98dec7b6757adb19296",
+    "Golly": "full endpoint symbols and head",
+    "CPU": "full endpoint symbols and head",
+    "visited_source": "literal head positions including origin and final arrival"
+  },
+  {
+    "rule": "LLRR",
+    "step": 87476,
+    "pose": [
+      0,
+      0,
+      0
+    ],
+    "visited": 1616,
+    "nonzero": 1092,
+    "canonical_state_sha256": "8a251f9323e9dfb731a96f72921ad04c768c89ecbf8a042b4b6b203ebe667c7a",
+    "Golly": "full endpoint symbols and head",
+    "CPU": "full endpoint symbols and head",
+    "visited_source": "literal head positions including origin and final arrival"
+  },
+  {
+    "rule": "LLLLRRRR",
+    "step": 174100,
+    "pose": [
+      0,
+      0,
+      0
+    ],
+    "visited": 1616,
+    "nonzero": 1310,
+    "canonical_state_sha256": "c0c916b75a9afe0733e3c8af9d2e7b90fdc536d92b8ce464e0f1ebb54bf83acd",
+    "Golly": "full endpoint symbols and head",
+    "CPU": "full endpoint symbols and head",
+    "visited_source": "literal head positions including origin and final arrival"
+  },
+  {
+    "rule": "LLLLRRRR",
+    "step": 174952,
+    "pose": [
+      0,
+      0,
+      0
+    ],
+    "visited": 1616,
+    "nonzero": 1092,
+    "canonical_state_sha256": "4e68de0c410b1c29546aa12c1ac7b1d5919f805b5e3714a8e02456950178ca73",
+    "Golly": "full endpoint symbols and head",
+    "CPU": "full endpoint symbols and head",
+    "visited_source": "literal head positions including origin and final arrival"
+  }
+]

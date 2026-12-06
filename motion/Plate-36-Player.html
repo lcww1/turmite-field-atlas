@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plate 36 · Too far to have started earlier</title>
+<style>
+:root{color-scheme:light;font-family:"Avenir Next",system-ui,sans-serif;background:#e6e6dc;color:#152f38}*{box-sizing:border-box}body{margin:0;padding:16px}main{max-width:1440px;margin:auto;background:#f3f1e9}canvas{display:block;width:100%;height:auto}.controls{border-top:1px solid #bcc7be;padding:15px clamp(12px,3vw,40px) 23px}.bar,.jumps{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin-bottom:12px}button,select{font:inherit;border:1px solid #84978e;background:transparent;color:#16383f;border-radius:3px;padding:6px 12px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd7851;outline-offset:2px}#play{background:#173e45;color:#fbfbef;min-width:78px}input{accent-color:#246d64}#scrub{width:100%;margin:6px 0 15px;cursor:pointer}#where{font-family:Menlo,monospace;font-size:.91rem;margin-left:auto}.jumps{margin:0}.jumps button{border-color:#aebbb1;font-size:.9rem}details{margin-top:15px;color:#475f61}summary{cursor:pointer}details p{max-width:92ch;margin:.6em 0}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:650px){body{padding:0}#where{margin-left:0;width:100%}.bar,.jumps{gap:6px}button,select{padding:5px 8px;font-size:14px}}
+#label{display:block;font-size:.88rem;color:#49616a;margin:3px 0;}</style><main><h1 class="sr">Too far to have started earlier</h1>
+<canvas width="1440" height="900" aria-label="The measured 332-move highway, an early-start projection, and a zoom into the last 123 moves."></canvas>
+<section class="controls" aria-label="Replay controls"><div class="bar">
+<button id="play">Play</button><button id="prev">−1 move</button><button id="next">+1 move</button>
+<label>Speed <select id="speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label><output id="where"></output></div>
+<label for="scrub" id="label">Move within the measured period</label><input id="scrub" type="range" min="0" max="332" value="0" step="1">
+<nav class="jumps" aria-label="Proof landmarks"><button data-jump="rhythm">Measured rhythm</button><button data-jump="checkpoint">Earlier checkpoint</button><button data-jump="projection">3,176,746 periods</button><button data-jump="zoom">Zoom in</button><button data-jump="tail">Last 123 moves</button><button data-jump="end">Final gap</button></nav>
+<details><summary>How the bound works</summary>
+<p>Teal marks the measured walk. The amber projection starts with the checked checkpoint x = −848 at move 1,073,741,824. Its dots show required positions at whole-period boundaries. The film samples longer spans as the count grows. The slider and ±1 controls let you inspect each individual period or move in the current scene.</p>
+<p>Suppose the head path already translated after a period of some length q. Compare the horizontal positions 332 moves apart. Shifting both times by q adds the same drift to both positions, preserving their difference. Repeating that shift carries the comparison into the certified highway, where the difference is always −2. The earlier checkpoint must therefore obey the same two-cell increment even if the proposed q differs from 332.</p>
+<p>Exactly 3,176,746 periods fit before the observed entrance, leaving 123 moves. Their required endpoint is x = −848 − 2 × 3,176,746 = −6,354,340. After r further moves, the one-cell speed bound permits only x from −6,354,340 − r to −6,354,340 + r. The cone grants this full allowance in either direction at every step.</p>
+<p>The small map shows the real ant in its own lattice coordinates during exactly those 123 moves. It comes from replaying the last 336,627 moves of the certified pre-entrance block and checking its final head and board. The actual ant reaches (−1230, 949), facing west, at move 2,128,421,619. Even the projected east bound is still 6,352,987 cells away horizontally. The Lean results <code>EastHighways.late_of_checkpoints</code> and <code>LLRLLLLRLRL.lateFromBlank</code> exclude translating onsets through the earlier checkpoint. The precise first onset between that bound and the certified entrance remains open.</p>
+</details></section></main><script type="application/json" id="replay">{"word":"LLRLLLLRLRL","checkpoint":1073741824,"checkpointX":-848,"entrance":2128421619,"entranceX":-1230,"period":332,"dx":-2,"cycles":3176746,"remainder":123,"projected":-6354340,"motif":[[-1230,949,3],[-1230,948,2],[-1229,948,1],[-1229,947,2],[-1230,947,3],[-1230,946,2],[-1231,946,3],[-1231,945,2],[-1232,945,3],[-1232,944,2],[-1231,944,1],[-1231,945,0],[-1232,945,3],[-1232,944,2],[-1231,944,1],[-1231,945,0],[-1232,945,3],[-1232,944,2],[-1231,944,1],[-1231,945,0],[-1232,945,3],[-1232,946,0],[-1233,946,3],[-1233,945,2],[-1232,945,1],[-1232,946,0],[-1231,946,1],[-1231,947,0],[-1232,947,3],[-1232,946,2],[-1231,946,1],[-1231,947,0],[-1232,947,3],[-1232,946,2],[-1233,946,3],[-1233,947,0],[-1234,947,3],[-1234,948,0],[-1235,948,3],[-1235,947,2],[-1236,947,3],[-1236,946,2],[-1237,946,3],[-1237,945,2],[-1238,945,3],[-1238,946,0],[-1239,946,3],[-1239,947,0],[-1240,947,3],[-1240,948,0],[-1241,948,3],[-1241,947,2],[-1240,947,1],[-1240,948,0],[-1241,948,3],[-1241,947,2],[-1240,947,1],[-1240,948,0],[-1241,948,3],[-1241,949,0],[-1240,949,1],[-1240,950,0],[-1241,950,3],[-1241,951,0],[-1242,951,3],[-1242,950,2],[-1241,950,1],[-1241,951,0],[-1242,951,3],[-1242,950,2],[-1241,950,1],[-1241,951,0],[-1240,951,1],[-1240,952,0],[-1241,952,3],[-1241,951,2],[-1240,951,1],[-1240,950,2],[-1239,950,1],[-1239,951,0],[-1240,951,3],[-1240,950,2],[-1239,950,1],[-1239,951,0],[-1238,951,1],[-1238,952,0],[-1239,952,3],[-1239,951,2],[-1238,951,1],[-1238,952,0],[-1239,952,3],[-1239,951,2],[-1238,951,1],[-1238,950,2],[-1237,950,1],[-1237,951,0],[-1238,951,3],[-1238,950,2],[-1237,950,1],[-1237,951,0],[-1238,951,3],[-1238,950,2],[-1237,950,1],[-1237,951,0],[-1236,951,1],[-1236,952,0],[-1237,952,3],[-1237,951,2],[-1236,951,1],[-1236,952,0],[-1237,952,3],[-1237,951,2],[-1236,951,1],[-1236,950,2],[-1237,950,3],[-1237,949,2],[-1236,949,1],[-1236,950,0],[-1237,950,3],[-1237,951,0],[-1238,951,3],[-1238,950,2],[-1237,950,1],[-1237,951,0],[-1238,951,3],[-1238,950,2],[-1239,950,3],[-1239,949,2],[-1240,949,3],[-1240,948,2],[-1239,948,1],[-1239,949,0],[-1240,949,3],[-1240,950,0],[-1239,950,1],[-1239,949,2],[-1240,949,3],[-1240,948,2],[-1241,948,3],[-1241,947,2],[-1240,947,1],[-1240,948,0],[-1241,948,3],[-1241,947,2],[-1240,947,1],[-1240,948,0],[-1239,948,1],[-1239,947,2],[-1238,947,1],[-1238,946,2],[-1239,946,3],[-1239,945,2],[-1238,945,1],[-1238,946,0],[-1239,946,3],[-1239,945,2],[-1238,945,1],[-1238,946,0],[-1239,946,3],[-1239,945,2],[-1238,945,1],[-1238,946,0],[-1239,946,3],[-1239,947,0],[-1240,947,3],[-1240,948,0],[-1241,948,3],[-1241,947,2],[-1242,947,3],[-1242,948,0],[-1243,948,3],[-1243,947,2],[-1242,947,1],[-1242,948,0],[-1243,948,3],[-1243,947,2],[-1242,947,1],[-1242,948,0],[-1241,948,1],[-1241,949,0],[-1242,949,3],[-1242,948,2],[-1241,948,1],[-1241,947,2],[-1240,947,1],[-1240,948,0],[-1241,948,3],[-1241,947,2],[-1242,947,3],[-1242,946,2],[-1243,946,3],[-1243,945,2],[-1242,945,1],[-1242,946,0],[-1243,946,3],[-1243,945,2],[-1242,945,1],[-1242,946,0],[-1243,946,3],[-1243,947,0],[-1242,947,1],[-1242,948,0],[-1243,948,3],[-1243,949,0],[-1244,949,3],[-1244,948,2],[-1243,948,1],[-1243,949,0],[-1244,949,3],[-1244,948,2],[-1243,948,1],[-1243,949,0],[-1242,949,1],[-1242,950,0],[-1241,950,1],[-1241,951,0],[-1242,951,3],[-1242,952,0],[-1243,952,3],[-1243,951,2],[-1242,951,1],[-1242,952,0],[-1243,952,3],[-1243,951,2],[-1242,951,1],[-1242,952,0],[-1241,952,1],[-1241,953,0],[-1242,953,3],[-1242,952,2],[-1241,952,1],[-1241,951,2],[-1240,951,1],[-1240,952,0],[-1241,952,3],[-1241,951,2],[-1240,951,1],[-1240,952,0],[-1239,952,1],[-1239,951,2],[-1238,951,1],[-1238,950,2],[-1237,950,1],[-1237,949,2],[-1238,949,3],[-1238,948,2],[-1237,948,1],[-1237,949,0],[-1238,949,3],[-1238,950,0],[-1237,950,1],[-1237,951,0],[-1236,951,1],[-1236,952,0],[-1235,952,1],[-1235,953,0],[-1236,953,3],[-1236,952,2],[-1235,952,1],[-1235,953,0],[-1236,953,3],[-1236,952,2],[-1235,952,1],[-1235,951,2],[-1234,951,1],[-1234,950,2],[-1233,950,1],[-1233,951,0],[-1232,951,1],[-1232,952,0],[-1233,952,3],[-1233,951,2],[-1232,951,1],[-1232,952,0],[-1233,952,3],[-1233,951,2],[-1232,951,1],[-1232,950,2],[-1231,950,1],[-1231,949,2],[-1230,949,1],[-1230,948,2],[-1231,948,3],[-1231,947,2],[-1230,947,1],[-1230,948,0],[-1231,948,3],[-1231,947,2],[-1232,947,3],[-1232,948,0],[-1233,948,3],[-1233,949,0],[-1234,949,3],[-1234,948,2],[-1233,948,1],[-1233,949,0],[-1232,949,1],[-1232,950,0],[-1233,950,3],[-1233,949,2],[-1232,949,1],[-1232,950,0],[-1231,950,1],[-1231,951,0],[-1232,951,3],[-1232,950,2],[-1231,950,1],[-1231,951,0],[-1232,951,3],[-1232,950,2],[-1231,950,1],[-1231,951,0],[-1230,951,1],[-1230,952,0],[-1231,952,3],[-1231,951,2],[-1230,951,1],[-1230,952,0],[-1231,952,3],[-1231,951,2],[-1230,951,1],[-1230,950,2],[-1231,950,3],[-1231,949,2],[-1230,949,1],[-1230,950,0],[-1231,950,3],[-1231,951,0],[-1232,951,3],[-1232,950,2],[-1231,950,1],[-1231,951,0],[-1232,951,3]],"observed":[[-1242,946,2],[-1241,946,1],[-1241,947,0],[-1240,947,1],[-1240,948,0],[-1239,948,1],[-1239,949,0],[-1240,949,3],[-1240,950,0],[-1241,950,3],[-1241,949,2],[-1240,949,1],[-1240,950,0],[-1241,950,3],[-1241,949,2],[-1240,949,1],[-1240,950,0],[-1239,950,1],[-1239,951,0],[-1240,951,3],[-1240,950,2],[-1239,950,1],[-1239,949,2],[-1238,949,1],[-1238,950,0],[-1239,950,3],[-1239,949,2],[-1238,949,1],[-1238,950,0],[-1237,950,1],[-1237,949,2],[-1236,949,1],[-1236,948,2],[-1235,948,1],[-1235,947,2],[-1236,947,3],[-1236,946,2],[-1235,946,1],[-1235,947,0],[-1236,947,3],[-1236,948,0],[-1235,948,1],[-1235,949,0],[-1234,949,1],[-1234,950,0],[-1233,950,1],[-1233,951,0],[-1234,951,3],[-1234,950,2],[-1233,950,1],[-1233,951,0],[-1234,951,3],[-1234,950,2],[-1233,950,1],[-1233,949,2],[-1232,949,1],[-1232,948,2],[-1231,948,1],[-1231,949,0],[-1230,949,1],[-1230,950,0],[-1231,950,3],[-1231,949,2],[-1230,949,1],[-1230,950,0],[-1231,950,3],[-1231,949,2],[-1230,949,1],[-1230,948,2],[-1229,948,1],[-1229,947,2],[-1228,947,1],[-1228,946,2],[-1229,946,3],[-1229,945,2],[-1228,945,1],[-1228,946,0],[-1229,946,3],[-1229,945,2],[-1230,945,3],[-1230,946,0],[-1231,946,3],[-1231,947,0],[-1232,947,3],[-1232,946,2],[-1231,946,1],[-1231,947,0],[-1230,947,1],[-1230,948,0],[-1231,948,3],[-1231,947,2],[-1230,947,1],[-1230,948,0],[-1229,948,1],[-1229,949,0],[-1230,949,3],[-1230,948,2],[-1229,948,1],[-1229,949,0],[-1230,949,3],[-1230,948,2],[-1229,948,1],[-1229,949,0],[-1228,949,1],[-1228,950,0],[-1229,950,3],[-1229,949,2],[-1228,949,1],[-1228,950,0],[-1229,950,3],[-1229,949,2],[-1228,949,1],[-1228,948,2],[-1229,948,3],[-1229,947,2],[-1228,947,1],[-1228,948,0],[-1229,948,3],[-1229,949,0],[-1230,949,3],[-1230,948,2],[-1229,948,1],[-1229,949,0],[-1230,949,3]],"frames":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,2,2,2,3,3,3,4,4,4,5,5,5,6,6,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,328,328,329,329,329,330,330,330,331,331,331,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,332,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,333,334,334,334,334,334,334,334,335,335,335,335,335,335,335,336,336,336,336,336,336,336,337,337,337,337,337,337,337,338,338,338,338,338,338,338,339,339,339,339,339,339,339,340,340,340,340,340,340,340,341,341,341,341,341,341,341,341,342,343,343,344,344,345,346,346,347,348,349,350,351,352,353,354,356,357,358,360,361,363,365,367,369,371,373,375,378,381,383,386,390,393,396,400,404,408,413,418,423,428,434,439,446,452,460,467,475,483,492,502,512,522,533,545,558,571,585,600,616,633,651,669,689,710,733,756,782,808,836,866,898,931,966,1004,1044,1086,1130,1177,1227,1280,1336,1396,1459,1525,1596,1671,1750,1834,1923,2017,2117,2222,2334,2453,2578,2711,2852,3001,3159,3326,3504,3691,3890,4101,4324,4560,4810,5075,5356,5654,5969,6302,6656,7030,7427,7847,8291,8763,9262,9790,10350,10943,11572,12237,12942,13688,14479,15317,16204,17144,18139,19193,20310,21493,22745,24072,25478,26967,28544,30214,31983,33857,35842,37944,40171,42530,45028,47675,50478,53447,56592,59922,63451,67188,71146,75339,79780,84483,89466,94743,100333,111987,123642,135296,146950,158605,170259,181913,193568,205222,216876,228531,240185,251839,263494,275148,286802,298457,310111,321765,333420,345074,356729,368383,380037,391692,403346,415000,426655,438309,449963,461618,473272,484926,496581,508235,519889,531544,543198,554852,566507,578161,589815,601470,613124,624778,636433,648087,659741,671396,683050,694704,706359,718013,729667,741322,752976,764630,776285,787939,799593,811248,822902,834556,846211,857865,869519,881174,892828,904483,916137,927791,939446,951100,962754,974409,986063,997717,1009372,1021026,1032680,1044335,1055989,1067643,1079298,1090952,1102606,1114261,1125915,1137569,1149224,1160878,1172532,1184187,1195841,1207495,1219150,1230804,1242458,1254113,1265767,1277421,1289076,1300730,1312384,1324039,1335693,1347347,1359002,1370656,1382311,1393965,1405619,1417274,1428928,1440582,1452237,1463891,1475545,1487200,1498854,1510508,1522163,1533817,1545471,1557126,1568780,1580434,1592089,1603743,1615397,1627052,1638706,1650360,1662015,1673669,1685323,1696978,1708632,1720286,1731941,1743595,1755249,1766904,1778558,1790212,1801867,1813521,1825175,1836830,1848484,1860138,1871793,1883447,1895101,1906756,1918410,1930065,1941719,1953373,1965028,1976682,1988336,1999991,2011645,2023299,2034954,2046608,2058262,2069917,2081571,2093225,2104880,2116534,2128188,2139843,2151497,2163151,2174806,2186460,2198114,2209769,2221423,2233077,2244732,2256386,2268040,2279695,2291349,2303003,2314658,2326312,2337966,2349621,2361275,2372929,2384584,2396238,2407893,2419547,2431201,2442856,2454510,2466164,2477819,2489473,2501127,2512782,2524436,2536090,2547745,2559399,2571053,2582708,2594362,2606016,2617671,2629325,2640979,2652634,2664288,2675942,2687597,2699251,2710905,2722560,2734214,2745868,2757523,2769177,2780831,2792486,2804140,2815794,2827449,2839103,2850757,2862412,2874066,2885720,2897375,2909029,2920683,2932338,2943992,2955647,2967301,2978955,2990610,3002264,3013918,3025573,3037227,3048881,3060536,3072190,3083844,3095499,3107153,3118807,3130462,3142116,3153770,3165425,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177079,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177080,3177081,3177082,3177083,3177084,3177085,3177086,3177087,3177088,3177089,3177090,3177091,3177092,3177093,3177094,3177095,3177096,3177097,3177098,3177099,3177100,3177101,3177102,3177103,3177104,3177105,3177106,3177107,3177108,3177109,3177110,3177111,3177112,3177113,3177114,3177115,3177116,3177117,3177118,3177119,3177120,3177121,3177122,3177123,3177124,3177125,3177126,3177127,3177128,3177129,3177130,3177131,3177132,3177133,3177134,3177135,3177136,3177137,3177138,3177139,3177140,3177141,3177142,3177143,3177144,3177145,3177146,3177147,3177148,3177149,3177150,3177151,3177152,3177153,3177154,3177155,3177156,3177157,3177158,3177159,3177160,3177161,3177162,3177163,3177164,3177165,3177166,3177167,3177168,3177169,3177170,3177171,3177172,3177173,3177174,3177175,3177176,3177177,3177178,3177179,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177180,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177181,3177182,3177182,3177182,3177182,3177182,3177182,3177182,3177183,3177183,3177183,3177183,3177183,3177183,3177183,3177184,3177184,3177184,3177184,3177184,3177184,3177184,3177185,3177185,3177185,3177185,3177185,3177185,3177185,3177186,3177186,3177186,3177186,3177186,3177186,3177186,3177187,3177187,3177187,3177187,3177187,3177187,3177187,3177188,3177188,3177188,3177188,3177189,3177189,3177189,3177189,3177190,3177190,3177190,3177190,3177191,3177191,3177191,3177191,3177192,3177192,3177192,3177192,3177193,3177193,3177193,3177193,3177194,3177194,3177194,3177194,3177195,3177195,3177195,3177195,3177196,3177196,3177196,3177196,3177197,3177197,3177197,3177197,3177198,3177198,3177198,3177198,3177199,3177199,3177199,3177199,3177200,3177200,3177200,3177200,3177201,3177201,3177201,3177201,3177202,3177202,3177202,3177202,3177203,3177203,3177203,3177203,3177204,3177204,3177204,3177204,3177205,3177205,3177205,3177205,3177206,3177206,3177206,3177206,3177207,3177207,3177207,3177207,3177208,3177208,3177208,3177208,3177209,3177209,3177209,3177209,3177210,3177210,3177210,3177210,3177211,3177211,3177211,3177211,3177212,3177212,3177212,3177212,3177213,3177213,3177213,3177213,3177214,3177214,3177214,3177214,3177215,3177215,3177215,3177215,3177216,3177216,3177216,3177216,3177217,3177217,3177217,3177217,3177218,3177218,3177218,3177218,3177219,3177219,3177219,3177219,3177220,3177220,3177220,3177220,3177221,3177221,3177221,3177221,3177222,3177222,3177222,3177222,3177223,3177223,3177223,3177223,3177224,3177224,3177224,3177224,3177225,3177225,3177225,3177225,3177226,3177226,3177226,3177226,3177227,3177227,3177227,3177227,3177228,3177228,3177228,3177228,3177229,3177229,3177229,3177229,3177230,3177230,3177230,3177230,3177231,3177231,3177231,3177231,3177232,3177232,3177232,3177232,3177233,3177233,3177233,3177233,3177234,3177234,3177234,3177234,3177235,3177235,3177235,3177235,3177236,3177236,3177236,3177236,3177237,3177237,3177237,3177237,3177238,3177238,3177238,3177238,3177239,3177239,3177239,3177239,3177240,3177240,3177240,3177240,3177241,3177241,3177241,3177241,3177242,3177242,3177242,3177242,3177243,3177243,3177243,3177243,3177244,3177244,3177244,3177244,3177245,3177245,3177245,3177245,3177246,3177246,3177246,3177246,3177247,3177247,3177247,3177247,3177248,3177248,3177248,3177248,3177249,3177249,3177249,3177249,3177250,3177250,3177250,3177250,3177251,3177251,3177251,3177251,3177252,3177252,3177252,3177252,3177253,3177253,3177253,3177253,3177254,3177254,3177254,3177254,3177255,3177255,3177255,3177255,3177256,3177256,3177256,3177256,3177257,3177257,3177257,3177257,3177258,3177258,3177258,3177258,3177259,3177259,3177259,3177259,3177260,3177260,3177260,3177260,3177261,3177261,3177261,3177261,3177262,3177262,3177262,3177262,3177263,3177263,3177263,3177263,3177264,3177264,3177264,3177264,3177265,3177265,3177265,3177265,3177266,3177266,3177266,3177266,3177267,3177267,3177267,3177267,3177268,3177268,3177268,3177268,3177269,3177269,3177269,3177269,3177270,3177270,3177270,3177270,3177271,3177271,3177271,3177271,3177272,3177272,3177272,3177272,3177273,3177273,3177273,3177273,3177274,3177274,3177274,3177274,3177275,3177275,3177275,3177275,3177276,3177276,3177276,3177276,3177277,3177277,3177277,3177277,3177278,3177278,3177278,3177278,3177279,3177279,3177279,3177279,3177280,3177280,3177280,3177280,3177281,3177281,3177281,3177281,3177282,3177282,3177282,3177282,3177283,3177283,3177283,3177283,3177284,3177284,3177284,3177284,3177285,3177285,3177285,3177285,3177286,3177286,3177286,3177286,3177287,3177287,3177287,3177287,3177288,3177288,3177288,3177288,3177289,3177289,3177289,3177289,3177290,3177290,3177290,3177290,3177291,3177291,3177291,3177291,3177292,3177292,3177292,3177292,3177293,3177293,3177293,3177293,3177294,3177294,3177294,3177294,3177295,3177295,3177295,3177295,3177296,3177296,3177296,3177296,3177297,3177297,3177297,3177297,3177298,3177298,3177298,3177298,3177299,3177299,3177299,3177299,3177300,3177300,3177300,3177300,3177300,3177300,3177300,3177301,3177301,3177301,3177301,3177301,3177301,3177301,3177302,3177302,3177302,3177302,3177302,3177302,3177302,3177303,3177303,3177303,3177303,3177303,3177303,3177303,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304,3177304],"fps":24}</script><script>'use strict';
+const data=JSON.parse(document.getElementById('replay').textContent);
+const movie=data.frames,fps=data.fps,canvas=document.querySelector('canvas'),g=canvas.getContext('2d',{alpha:false});
+const {checkpoint:C,checkpointX:A,entrance:T,entranceX:B,period:P,dx,cycles:K,remainder:R,projected:Q}=data;
+const P0=P+1,Z0=P0+K+1,F0=Z0+101,end=F0+R;
+const ink='#162e39',paper='#f3f1e8',muted='#49616a',hair='#bfcbc3',night='#102731',well='#0b202a',
+ grid='#263e48',edge='#42616b',fog='#b7cccc',white='#f5f3e7',mint='#82dbc5',gold='#f3bd75',
+ sea='#246f65',umber='#8d541d',pale='#d8e4db';
+const fonts={book:'Georgia,serif',sans:'"Avenir Next",system-ui,sans-serif',mono:'Menlo,Consolas,monospace'};
+const nf=n=>Math.round(n).toLocaleString('en-GB').replace('-','−');
+const coord=p=>'('+String(p[0]).replace('-','−')+', '+p[1]+')';
+const dirs=['north','east','south','west'];
+function text(s,x,y,size=18,face='sans',color=white,align='left',weight=400){
+ g.font=weight+' '+size+'px '+fonts[face];g.textAlign=align;g.textBaseline='alphabetic';g.fillStyle=color;g.fillText(String(s),x,y);
+}
+function line(x,y,X,Y,color,width=1,dash=[]){g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.strokeStyle=color;g.lineWidth=width;g.setLineDash(dash);g.stroke();g.setLineDash([]);}
+function rect(x,y,w,h,color){g.fillStyle=color;g.fillRect(x,y,w,h);}
+function circle(x,y,r,color,fill=false,width=1.6){g.beginPath();g.arc(x,y,r,0,Math.PI*2);if(fill){g.fillStyle=color;g.fill();}else{g.strokeStyle=color;g.lineWidth=width;g.stroke();}}
+function polygon(points,color){g.beginPath();points.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.fillStyle=color;g.fill();}
+function diamond(x,y,r,c){polygon([[x,y-r],[x+r,y],[x,y+r],[x-r,y]],c);}
+function ant(x,y,h,r=8){
+ g.save();g.translate(x,y);g.rotate(h*Math.PI/2);circle(0,0,r+3,well,true);circle(0,0,r+3,mint,false,1.4);
+ polygon([[0,-r],[r*.76,r*.67],[0,r*.35],[-r*.76,r*.67]],white);g.restore();
+}
+function phase(s){
+ if(s<P0)return {act:0,v:s,t:T+s};
+ if(s<Z0){const k=s-P0;return {act:1,v:k,t:C+P*k,x:A+dx*k};}
+ if(s<F0)return {act:2,v:s-Z0,t:T-R,x:Q};
+ return {act:3,v:s-F0,t:T-R+s-F0,x:Q};
+}
+const globalMin=-6600000,globalMax=180000,plotX=x=>69+(x-globalMin)/(globalMax-globalMin)*1302;
+function overview(u){
+ text('HORIZONTAL POSITION   /   FIXED SCALE',40,137,15,'sans',muted,'left',650);
+ circle(795,132,5,muted);text('Earlier checkpoint',808,137,15,'sans',muted);
+ diamond(984,132,6,sea);text('Observed entrance',997,137,15,'sans',muted);
+ circle(1191,132,5,umber,true);text('Early-rhythm projection',1204,137,15,'sans',umber);
+ line(69,209,1371,209,hair,1.5);
+ for(const n of [-6000000,-4000000,-2000000,0]){
+  const x=plotX(n);line(x,202,x,220,muted);text(n===0?'0':nf(n),x,241,15,'mono',muted,'center');
+ }
+ const obsX=plotX(B),cpX=plotX(A);
+ line(cpX,179,cpX,207,hair);circle(cpX,175,5,muted);
+ line(obsX,210,obsX,218,sea);diamond(obsX,221,5,sea);
+ if(u.act===0){
+  text('The two observed x positions are 382 cells apart.',66,180,19,'book',ink);
+ }else{
+  const x=plotX(u.x),r=u.act===3?u.v:0;
+  line(x,197,u.act<2?cpX:obsX,197,'#d3a268',3);
+  line(x,181,x,211,umber,1.3);circle(x,197,5,umber,true);
+  if((cpX-x)>445){
+   const gap=B-(u.x+r),s=u.act===3?nf(gap)+' cells from the east bound to the entrance':
+      nf(B-u.x)+' cells to the observed entrance';
+   text(s,(x+cpX)/2,179,18,'sans',ink,'center',550);
+  }else{text('Observed entrance   x = '+nf(B),66,178,18,'mono',sea);}
+ }
+ line(40,259,1400,259,hair);
+}
+function panel(x,w,title,tag){
+ rect(x,275,w,427,night);text(title,x+21,311,26,'book');text(tag,x+w-20,307,14,'mono',fog,'right');
+}
+function drawWalk(poses,k,frame,focus,pitch){
+ const [x,y,w,h]=frame,[cx,cy]=focus,X=v=>x+w/2+(v-cx)*pitch,Y=v=>y+h/2-(v-cy)*pitch;
+ g.save();g.beginPath();g.rect(x,y,w,h);g.clip();rect(x,y,w,h,well);
+ for(let q=Math.floor(cx-w/pitch/2)-1;q<=cx+w/pitch/2+1;q++)line(X(q),y,X(q),y+h,grid,.8);
+ for(let q=Math.floor(cy-h/pitch/2)-1;q<=cy+h/pitch/2+1;q++)line(x,Y(q),x+w,Y(q),grid,.8);
+ function trace(a,b,col,width){
+  if(b<=a)return;g.beginPath();for(let i=a;i<=b;i++){const z=poses[i];if(i===a)g.moveTo(X(z[0]),Y(z[1]));else g.lineTo(X(z[0]),Y(z[1]));}
+  g.strokeStyle=col;g.lineWidth=width;g.lineCap='round';g.lineJoin='round';g.stroke();
+ }
+ const start=poses[0],now=poses[k],dest=poses[poses.length-1];
+ trace(0,k,'#66aeaa',2.6);trace(Math.max(0,k-12),k,white,3.1);
+ circle(X(start[0]),Y(start[1]),5,mint);
+ if(poses===data.observed){const tx=X(dest[0]),ty=Y(dest[1]);circle(tx,ty,11,mint,false,1.5);}
+ ant(X(now[0]),Y(now[1]),now[2]);g.restore();
+}
+function motif(u){
+ panel(40,817,'One measured highway period','NORTH ↑');panel(880,520,'What one period fixes','MEASURED');
+ drawWalk(data.motif,u.v,[40,329,817,312],[-1236.4,948.6],26);
+ const p=data.motif[u.v];
+ text('Move '+nf(u.v)+' / 332',61,677,18,'mono',mint);text(coord(p)+'   '+dirs[p[2]].toUpperCase(),836,677,18,'mono',fog,'right');
+ text('Certified entrance',902,365,16,'sans',fog);text('t = '+nf(T),902,401,26,'mono',white);
+ text('Horizontal shift',902,459,16,'sans',fog);text('2 cells west',900,512,45,'book',mint);
+ text('in 332 moves',903,549,23,'sans',white);
+ line(902,576,1377,576,edge);
+ text('From x = '+nf(B)+' to x = '+nf(B+dx),902,616,19,'mono',fog);
+ text('The head also rises two cells.',902,657,20,'sans',fog);
+}
+function project(u){
+ const n=u.v,zoomProgress=Math.min(1,Math.log(Math.max(8,n)/8)/Math.log(100000/8));
+ const V=Math.round(8*(K/8)**zoomProgress),L=173,H=813,top=367,bot=600,X=k=>H-(H-L)*k/V,Y=k=>top+(bot-top)*k/V;
+ panel(40,817,'Where an earlier rhythm would lead','PERIOD ENDPOINTS');
+ panel(880,520,'The projection','ASSUMED EARLY RHYTHM');
+ text('Periods',62,354,15,'sans',fog);text('Horizontal position x',808,354,15,'sans',fog,'right');
+ const ticks=[0,Math.floor(V/2),V];
+ for(const k of ticks){const y=Y(k),x=X(k);line(L,y,H,y,grid);line(x,top,x,bot,grid);text(nf(k),L-12,y+5,13,'mono',fog,'right');text(nf(A+dx*k),x,625,14,'mono',fog,'center');}
+ line(H,top,X(n),Y(n),gold,1.4,[3,5]);
+ const count=Math.min(n,23);for(let j=0;j<=count;j++){const k=count?Math.round(j*n/count):0;circle(X(k),Y(k),2.6,gold,true);}
+ circle(H,top,5.5,fog);circle(X(n),Y(n),6,gold,true);
+ text(n<9?'Each dot marks one complete period.':'Dots sample whole periods. The ruler above keeps its original scale.',60,675,18,'sans',fog);
+ text('Whole periods since the checkpoint',902,366,16,'sans',fog);
+ text(nf(n),900,416,42,'mono',gold);
+ text('Required horizontal position',902,469,16,'sans',fog);
+ text('x = '+nf(u.x),900,516,33,'mono',white);
+ line(902,553,1377,553,edge);
+ text('x(k) = −848 − 2k',902,596,23,'mono',gold);
+ text('Move '+nf(u.t),902,648,20,'mono',fog);
+}
+const halfSpan=153, detailL=93,detailR=811;
+const localX=d=>(detailL+detailR)/2+d/halfSpan*(detailR-detailL)/2;
+function axisStep(span){
+ const n=10**Math.floor(Math.log10(span/4.2)),raw=span/(4.2*n);
+ return (raw<1.6?1:raw<3.5?2:raw<7.5?5:10)*n;
+}
+function zoom(u){
+ panel(40,817,'Zooming in on the projected position','CLOCK HELD');
+ const t=u.v/100,e=t*t*(3-2*t),wide=globalMax-globalMin,span=wide*(2*halfSpan/wide)**e;
+ const initialFraction=(Q-globalMin)/wide,frac=initialFraction+(0.5-initialFraction)*e,lo=Q-span*frac;
+ const X=v=>detailL+(v-lo)/span*(detailR-detailL),mid=X(Q),yy=503;
+ text('Horizontal position x',61,365,17,'sans',fog);
+ g.save();g.beginPath();g.rect(46,380,805,211);g.clip();
+ line(detailL,yy,detailR,yy,edge,1.7);
+ const inc=axisStep(span);
+ for(let i=Math.ceil(lo/inc);i<=Math.floor((lo+span)/inc);i++){
+  const v=i*inc,x=X(v);line(x,yy-9,x,yy+12,fog,1.3);text(nf(v),x,yy+39,14,'mono',fog,'center');
+ }
+ const west=X(Q-R),east=X(Q+R);
+ rect(west,yy-13,Math.max(.8,east-west),26,'#977342');
+ line(mid,yy-60,mid,yy+18,gold,1.5);circle(mid,yy,6,gold,true);
+ const dest=X(B);if(dest<=detailR&&dest>=detailL){diamond(dest,yy,6,mint);}
+ g.restore();
+ text('Projected centre    '+nf(Q),61,607,20,'mono',gold);
+ text('Width of view   '+nf(span)+' cells',61,669,18,'sans',fog);
+ text('At most 123 cells either way',836,669,17,'sans',fog,'right');
+ actualPanel(0,true);
+}
+function actualPanel(r,held){
+ panel(880,520,'The actual last 123 moves','NORTH ↑');
+ drawWalk(data.observed,r,[880,329,520,246],[-1235,948],26);
+ const p=data.observed[r];
+ text('Move '+nf(r)+' / 123',900,609,18,'mono',mint);
+ text(coord(p)+'   '+dirs[p[2]].toUpperCase(),1380,609,16,'mono',fog,'right');
+ line(902,629,1377,629,edge);
+ if(held){text('The real ant begins this interval at x = −1,242.',902,667,19,'sans',fog);}
+ else{circle(910,660,6.5,mint, false,1.5);text('Observed entrance   '+coord(data.observed[R]),929,667,19,'sans',mint);}
+}
+function reach(u){
+ const r=u.v,top=379,base=575,Y=n=>top+(base-top)*n/R,mid=localX(0);
+ panel(40,817,'How far can 123 moves carry the ant?','HORIZONTAL SPEED BOUND');
+ text('Horizontal offset from x = '+nf(Q),60,351,16,'sans',fog);
+ for(const v of [-120,-60,0,60,120]){
+   const x=localX(v);line(x,top,x,base,grid,.9);
+   text(v>0?'+'+v:nf(v),x,600,14,'mono',fog,'center');
+ }
+ line(detailL,base,detailR,base,edge,1);line(mid,top,localX(-R),base,edge,1.1,[4,5]);line(mid,top,localX(R),base,edge,1.1,[4,5]);
+ if(r){polygon([[mid,top],[localX(r),Y(r)],[localX(-r),Y(r)]],'#594938');
+  line(mid,top,localX(-r),Y(r),gold,1.5);line(mid,top,localX(r),Y(r),gold,1.5);}
+ line(mid,top,mid,base,edge,1,[2,5]);circle(mid,top,4,white,true);
+ line(localX(-r),Y(r),localX(r),Y(r),gold,2.5);circle(localX(r),Y(r),4.7,gold,true);
+ text('0',55,top+5,14,'mono',fog);text('123',53,base+5,14,'mono',fog);
+ text('moves',52,base-19,12,'sans',fog);
+ text('WEST BOUND',60,642,14,'sans',fog,'left',650);text('EAST BOUND',835,642,14,'sans',fog,'right',650);
+ text(nf(Q-r),60,675,24,'mono',white);text(nf(Q+r),835,675,24,'mono',gold,'right');
+ actualPanel(r,false);
+}
+function explanation(u){
+ if(u.act===0)return ['Measure the rhythm at the entrance','Each 332-move copy ends two columns west. The proof asks what this horizontal rhythm would force at an earlier checkpoint.'];
+ if(u.act===1){
+  if(u.v===0)return ['Return to the earlier checkpoint','At move 1,073,741,824 the measured x is −848. Suppose a translating path had already begun by this time.'];
+  if(u.v===K)return ['Only 123 moves remain','The hypothetical rhythm puts the head at x = −6,354,340. The actual entrance is due at x = −1,230.'];
+  if(u.v<9)return ['Carry the rhythm back in time','Any earlier translating period would repeat the 332-move horizontal increment. In the certified tail, that increment is always −2.'];
+  return ['Count complete periods forward','Starting at the measured checkpoint, subtract two cells per period. The amber marker follows the position required by the assumption.'];
+ }
+ if(u.act===2)return ['Change the scale and hold the clock','The upper ruler stays fixed. The amber band spans everything the one-cell speed bound allows in the remaining 123 moves.'];
+ if(u.v===R)return ['The entrance is still 6,352,987 cells away','Even the eastern bound falls short of the observed entrance. This rules out every translating period starting by move 1,073,741,824.'];
+ return ['Let the last 123 moves elapse','The cone widens by one cell on each side per move. Alongside it, the real ant follows its recovered path into the observed entrance.'];
+}
+function render(s){
+ const u=phase(s);rect(0,0,1440,900,paper);
+ text('TURMITE FIELD ATLAS',40,39,17,'sans',ink,'left',650);line(243,32,295,32,hair);
+ text('A BOUND ON HIGHWAY ONSET',314,38,15,'sans',muted,'left',650);text('PLATE  36   /   MOTION STUDY',1400,38,15,'mono',muted,'right');
+ text('Too far to have started earlier',38,98,51,'book',ink);text(data.word,1400,91,23,'mono',sea,'right');
+ overview(u);
+ if(u.act===0)motif(u);else if(u.act===1)project(u);else if(u.act===2)zoom(u);else reach(u);
+ const [title,desc]=explanation(u);
+ text(title,40,757,33,'book',ink);
+ const stamp=u.act===0?'CERTIFIED PERIOD':u.act===1?'CONDITIONAL PROJECTION':u.act===2?'SCALE CHANGE':'MOVE '+u.v+' / 123';
+ text(stamp,1400,752,15,'mono',u.act===0?sea:umber,'right');
+ text(desc,40,795,20,'sans',muted);
+ line(40,824,1400,824,hair);
+ if(u.act===3){text('Physical time   t = '+nf(u.t),40,865,17,'mono',ink);
+  text('Observed entrance   x = '+nf(B),1400,865,17,'mono',sea,'right');}
+ else{ text('Checkpoint   t = '+nf(C),40,865,17,'mono',ink);
+  text('Certified entrance   t = '+nf(T),1400,865,17,'mono',sea,'right');}
+}
+
+</script><script>
+const byID=id=>document.getElementById(id),slider=byID('scrub'),play=byID('play'),back=byID('prev'),next=byID('next'),speed=byID('speed'),where=byID('where');
+const stages=[0,P0,Z0,F0],limits=[P,K,100,R],units=['move','period','zoom step','move'];
+const jumps={rhythm:0,checkpoint:P0,projection:P0+K,zoom:Z0,tail:F0,end};
+let state=-1,frame=0,playing=false,raf=0,previous=null;
+function idx(s){let l=0,h=movie.length-1;while(l<h){const m=(l+h)>>1;if(movie[m]<s)l=m+1;else h=m;}return l;}
+function show(s){
+ if(s===state)return;state=s;render(s);
+ const u=phase(s),j=u.act;
+ slider.max=limits[j];slider.value=u.v;
+ const label=['Move within the measured period','Whole periods since the checkpoint','Zoom progress','Moves elapsed in the last 123'][j];
+ byID('label').textContent=label;
+ let status=['Measured move '+u.v+' / 332',nf(u.v)+' whole periods','Zoom '+u.v+'%','Final moves '+u.v+' / 123'][j];
+ status+=' · t = '+nf(u.t);where.textContent=status;slider.setAttribute('aria-valuetext',status);
+ canvas.setAttribute('aria-label',status+'. '+explanation(u).join('. '));
+ back.disabled=s===0;next.disabled=s===end;
+ back.textContent=j>0&&u.v===0?'Previous scene':'−1 '+units[j];next.textContent=j<3&&u.v===limits[j]?'Next scene':'+1 '+units[j];
+}
+function stop(){cancelAnimationFrame(raf);raf=0;previous=null;playing=false;play.textContent='Play';}
+function seek(s){stop();s=Math.max(0,Math.min(end,s));frame=idx(s);show(s);}
+function tick(now){if(!playing)return;
+ if(previous!==null)frame+=(now-previous)*fps*Number(speed.value)/1000;previous=now;
+ if(frame>=movie.length){frame=movie.length-1;show(end);stop();play.textContent='Replay';return;}
+ show(movie[Math.floor(frame)]);raf=requestAnimationFrame(tick);}
+play.onclick=()=>{if(playing){stop();return;}if(state===end)seek(0);playing=true;previous=null;play.textContent='Pause';raf=requestAnimationFrame(tick);};
+back.onclick=()=>seek(state-1);next.onclick=()=>seek(state+1);
+slider.oninput=()=>seek(stages[phase(state).act]+Number(slider.value));
+document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>seek(jumps[b.dataset.jump]));
+document.addEventListener('keydown',e=>{if(e.target===slider||e.target===speed||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(state+(e.key==='ArrowLeft'?-1:1));}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop();});
+show(0);
+</script></html>

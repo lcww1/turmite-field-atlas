@@ -1,0 +1,6 @@
+rule,clock_at_1B,no_highway_through,certified_from,least_period,dx,dy,replay_blocks,highway_stock_inputs,onset_stock_inputs,highway_theorem,onset_theorem
+LLRLLLLRLRL,1,1073741824,2128421619,332,-2,2,4060,1419,2,TurmiteLean.Highways.EastHighways.LLRLLLLRLRL.fromBlank,TurmiteLean.Highways.EastHighways.LLRLLLLRLRL.lateFromBlank
+LLRLLLLRLLRRRL,1,2147483648,2459482392,500,2,2,4692,1640,2,TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRL.fromBlank,TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRL.lateFromBlank
+LLRLLLLRLLRRRR,1,2147483648,2743486042,6244,12,-12,5233,1828,2,TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRR.fromBlank,TurmiteLean.Highways.EastHighways.LLRLLLLRLLRRRR.lateFromBlank
+LLRLLLLRLLRLRR,1,2147483648,3250037234,1888,-10,10,6199,2165,2,TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLRR.fromBlank,TurmiteLean.Highways.EastHighways.LLRLLLLRLLRLRR.lateFromBlank
+LLRLLLLLLLRLLLLR,1,2147483648,3724160642,440,2,-2,7104,2481,2,TurmiteLean.Highways.EastHighways.LLRLLLLLLLRLLLLR.fromBlank,TurmiteLean.Highways.EastHighways.LLRLLLLLLLRLLLLR.lateFromBlank
