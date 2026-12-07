@@ -6,6 +6,10 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+## The westward weave
+
+Group 78 of the 300T run discovered two adjacent rows in separate eastward passes. Group 83 later read the same 496 cells in a single westward weave. The player keeps the physical grid fixed and lets you select any cell to see both visits. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) · [Explore the two excerpts and paired clocks](data/westward-weave/)
+
 ## A lap in the mirror
 
 In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, then read all 96 reflected southern cells in reverse order. The playback slows at reads 96 and 97, which are 2,573,591 physical moves apart. [Watch the whole lap](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) · [Inspect the recorded turns and first-read clocks](data/llrr-mirrored-lap/)
