@@ -4,6 +4,7 @@ Open a player to step through the trace in a browser. The HTML files also work o
 
 | Study | Interactive replay | Film |
 |---|---|---|
+| 300T run · Who wrote the westward weave? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/writing-the-weave/Writing-the-Weave.mp4) |
 | 300T run · The westward weave | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/westward-weave/Westward-Weave.mp4) |
 | LLRR · A lap in the mirror | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/llrr-mirrored-discoveries/LLRR-Mirrored-Discoveries.mp4) |
 | Plate 36 · The last shared square before P | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Road-to-P-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-road-to-p/Plate-36-Road-to-P.mp4) |

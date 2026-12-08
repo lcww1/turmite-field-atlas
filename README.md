@@ -6,6 +6,10 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+## Who wrote the westward weave?
+
+The same 496 sites received 1,984 writes between the group 78 discovery passes and the group 83 crossing. The quiet intervals left both rows unchanged. Group 81 wrote the final lower-row 5s, then group 82 wrote the upper-row 6s. [Play the write history](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) · [Inspect the write ledger](data/writing-the-weave/)
+
 ## The westward weave
 
 Group 78 of the 300T run discovered two adjacent rows in separate eastward passes. Group 83 later read the same 496 cells in a single westward weave. The player keeps the physical grid fixed and lets you select any cell to see both visits. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) · [Explore the two excerpts and paired clocks](data/westward-weave/)
