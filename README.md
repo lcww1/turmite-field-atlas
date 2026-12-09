@@ -26,9 +26,10 @@ A single ant following `LRLLRRLLLLLLRL` reached 1,096,540 cells in 300 trillion 
 
 [![The complete 300T footprint and two enlargements of the southern edge](studies/300t/whole-footprint.png)](https://lcww1.github.io/turmite-field-atlas/studies/300t/)
 
-1. [Locate the two rows](https://lcww1.github.io/turmite-field-atlas/studies/300t/#southern-rows). The whole-field map, eight-burst map and registered paths show where a newly discovered boundary became a route.
-2. [Watch the westward weave](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html). Group 78 discovered two southern rows going east. About 41.3 trillion moves later, group 83 passed west through the same 496 cells.
-3. [Rewind the writes](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html). Group 81 left the lower row holding 5 and group 82 left the upper row holding 6. [Inspect the recorded writes](data/writing-the-weave/).
+1. [Watch eight growth bursts](https://lcww1.github.io/turmite-field-atlas/studies/300t/#bursts). All 30,228 discoveries appear in order on the fixed footprint. The replay then follows group 80 through all ten moves at its southern edge.
+2. [Locate the two rows](https://lcww1.github.io/turmite-field-atlas/studies/300t/#southern-rows). The whole-field map, eight-burst map and registered paths show where a newly discovered boundary became a route.
+3. [Watch the westward weave](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html). Group 78 discovered two southern rows going east. About 41.3 trillion moves later, group 83 passed west through the same 496 cells.
+4. [Rewind the writes](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html). Group 81 left the lower row holding 5 and group 82 left the upper row holding 6. [Inspect the recorded writes](data/writing-the-weave/).
 
 ## Four findings to inspect
 

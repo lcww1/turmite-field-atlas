@@ -18,3 +18,5 @@
   .measure { width: 91vw; }
   .replay-pair { grid-template-columns: 1fr; gap: 1.7rem; }
 }
+
+#growth-player { display: block; width: 100%; border: 0; outline: 1px solid var(--line); }

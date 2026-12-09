@@ -28,9 +28,10 @@ Open a player to step through the trace in a browser. The HTML files also work o
 
 ## The southern edge at 300 trillion moves
 
-The two replays follow one pair of rows on the southern rim. The [illustrated introduction](https://lcww1.github.io/turmite-field-atlas/studies/300t/) locates the cells in the footprint and shows when the rim grew. Watch the discovery and return first, then rewind the writes between them.
+The [illustrated introduction](https://lcww1.github.io/turmite-field-atlas/studies/300t/) locates the southern rim. Start with the eight bursts that grew the footprint, then follow the two-row crossing and rewind the writes between visits.
 
 | Study | Interactive replay | Film |
 |---|---|---|
+| 300T run · Eight growth bursts | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Eight-Growth-Bursts-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/eight-growth-bursts/Eight-Growth-Bursts.mp4) |
 | 300T run · The westward weave | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/westward-weave/Westward-Weave.mp4) |
 | 300T run · Who wrote the westward weave? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/writing-the-weave/Writing-the-Weave.mp4) |

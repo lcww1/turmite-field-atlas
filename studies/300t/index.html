@@ -30,8 +30,8 @@
       <h2 id="bursts">When did the edge grow?</h2>
       <p>At 200T the ant had already reached 1,066,312 cells. Over the next 100 trillion moves, it added 30,228 more in eight bursts of discovery, numbered 77 through 84. A new group starts when a first visit follows a gap of more than a million moves since the previous discovery. The ant keeps walking throughout each gap.</p>
       <figure>
-        <a href="eight-bursts.png"><img src="eight-bursts.png" loading="lazy" width="2400" height="1660" alt="A stepped time plot sits inside a map of the old footprint. Seven coloured bands wrap around its rim. Four dots in the southern enlargement locate the four discoveries of group 80."></a>
-        <figcaption>Here colour identifies the group that first reached a cell. Seven groups went clockwise around the footprint. Group 80 found just four cells. The last discovery came at about 275.502T, leaving another 24.498 trillion moves inside the same outline. <a href="../../data/300t/discovery-groups.csv">Inspect the eight groups and their clocks</a>.</figcaption>
+        <iframe id="growth-player" title="Eight growth bursts, followed by the four discoveries of group 80" src="../../motion/Eight-Growth-Bursts-Player.html?embed=1" loading="lazy" width="1040" height="840"></iframe>
+        <figcaption>Press Play to watch all eight groups add their cells to the fixed map. Colour identifies the group that first reached a cell. Seven groups went clockwise around the footprint. After the last burst, the replay rewinds and zooms in on the ten moves in which group 80 found four cells. The last discovery of the run came at about 275.502T. <a href="../../motion/Eight-Growth-Bursts-Player.html">Open the full-size replay</a> · <a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-close-up">Jump to the four discoveries</a> · <a href="eight-bursts.png">Inspect the still plate</a> · <a href="../../data/300t/discovery-groups.csv">Eight groups and their clocks</a>.</figcaption>
       </figure>
     </section>
     <section aria-labelledby="southern-rows">
@@ -56,4 +56,14 @@
   </div>
 </main>
 <footer><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/300t">Run data and map conventions ↗</a></div></footer>
+<script>
+const growthPlayer = document.getElementById('growth-player');
+window.addEventListener('message', event => {
+  if (event.origin !== location.origin || event.source !== growthPlayer.contentWindow) return;
+  const message = event.data;
+  if (message?.type === 'eight-bursts-height' && Number.isInteger(message.height) && message.height > 100 && message.height < 4000) {
+    growthPlayer.style.height = message.height + 'px';
+  }
+});
+</script>
 </body></html>
