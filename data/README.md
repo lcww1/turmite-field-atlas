@@ -4,8 +4,9 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 
 | File or directory | Contents |
 |---|---|
-| [writing-the-weave/](writing-the-weave/) | Every change to the two rows from the last eastward pass to the first westward read, with endpoints for groups 78–82. |
+| [300t/](300t/) | The full 300T indexed lattice image, its coordinate and symbol key, and exact discovery clocks for groups 77–84. [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/300t/). |
 | [westward-weave/](westward-weave/) | Every pose in the two 300T excerpts and paired physical clocks for the 496 shared cells. |
+| [writing-the-weave/](writing-the-weave/) | Every change to the two rows from the last eastward pass to the first westward read, with endpoints for groups 78–82. |
 | [llrr-mirrored-lap/](llrr-mirrored-lap/) | Complete recorded turns and 192 first-read events from the mirrored LLRR lap at 40 trillion moves. |
 | [blank-start-100000.csv](blank-start-100000.csv) | Endpoint position, heading, nonzero cells and visited cells after 100,000 moves for all 65,535 L-first words of lengths 1–16. Plate 18 selects the 32,768 words of length 16. |
 | [behaviour-cohorts.json](behaviour-cohorts.json) | Class counts for the 236 primitive L-first rules of lengths 1–8 and 747 of lengths 9–10, with five mapped examples. |

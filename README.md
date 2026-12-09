@@ -6,14 +6,6 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
-## Who wrote the westward weave?
-
-The same 496 sites received 1,984 writes between the group 78 discovery passes and the group 83 crossing. The quiet intervals left both rows unchanged. Group 81 wrote the final lower-row 5s, then group 82 wrote the upper-row 6s. [Play the write history](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) · [Inspect the write ledger](data/writing-the-weave/)
-
-## The westward weave
-
-Group 78 of the 300T run discovered two adjacent rows in separate eastward passes. Group 83 later read the same 496 cells in a single westward weave. The player keeps the physical grid fixed and lets you select any cell to see both visits. [Open the replay](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) · [Explore the two excerpts and paired clocks](data/westward-weave/)
-
 ## A lap in the mirror
 
 In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, then read all 96 reflected southern cells in reverse order. The playback slows at reads 96 and 97, which are 2,573,591 physical moves apart. [Watch the whole lap](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) · [Inspect the recorded turns and first-read clocks](data/llrr-mirrored-lap/)
@@ -27,6 +19,16 @@ In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, the
 | [18–22](plates/18-rule-space.png) | A map of 32,768 rules, nested footprints and the lifetime of a stripe |
 | [23–30](plates/23-behaviour-guide.png) | Deep portraits of five behaviours and three equal-size footprints |
 | [31–36](editions/Geometry-of-Turmite-Proofs.pdf) | Geometric explanations of Lean results for growing squares, permanent symbols and late highways |
+
+## One ant, 300 trillion moves
+
+A single ant following `LRLLRRLLLLLLRL` reached 1,096,540 cells in 300 trillion moves. Between 200T and 300T its footprint grew in eight bursts. Seven made a clockwise circuit of the rim. A group is a cluster of first visits separated from the next by more than a million moves. [Read the illustrated field study](https://lcww1.github.io/turmite-field-atlas/studies/300t/)
+
+[![The complete 300T footprint and two enlargements of the southern edge](studies/300t/whole-footprint.png)](https://lcww1.github.io/turmite-field-atlas/studies/300t/)
+
+1. [Locate the two rows](https://lcww1.github.io/turmite-field-atlas/studies/300t/#southern-rows). The whole-field map, eight-burst map and registered paths show where a newly discovered boundary became a route.
+2. [Watch the westward weave](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html). Group 78 discovered two southern rows going east. About 41.3 trillion moves later, group 83 passed west through the same 496 cells.
+3. [Rewind the writes](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html). Group 81 left the lower row holding 5 and group 82 left the upper row holding 6. [Inspect the recorded writes](data/writing-the-weave/).
 
 ## Four findings to inspect
 

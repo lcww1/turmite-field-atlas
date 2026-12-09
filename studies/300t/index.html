@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Follow one turmite through 300 trillion moves, from its million-cell footprint to a westward return along 496 southern cells.">
+  <title>One ant, 300 trillion moves · Turmite Field Atlas</title>
+  <link rel="stylesheet" href="../../atlas.css">
+  <link rel="stylesheet" href="chapter.css">
+</head>
+<body>
+<a class="skip" href="#study">Skip to the study</a>
+<header><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><nav aria-label="Atlas"><a href="../../#plates">Plates</a><a href="../../#motion">Films</a><a href="../../#data">Data</a></nav></div></header>
+<main id="study">
+  <div class="chapter-head"><div class="measure">
+    <p class="kicker">Field study &nbsp; / &nbsp; <code>LRLLRRLLLLLLRL</code></p>
+    <h1>One ant, 300 trillion moves</h1>
+    <p class="lede">After 300 trillion moves, this ant had visited 1,096,540 cells. How did it spend so many moves in so little space? The answer is easiest to see at the edge, where we can tell a first visit from a return.</p>
+  </div></div>
+  <div class="measure">
+    <section aria-labelledby="footprint">
+      <h2 id="footprint">Read the footprint</h2>
+      <p>The ant moves on a square lattice. Each cell holds a symbol from 0 to 13. That symbol picks a letter in <code>LRLLRRLLLLLLRL</code>, counting from zero. The ant turns left or right, advances the symbol by one (13 wraps to 0), and steps forward. Every square it has ever occupied belongs to its footprint.</p>
+      <figure>
+        <a href="whole-footprint.png"><img src="whole-footprint.png" width="1880" height="1374" alt="The nearly square footprint has a mottled interior and striped edges. A box near its southwest corner leads to two enlargements of the same pair of rows."></a>
+        <figcaption>The colours show the symbol stored at move 300 trillion (300T). The white box locates the southern enlargement. The amber outline marks the two rows we will follow back in time. <a href="../../data/300t/field.png">Inspect the field at one pixel per cell</a>. Earlier in this same walk, at about 10.57T, all 52 cells of one stripe briefly held symbol 4. <a href="../../motion/Turmite-Stripe-Player.html">Plate 21 follows that stripe</a>.</figcaption>
+      </figure>
+    </section>
+    <section aria-labelledby="bursts">
+      <h2 id="bursts">When did the edge grow?</h2>
+      <p>At 200T the ant had already reached 1,066,312 cells. Over the next 100 trillion moves, it added 30,228 more in eight bursts of discovery, numbered 77 through 84. A new group starts when a first visit follows a gap of more than a million moves since the previous discovery. The ant keeps walking throughout each gap.</p>
+      <figure>
+        <a href="eight-bursts.png"><img src="eight-bursts.png" loading="lazy" width="2400" height="1660" alt="A stepped time plot sits inside a map of the old footprint. Seven coloured bands wrap around its rim. Four dots in the southern enlargement locate the four discoveries of group 80."></a>
+        <figcaption>Here colour identifies the group that first reached a cell. Seven groups went clockwise around the footprint. Group 80 found just four cells. The last discovery came at about 275.502T, leaving another 24.498 trillion moves inside the same outline. <a href="../../data/300t/discovery-groups.csv">Inspect the eight groups and their clocks</a>.</figcaption>
+      </figure>
+    </section>
+    <section aria-labelledby="southern-rows">
+      <h2 id="southern-rows">Two rows, two directions</h2>
+      <p>At about 216.331T, group 78 first reached a stretch of the southern edge in two eastward passes, one on each row. At 257.632T, group 83 crossed the same 248 columns going west. This time it threaded the two rows together, reading all 496 cells in 496 consecutive moves.</p>
+      <figure>
+        <a href="frontier-becomes-route.png"><img src="frontier-becomes-route.png" loading="lazy" width="2400" height="1660" alt="With elapsed moves running downward, two eastward traces tilt right and the later westward trace tilts left. Three enlargements underneath show the same twelve columns on both rows."></a>
+        <figcaption>Read each upper plot from top to bottom. The horizontal axis is the ant’s east–west position. The lower windows hold the lattice fixed, so you can compare the bends in the path cell by cell. <a href="../../data/westward-weave/shared-cells.csv">Compare the two visits at each coordinate</a>.</figcaption>
+      </figure>
+    </section>
+    <section class="replays" aria-labelledby="replays">
+      <h2 id="replays">Replay the two visits</h2>
+      <div class="replay-pair">
+        <article><a class="poster" href="../../motion/Westward-Weave-Player.html"><img src="../../motion/Westward-Weave.png" loading="lazy" alt="The two eastward discovery passes and the westward return on a fixed grid."></a>
+          <h3><a href="../../motion/Westward-Weave-Player.html">The westward weave</a></h3>
+          <p>Watch group 78 discover the two rows, then jump ahead to group 83. Select any cell to compare its first arrival with its later westward read.</p></article>
+        <article><a class="poster" href="../../motion/Writing-the-Weave-Player.html"><img src="../../motion/Writing-the-Weave.png" loading="lazy" alt="Four fixed strips show the last writes that leave the lower row at 5 and the upper row at 6."></a>
+          <h3><a href="../../motion/Writing-the-Weave-Player.html">Who wrote the westward weave?</a></h3>
+          <p>Rewind the 41.3-trillion-move gap. Follow the 1,984 writes that left 5 on every lower cell and 6 on every upper cell. Reading 5, 6, 6, 5 made the ant turn right, left, left, right. Four moves carried it two cells west, facing west again.</p></article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/300t">Run data and map conventions ↗</a></div></footer>
+</body></html>

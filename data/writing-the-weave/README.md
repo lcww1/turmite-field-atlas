@@ -1,5 +1,7 @@
 # Who wrote the westward weave?
 
+[Start with the illustrated guide to the 300T run](https://lcww1.github.io/turmite-field-atlas/studies/300t/).
+
 The replay covers the 496 southern-edge cells at x = −346 … −99 and y = −502 (lower) or −501 (upper) in the recorded 300T walk with rule `LRLLRRLLLLLLRL`. It starts at move 216,331,296,238,556, the last first arrival of group 78’s second eastward pass. At this clock every lower cell held 1 and every upper cell held 2. It ends immediately before the first westward read in group 83, at 257,631,810,394,913.
 
 | Burst | Writes on these rows in the excerpt | Lower at end | Upper at end |

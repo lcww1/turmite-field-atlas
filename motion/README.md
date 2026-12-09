@@ -4,8 +4,6 @@ Open a player to step through the trace in a browser. The HTML files also work o
 
 | Study | Interactive replay | Film |
 |---|---|---|
-| 300T run · Who wrote the westward weave? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/writing-the-weave/Writing-the-Weave.mp4) |
-| 300T run · The westward weave | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/westward-weave/Westward-Weave.mp4) |
 | LLRR · A lap in the mirror | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/llrr-mirrored-discoveries/LLRR-Mirrored-Discoveries.mp4) |
 | Plate 36 · The last shared square before P | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-Road-to-P-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-road-to-p/Plate-36-Road-to-P.mp4) |
 | Plate 36 · The first mark at P | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-36-P-History-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/plate-36-p-history/Plate-36-P-History.mp4) |
@@ -27,3 +25,12 @@ Open a player to step through the trace in a browser. The HTML files also work o
 | Plate 30 · Three equal footprints on one clock | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Plate-30-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/atlas-v1/Plate-30-Three-Walks.mp4) |
 | Plate 21 · A stripe for a single tick | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Turmite-Stripe-Player.html) | [GIF](Turmite-Stripe-Replay.gif) |
 | Plate 20 · The frozen tour | | [GIF](Turmite-Frozen-Tour.gif) |
+
+## The southern edge at 300 trillion moves
+
+The two replays follow one pair of rows on the southern rim. The [illustrated introduction](https://lcww1.github.io/turmite-field-atlas/studies/300t/) locates the cells in the footprint and shows when the rim grew. Watch the discovery and return first, then rewind the writes between them.
+
+| Study | Interactive replay | Film |
+|---|---|---|
+| 300T run · The westward weave | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/westward-weave/Westward-Weave.mp4) |
+| 300T run · Who wrote the westward weave? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/writing-the-weave/Writing-the-Weave.mp4) |

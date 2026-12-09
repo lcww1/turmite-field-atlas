@@ -1,5 +1,7 @@
 # The westward weave
 
+[Start with the illustrated guide to the 300T run](https://lcww1.github.io/turmite-field-atlas/studies/300t/).
+
 Group 78 of the recorded `LRLLRRLLLLLLRL` walk discovered two rows in separate eastward passes. Group 83 crossed a 248-column stretch of both rows in exactly 496 consecutive departures. All coordinates are in the original lattice, with north increasing y.
 
 | Excerpt | First physical clock | Last physical clock | What happens |

@@ -1,0 +1,33 @@
+{
+  "rule": "LRLLRRLLLLLLRL",
+  "moves": 300000000000000,
+  "visited": 1096540,
+  "visited_at_200T": 1066312,
+  "last_discovery": 275502019028827,
+  "x_min": -533,
+  "x_max": 528,
+  "y_min": -532,
+  "y_max": 527,
+  "png_pixel_order": "north to south, then west to east within each row",
+  "png_index_0": "unvisited",
+  "symbol_for_indices_1_through_14": "index minus one",
+  "palette": [
+    "#102832",
+    "#616e82",
+    "#7789ab",
+    "#426479",
+    "#43666d",
+    "#62bdab",
+    "#6fa5c3",
+    "#f1bc72",
+    "#a07876",
+    "#786a9b",
+    "#a59eb1",
+    "#a68660",
+    "#bbab84",
+    "#a4b69b",
+    "#828c7e"
+  ],
+  "source_map_sha256": "2ea4d07695d1014d595a88ddd80f347f94dd8b330c6261993dc24cf9a401414c",
+  "source_summary_sha256": "7d9593ad07b0fe9c84d4b6e1221f373a4ef88f3767f6556957fad86d94cc6b7e"
+}
