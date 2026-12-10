@@ -4,6 +4,7 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 
 | File or directory | Contents |
 |---|---|
+| [deep-runs/](deep-runs/) | First arrivals, side records, forecasts, replay checks and both endpoint checkpoints from the 5T and 10T field study. [Data and conventions](#deep-run-evidence). |
 | [300t/](300t/) | The full 300T indexed lattice image, its coordinate and symbol key, and exact discovery clocks for groups 77–84. [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/300t/). |
 | [westward-weave/](westward-weave/) | Every pose in the two 300T excerpts and paired physical clocks for the 496 shared cells. |
 | [writing-the-weave/](writing-the-weave/) | Every change to the two rows from the last eastward pass to the first westward read, with endpoints for groups 78–82. |
@@ -21,6 +22,21 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 | [late-highways/p-history.csv](late-highways/p-history.csv) | All occupations of the two physical P cells from blank through the pre-departure read at C+30. Columns give the absolute clock, period phase, offset from C, physical pose and symbol. An empty write marks the terminal read. |
 | [late-highways/forward-from-c.csv](late-highways/forward-from-c.csv) | The two period traces registered forward from the read of 2 at C. Offsets +0 through +40 are the 41 animated departures. Row +41 is the terminal arrival and records the next operation for reference. |
 | [proof-check-scope.json](proof-check-scope.json) | Toolchain and scope of the formal checks behind the plates. |
+
+### Deep-run evidence
+
+The [field study](../studies/deep-runs/index.html) uses absolute physical move counts. An extent row gives the arrival clock on a new north, east, south or west extreme. A frontier contact is a departure from a cell with an unvisited cardinal neighbour. These clocks differ by one when the departure enters a new cell.
+
+| Literal rule | Interval | Records |
+|---|---|---|
+| `LRLLRRLLLLLRRR` | 100M–100B screen, then 100B–5T | [Screen](deep-runs/100b-screen.json), [bursts](deep-runs/release-bursts.csv), [side records](deep-runs/release-extents.csv), [event ledgers and release head path](deep-runs/release-evidence.zip), [5T state](deep-runs/release-checkpoint.gz) |
+| `LLRRRRRLLLL` | 1T–10T | [Forecast comparison](deep-runs/growth-forecast.csv), [original forecasts, first arrivals and verification](deep-runs/growth-evidence.zip), [10T state](deep-runs/growth-checkpoint.gz) |
+| `LLRLLLLLRRRRRRLL` | 21B–5T | [Timing summary](deep-runs/clockwise-summary.json), [lossless extent clock ranges](deep-runs/extent-clock-ranges.csv). Run [expand_clocks.py](deep-runs/expand_clocks.py) beside the CSV to emit all 1,814,068 records in time order. |
+| `LLRLRLLLLRR` | 10B–5T | [Summary](deep-runs/boundary-summary.json), [36 bursts](deep-runs/boundary-bursts.csv), [paired boundary passes](deep-runs/shared-passes.csv), [321-cell replay](deep-runs/boundary-replay.json) |
+
+Run `python3 tools/verify_deep_runs.py` from the repository root to check both final states, the burst counts, the proposed three-burst comparison and the forecast scores against the distributed data.
+
+Each ZIP contains the run summary and its final checkpoint SHA-256. The two `.gz` states decompress to `ATLS0001`. The little-endian header `<8s16sQiiiI` holds magic, zero-padded rule, step, head x, head y, heading and tile count. Each tile starts with two signed 32-bit coordinates followed by 64 × 64 bytes in row-major order. Global coordinates are 64 times the tile coordinate plus the local offset. Zero means never occupied. Other bytes encode one plus the current symbol, retaining visits after a cell cycles to blank. Headings 0–3 mean north, east, south and west.
 
 ### Reproducing the highway comparison
 

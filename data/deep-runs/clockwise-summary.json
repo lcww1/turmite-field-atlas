@@ -1,0 +1,183 @@
+{
+  "rule": "LLRLLLLLRRRRRRLL",
+  "begin": 21000000000,
+  "end": {
+    "step": 5000000000000,
+    "x": -455374,
+    "y": -96502,
+    "heading": 2,
+    "extents": {
+      "N": 455081,
+      "E": 455274,
+      "S": 455374,
+      "W": 455375
+    }
+  },
+  "extent_counts": {
+    "N": 453516,
+    "E": 453516,
+    "S": 453518,
+    "W": 453518
+  },
+  "total_records": 1814068,
+  "trains_of_one_or_more_laps_overlapping_new_interval": 4,
+  "longest_by_legs_ending_after_21B": {
+    "start": 25470352720,
+    "last": 4999997846785,
+    "broken_at": null,
+    "first_side": "S",
+    "records": 1813802,
+    "clockwise_legs": 1813801,
+    "complete_laps": 453450,
+    "partial_legs": 1,
+    "tested_laps": 453448,
+    "east_south_plus24": 453295,
+    "west_north_plus24": 453373,
+    "both_plus24": 453279,
+    "longest_both_streak": 453279,
+    "post21B_clockwise_legs": 1813801,
+    "post21B_tested_laps": 453448,
+    "post21B_both_plus24": 453279,
+    "post21B_longest_both_streak": 453279,
+    "post21B_best_streak_first_lap_start": 25486547770,
+    "post21B_best_streak_last_lap_end": 4999992399408
+  },
+  "longest_with_start_after_21B": {
+    "start": 25470352720,
+    "last": 4999997846785,
+    "broken_at": null,
+    "first_side": "S",
+    "records": 1813802,
+    "clockwise_legs": 1813801,
+    "complete_laps": 453450,
+    "partial_legs": 1,
+    "tested_laps": 453448,
+    "east_south_plus24": 453295,
+    "west_north_plus24": 453373,
+    "both_plus24": 453279,
+    "longest_both_streak": 453279,
+    "post21B_clockwise_legs": 1813801,
+    "post21B_tested_laps": 453448,
+    "post21B_both_plus24": 453279,
+    "post21B_longest_both_streak": 453279,
+    "post21B_best_streak_first_lap_start": 25486547770,
+    "post21B_best_streak_last_lap_end": 4999992399408
+  },
+  "longest_joint_stride_two_streak_after_21B": {
+    "start": 25470352720,
+    "last": 4999997846785,
+    "broken_at": null,
+    "first_side": "S",
+    "records": 1813802,
+    "clockwise_legs": 1813801,
+    "complete_laps": 453450,
+    "partial_legs": 1,
+    "tested_laps": 453448,
+    "east_south_plus24": 453295,
+    "west_north_plus24": 453373,
+    "both_plus24": 453279,
+    "longest_both_streak": 453279,
+    "post21B_clockwise_legs": 1813801,
+    "post21B_tested_laps": 453448,
+    "post21B_both_plus24": 453279,
+    "post21B_longest_both_streak": 453279,
+    "post21B_best_streak_first_lap_start": 25486547770,
+    "post21B_best_streak_last_lap_end": 4999992399408
+  },
+  "original_658_lap_reproduction": {
+    "start": 3111955047,
+    "last": 20642481127,
+    "broken_at": 20642487965,
+    "first_side": "W",
+    "records": 2633,
+    "clockwise_legs": 2632,
+    "complete_laps": 658,
+    "partial_legs": 0,
+    "tested_laps": 656,
+    "east_south_plus24": 656,
+    "west_north_plus24": 656,
+    "both_plus24": 656,
+    "longest_both_streak": 656,
+    "post21B_clockwise_legs": 0,
+    "post21B_tested_laps": 0,
+    "post21B_both_plus24": 0,
+    "post21B_longest_both_streak": 0,
+    "post21B_best_streak_first_lap_start": null,
+    "post21B_best_streak_last_lap_end": null
+  },
+  "final_checkpoint_sha256": "b64d49d3e70bc68991641e926552ab6d1d221babcb58f262a81f821a01acb5a8",
+  "stride_two_by_compass_side": {
+    "post21B_clockwise_legs_tested_interval": "both endpoints at or after 21B",
+    "post21B_clockwise_legs": 1814052,
+    "per_side": {
+      "N": {
+        "tested": 453502,
+        "plus24": 453502
+      },
+      "E": {
+        "tested": 453502,
+        "plus24": 453295
+      },
+      "S": {
+        "tested": 453505,
+        "plus24": 453505
+      },
+      "W": {
+        "tested": 453502,
+        "plus24": 453373
+      }
+    },
+    "longest_consecutive_exact_comparisons": {
+      "S": {
+        "consecutive_tested_legs": 453449,
+        "first_leg_start": 25470550120,
+        "last_leg_end": 4999997846785,
+        "clockwise_train_start": 25470352720
+      },
+      "NS": {
+        "consecutive_tested_legs": 906897,
+        "first_leg_start": 25470550120,
+        "last_leg_end": 4999997846785,
+        "clockwise_train_start": 25470352720
+      },
+      "ALL": {
+        "consecutive_tested_legs": 1813119,
+        "first_leg_start": 25486485280,
+        "last_leg_end": 4999997846785,
+        "clockwise_train_start": 25470352720
+      },
+      "N": {
+        "consecutive_tested_legs": 453448,
+        "first_leg_start": 25470584908,
+        "last_leg_end": 4999986928303,
+        "clockwise_train_start": 25470352720
+      },
+      "W": {
+        "consecutive_tested_legs": 453279,
+        "first_leg_start": 25486555807,
+        "last_leg_end": 4999981458006,
+        "clockwise_train_start": 25470352720
+      },
+      "EW": {
+        "consecutive_tested_legs": 906559,
+        "first_leg_start": 25486515605,
+        "last_leg_end": 4999992399408,
+        "clockwise_train_start": 25470352720
+      },
+      "E": {
+        "consecutive_tested_legs": 453295,
+        "first_leg_start": 25485081539,
+        "last_leg_end": 4999992399408,
+        "clockwise_train_start": 25470352720
+      }
+    }
+  },
+  "lossless_clock_ranges": {
+    "literal_rows": 948,
+    "series": 8,
+    "series_records": 1813120,
+    "first_record": 25486485280,
+    "last_record": 4999997846785,
+    "total_decoded": 1814068
+  }
+}

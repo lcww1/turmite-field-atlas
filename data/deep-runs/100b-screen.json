@@ -1,0 +1,47 @@
+{
+  "rule": "LRLLRRLLLLLRRR",
+  "start": 100000000,
+  "end": 100000000000,
+  "start_track": 334912,
+  "end_track": 334912,
+  "end_population": 329345,
+  "box_initial": [
+    -291,
+    288,
+    -292,
+    291
+  ],
+  "box_final": [
+    -291,
+    288,
+    -292,
+    291
+  ],
+  "end_pose": [
+    -36,
+    48,
+    0
+  ],
+  "frontier_departures": 0,
+  "first_frontier_departure": null,
+  "last_discovery_before_freeze": 2181523,
+  "first_release": null,
+  "first_outside_old_box": null,
+  "new_cells": 0,
+  "interdiscovery_wait": null,
+  "steps_since_final_discovery": 99997818477,
+  "bursts": 0,
+  "unique_sites_occupied_during_continuation": 218678,
+  "previously_tracked_sites_reoccupied": 218678,
+  "closest_before_release": {
+    "step": 95800613429,
+    "x": -259,
+    "y": -6,
+    "heading": 3,
+    "distance_to_unvisited": 30
+  },
+  "initial_population": 333743,
+  "final_checkpoint_sha256": "34b68f2a16679414174daccb514f73634925c09696b261c2de45233c923e2704",
+  "independent_frontier_ledger_matched": true,
+  "independent_full_state_and_arrivals_matched": true
+}

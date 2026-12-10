@@ -1,0 +1,78 @@
+{
+  "rule": "LLRLRLLLLRR",
+  "start": 10000000000,
+  "end": 5000000000000,
+  "segments": 204,
+  "bursts": 36,
+  "arrivals": 38757,
+  "visited": 126334,
+  "nonzero": 116259,
+  "head": {
+    "step": 5000000000000,
+    "x": -2,
+    "y": -6,
+    "h": 2,
+    "track": 126334,
+    "last": 4955802827469
+  },
+  "box": [
+    -154,
+    203,
+    -200,
+    187
+  ],
+  "last_first_arrival": [
+    4955802827469,
+    -143,
+    -28,
+    1
+  ],
+  "quiet_to_endpoint": 44197172531,
+  "longest_completed_gap": 1583120626927,
+  "full_paths": {
+    "unique_moves": 36404980,
+    "intervals": 36,
+    "every_saved_pose_checked": true
+  },
+  "groups_reusing_prior_discovery_frontier": 36,
+  "groups_repeating_WSENNESW": [],
+  "groups_four_sides_immediately_reversed": [],
+  "groups_opposite_four_extent_sides": [],
+  "groups_with_both_long_rim_directions": [
+    1,
+    7,
+    25
+  ],
+  "groups_with_both_whole_circuits": [],
+  "groups_with_both_rim_circuits_same_excursion": [],
+  "groups_with_within_burst_opposite_passes": [
+    1,
+    4,
+    30,
+    32
+  ],
+  "cross_burst_opposite_pass_pairs": 28,
+  "final_checkpoint_sha256": "6f8770cf2e2d067322dea3604a51ced374de7a6ab0700626d7c3a371fb284e55",
+  "independent_final_replay": {
+    "start": 4999998000000,
+    "stop": 5000000000000,
+    "arrivals": 0,
+    "verified_path_moves": 0,
+    "windows": [],
+    "matched_entire_state": true
+  },
+  "independent_deep_burst_replay": {
+    "group": 33,
+    "start": 4275000000000,
+    "stop": 4276737240136,
+    "arrivals": 1452,
+    "verified_path_moves": 1015321,
+    "windows": [
+      {
+        "start": 4276736224815,
+        "end": 4276737240136
+      }
+    ],
+    "matched_entire_state": false
+  }
+}

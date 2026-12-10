@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A turmite reached new ground after 439 billion moves. A second tested two forecasts of its footprint at 10 trillion moves.">
+  <title>When the frontier moves again · Turmite Field Atlas</title>
+  <link rel="stylesheet" href="../../atlas.css">
+  <link rel="stylesheet" href="../300t/chapter.css">
+</head>
+<body>
+<a class="skip" href="#study">Skip to the study</a>
+<header><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><nav aria-label="Atlas"><a href="../../#plates">Plates</a><a href="../../#motion">Films</a><a href="../../#data">Data</a></nav></div></header>
+<main id="study">
+  <div class="chapter-head"><div class="measure">
+    <p class="kicker">Field study · 5 and 10 trillion moves</p>
+    <h1>When the frontier moves again</h1>
+    <p class="lede">One ant went 439 billion moves between discoveries. Another came within 235 cells of a forecast made nine trillion moves earlier. Their first-visit clocks show how growth can arrive in a few short bursts.</p>
+  </div></div>
+  <div class="measure">
+    <section aria-labelledby="release">
+      <h2 id="release">A 439-billion-move wait</h2>
+      <p>At 100 billion moves, <code>LRLLRRLLLLLRRR</code> had visited 334,912 cells. Its last discovery was at move 2,181,523. Between 100 million and 100 billion moves the head revisited 218,678 cells. Even at its closest, it was 30 lattice moves from untouched ground.</p>
+      <p>At move <strong>439,166,004,108</strong>, the head finally stood next to an untouched cell. It turned west onto familiar ground, then north onto a new cell at (−289, 67). That first discovery was inside the old bounding rectangle. The first crossing of the rectangle came 81 moves later, on the west. The first two bursts each extended the west, north, east and south sides in that order.</p>
+      <figure>
+        <a href="frontier-release.png"><img src="frontier-release.png" width="1522" height="883" alt="Map of the 5T footprint with the first release on its western edge. The discovery count jumps near 1.497 trillion and stays flat through five trillion."></a>
+        <figcaption>Orange marks the 163,810 cells first occupied after 100B. The head added 118,151 of them in the 763,759 moves between the first and last discoveries of burst 21. By 5T it had visited <strong>498,722 cells</strong>. The last 3.503T moves passed without another frontier contact. <a href="../../data/deep-runs/release-bursts.csv">All 21 bursts</a> · <a href="../../data/deep-runs/release-evidence.zip">First arrivals, frontier contacts and release trace (ZIP)</a> · <a href="../../data/deep-runs/release-checkpoint.gz">5T checkpoint</a></figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="growth">
+      <h2 id="growth">Two forecasts at 10 trillion</h2>
+      <p><code>LLRRRRRLLLL</code> had visited 83,242 cells at 100B and 102,569 at 1T. Before continuing, we made two forecasts for the next tenfold increase in time. One repeated the gain of 19,327 cells. The other repeated the growth of 23.22%.</p>
+      <div class="turn-scroll">
+        <table>
+          <caption>The observed 10T footprint was 126,618 distinct cells. Forecasts and errors are rounded to the nearest cell.</caption>
+          <thead><tr><th scope="col">Forecast</th><th scope="col">Predicted at 10T</th><th scope="col">Shortfall at 10T</th><th scope="col">Mean absolute error¹</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Equal gain</th><td>121,896</td><td>4,722</td><td>3,946</td></tr>
+            <tr><th scope="row">Equal percentage</th><td>126,383</td><td>235</td><td>2,588</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>¹ Measured in cells at 100 log-spaced times after 1T, including 10T. <a href="../../data/deep-runs/growth-forecast.csv">Inspect the observations and both predictions</a>.</p>
+      <figure>
+        <a href="growth-test.png"><img src="growth-test.png" width="1382" height="994" loading="lazy" alt="Observed footprint rises in steps from 102,569 to 126,618 cells. Both forecast curves rise smoothly. The equal-percentage curve comes closest at 10T."></a>
+        <figcaption>All 24,049 discoveries fell into 18 bursts. The last new cell was reached at move 6,920,967,843,795, leaving the final 3.079T moves on a plateau. Equal percentage gave the closer forecast for this decade. Whether the same ratio holds over another decade is open. <a href="../../data/deep-runs/growth-evidence.zip">Forecasts, first arrivals and replay checks (ZIP)</a> · <a href="../../data/deep-runs/growth-checkpoint.gz">10T checkpoint</a></figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="related">
+      <h2 id="related">Two other ways to trace the edge</h2>
+      <div class="replay-pair">
+        <div><h3>A clock for each side</h3><p><code>LLRLLLLLRRRRRRLL</code> set 1,814,068 new extent records between 21B and 5T. The clockwise sequence that began at move 25,470,352,720 lasted 453,450 complete laps and one more leg through the endpoint. From move 25,486,485,280, every measured leg took exactly 24 moves longer than the same leg two laps earlier, across 1,813,119 consecutive comparisons. <a href="../../data/deep-runs/extent-clock-ranges.csv">Exact side and clock records (compact CSV)</a> · <a href="../../data/deep-runs/expand_clocks.py">Decoder</a></p></div>
+        <div><h3>The same cells in reverse</h3><p><code>LLRLRLLLLRR</code> added 38,757 cells in 36 bursts between 10B and 5T, ending at 126,334. All 36 revisited cells discovered on an earlier frontier. Burst 25 discovered 321 consecutive cells along the east boundary at x = 197, from y = −190 to 130. Burst 26 revisited all 321 in the opposite order while they still bordered untouched ground. <a href="../../data/deep-runs/boundary-bursts.csv">Burst ledger</a> · <a href="../../data/deep-runs/shared-passes.csv">Compare the passes</a></p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="next">
+      <h2 id="next">Why did burst 21 keep going?</h2>
+      <p>Bursts 4, 17 and 21 of <code>LRLLRRLLLLLRRR</code> all extended west, north, east and south, in that order, twice. Each head arrived at the eighth record facing south. Bursts 4 and 17 set their last extent there. Burst 21 reached a new western extent 5,387 moves later and ultimately set <strong>180 extent records</strong>.</p>
+      <p>The next experiment is to align the three south-edge arrivals, keep north fixed, and replay each head one move at a time. Which read first sends one head on a different path? Tracing that cell back to its previous write would test whether a difference in the tape helps explain the third circuit. A shared order of extent records leaves the intervening paths open. <a href="../../data/deep-runs/release-extents.csv">Exact clocks and coordinates for the comparison</a></p>
+    </section>
+
+    <section aria-labelledby="methods">
+      <h2 id="methods">Counting and verification</h2>
+      <p>Each literal rule began at the origin facing north on a blank, unbounded square lattice. The footprint counts distinct occupied cells, including the starting cell and final arrival. A frontier cell has an untouched cardinal neighbour. A side record advances one extreme of the footprint. A gap of more than a million moves between successive discoveries separates bursts.</p>
+      <p>An independent single-step walker reproduced the first release and largest burst of <code>LRLLRRLLLLLRRR</code>, the first and last growth bursts of <code>LLRRRRRLLLL</code>, and the full endpoint state from the last two million moves of each run. The two evidence downloads retain the replay checks and exact physical clocks. <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/README.md#deep-run-evidence">Data and checkpoint format</a></p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><a href="../300t/">Read the 300T field study</a></div></footer>
+</body>
+</html>

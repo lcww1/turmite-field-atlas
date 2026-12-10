@@ -1,0 +1,45 @@
+{
+  "earlier_group": 25,
+  "later_group": 26,
+  "exposed_on_both_passes": 321,
+  "first_cell": {
+    "x": 197,
+    "y": -190,
+    "birth": 1467834734973,
+    "reuse": 1656296114441
+  },
+  "last_cell": {
+    "x": 197,
+    "y": 130,
+    "birth": 1467834735613,
+    "reuse": 1656296113801
+  },
+  "replays": [
+    {
+      "start": 1450000000000,
+      "stop": 1467834735613,
+      "arrivals": 1943,
+      "verified_path_moves": 640,
+      "windows": [
+        {
+          "start": 1467834734973,
+          "end": 1467834735613
+        }
+      ],
+      "matched_entire_state": false
+    },
+    {
+      "start": 1650000000000,
+      "stop": 1656296114441,
+      "arrivals": 6,
+      "verified_path_moves": 640,
+      "windows": [
+        {
+          "start": 1656296113801,
+          "end": 1656296114441
+        }
+      ],
+      "matched_entire_state": false
+    }
+  ]
+}

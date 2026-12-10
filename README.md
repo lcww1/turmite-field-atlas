@@ -31,6 +31,10 @@ A single ant following `LRLLRRLLLLLLRL` reached 1,096,540 cells in 300 trillion 
 3. [Watch the westward weave](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html). Group 78 discovered two southern rows going east. About 41.3 trillion moves later, group 83 passed west through the same 496 cells.
 4. [Rewind the writes](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html). Group 81 left the lower row holding 5 and group 82 left the upper row holding 6. [Inspect the recorded writes](data/writing-the-weave/).
 
+## When the frontier moves again
+
+At 100 billion moves, `LRLLRRLLLLLRRR` had visited 334,912 cells. It reached new ground at move 439,166,004,110, added 118,151 cells in a single later burst, and finished at 498,722 cells at 5T. For `LLRRRRRLLLL`, repeating the previous decade’s percentage gain came within 235 cells of the observed 10T footprint of 126,618. The study also compares a 453,450-lap clockwise sequence and two opposite passes along the same 321 cells. [Read the field study](studies/deep-runs/index.html) · [Inspect the evidence](data/README.md#deep-run-evidence)
+
 ## Four findings to inspect
 
 - **One letter changes a region of the atlas.** At 100,000 moves, all 1,024 length-16 rules beginning with `LLRLLR` have visited exactly 27,780 cells. The neighbouring prefix `LLRLLL` produces 861 different counts, from 368 to 24,001. The highway certificate for the first prefix explains why its unseen suffix letters cannot change the walk. [Plate 18](plates/18-rule-space.png) · [Survey data](data/blank-start-100000.csv)
