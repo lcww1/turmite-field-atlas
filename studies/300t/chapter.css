@@ -20,3 +20,13 @@
 }
 
 #growth-player { display: block; width: 100%; border: 0; outline: 1px solid var(--line); }
+
+.turn-heading { margin: 1.8rem 0 .55rem; font: normal clamp(1.5rem, 3vw, 2.15rem)/1.15 var(--serif); }
+.turn-heading + p, .turn-links, .turn-ledger p { max-width: 78ch; }
+.turn-links, .turn-ledger { margin-top: .7rem; }
+.turn-links a, .turn-ledger a { color: var(--leaf); }
+.turn-ledger summary { cursor: pointer; font-weight: 600; }
+.turn-scroll { overflow-x: auto; }
+.turn-scroll table { border-collapse: collapse; margin: .8rem 0; width: 100%; font-variant-numeric: tabular-nums; }
+.turn-scroll th, .turn-scroll td { text-align: left; padding: .38rem .6rem; white-space: nowrap; border-bottom: 1px solid var(--line); }
+.turn-scroll caption { text-align: left; color: #425852; padding: .4rem 0; }

@@ -33,5 +33,6 @@ The [illustrated introduction](https://lcww1.github.io/turmite-field-atlas/studi
 | Study | Interactive replay | Film |
 |---|---|---|
 | 300T run · Eight growth bursts | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Eight-Growth-Bursts-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/eight-growth-bursts/Eight-Growth-Bursts.mp4) |
+| 300T run · Group 80, ten turns | [Start at the first turn](https://lcww1.github.io/turmite-field-atlas/studies/300t/#group-80-turns) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/group-80-turns/Group-80-Turns.mp4) |
 | 300T run · The westward weave | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Westward-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/westward-weave/Westward-Weave.mp4) |
 | 300T run · Who wrote the westward weave? | [Open player](https://lcww1.github.io/turmite-field-atlas/motion/Writing-the-Weave-Player.html) | [MP4](https://github.com/lcww1/turmite-field-atlas/releases/download/writing-the-weave/Writing-the-Weave.mp4) |

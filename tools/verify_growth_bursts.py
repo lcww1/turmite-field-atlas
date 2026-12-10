@@ -58,4 +58,22 @@ hits = [(t, x, y, 'NESW'[d]) for t, x, y, d, flag, _ in coords if flag]
 expected = [(int(r['arrival']), int(r['x']), int(r['y']), r['heading']) for r in arrivals if r['group'] == '80']
 assert hits == expected
 assert [row[0] - coords[0][0] for row in hits] == [1, 2, 3, 10]
-print('Verified 30,228 ordered discoveries, all eight burst endpoints and ten moves in group 80.')
+with (folder / 'group-80-turns.csv').open() as stream:
+    operations = list(csv.DictReader(stream))
+assert len(operations) == 10 and payload['rule'] == record['rule']
+symbols = {(x, y): symbol for x, y, symbol in payload['initialSymbols']}
+assert set(symbols) == {(x, y) for _, x, y, *_ in coords}
+for move, (row, pose, nxt) in enumerate(zip(operations, coords, coords[1:]), 1):
+    clock, x, y, heading, _, read = pose
+    next_clock, nx, ny, new_heading, first, _ = nxt
+    assert symbols[x, y] == read == int(row['read'])
+    write = (read + 1) % len(record['rule'])
+    assert write == int(row['write']) and record['rule'][read] == row['turn']
+    assert (move, clock, x, y) == tuple(int(row[k]) for k in ('move', 'departure_clock', 'x', 'y'))
+    assert (next_clock, nx, ny) == tuple(int(row[k]) for k in ('arrival_clock', 'arrival_x', 'arrival_y'))
+    assert row['heading_in'] == 'NESW'[heading] and row['heading_out'] == 'NESW'[new_heading]
+    rank = sum(p[4] for p in coords[:move+1])
+    assert row['discovery_on_arrival'] == (str(rank) if first else '')
+    symbols[x, y] = write
+assert symbols[coords[-1][1], coords[-1][2]] == 0
+print('Verified 30,228 discoveries and all ten reads, turns, writes, headings and arrivals in group 80.')

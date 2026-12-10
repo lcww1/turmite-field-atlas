@@ -29,10 +29,31 @@
     <section aria-labelledby="bursts">
       <h2 id="bursts">When did the edge grow?</h2>
       <p>At 200T the ant had already reached 1,066,312 cells. Over the next 100 trillion moves, it added 30,228 more in eight bursts of discovery, numbered 77 through 84. A new group starts when a first visit follows a gap of more than a million moves since the previous discovery. The ant keeps walking throughout each gap.</p>
-      <figure>
+      <figure id="group-80-turns">
         <iframe id="growth-player" title="Eight growth bursts, followed by the four discoveries of group 80" src="../../motion/Eight-Growth-Bursts-Player.html?embed=1" loading="lazy" width="1040" height="840"></iframe>
-        <figcaption>Press Play to watch all eight groups add their cells to the fixed map. Colour identifies the group that first reached a cell. Seven groups went clockwise around the footprint. After the last burst, the replay rewinds and zooms in on the ten moves in which group 80 found four cells. The last discovery of the run came at about 275.502T. <a href="../../motion/Eight-Growth-Bursts-Player.html">Open the full-size replay</a> · <a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-close-up">Jump to the four discoveries</a> · <a href="eight-bursts.png">Inspect the still plate</a> · <a href="../../data/300t/discovery-groups.csv">Eight groups and their clocks</a>.</figcaption>
+        <figcaption>Press Play to watch all eight groups add their cells to the fixed map. Colour identifies the group that first reached a cell. Seven groups went clockwise around the footprint. After the last burst, the replay rewinds to group 80. Each boxed digit shows the symbol on a path cell. The four numbered circles fill as the ant reaches them. The last discovery of the run came at about 275.502T. <a href="../../motion/Eight-Growth-Bursts-Player.html">Open the full-size replay</a> · <a href="#group-80-turns" data-turn="group-80-turns">Start at the first turn</a> · <a href="eight-bursts.png">Inspect the still plate</a> · <a href="../../data/300t/discovery-groups.csv">Eight groups and their clocks</a>.</figcaption>
       </figure>
+        <h3 class="turn-heading">How the six revisits lead to the fourth discovery</h3>
+        <p>The ant reaches three new cells on its first three moves. Watch the square at (46, −524). Move 1 leaves a 2 there. On move 5 the ant reads that 2, turns left from north to west and writes 3. On move 9 it reads its own 3 from the opposite heading. This left turn takes it east. One right turn then carries it south onto the fourth new cell at (47, −525).</p>
+        <p class="turn-links"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-revisits" data-turn="group-80-revisits">Follow the six revisits</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/download/group-80-turns/Group-80-Turns.mp4">Download the ten-move film</a> · <a href="../../motion/Group-80-Turns.png">Inspect move 9 as a still</a></p>
+        <details class="turn-ledger"><summary>Inspect the reads, writes and headings for all ten moves</summary>
+          <div class="turn-scroll" tabindex="0" role="region" aria-label="Ten-move ledger"><table>
+            <caption>Clocks count completed moves. Move 1 departs at 229,174,683,842,228. Each symbol change occurs on the departure square.</caption>
+            <thead><tr><th scope="col">Move</th><th scope="col">Departure · heading in</th><th scope="col">Read → write</th><th scope="col">Turn · heading out</th><th scope="col">Arrival</th></tr></thead>
+            <tbody>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-1" data-turn="group-80-move-1" aria-label="Show move 1">1</a></th><td>(46, −524) · S</td><td>1 → 2</td><td>Right · W</td><td>(45, −524) · Discovery 1</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-2" data-turn="group-80-move-2" aria-label="Show move 2">2</a></th><td>(45, −524) · W</td><td>0 → 1</td><td>Left · S</td><td>(45, −525) · Discovery 2</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-3" data-turn="group-80-move-3" aria-label="Show move 3">3</a></th><td>(45, −525) · S</td><td>0 → 1</td><td>Left · E</td><td>(46, −525) · Discovery 3</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-4" data-turn="group-80-move-4" aria-label="Show move 4">4</a></th><td>(46, −525) · E</td><td>0 → 1</td><td>Left · N</td><td>(46, −524) · Revisit 1</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-5" data-turn="group-80-move-5" aria-label="Show move 5">5</a></th><td>(46, −524) · N</td><td>2 → 3</td><td>Left · W</td><td>(45, −524) · Revisit 2</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-6" data-turn="group-80-move-6" aria-label="Show move 6">6</a></th><td>(45, −524) · W</td><td>1 → 2</td><td>Right · N</td><td>(45, −523) · Revisit 3</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-7" data-turn="group-80-move-7" aria-label="Show move 7">7</a></th><td>(45, −523) · N</td><td>4 → 5</td><td>Right · E</td><td>(46, −523) · Revisit 4</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-8" data-turn="group-80-move-8" aria-label="Show move 8">8</a></th><td>(46, −523) · E</td><td>5 → 6</td><td>Right · S</td><td>(46, −524) · Revisit 5</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-9" data-turn="group-80-move-9" aria-label="Show move 9">9</a></th><td>(46, −524) · S</td><td>3 → 4</td><td>Left · E</td><td>(47, −524) · Revisit 6</td></tr>
+            <tr><th scope="row"><a href="../../motion/Eight-Growth-Bursts-Player.html#group-80-move-10" data-turn="group-80-move-10" aria-label="Show move 10">10</a></th><td>(47, −524) · E</td><td>1 → 2</td><td>Right · S</td><td>(47, −525) · Discovery 4</td></tr>
+            </tbody></table></div>
+          <p>The fourth discovery holds 0 when the ant arrives. <a href="../../data/300t/group-80-turns.csv">Download the ten departures with exact clocks</a>.</p>
+        </details>
     </section>
     <section aria-labelledby="southern-rows">
       <h2 id="southern-rows">Two rows, two directions</h2>
@@ -58,6 +79,29 @@
 <footer><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/300t">Run data and map conventions ↗</a></div></footer>
 <script>
 const growthPlayer = document.getElementById('growth-player');
+function showGroup80(cue) {
+  const url = new URL(growthPlayer.src);
+  url.hash = cue;
+  if (growthPlayer.src === url.href) {
+    growthPlayer.contentWindow.postMessage({type: 'show-group-80-turn', cue}, location.origin);
+  } else {
+    growthPlayer.src = url.href;
+  }
+  growthPlayer.scrollIntoView({block: 'start'});
+}
+document.querySelectorAll('[data-turn]').forEach(link => link.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+  event.preventDefault();
+  const target = '#' + link.dataset.turn;
+  if (location.hash !== target) history.pushState(null, '', target);
+  showGroup80(link.dataset.turn);
+}));
+function followTurnAnchor() {
+  const cue = location.hash.slice(1);
+  if (/^group-80-(turns|revisits|move-(10|[1-9]))$/.test(cue)) showGroup80(cue);
+}
+window.addEventListener('hashchange', followTurnAnchor);
+followTurnAnchor();
 window.addEventListener('message', event => {
   if (event.origin !== location.origin || event.source !== growthPlayer.contentWindow) return;
   const message = event.data;
