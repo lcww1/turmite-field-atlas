@@ -1,0 +1,40 @@
+.chapter-head nav { margin-top: 1.75rem; color: var(--mint); gap: .7rem 1.5rem; }
+.measure h3 { margin: 1.7rem 0 .5rem; font: normal clamp(1.5rem,3vw,2.1rem)/1.15 var(--serif); }
+.measure section p { max-width: 77ch; margin: 1rem 0; font-size: 1.065rem; line-height: 1.6; }
+.measure section a { color: var(--leaf); }
+.measure figure { margin: 1.7rem 0; }
+.measure figcaption { font-size: .98rem; }
+.measure code, .ledger td:nth-child(2), .ledger tbody th { font: .95em ui-monospace,Menlo,monospace; }
+.turn-scroll { margin: 1rem 0 1.4rem; }
+.turn-scroll:focus-visible { outline: 2px solid var(--leaf); }
+.turn-scroll table { margin: 0; }
+.turn-scroll th, .turn-scroll td { padding: .56rem .52rem; }
+.turn-scroll td { text-align: right; }
+.turn-scroll thead th:not(:first-child) { text-align: right; }
+.split { display: grid; grid-template-columns: 4fr 5fr; gap: 5%; align-items: center; }
+.filters { display: flex; gap: 1rem; align-items: end; flex-wrap: wrap; }
+.filters label { flex: 1 1 12rem; font-size: .95rem; font-weight: 600; }
+.filters input, .filters select, .filters button { font: inherit; font-weight: 500; border-radius: 0; padding: .58rem; height: 2.75rem; }
+.filters input, .filters select { width: 100%; margin-top: .3rem; border: 1px solid var(--leaf); background: #fffef9; color: var(--ink); }
+.filters button { border: 0; cursor: pointer; padding-inline: 1.2rem; }
+.ledger { max-height: 29rem; background: #fffef9; font-size: .94rem; }
+.ledger thead th { position: sticky; top: 0; z-index: 1; background: var(--ink); color: var(--paper); }
+.ledger tr th:first-child { position: sticky; left: 0; }
+.ledger thead th:first-child { z-index: 2; }
+.ledger tbody th { background: #fffef9; }
+.ledger tbody tr:hover, .ledger tbody tr:hover th { background: #e5f4ec; }
+.ledger tr td:nth-child(6) { font-weight: bold; }
+.measure #count { font-size: .98rem; color: var(--leaf); }
+@media (max-width: 760px) {
+  .split { display: block; }
+  .measure section p { font-size: 1rem; }
+  .turn-scroll { font-size: .88rem; }
+  .turn-scroll th, .turn-scroll td { padding: .48rem .33rem; }
+  .chapter-head h1 { font-size: clamp(2.35rem,9vw,3.8rem); }
+  .chapter-head h1 br { display: none; }
+}
+
+@media (max-width: 760px) {
+  .turn-scroll:not(.ledger) table caption { max-width: 84vw; }
+  .turn-scroll:not(.ledger) tbody th { position: sticky; left: 0; background: var(--paper); }
+}

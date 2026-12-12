@@ -20,6 +20,12 @@ In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, the
 | [23–30](plates/23-behaviour-guide.png) | Deep portraits of five behaviours and three equal-size footprints |
 | [31–36](editions/Geometry-of-Turmite-Proofs.pdf) | Geometric explanations of Lean results for growing squares, permanent symbols and late highways |
 
+## What changed after a billion moves?
+
+Seven of 106 compact words entered highways between one and ten billion moves. The revised survey places all 236 short words in 38 turn cycles and compares their starting colours. Blank-start checks establish the exact onsets and periods of all 45 highways in the sweep. [Read the field study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Find a word](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Inspect the data and checks](data/short-sweep/)
+
+[![Eight periods of each of seven late highways, arranged by path onset](studies/short-sweep/seven-highways.png)](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/)
+
 ## One ant, 300 trillion moves
 
 A single ant following `LRLLRRLLLLLLRL` reached 1,096,540 cells in 300 trillion moves. Between 200T and 300T its footprint grew in eight bursts. Seven made a clockwise circuit of the rim. A group is a cluster of first visits separated from the next by more than a million moves. [Read the illustrated field study](https://lcww1.github.io/turmite-field-atlas/studies/300t/)

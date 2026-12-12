@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What changed after a billion moves? · Turmite Field Atlas</title>
+  <meta name="description" content="Seven short turmite words entered highways between one and ten billion moves. Compare 236 blank starts, their growth rates and their exact highway onsets.">
+  <link rel="stylesheet" href="../../atlas.css">
+  <link rel="stylesheet" href="../300t/chapter.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="lookup.js"></script>
+</head>
+<body>
+<a class="skip" href="#study">Skip to the study</a>
+<header><div class="wrap bar">
+  <a class="wordmark" href="../../">Turmite Field Atlas</a>
+  <nav aria-label="Atlas"><a href="../../#plates">Plates</a><a href="#lookup">Find a word</a><a href="#evidence">Data</a></nav>
+</div></header>
+<main id="study">
+  <div class="chapter-head"><div class="measure">
+    <p class="kicker">Field study · Words of length 1–8 · 12 December 2026</p>
+    <h1>What changed after<br> a billion moves?</h1>
+    <p class="lede">At a billion moves, the ant following <code>LLRLRL</code> had explored almost two million cells in a compact patch. Just 76 million moves later, it entered a repeating path that takes it two cells west and two north every 220 moves.</p>
+    <nav aria-label="Study"><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
+  </div></div>
+  <div class="measure">
+    <section id="highways">
+      <h2>Seven paths that keep repeating</h2>
+      <p>The original survey found 38 highways. Longer runs brought the count to <strong>45</strong>. All seven additions came from the 106 compact words selected for a closer look. Their paths began repeating between one and ten billion moves. No further highway was detected among the other 99. Of those, 98 reached 100 billion and one hit a cell limit. The detector could miss periods longer than 4,096 moves.</p>
+      <figure><a href="seven-highways.png"><img src="seven-highways.png" width="2340" height="1332" alt="A timeline and eight translated periods of each of the seven late highways. Four start before three billion moves, one near 5.7 billion and two after eight billion."></a>
+        <figcaption>Read the drawings from left to right in onset order. Each uses the actual lattice edges. The first full cycle is white. The heading and colour can take longer to settle than the path.</figcaption>
+      </figure>
+      <div class="turn-scroll" tabindex="0" role="region" aria-label="Exact onsets of the seven late highways">
+        <table>
+          <caption>Moves already completed when repetition begins. Drift is given in cells per period.</caption>
+          <thead><tr><th>Word</th><th>Path onset</th><th>Full event</th><th>Detector</th><th>Period</th><th>East, north</th></tr></thead>
+          <tbody>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRLRLR.csv#L2"><code>LLRLRL</code></a></th><td>1,076,356,698</td><td>1,076,356,750</td><td>1,076,358,144</td><td>220</td><td>(−2, +2)</td></tr>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLRL.csv#L2"><code>LLRLRLR</code></a></th><td>1,880,688,044</td><td>1,880,688,045</td><td>1,880,689,664</td><td>196</td><td>(+2, −2)</td></tr>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLR.csv#L2"><code>LLLLLRL</code></a></th><td>2,380,778,934</td><td>2,380,779,256</td><td>2,380,781,568</td><td>340</td><td>(+2, +2)</td></tr>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLLRL.csv#L2"><code>LLLLRRLR</code></a></th><td>2,734,106,009</td><td>2,734,106,018</td><td>2,734,109,696</td><td>922</td><td>(−1, +5)</td></tr>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRLR.csv#L2"><code>LLLLLLRL</code></a></th><td>5,731,780,243</td><td>5,731,780,413</td><td>5,731,796,992</td><td>396</td><td>(−2, −2)</td></tr>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLR.csv#L2"><code>LLLRL</code></a></th><td>8,817,703,943</td><td>8,817,704,078</td><td>8,817,704,960</td><td>332</td><td>(+2, −2)</td></tr>
+            <tr><th><a href="https://github.com/timClicks/turmite-autoresearch/blob/a9dfa4db41fd804621538207b652c955bd8db982/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLLRLLR.csv#L2"><code>LRRRLRRL</code></a></th><td>9,528,886,230</td><td>9,528,886,481</td><td>9,528,889,344</td><td>564</td><td>(−4, +4)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For <code>LLRLRL</code> the detector lagged the start of the path by 1,446 moves. The sweep waited another ten million moves or more to accept a detection. A separate replay from blank verified all 45 highways by checking the tape ahead of each path after one period. That check explains why the repetitions continue indefinitely.</p>
+      <p>Tim McNamara’s earlier board checks report all seven path onsets for the mirrored words. He also supplied a propagation proof for <a href="https://lcww1.github.io/turmite-highway-atlas/llrlrl.html">the 220-move highway</a>. The links in the table lead to the earlier reports. <a href="../../data/short-sweep/highways.csv">Compare all 45 sets of clocks</a> or <a href="https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/METHODS.md">inspect the proof method</a>.</p>
+    </section>
+
+    <section id="growth">
+      <h2>Which labels lasted?</h2>
+      <p>The ant reads the letter for the current cell colour, turns left or right, writes and moves one cell. Each visit advances the colour by one, wrapping back to zero. The ant starts facing north on a blank square lattice. Of 255 words beginning with L, 19 repeat a shorter word. Removing them leaves <strong>236</strong> different spellings to compare.</p>
+      <div class="split">
+        <div class="turn-scroll"><table>
+          <caption>Counts across all 236 words</caption>
+          <thead><tr><th>Label</th><th>First survey</th><th>Revised map</th></tr></thead>
+          <tbody>
+          <tr><th>Compact</th><td>112</td><td>102</td></tr>
+          <tr><th>Highway</th><td>38</td><td>45</td></tr>
+          <tr><th>Square</th><td>30</td><td>29</td></tr>
+          <tr><th>Confined</th><td>54</td><td>54</td></tr>
+          <tr><th>Sprawl</th><td>2</td><td>5</td></tr>
+          <tr><th>Filler</th><td>0</td><td>1</td></tr>
+          </tbody>
+        </table></div>
+        <div>
+          <p>The first survey allowed up to a billion moves. The follow-up selected 172 words and raised the limit first to ten billion and then to 100 billion. <strong>Eleven labels changed</strong> between the first and last records.</p>
+          <p>Among those 172, seven stopped as highways, 163 reached 100 billion moves and two hit cell limits. The map gives the two capped runs provisional labels. It also includes earlier studies, bringing the number of exact 100-billion endpoints to 170.</p>
+        </div>
+      </div>
+      <p>Let <i>A</i> count distinct cells visited, including the start and the latest arrival. The fitted log–log slope β measures how fast <i>A</i> grew over the last tenfold increase in moves. At β = ⅔ the ant would cover about 4.64 times as many cells in ten times as many moves. Fill is the fraction of its bounding rectangle visited.</p>
+      <figure><a href="phase-1e11.png"><img src="phase-1e11.png" width="2520" height="2034" loading="lazy" alt="Most compact words cluster near a growth exponent of two thirds. The mean excess falls from 0.0115 to 0.0060, then changes little. The full plot includes two switch windows with slopes above two."></a>
+        <figcaption>The orange rings mark the seven words’ positions at one billion moves. Panel B relates the rate of discovery to the size of the footprint. Panel C compares a count of outer boundary cells, scaled by circumference, with the strength of a fourfold distortion. <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep#what-the-figures-measure">Definitions and missing measurements</a></figcaption>
+      </figure>
+      <h3>Closer to two thirds, then little change</h3>
+      <p>Of the 106 compact words, 96 retained that label. The registered comparison set aside <code>LLLRRRRL</code>, whose slope was near 0.587. Among the remaining 95, mean β exceeded ⅔ by <strong>0.0057 ± 0.0006</strong> in the final decade of moves. The paired change from 100 million–1 billion was −0.0058 ± 0.0017. From the immediately preceding decade it was only −0.0003 ± 0.0013.</p>
+      <p>The ± values give one standard error across words. Several words are starting colours of the same cycle. Giving each of the 22 represented cycles equal weight in an additional check changes the last two excesses from 0.0060 and 0.0057 to 0.0049 and 0.0060. The long-run limit remains open.</p>
+      <h3>Even the slowest group keeps adding cells</h3>
+      <p>All 53 confined words in the follow-up found new ground between ten and 100 billion moves. The median growth factor fell from 1.51 to 1.39, 1.32 and 1.28 over four successive decades. The remaining confined word, <code>L</code>, simply circles four cells.</p>
+      <p>The median ratio of successive increases in log area was <strong>0.732</strong> when comparing one billion–100 billion moves with ten million–one billion moves. A fixed power of time gives 1. The word-level bootstrap interval of 0.699–0.760 fits the study’s criterion for a power of log time. Nine cyclic families contribute all 53 words. Other slowing growth laws remain possible.</p>
+    </section>
+
+    <section id="switches">
+      <h2>A wedge and a nearly full square</h2>
+      <p>At ten billion moves <code>LRLRRR</code> had visited 8,085,228 cells. Over the next 10.65 billion moves it added nearly two billion. The growing wedge settled close to one new cell every four moves. Meanwhile <code>LRRRRLLR</code> began filling a square at nearly twice that pace.</p>
+      <figure><a href="novelty-1e11.png"><img src="novelty-1e11.png" width="2520" height="2034" loading="lazy" alt="Rates decline for compact and confined words. Two individual curves jump towards a quarter and a half new cell per move. Four separate compact runs continue into trillions of moves."></a>
+        <figcaption>The upper panel keeps group membership fixed up to each group’s common limit. The lower left separates the eleven changes. Several orange dots overlap. The lower right follows four independent long records using their actual scan times.</figcaption>
+      </figure>
+      <p><strong>Two different stopping clocks matter here.</strong> The last scheduled sample for both capped words was at 17,782,794,100 moves. The registered slopes of 2.274 and 1.002 end there. Refitting through the actual stops gives 3.043 and 1.251. These steep slopes span a change of pace. An ant can add at most one cell per move.</p>
+      <div class="turn-scroll" tabindex="0" role="region" aria-label="Late changes of pace">
+        <table>
+          <caption>Five runs that began adding cells at a nearly steady rate</caption>
+          <thead><tr><th>Word</th><th>Approximate change</th><th>Cells per move</th><th>Observed form</th></tr></thead>
+          <tbody>
+            <tr><th><code>LLRLRRRR</code></th><td>0.69 billion</td><td>¼</td><td>Square</td></tr>
+            <tr><th><code>LLRLRRR</code></th><td>4.2–5.6 billion</td><td>¼</td><td>Square</td></tr>
+            <tr><th><code>LRLRRR</code></th><td>12.68 billion</td><td>¼</td><td>Wedge</td></tr>
+            <tr><th><code>LRRRRLLR</code></th><td>14.09 billion</td><td>½</td><td>Nearly full square</td></tr>
+            <tr><th><code>LRRRLR</code></th><td>121 billion</td><td>½</td><td>Square around a core</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><code>LRLRRR</code> stopped at 20,647,503,732 moves. A draft argument for permanent wedge growth repeats a pair of rows inside each longer circuit. The blank-start calculation reached the proposed pattern at move 12,676,231,656. The 2,446-move local check also passed. The general argument still awaits human review.</p>
+      <p><code>LRRRRLLR</code> stopped at 21,664,540,532 moves with 99.98% of its box visited. Its final 7.58 billion moves averaged 0.49949 new cells per move. The cap prevented the usual shape scan, so it appears here as a provisional filler. The other capped run appears as sprawl. Both retain the original stop code <code>large</code> in the data.</p>
+      <p>The two uncapped words that moved into sprawl, <code>LRRLLLLR</code> and <code>LRRLRLLL</code>, crossed the β threshold of 0.76 with slopes of 0.881 and 0.795. They merit another look. The fifth example in the table comes from a separate run beyond the survey horizon.</p>
+    </section>
+
+    <section id="cycles">
+      <h2>Six starts of the same cycle</h2>
+      <p>Rotate a word by K places and the same ant starts on a different uniform colour. Swapping L and R reflects the walk. The 236 words group into 38 cycles under these two operations.</p>
+      <p>Find the row <code>LLLRLR</code>. At K = 1 the ant starts the period-220 highway after 1.08 billion moves. At K = 3 its reflection builds the <code>LRLRRR</code> wedge. At K = 5 the reflected <code>LRRRLR</code> starts its rapid square growth only after 121 billion moves.</p>
+      <figure><a href="orbits-1e11.png"><img src="orbits-1e11.png" width="2520" height="3924" loading="lazy" alt="A matrix of 38 cycles by initial colour. Coloured corners mark the eleven net label changes. A gold outline marks LLLRRRRR, which switched to square and back. All 236 entries are searchable below."></a>
+        <figcaption><a href="orbits-1e11.png">Open the full matrix</a>. The outlined word <code>LLLRRRRR</code> went from compact to square at ten billion moves and back to compact at 100 billion. Its fill first rose above 90%, then its fourth-moment ratio rose from 1.9961 to 2.0218, crossing the square threshold of 2.</figcaption>
+      </figure>
+    </section>
+
+    <section id="lookup">
+      <h2>Find a word</h2>
+      <p>Compare the first label, the ten-billion stage and the last available record. A dash in the Stage 1 column means the word was outside that stage. The last column shows β or the highway period. An asterisk marks a cell-limit stop. A raised m marks reflection.</p>
+      <div id="filters" hidden>
+        <div class="filters">
+          <label>Word contains<input type="search" autocomplete="off" spellcheck="false" id="word" placeholder="Try LRLRRR"></label>
+          <label>Cycle<select id="orbit"><option value="">All 38 cycles</option></select></label>
+          <label>Show<select id="scope">
+            <option value="">All words</option><option value="changes">Eleven net changes</option>
+            <option value="interim">Any change at either stage</option><option value="highway">Highways</option>
+            <option value="compact">Compact</option><option value="confined">Confined</option><option value="sprawl">Sprawl</option>
+            <option value="square">Square</option><option value="filler">Filler</option>
+          </select></label>
+          <button class="button dark" type="button" id="clear">Show all</button>
+        </div>
+        <p id="count" role="status"></p>
+        <div class="turn-scroll ledger" tabindex="0" role="region" aria-label="Filtered word table">
+          <table><thead><tr><th>Word</th><th>Cycle</th><th>K</th><th>First</th><th>Stage 1</th><th>Last</th><th>Moves</th><th>Visited</th><th>β or p</th></tr></thead>
+          <tbody id="words"></tbody></table>
+        </div>
+      </div>
+      <p id="fallback">The full table is available as a CSV file.</p>
+      <p><a href="../../data/short-sweep/rules.csv">Download all 236 words</a> · <a href="../../data/short-sweep/samples.csv">Visited counts and box sizes</a> · <a href="../../data/short-sweep/periods.csv">One full cycle per highway</a></p>
+    </section>
+
+    <section id="evidence">
+      <h2>What would another decade tell us?</h2>
+      <p>First look for a repeating construction in the growing square of <code>LRRRRLLR</code>. Try inserting both rows and columns along its straight runs and check whether each corner transmits the same headings and colours. The wedge’s row argument offers a starting point.</p>
+      <p>For longer words, start with the <a href="../../data/short-sweep/candidates.csv">22 reported highways awaiting a propagation check</a> among the 747 primitive words of lengths nine and ten. The companion ledger already lists 119 highway proofs and 67 exclusions. Another 539 words have finite evidence only.</p>
+      <p>Two known paths show why a ten-billion cutoff would miss important cases. <a href="https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/rules/09/LRRRLRRRR.md"><code>LRRRLRRRR</code></a> starts repeating after 33 billion moves. <a href="https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/rules/09/LLRRRLRLR.md"><code>LLRRRLRLR</code></a> starts after 81 billion and takes 17,552 moves per period, over four times the sweep detector’s limit.</p>
+      <p>To test the exponent, follow the same 95 words and report any departures separately. Declare the comparison between successive decades in advance. Include a second calculation with equal weight for each cycle, since it changed the sign of the smallest observed difference here.</p>
+      <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep">Methods, checks and data</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/tools/verify_short_sweep.py">Reproduce the tables</a> · <a href="../../#p23">Related plates 23–30</a></p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap bar"><a class="wordmark" href="../../">Turmite Field Atlas</a><a href="https://github.com/lcww1/turmite-field-atlas">lcww1 / turmite-field-atlas ↗</a></div></footer>
+</body>
+</html>

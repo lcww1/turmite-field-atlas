@@ -4,6 +4,7 @@ All clocks count physical moves. A literal L/R word indexes turns from symbol ze
 
 | File or directory | Contents |
 |---|---|
+| [short-sweep/](short-sweep/) | First and subsequent labels for 236 words, sampled footprints, 45 exact highway onsets and the checks behind the [short-rule study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/). |
 | [deep-runs/](deep-runs/) | First arrivals, side records, forecasts, replay checks and both endpoint checkpoints from the 5T and 10T field study. [Data and conventions](#deep-run-evidence). |
 | [300t/](300t/) | The full 300T indexed lattice image, its coordinate and symbol key, and exact discovery clocks for groups 77–84. [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/300t/). |
 | [westward-weave/](westward-weave/) | Every pose in the two 300T excerpts and paired physical clocks for the 496 shared cells. |
