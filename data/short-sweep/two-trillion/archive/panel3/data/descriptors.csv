@@ -1,0 +1,3 @@
+rule,source,entry,period,major,minor,winding,descriptor
+LLLRLLLLRLL,highways.csv.gz,1039898,2304,8,8,376,1039898
+LLLRLLLLRLL,highways_hist.csv.gz,2881647,2304,8,8,376,\N

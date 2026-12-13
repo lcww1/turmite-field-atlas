@@ -1,0 +1,4 @@
+First extrapolated clock 120842808124 actual preceding north extension 120842808108
+Disagreements by cumulative field {'position': 188232, 'pose': 188251, 'colour': 188254, 'area': 188254, 'arrival': 188254}
+Last disagreement by cumulative field {'position': 120842996375, 'pose': 120842996376, 'colour': 120842996379, 'area': 120842996379, 'arrival': 120842996379}
+Subsequent matching samples through the base 85309

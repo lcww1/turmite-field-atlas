@@ -1,0 +1,23 @@
+./certify 6 -18749 2 0 0 0 0
+future mismatch at -8543,-397 [0] -> -8545,-399 [2]
+LRRRLR (0,0,0,0) scale 2 base 273628 extra 64 gain 136704 more 32 passages 2/2/2/2 used 204824 closure 2365587 comparisons 2365799 outside 136740 failures 233
+REJECT future state
+./certify 6 -18749 1 0 0 3500 -2400
+future mismatch at -8524,-3725 [2] -> -8525,-3726 [6]
+LRRRLR (0,0,3500,-2400) scale 1 base 136794 extra 16 gain 68363 more 8 passages 1/1/1/1 used 136478 closure 2297199 comparisons 2297217 outside 68358 failures 42
+REJECT future state
+./certify 6 0 1
+future mismatch at -46022,-41223 [2] -> -46023,-41224 [6]
+LRRRLR (0,0,0,0) scale 1 base 736762 extra 16 gain 368347 more 8 passages 1/1/1/1 used 736446 closure 2972163 comparisons 2972181 outside 368342 failures 42
+REJECT future state
+./certify 8 0 0
+future mismatch at 1647,-20438 [0] -> 1666,-20457 [2]
+LRRRRLLR (0,0,0,0) scale 19 base 6223630 extra 5776 gain 3107716 more 2888 passages 19/19/19/19 used 3271364 closure 4242044 comparisons 4245806 outside 3110642 failures 964
+REJECT future state
+./certify 11 4 0 0 0 0
+REJECT bad crossing
+REJECT bad crossing
+./certify 6 -18749 2 0 0 3500 -2400 2
+future mismatch at 4696,8516 [1] -> 4698,8518 [0]
+LRRRLR (0,0,3500,-2400) scale 2 base 273628 extra 64 gain 136704 more 32 passages 2/2/2/2 used 204824 closure 2365561 comparisons 2365613 outside 136740 failures 1
+REJECT future state

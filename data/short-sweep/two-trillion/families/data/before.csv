@@ -1,0 +1,177 @@
+word,status,period,dx,dy,exclusion,mc_recheck,wide_windows
+LRRLLLLLR,finite,,,,,,0
+LLLRLLRRL,finite,,,,,,0
+LRRRRRLLR,finite,,,,,,0
+LRRRRRLRL,finite,,,,,,0
+LRRLLRLRL,finite,,,,,922854955,0
+LRRRRRRLL,finite,,,,,,1
+LRRRLLLRR,finite,,,,,,0
+LLLRLLRLL,finite,,,,,,0
+LLLRLLRRR,finite,,,,,,0
+LLRLRRLLL,finite,,,,,,0
+LRRRLRLLL,finite,,,,,6000000000,0
+LLLLRLLLL,finite,,,,,,0
+LLLRLLLLL,finite,,,,,,0
+LRRLLLLLLR,finite,,,,,,0
+LLLRLLLLLR,finite,,,,,,0
+LRRLRRRRRL,finite,,,,,,0
+LLRRRLRRRL,finite,,,,,,0
+LLLRLLRRRL,finite,,,,,,0
+LRRRLRLRRL,finite,,,,,,0
+LRRRRLRLLR,finite,,,,,,0
+LLRLRLLRRL,finite,,,,,,0
+LRRRRRRLLR,finite,,,,,,0
+LRRRRRRLRL,finite,,,,,,0
+LRRRLLRLRL,finite,,,,,,1
+LRRRRRLRLR,finite,,,,,,0
+LRRRRRRRLL,finite,,,,,,0
+LLLLRLLLRR,finite,,,,,,0
+LRRRRLLLRR,finite,,,,,,0
+LLLRLLRRLL,finite,,,,,,0
+LRRRLLRLRR,finite,,,,,,0
+LRRLLRLRLL,finite,,,,,,0
+LRRRRLLRRR,finite,,,,,,0
+LRRRLRLRRR,finite,,,,,,0
+LRRRRRLLLL,finite,,,,,,0
+LLLRLLRRRR,finite,,,,,,0
+LLLLLRLLLL,finite,,,,,,0
+LRRLRRRRRR,finite,,,,,,0
+LLLRLLLLLL,finite,,,,,,0
+LRRRRRRRRRL,finite,,,,,,0
+LLLRRRRRRRL,finite,,,,,,0
+LLLLRLLLLLR,finite,,,,,,0
+LLLLLRLLLLR,finite,,,,,,0
+LRRLLRLLLLR,finite,,,,,,0
+LLRRLLRRRRL,finite,,,,,,0
+LLLLLLRRRRL,finite,,,,,,0
+LRRLLLLRRRL,finite,,,,,,0
+LRLRRLRLRRL,finite,,,,,,0
+LRLLRRLRLLR,finite,,,,,,0
+LRLLLLRLRRL,excluded,,,,clockwise square,,0
+LLLRRRLLRRL,finite,,,,,,0
+LLLLRLRRLLR,atlas,148,-2,-2,,,0
+LRRLRLRRLLR,finite,,,,,,0
+LRRRRLLLRRL,finite,,,,,,0
+LLLLLLLLRRL,finite,,,,,,0
+LRRLRRRRLRL,finite,,,,,,0
+LLRRLRLLRLR,finite,,,,,,0
+LRLRLLRRLRL,finite,,,,,,0
+LRRLRLLRLRL,finite,,,,,,0
+LLRLRLLRRLR,finite,,,,,,0
+LLLRLRRLLRL,finite,,,,,,0
+LRRLLRLRRLR,finite,,,,,,0
+LLRRLRRRRLR,finite,,,,,,0
+LLLLRLLLLRL,atlas,68,-2,-2,,,0
+LLLRLLLLLRL,finite,,,,,,0
+LLLLLLLLLRR,finite,,,,,,0
+LLRRRRRRRLL,finite,,,,,,0
+LRRLLRRRRLL,finite,,,,,,0
+LLLLLRRRRLL,finite,,,,,,0
+LLRRRRLLLRR,finite,,,,,,0
+LRLLRLRLLRR,finite,,,,,,0
+LRRRRLRLLRR,finite,,,,,,0
+LLRRRLLRRLL,finite,,,,,,0
+LLLLRRRLLRR,finite,,,,,,0
+LLLLLLLRRLL,finite,,,,,,0
+LLRLLLLRLRR,excluded,,,,east square,,0
+LRLRRLLRLRR,finite,,,,,,0
+LLRLRRLRLRR,finite,,,,,,0
+LLRLRRLLRLL,finite,,,,,,0
+LLLRLLLLRLL,finite,,,,,,0
+LLRLLLLLRLL,excluded,,,,east square,,0
+LRRRRRRRLLL,finite,,,,,,0
+LLRRLLLLRRR,finite,,,,,,0
+LLLLRRRRLLL,finite,,,,,,0
+LRRRLLRRLLL,finite,,,,,,0
+LLLLLLRRLLL,finite,,,,,,0
+LRLRRLLRLLL,finite,,,,,,0
+LLRLLLLRLLL,excluded,,,,east square,,0
+LRLLLLLRLLL,finite,,,,,,0
+LLLLLLLRRRR,finite,,,,,,0
+LLLRRRRLLLL,finite,,,,,,0
+LLLRRLLRRRR,finite,,,,,,0
+LLLLLRRLLLL,finite,,,,,,0
+LRLLRRLRRRR,finite,,,,,,0
+LRLLLLRLLLL,finite,,,,,,0
+LRRRRRLRRRR,finite,,,,,,0
+LLRRRRLLLLL,finite,,,,,,0
+LLLLRRLLLLL,finite,,,,,,0
+LRRRRLRRRRR,finite,,,,,,0
+LRRRRLLLLLL,finite,,,,,,0
+LLLRRLLLLLL,finite,,,,,,0
+LLLLRRRRRRR,finite,,,,,,0
+LLRRLLLLLLL,finite,,,,,,0
+LRRLLLLLLLL,finite,,,,,,0
+LLRRRRRRRRR,finite,,,,,,0
+LRRRRRRRRRRL,excluded,,,,even cyclic runs,,0
+LLRLLLLLLLLR,excluded,,,,east square,,0
+LLLRRRRRRRRL,excluded,,,,even cyclic runs,,0
+LRLLRRLLLLLR,finite,,,,,,0
+LRRLLLRRRRRL,finite,,,,,,0
+LLLLLLLRRRRL,excluded,,,,even cyclic runs,,0
+LLLLRRLLRRRL,external,264,-2,-2,,,0
+LLLLLLLLRLLR,finite,,,,,,0
+LRLLRRLLRLLR,external,172,2,-2,,,0
+LRRRRRLRLRRL,finite,,,,,,0
+LRRLRRLRLRRL,finite,,,,,,0
+LLRRRRRLLRRL,finite,,,,,,0
+LLRLRLLRRLLR,finite,,,,,,0
+LRLLRLRLLRRL,finite,,,,,,0
+LLLLRLRLLRRL,finite,,,,,,0
+LRRRLLLLLRRL,finite,,,,,,0
+LLLLLLLLLRRL,excluded,,,,even cyclic runs,,0
+LLRRLLLLLRLR,finite,,,,,,0
+LLRRLLRLLRLR,external,58,1,-1,,,0
+LRRLLRLLRLRL,finite,,,,,,0
+LRRLLLLLRLRL,finite,,,,,,0
+LRLRLLRRLLRL,finite,,,,,,0
+LRRLLRRLRRLR,finite,,,,,,0
+LLLLLLLRLLRL,finite,,,,,,0
+LRRLLRRRRRLR,finite,,,,,,0
+LRLLLLLLLLRL,finite,,,,,,0
+LLLLLLLLLLRR,excluded,,,,even cyclic runs,,0
+LLRRRRRRRRLL,excluded,,,,even cyclic runs,,0
+LLRRRLLLLLRR,finite,,,,,,0
+LLLLLLRRRRLL,excluded,,,,even cyclic runs,,0
+LLLRRLLRRRLL,finite,,,,,,0
+LLLLLRLRLLRR,finite,,,,,,0
+LLRLLRLRLLRR,atlas,18,-1,-1,,,0
+LRRRRRLLRRLL,finite,,,,,,0
+LRRLRLRRLLRR,finite,,,,,,0
+LLLRLRLLRRLL,finite,,,,,,0
+LLLRRRRRLLRR,finite,,,,,,0
+LLLLLLLLRRLL,excluded,,,,even cyclic runs,,0
+LLRRLRRLRLRR,finite,,,,,,0
+LLRRRRRLRLRR,finite,,,,,,0
+LRLRRLLRRLRR,finite,,,,,,0
+LLLLLLRLLRLL,finite,,,,,,0
+LRRRRRRRRLRR,finite,,,,,,0
+LRRRRRRRRLLL,excluded,,,,even cyclic runs,,0
+LLLLLRRRRLLL,excluded,,,,even cyclic runs,,0
+LLRRLLRRRLLL,external,168,-2,2,,,0
+LLLLLRRLLRRR,external,434,-3,-3,,,0
+LLRLRLLRRLLL,external,312,2,-2,,,0
+LLLLLLLRRLLL,excluded,,,,even cyclic runs,,0
+LLLLLRLLRLLL,finite,,,,,,0
+LLLLLLLLRRRR,excluded,,,,even cyclic runs,,0
+LLLLRRRRLLLL,excluded,,,,even cyclic runs,,0
+LRRLLRRRLLLL,finite,,,,,,0
+LRLRLLRRLLLL,finite,,,,,,0
+LLLLLLRRLLLL,excluded,,,,even cyclic runs,,0
+LLLLRLLRLLLL,finite,,,,,,0
+LLLRRRRLLLLL,excluded,,,,even cyclic runs,,0
+LLRRLLLRRRRR,finite,,,,,,0
+LRLRRLLRRRRR,finite,,,,,,0
+LLLLLRRLLLLL,excluded,,,,even cyclic runs,,0
+LLLRLLRLLLLL,finite,,,,,,0
+LLRRRRLLLLLL,excluded,,,,even cyclic runs,,0
+LLLLRRLLLLLL,excluded,,,,even cyclic runs,,0
+LLRLLRLLLLLL,atlas,18,-1,-1,,,0
+LRRRRLLLLLLL,excluded,,,,even cyclic runs,,0
+LLLRRLLLLLLL,excluded,,,,even cyclic runs,,0
+LRLLRLLLLLLL,finite,,,,,,0
+LLLLRRRRRRRR,excluded,,,,even cyclic runs,,0
+LLRRLLLLLLLL,excluded,,,,even cyclic runs,,0
+LRRLRRRRRRRR,finite,,,,,,0
+LRRLLLLLLLLL,excluded,,,,even cyclic runs,,0
+LLRRRRRRRRRR,excluded,,,,even cyclic runs,,0

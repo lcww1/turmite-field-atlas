@@ -1,0 +1,11 @@
+scope,walks,slow,growing,families,eligible,mixed,pairs,discordant,mixed_names,mean_reference_score
+panel_all_physical,125,77,48,12,12,1,597,18,LLLLLLLLRLLR,0.98333333
+panel_final_board,116,77,39,12,12,0,526,0,,1.00000000
+panel_staged_boards,116,77,39,12,12,0,526,0,,1.00000000
+panel_prior_finite,96,53,43,10,10,1,425,9,LLLLLLLLRLLR,0.98888889
+prior_702,702,143,559,115,114,0,2012,0,,
+prior_plus_completed_repairs,740,143,597,115,114,0,2228,0,,
+9_10_earlier,531,90,441,79,79,0,1632,0,,
+9_10_finite_earlier,501,60,441,76,76,0,1497,0,,
+9_10_all,569,90,479,79,79,0,1848,0,,
+9_10_finite_all,539,60,479,76,76,0,1713,0,,

@@ -1,0 +1,4 @@
+LRRRLR (0,0,3500,-2400) scale 2 base 273628 extra 64 gain 136704 more 32 passages 2/2/2/2 used 204824 closure 2365561 comparisons 2365613 outside 136740 failures 0
+LRRRLR (0,0,0,0) scale 2 base 1473564 extra 64 gain 736672 more 32 passages 2/2/2/2 used 1104776 closure 3340509 comparisons 3340561 outside 736708 failures 0
+LRRRRLLR (4000,4000,-8000,-8000) scale 19 base 6223630 extra 5776 gain 3107716 more 2888 passages 19/19/19/19 used 3271364 closure 4242044 comparisons 4245122 outside 3110642 failures 0
+LRLLLRRLRLL (-2,-3,-1,0) scale 2 base 876 extra 128 gain 232 more 32 passages 2/2/2/2 used 387 closure 482 comparisons 550 outside 276 failures 0

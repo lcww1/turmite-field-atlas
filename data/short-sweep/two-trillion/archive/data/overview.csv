@@ -1,0 +1,2 @@
+rule,number,period,abs_major,abs_minor,winding_abs,prefix,H,sites,edges,illustrated_same_order,illustrated_same_drawing,mc_order,mc_drawing,descriptor_count,hist_count,assigned,eligible,same_order,failed
+LLRLRRLRLRR,1716,272,2,2,11,LLRLRRLRL,9,44,81,,,,RRRLRRLLRL,6,413,42002,40724,3666,88

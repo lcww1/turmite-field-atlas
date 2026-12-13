@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>What changed after a billion moves? · Turmite Field Atlas</title>
-  <meta name="description" content="Follow 236 short turmite words and 48 verified highways. Explore the trillion-move follow-up, exact onsets and a growing square.">
+  <meta name="description" content="Follow 236 short turmite words and 49 verified highways. Explore the two-trillion follow-up, exact onsets and a growing square.">
   <link rel="stylesheet" href="../../atlas.css">
   <link rel="stylesheet" href="../300t/chapter.css">
   <link rel="stylesheet" href="study.css">
-  <script defer src="lookup.js?v=20261213"></script>
+  <script defer src="lookup.js?v=20261213b"></script>
 </head>
 <body>
 <a class="skip" href="#study">Skip to the study</a>
@@ -21,14 +21,14 @@
     <p class="kicker">Field study · Words of length 1–8 · Updated 13 December 2026</p>
     <h1>What changed after<br> a billion moves?</h1>
     <p class="lede">At a billion moves, the ant following <code>LLRLRL</code> had explored almost two million cells in a compact patch. Just 76 million moves later, it entered a repeating path that takes it two cells west and two north every 220 moves.</p>
-    <nav aria-label="Study"><a href="trillion/">Trillion-move results →</a><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
+    <nav aria-label="Study"><a href="trillion/">One trillion →</a><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
   </div></div>
   <div class="measure">
     <aside class="follow-up" aria-labelledby="new-results">
-      <div><h2 id="new-results">Three more highways after 100 billion moves</h2>
-      <p>Of 95 compact walks followed further, 92 stayed compact and three entered highways. That brings the total to <strong>48 of 236</strong>. The original maps below show the earlier survey through 100 billion moves.</p>
-      <p><a href="trillion/#square">Square proof</a> · <a href="trillion/#reports">22 longer-word checks</a> · <a href="trillion/#depth">Growth comparison</a></p></div>
-      <a class="button dark" href="trillion/">Explore one trillion moves <span aria-hidden="true">→</span></a>
+      <div><h2 id="new-results">A 49th highway after 1.5 trillion moves</h2>
+      <p>Three of 95 compact walks entered highways by <a href="trillion/">one trillion</a>. Of the 92 others, <code>LLRRRLRR</code> entered a 1,940-move highway and 91 stayed compact through two trillion. That brings the highway count to <strong>49 of 236</strong>. The original maps below show the earlier survey through 100 billion moves.</p>
+      <p><a href="two-trillion/#entry">Highway entry</a> · <a href="two-trillion/#families">Starting colours</a> · <a href="two-trillion/#square">Expanding squares</a> · <a href="#lookup">Look up a word</a></p></div>
+      <a class="button dark" href="two-trillion/">Explore two trillion moves <span aria-hidden="true">→</span></a>
     </aside>
     <section id="highways">
       <h2>Seven paths that keep repeating</h2>
@@ -124,7 +124,7 @@
 
     <section id="lookup">
       <h2>Find a word</h2>
-      <p>The survey columns preserve the earlier records through 100 billion moves. Follow-up links show the new periods, slopes at one trillion moves or the square proof. A dash means no record at that stage. An asterisk marks a cell limit and a raised m marks reflection. The moves and visited counts refer to the original survey.</p>
+      <p>The survey columns preserve the earlier records through 100 billion moves. Follow-up links give later periods, square proofs and growth exponents. The 1T slope covers the last decade to one trillion. The 2T slope covers the doubling from one to two trillion. A dash means no record at that stage. An asterisk marks a cell limit and a raised m marks reflection. The moves and visited counts refer to the original survey.</p>
       <div id="filters" hidden>
         <div class="filters">
           <label>Word contains<input type="search" autocomplete="off" spellcheck="false" id="word" placeholder="Try LRLRRR"></label>
@@ -132,11 +132,12 @@
           <label>Show<select id="scope">
             <option value="">All words</option>
             <optgroup label="Updated evidence">
-              <option value="highway">All 48 highways</option>
-              <option value="late">Three new highways</option>
+              <option value="highway">All 49 highways</option>
+              <option value="late">Four after 100 billion</option>
               <option value="cohort">95 followed further</option>
-              <option value="finish">92 still compact</option>
-              <option value="proof">Square proof</option>
+              <option value="finish">92 compact at 1T</option>
+              <option value="finish2">91 compact at 2T</option>
+              <option value="proof">Two square proofs</option>
             </optgroup>
             <optgroup label="Survey through 100 billion">
             <option value="changes">Eleven net changes</option>
@@ -153,14 +154,15 @@
         </div>
       </div>
       <p id="fallback">The full table is available as a CSV file.</p>
-      <p><a href="../../data/short-sweep/rules.csv">236 survey records</a> · <a href="../../data/short-sweep/samples.csv">Visited counts and box sizes</a> · <a href="../../data/short-sweep/periods.csv">45 survey periods</a> · <a href="../../data/short-sweep/trillion/late/comparison.csv">95 follow-up results</a></p>
+      <p><a href="../../data/short-sweep/rules.csv">236 survey records</a> · <a href="../../data/short-sweep/samples.csv">Visited counts and box sizes</a> · <a href="../../data/short-sweep/periods.csv">45 survey periods</a> · <a href="../../data/short-sweep/trillion/late/comparison.csv">95 results at 1T</a> · <a href="../../data/short-sweep/two-trillion/forecast/analysis/tables/endpoint.csv">92 results at 2T</a></p>
     </section>
 
     <section id="evidence">
-      <h2>What the next decade showed</h2>
-      <p>The latest <a href="trillion/">trillion-move study</a> found three more highways. <a href="trillion/#unexpected"><code>LRRLRRRL</code>, <code>LRRLR</code> and <code>LRLRL</code></a> first repeated after roughly 285, 598 and 988 billion moves. The last two belong to the same five-letter cycle and travel in opposite directions.</p>
+      <h2>After the original survey</h2>
+      <p>The <a href="trillion/">trillion-move study</a> found three more highways. <a href="trillion/#unexpected"><code>LRRLRRRL</code>, <code>LRRLR</code> and <code>LRLRL</code></a> first repeated after roughly 285, 598 and 988 billion moves. The last two belong to the same five-letter cycle and travel in opposite directions.</p>
       <p>Two checks confirmed <a href="trillion/#reports">all 22 reports from Tim McNamara</a> among 747 longer words. They bring the number of supported highways to 141 on the pinned ledger for lengths nine and ten. These form a separate census.</p>
-      <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion">New data and checks</a> · <a href="trillion/evidence.zip" download>Download the evidence</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep">Original methods and data</a> · <a href="../../#p23">Related plates 23–30</a></p>
+      <p>Continue to <a href="two-trillion/">two trillion moves</a> for the 49th highway, a test of area forecasts and three further eleven-letter highways. <a href="two-trillion/evidence.zip" download>Download the four studies</a>.</p>
+      <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion">One-trillion data and checks</a> · <a href="trillion/evidence.zip" download>One-trillion download</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep">Original methods and data</a> · <a href="../../#p23">Related plates 23–30</a></p>
     </section>
   </div>
 </main>

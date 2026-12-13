@@ -1,0 +1,164 @@
+word,study,family,status,prior,basis,fits_8,fits_9,fits_10,fits_11,staged
+LRRLLLLLR,repair,LLLLLRLRR,growing,finite,,1,1,0,0,0
+LLLRLLRRL,repair,LLLLRLLRR,growing,finite,,1,1,1,0,0
+LRRRRRLLR,repair,LLLLLRRLR,growing,finite,,1,1,0,0,0
+LRRRRRLRL,repair,LLLLLRLRR,growing,finite,,1,0,0,0,0
+LRRLLRLRL,repair,LLRLRLLRR,growing,finite,,1,0,0,0,0
+LRRRRRRLL,repair,LLLLLLRRR,growing,finite,,1,1,1,0,0
+LRRRLLLRR,repair,LLLRRLRRR,growing,finite,,1,0,0,0,0
+LLLRLLRLL,repair,LLLLLRLLR,growing,finite,,1,0,0,0,0
+LLLRLLRRR,repair,LLLRLLRRR,growing,finite,,1,1,0,0,0
+LLRLRRLLL,repair,LLLLLRLRR,growing,finite,,1,0,0,0,0
+LRRRLRLLL,repair,LLLLRRRLR,growing,finite,,1,1,0,0,0
+LLLLRLLLL,repair,LLLLLLLLR,growing,finite,,1,1,1,0,0
+LLLRLLLLL,repair,LLLLLLLLR,growing,finite,,1,1,0,0,0
+LRRLLLLLLR,repair,LLLLLLRLRR,growing,finite,,1,1,0,0,0
+LLLRLLLLLR,repair,LLLLLRLLLR,growing,finite,,1,1,0,0,0
+LRRLRRRRRL,repair,LLLLLRRLLR,growing,finite,,1,1,0,0,0
+LLRRRLRRRL,repair,LLLRLLLRRR,growing,finite,,0,0,0,0,0
+LLLRLLRRRL,repair,LLLLRLLRRR,growing,finite,,1,1,0,0,0
+LRRRLRLRRL,repair,LLLRLRLLRR,growing,finite,,1,0,0,0,0
+LRRRRLRLLR,repair,LLLLRLRRLR,growing,finite,,1,1,1,0,0
+LLRLRLLRRL,repair,LLLRLRLLRR,growing,finite,,1,1,1,0,0
+LRRRRRRLLR,repair,LLLLLLRRLR,growing,finite,,1,0,0,0,0
+LRRRRRRLRL,repair,LLLLLLRLRR,growing,finite,,1,0,0,0,0
+LRRRLLRLRL,repair,LLLRRLRLRR,growing,finite,,1,1,1,0,0
+LRRRRRLRLR,repair,LLLLLRLRLR,growing,finite,,1,0,0,0,0
+LRRRRRRRLL,repair,LLLLLLLRRR,growing,finite,,1,1,1,0,0
+LLLLRLLLRR,repair,LLLLRLLLRR,growing,finite,,1,1,1,0,0
+LRRRRLLLRR,repair,LLLLRRRLLR,growing,finite,,1,0,0,0,0
+LLLRLLRRLL,repair,LLLLLRLLRR,growing,finite,,1,1,0,0,0
+LRRRLLRLRR,repair,LLLRRLRLLR,growing,finite,,1,1,1,0,0
+LRRLLRLRLL,repair,LLLRRLLRLR,growing,finite,,0,0,0,0,0
+LRRRRLLRRR,repair,LLLLRRLLLR,growing,finite,,1,1,1,0,0
+LRRRLRLRRR,repair,LLLRLLLRLR,growing,finite,,1,1,1,0,0
+LRRRRRLLLL,repair,LLLLLRRRRR,growing,finite,,1,0,0,0,0
+LLLRLLRRRR,repair,LLLLRRRLRR,growing,finite,,1,1,0,0,0
+LLLLLRLLLL,repair,LLLLLLLLLR,growing,finite,,1,1,1,0,0
+LRRLRRRRRR,repair,LLLLLLRLLR,growing,finite,,1,1,1,0,0
+LLLRLLLLLL,repair,LLLLLLLLLR,growing,finite,,1,1,0,0,0
+LRRRRRRRRRL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LLLRRRRRRRL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLLLLRLLLLR,panel,LLLLLRLLLLR,growing,finite,,1,1,1,1,1
+LRRLLRLLLLR,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LLRRLLRRRRL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLLLRRRRL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LRRLLLLRRRL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LRLRRLRLRRL,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LRLLRRLRLLR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LRLLLLRLRRL,panel,LLLLRLRRLLR,growing,excluded,clockwise square,1,1,0,0,0
+LLLRRRLLRRL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LRRLRLRRLLR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LRRRRLLLRRL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLLLLLRRL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LRRLRRRRLRL,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LLRRLRLLRLR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LRLRLLRRLRL,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LRRLRLLRLRL,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LLRLRLLRRLR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LLLRLRRLLRL,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LRRLLRLRRLR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LLRRLRRRRLR,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LLLRLLLLLRL,panel,LLLLLRLLLLR,growing,finite,,1,1,1,1,1
+LLLLLLLLLRR,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LLRRRRRRRLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LRRLLRRRRLL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLLRRRRLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLRRRRLLLRR,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LRLLRLRLLRR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LRRRRLRLLRR,panel,LLLLRLRRLLR,growing,finite,,1,1,1,0,0
+LLRRRLLRRLL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLRRRLLRR,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLLLLRRLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LLRLLLLRLRR,panel,LLLLRLRRLLR,growing,excluded,east square,1,1,0,0,0
+LRLRRLLRLRR,panel,LLRLRLLRRLR,growing,finite,,1,1,1,1,1
+LLRLRRLLRLL,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LLRLLLLLRLL,panel,LLLLLRLLLLR,growing,excluded,east square,1,1,0,0,0
+LRRRRRRRLLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLRRLLLLRRR,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLRRRRLLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LRRRLLRRLLL,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLLLRRLLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LRLRRLLRLLL,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LLRLLLLRLLL,panel,LLLLLRLLLLR,growing,excluded,east square,1,1,0,0,0
+LRLLLLLRLLL,panel,LLLLLRLLLLR,growing,finite,,1,1,1,1,1
+LLLLLLLRRRR,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLLRRRRLLLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLLRRLLRRRR,panel,LLLLRRRLLRR,slow,finite,,1,1,1,1,1
+LLLLLRRLLLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LRLLRRLRRRR,panel,LLLLRLRRLLR,growing,finite,,1,1,1,1,1
+LRLLLLRLLLL,panel,LLLLLRLLLLR,growing,finite,,1,1,1,1,1
+LRRRRRLRRRR,panel,LLLLLRLLLLR,growing,finite,,1,1,1,1,1
+LLRRRRLLLLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLLLRRLLLLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LRRRRLRRRRR,panel,LLLLLRLLLLR,growing,finite,,1,1,1,1,1
+LRRRRLLLLLL,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLLRRLLLLLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LLLLRRRRRRR,panel,LLLLLLLRRRR,slow,finite,,1,1,1,1,1
+LLRRLLLLLLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LRRLLLLLLLL,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LLRRRRRRRRR,panel,LLLLLLLLLRR,slow,finite,,1,1,1,1,1
+LRRRRRRRRRRL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRLLLLLLLLR,panel,LLLLLLLLRLLR,growing,excluded,east square,1,1,0,0,0
+LLLRRRRRRRRL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LRLLRRLLLLLR,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRRLLLRRRRRL,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LLLLLLLRRRRL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLLLLLRLLR,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LRRRRRLRLRRL,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRRLRRLRLRRL,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LLRRRRRLLRRL,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LLRLRLLRRLLR,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LRLLRLRLLRRL,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LLLLRLRLLRRL,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRRRLLLLLRRL,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LLLLLLLLLRRL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRLLLLLRLR,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRRLLRLLRLRL,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LRRLLLLLRLRL,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRLRLLRRLLRL,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LRRLLRRLRRLR,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LLLLLLLRLLRL,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LRRLLRRRRRLR,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRLLLLLLLLRL,panel,LLLLLLLLRLLR,growing,finite,,1,1,0,0,0
+LLLLLLLLLLRR,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRRRRRRRLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRRLLLLLRR,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LLLLLLRRRRLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLRRLLRRRLL,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LLLLLRLRLLRR,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRRRRRLLRRLL,panel,LLLLLRRLLRRR,growing,finite,,1,1,0,0,0
+LRRLRLRRLLRR,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LLLRLRLLRRLL,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LLLRRRRRLLRR,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LLLLLLLLRRLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRLRRLRLRR,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LLRRRRRLRLRR,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LRLRRLLRRLRR,panel,LLRLLRLRLLRR,growing,finite,,1,1,1,1,1
+LLLLLLRLLRLL,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LRRRRRRRRLRR,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LRRRRRRRRLLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLLRRRRLLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLLLLRRLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLLRLLRLLL,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LLLLLLLLRRRR,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLRRRRLLLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LRRLLRRRLLLL,panel,LLLLLRRLLRRR,growing,finite,,1,1,0,0,0
+LRLRLLRRLLLL,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LLLLLLRRLLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLRLLRLLLL,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LLLRRRRLLLLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRLLLRRRRR,panel,LLLLLRRLLRRR,growing,finite,,1,1,1,1,1
+LRLRRLLRRRRR,panel,LLLLLRLRLLRR,slow,finite,,1,1,1,1,1
+LLLLLRRLLLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLRLLRLLLLL,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LLRRRRLLLLLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLLRRLLLLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LRRRRLLLLLLL,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLLRRLLLLLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LRLLRLLLLLLL,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LLLLRRRRRRRR,panel,LLLLLLLLRRRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRLLLLLLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LRRLRRRRRRRR,panel,LLLLLLLLRLLR,slow,finite,,1,1,1,1,1
+LRRLLLLLLLLL,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1
+LLRRRRRRRRRR,panel,LLLLLLLLLLRR,slow,excluded,even cyclic runs,1,1,1,1,1

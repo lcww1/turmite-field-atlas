@@ -15,12 +15,16 @@ async function table(name, expected) {
 }
 
 async function init() {
-  const [words, highways, results, exits] = await Promise.all([
+  const [words, highways, results, exits, doubles] = await Promise.all([
     table('rules', 236), table('highways', 45),
-    table('trillion/late/comparison', 95), table('trillion/late/highways', 3)
+    table('trillion/late/comparison', 95), table('trillion/late/highways', 3),
+    table('two-trillion/forecast/analysis/tables/endpoint', 92)
   ]);
   const follow = new Map(results.map(r => [r.rule, r]));
   const late = new Map(exits.map(r => [r.rule, r.period]));
+  const extended = new Map(doubles.map(r => [r.rule, r]));
+  if (extended.get('LLRRRLRR')?.regime !== 'highway') throw new Error('2T exit');
+  late.set('LLRRRLRR', '1940');
   const periods = new Map(highways.map(row => [row.rule, row.period]));
   const byId = id => document.getElementById(id);
   const word = byId('word'), orbit = byId('orbit'), scope = byId('scope');
@@ -38,7 +42,8 @@ async function init() {
       if (filter === 'old-highway') return periods.has(row.rule);
       if (filter === 'cohort') return follow.has(row.rule);
       if (filter === 'finish') return follow.get(row.rule)?.status === 'complete';
-      if (filter === 'proof') return row.rule === 'LRRRRLLR';
+      if (filter === 'finish2') return extended.get(row.rule)?.regime === 'compact';
+      if (filter === 'proof') return ['LRRRRLLR', 'LRRRLR'].includes(row.rule);
       if (filter === 'changes') return row.baseline !== row.display;
       if (filter === 'interim') return row.baseline !== row.display || (row.stage1 && row.stage1 !== row.baseline);
       return !filter || row.display === filter;
@@ -59,13 +64,25 @@ async function init() {
                        fmt.format(row.visited), value]) tr.insertCell().textContent = v;
       const cell = tr.insertCell(3);
       const newer = follow.get(row.rule);
-      if (newer || row.rule === 'LRRRRLLR') {
+      const last = extended.get(row.rule);
+      if (row.rule === 'LRRRLR' || last?.regime === 'highway') {
+        const link = document.createElement('a');
+        link.href = last ? 'two-trillion/#depth' : 'two-trillion/#square';
+        link.textContent = last ? 'Highway · p ' + late.get(row.rule) : 'Square proof';
+        cell.append(link);
+      } else if (newer || row.rule === 'LRRRRLLR') {
         const link = document.createElement('a');
         const p = late.get(row.rule);
         link.href = p ? 'trillion/#unexpected' : newer ?
           'trillion/?word=' + row.rule + '#compare' : 'trillion/#square';
-        link.textContent = p ? 'Highway · p ' + p : newer ? 'β ' + Number(newer.beta).toFixed(5) : 'Square proof';
+        link.textContent = p ? 'Highway · p ' + p : newer ? '1T β ' + Number(newer.beta).toFixed(5) : 'Square proof';
         cell.append(link);
+        if (last) {
+          const more = document.createElement('a');
+          more.href = 'two-trillion/#endpoints';
+          more.textContent = '2T β ' + Number(last.doubling_beta).toFixed(5);
+          cell.append(document.createElement('br'), more);
+        }
       } else {
         cell.textContent = '—';
       }

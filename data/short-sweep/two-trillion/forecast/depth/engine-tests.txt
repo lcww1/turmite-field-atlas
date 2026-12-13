@@ -1,0 +1,8 @@
+LR 104 2 -2
+shadow noninterference OK
+1 513 16.6829 M/s
+2 1234567 361.648 M/s
+3 7000001 490.098 M/s
+4 200000000 641.561 M/s
+4 1659904 170.303 M/s
+All comparisons passed

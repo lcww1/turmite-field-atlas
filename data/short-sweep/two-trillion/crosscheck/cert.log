@@ -1,0 +1,32 @@
+Case 44
+17582860,-40,44,0,7725,-45,44,-44,44,431625,17565564
+LRLLLLLLLLRL (-1,-39,-2,0) scale 2 base 2828 extra 128 gain 720 more 32 passages 2/2/2/2 used 1239 closure 1536 comparisons 1604 outside 764 failures 0
+Case 84 2 1
+17663740,-80,84,0,28205,-85,84,-84,84,431625,17565564
+LRLLLLLLLLRL (-1,1,-2,0) scale 2 base 5388 extra 128 gain 1360 more 32 passages 2/2/2/2 used 2359 closure 2896 comparisons 2964 outside 1404 failures 0
+Case 39 2 -2
+17576338,-37,39,0,6061,-40,39,-39,39,431625,17565564
+REJECT bad crossing
+Case 40 2 -1
+17577588,-36,40,0,6381,-41,40,-40,40,431625,17565564
+future mismatch at -35,-40 [0] -> -37,-42 [2]
+future mismatch at -35,-39 [3] -> -37,-41 [4]
+future mismatch at -36,-39 [3] -> -38,-41 [4]
+future mismatch at -36,-40 [0] -> -38,-42 [2]
+future mismatch at -37,-40 [2] -> -39,-42 [0]
+future mismatch at -37,-39 [4] -> -39,-41 [3]
+future mismatch at -38,-39 [4] -> -40,-41 [3]
+future mismatch at -38,-40 [2] -> -40,-42 [0]
+LRLLLLLLLLRL (-1,-1,-2,0) scale 2 base 2572 extra 128 gain 656 more 32 passages 2/2/2/2 used 1127 closure 1400 comparisons 1468 outside 700 failures 8
+REJECT future state
+Case 44 1 -39
+17582860,-40,44,0,7725,-45,44,-44,44,431625,17565564
+REJECT bad crossing
+Case 44 2 0 central
+17582860,-40,44,0,7725,-45,44,-44,44,431625,17565564
+REJECT bad crossing
+Case 44 2 -39 visit
+17582860,-40,44,0,7725,-45,44,-44,44,431625,17565564
+future mismatch at -40,44 [1] -> -42,46 [0]
+LRLLLLLLLLRL (-1,-39,-2,0) scale 2 base 2828 extra 128 gain 720 more 32 passages 2/2/2/2 used 1239 closure 1536 comparisons 1604 outside 764 failures 1
+REJECT future state

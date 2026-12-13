@@ -1,0 +1,8 @@
+# Square strand protocol, 13 December 2026
+
+The initial sources inspected include the eight-letter proof, the formal eleven-letter reference, both six-letter checkpoint headers, the September detector record and the December draft. The experiments below are exploratory. They are independent of that draft and its proposed protocol.
+
+1. Replay the one-ant, north-facing blank LRRRLR rule through 137,220,849,664 moves. Match the two native checkpoints at every symbol including colour zero, visit bit, head pose and box. Reconcile area at logged heartbeat clocks even when the displayed sign wraps. Track origin returns and side/area motion. The arrival at time t counts in A(t).
+2. Continue the loaded last rim for 64 full circuits. Define laps by successive starts of north-edge growth after the preceding corners, with one or more moves per corner if needed. Retain actual side, phase, head and first-visit data. Protect the omitted interior with a hard read guard.
+3. Test closed future dependencies for the six-letter path and independently for LRRRRLLR. Vary cut positions, base time and block length while seeking a certificate. A successful finite replay must prove the shape of all passages, the head transition, clock and area increments, all relevant colours and all relevant visit bits. Reject a single mismatch. Preserve failed controls. An arbitrary number of matching finite circuits alone cannot prove the result.
+4. Compare with the pinned formal LRLLLRRLRLL path and test a generalisation there. The formal reference is separate from any computational certificates in this investigation.

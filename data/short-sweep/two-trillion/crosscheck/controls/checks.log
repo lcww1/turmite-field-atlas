@@ -1,0 +1,18 @@
+61880,-54,64,0,15744,-64,62,-62,64,28,956
+LRLLLR (1,1,0,-1) scale 2 base 4028 extra 128 gain 1020 more 32 passages 2/2/2/2 used 1763 closure 2160 comparisons 2228 outside 1064 failures 0
+65672,-60,64,0,16512,-64,64,-66,64,39,1856
+LRLLLLR (-1,1,0,-1) scale 2 base 4124 extra 128 gain 1044 more 32 passages 2/2/2/2 used 1809 closure 2208 comparisons 2276 outside 1088 failures 0
+70280,-46,64,0,16420,-64,65,-65,64,56,7948
+LRLLLRR (1,-2,1,-1) scale 2 base 4124 extra 128 gain 1044 more 32 passages 2/2/2/2 used 1800 closure 2292 comparisons 2360 outside 1088 failures 0
+654772,-60,64,0,15658,-64,62,-62,64,14993,599856
+LRLLLLLR (1,1,0,-1) scale 2 base 4028 extra 128 gain 1020 more 32 passages 2/2/2/2 used 1768 closure 2251 comparisons 2319 outside 1064 failures 0
+65052,-60,64,0,16641,-65,64,-66,64,26,292
+LRLLLRRL (-1,1,0,0) scale 2 base 4140 extra 128 gain 1048 more 32 passages 2/2/2/2 used 1811 closure 2212 comparisons 2280 outside 1092 failures 0
+62780,-60,64,0,16000,-62,64,-64,64,24,796
+LRLLLLRR (-1,-1,-2,-1) scale 2 base 4060 extra 128 gain 1028 more 32 passages 2/2/2/2 used 1777 closure 2172 comparisons 2240 outside 1072 failures 0
+62652,-60,64,0,15994,-62,64,-64,64,22,1016
+LRLLLRRR (-1,-1,-2,-1) scale 2 base 4060 extra 128 gain 1028 more 32 passages 2/2/2/2 used 1775 closure 2176 comparisons 2244 outside 1072 failures 0
+2678,-11,13,0,729,-13,15,-14,13,14,208
+LRLLLRRLRLL (-2,-3,-1,0) scale 2 base 876 extra 128 gain 232 more 32 passages 2/2/2/2 used 387 closure 482 comparisons 550 outside 276 failures 0
+17582860,-40,44,0,7725,-45,44,-44,44,431625,17565564
+LRLLLLLLLLRL (-1,-39,-2,0) scale 2 base 2828 extra 128 gain 720 more 32 passages 2/2/2/2 used 1239 closure 1536 comparisons 1604 outside 764 failures 0

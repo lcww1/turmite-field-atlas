@@ -1,0 +1,5 @@
+word,number,kind,clock,run,phase,mirror,x,y,heading,east,north,nonzero,edits,bulk_edits,zero_edits,read,first_edit,next_failure,verdict,first_failure,failure_x,failure_y,failure_read,copies_before_closure,closure_tests
+LRRLRRRLLRRLRRRLRRLRL,1345929,longest,907909132,186,187,0,-406,-732,0,-2,-2,55,1,1,0,1,0,0,permanent,0,,,,0,39830
+LRLRLLRLRLLRLRLLRLRLLLLRLRLLR,310716746,longest,4000260355,102,200,0,1176,-743,3,2,-2,34,1,0,0,11,4,0,permanent,0,,,,1,27386
+LRLRLLRLRLLRLRLLRLRLLLRRLRLL,221959861,longest,6109969419,537,130,0,-386,-1437,3,-2,2,14654,12537,12537,0,1,0,8,break,8,-387,-1437,1,0,0
+LRLRLLRLRLLRLRLLRLRLLLLRLLLL,259708597,longest,88507408,107,204,0,-26,336,2,2,2,34,1,0,0,11,0,0,permanent,0,,,,1,15986

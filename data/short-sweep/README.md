@@ -2,6 +2,8 @@
 
 [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Search by word or cycle](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Download the summary](rules.csv)
 
+**[Two-trillion follow-up · 13 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/two-trillion/)**. The 49th highway has period 1,940. The remaining 91 members of the depth cohort stayed compact through two trillion. [Four studies and reproducibility guide](two-trillion/) · [92 outcomes](two-trillion/forecast/analysis/tables/endpoint.csv) · [Physical stops](two-trillion/forecast/analysis/tables/stops.csv)
+
 **[Trillion-move follow-up · 13 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/trillion/)**. Of the 95 words followed from 100 billion, 92 remained compact and three entered highways. This raises the total to 48 of 236. [Follow-up data and verification](trillion/) · [New onsets](trillion/late/highways.csv) · [Square proof](trillion/square/PROOF.md) · [22 longer-word checks](trillion/HIGHWAYS.md)
 
 ## Survey through 100 billion moves
