@@ -1,6 +1,6 @@
 'use strict';
 
-// Both local extracts contain only numbers, plain identifiers and empty fields.
+// The local extracts contain only numbers, plain identifiers and empty fields.
 async function table(name, expected) {
   const response = await fetch('../../data/short-sweep/' + name + '.csv');
   if (!response.ok) throw new Error(name);
@@ -15,7 +15,12 @@ async function table(name, expected) {
 }
 
 async function init() {
-  const [words, highways] = await Promise.all([table('rules', 236), table('highways', 45)]);
+  const [words, highways, results, exits] = await Promise.all([
+    table('rules', 236), table('highways', 45),
+    table('trillion/late/comparison', 95), table('trillion/late/highways', 3)
+  ]);
+  const follow = new Map(results.map(r => [r.rule, r]));
+  const late = new Map(exits.map(r => [r.rule, r.period]));
   const periods = new Map(highways.map(row => [row.rule, row.period]));
   const byId = id => document.getElementById(id);
   const word = byId('word'), orbit = byId('orbit'), scope = byId('scope');
@@ -28,6 +33,12 @@ async function init() {
     const filter = scope.value;
     const matches = words.filter(row => {
       if (!row.rule.includes(text) || (orbit.value && row.orbit !== orbit.value)) return false;
+      if (filter === 'highway') return periods.has(row.rule) || late.has(row.rule);
+      if (filter === 'late') return late.has(row.rule);
+      if (filter === 'old-highway') return periods.has(row.rule);
+      if (filter === 'cohort') return follow.has(row.rule);
+      if (filter === 'finish') return follow.get(row.rule)?.status === 'complete';
+      if (filter === 'proof') return row.rule === 'LRRRRLLR';
       if (filter === 'changes') return row.baseline !== row.display;
       if (filter === 'interim') return row.baseline !== row.display || (row.stage1 && row.stage1 !== row.baseline);
       return !filter || row.display === filter;
@@ -46,6 +57,18 @@ async function init() {
       const label = row.display + (row.stop === 'large' ? '*' : '');
       for (const v of [row.orbit, phase, row.baseline, row.stage1 || '—', label, fmt.format(row.moves),
                        fmt.format(row.visited), value]) tr.insertCell().textContent = v;
+      const cell = tr.insertCell(3);
+      const newer = follow.get(row.rule);
+      if (newer || row.rule === 'LRRRRLLR') {
+        const link = document.createElement('a');
+        const p = late.get(row.rule);
+        link.href = p ? 'trillion/#unexpected' : newer ?
+          'trillion/?word=' + row.rule + '#compare' : 'trillion/#square';
+        link.textContent = p ? 'Highway · p ' + p : newer ? 'β ' + Number(newer.beta).toFixed(5) : 'Square proof';
+        cell.append(link);
+      } else {
+        cell.textContent = '—';
+      }
       body.append(tr);
     }
     byId('count').textContent = matches.length ? matches.length + ' of 236 words' :

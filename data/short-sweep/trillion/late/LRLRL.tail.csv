@@ -1,0 +1,2 @@
+rule,moves,visited,width,height,x,y,heading,min_x,max_x,min_y,max_y,relation_to_guard
+LRLRL,1000000000000,1537976194,98566402,98568124,-98557516,98559250,2,-98557521,8880,-8870,98559253,below

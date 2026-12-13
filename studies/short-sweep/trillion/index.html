@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One trillion moves · Short-rule sweep · Turmite Field Atlas</title>
+<meta name="description" content="Three late highways, an expanding square and a paired comparison of 92 compact walks. Inspect the paths, check the proof and download the evidence.">
+<link rel="stylesheet" href="follow-up.css">
+<script src="follow-up.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#unexpected">Skip to results</a>
+<header>
+<a class="brand" href="../../../">Turmite Field Atlas</a>
+<nav aria-label="Atlas"><a href="../">Short-rule sweep</a><a href="../#lookup">Find a word</a><a href="#evidence">Data and code</a></nav>
+</header>
+<main>
+<div class="intro">
+<div class="kicker">Short-rule sweep · 13 December 2026</div>
+<h1>One trillion moves</h1>
+<p>At 100 billion moves, all 95 walks still looked compact. One stayed that way until nearly 988 billion moves, then began repeating a path that takes it two cells west and two north every 252 moves.</p>
+<nav aria-label="Follow-up"><a href="#unexpected">Three highways ↓</a><a href="#square">Square proof</a><a href="#reports">22 longer words</a><a href="#depth">Growth comparison</a></nav>
+</div>
+<section id="unexpected">
+<div class="kicker">01 &nbsp; / &nbsp; Late highways</div>
+<h2>Three more paths that repeat forever</h2>
+<p>These three walks settled into highways at roughly 285, 598 and 988 billion moves. Each passed two checks from blank. Two spellings, <code>LRRLR</code> and <code>LRLRL</code>, belong to the same five-letter cycle. Their paths travel in opposite directions. These exits bring the number of certified highways in the original 236-word survey from 45 to 48. Only the selected 95 words were extended to this horizon.</p>
+<div class="mast"><div class="note">North is up. <span class="key">Orange</span> marks the first full period.</div><div class="row" id="copies"><span class="note">Periods</span>
+<button type="button" data-n="1">1</button><button type="button" data-n="4">4</button><button type="button" data-n="8">8</button><button type="button" data-n="16">16</button></div></div>
+<div class="tours"><figure class="ant"><strong class="word">LRRLRRRL</strong><svg id="antLRRLRRRL" role="img" aria-label="Translated path for LRRLRRRL"></svg>
+      <figcaption>Period <strong>188</strong> · drift (-2, 2)<br>30 new cells per period</figcaption></figure><figure class="ant"><strong class="word">LRRLR</strong><svg id="antLRRLR" role="img" aria-label="Translated path for LRRLR"></svg>
+      <figcaption>Period <strong>324</strong> · drift (2, -2)<br>53 new cells per period</figcaption></figure><figure class="ant"><strong class="word">LRLRL</strong><svg id="antLRLRL" role="img" aria-label="Translated path for LRLRL"></svg>
+      <figcaption>Period <strong>252</strong> · drift (-2, 2)<br>26 new cells per period</figcaption></figure></div>
+<div tabindex="0" class="roll"><table><thead><tr><th>Word</th><th>Path onset</th><th>Pose onset</th><th>Full onset</th><th>Visited at 10¹²</th></tr></thead><tbody><tr><td class="word">LRRLRRRL</td><td>284,915,644,005</td><td>284,915,644,006</td><td>284,915,644,006</td><td>114,194,392,368</td></tr>
+<tr><td class="word">LRRLR</td><td>598,097,676,701</td><td>598,097,676,702</td><td>598,097,676,703</td><td>65,946,974,356</td></tr>
+<tr><td class="word">LRLRL</td><td>987,582,478,248</td><td>987,582,478,249</td><td>987,582,478,249</td><td>1,537,976,194</td></tr></tbody></table></div>
+<p class="note">The white dot marks entry at full onset. The solid dot marks the endpoint. The traces share a spatial scale at each setting. Path tracks position. Pose adds the incoming heading. Full also requires the same colour on arrival. The last two clocks can coincide. The final column uses exact translations beyond each physical stop.</p>
+<p class="links"><a href="../../../data/short-sweep/trillion/late/highways.csv">Download the three onsets</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion/late">Traces and propagation checks</a></p>
+<details><summary>What the evidence establishes</summary>
+<p>The search detected these highways before the allocation boundary. Reversing moves recovered the three onsets. A separate forward replay from blank verified their preceding mismatches, the complete period trace, the drift and every future symbol by counting earlier passes.</p>
+<p>Golly 5.0 and TurmiteCore also reproduced the full projected state at each move of the first period, and at two, eight and 64 periods. These finite tests use the colours needed by the trace at their original coordinates. They validate the motion locally. The separate blank replays establish how the states were reached.</p>
+<p>We checked that visit flags translate along the future rays and counted distinct cell classes modulo the drift independently. This gives the new cells added in every period. The calculation uses integer arithmetic, even for coordinates larger than a signed 32-bit integer. The direct experiment keeps the original highway exits and does not allocate the resulting enormous boxes.</p></details>
+</section>
+
+<section id="square">
+<div class="kicker">02 &nbsp; / &nbsp; Computer-assisted proof for review</div>
+<h2>LRRRRLLR keeps adding square layers</h2>
+<p>The old run stopped after 21,664,540,532 moves because it reached its cell limit. An exact recurrence now shows that the visited set approaches full coverage of an expanding square. The long-run average is <strong>one new cell every two moves</strong>.</p>
+<div class="panel pair">
+<figure>
+<svg viewBox="0 0 324 315" role="img" aria-labelledby="title1 desc1">
+<title id="title1">Expansion through two insertion strips</title>
+<desc id="desc1">The four corner regions move diagonally out. Length is added to the top and bottom at x 4,000, and to the left and right at y minus 8,000.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#006c65"/></marker></defs>
+<path d="M37 35H286V284H37Z" stroke="#a8c9c1" stroke-width="1.4" fill="#fcfdfa" stroke-dasharray="5,4"/>
+<path d="M56 54H267V265H56Z" stroke="#153d47" fill="none" stroke-width="10"/>
+<path d="M182 34V74M182 245V285M36 201H76M247 201H287" stroke="#c55621" stroke-width="15"/>
+<g stroke="#006c65" stroke-width="3" marker-end="url(#arrow)"><path d="M56 54L24 22"/><path d="M267 54L299 22"/><path d="M56 265L24 297"/><path d="M267 265L299 297"/></g>
+<g fill="#122f39" font-family="system-ui" text-anchor="middle"><text x="162" y="125" font-size="15" font-weight="600">19 circuits</text><text x="162" y="148" font-size="13">+38 columns</text><text x="162" y="168" font-size="13">+38 rows</text><text x="162" y="216" font-size="12" fill="#a84314">y = −8,000</text><text x="182" y="20" font-size="12" fill="#a84314">x = 4,000</text></g>
+</svg>
+<figcaption>One block, shown schematically. Orange marks the four places where strips repeat. Strip widths are exaggerated.</figcaption>
+</figure>
+<div>
+<strong>Inspect a block entrance</strong>
+<p class="note">At block zero the ant has already made almost 15 billion moves. Each advance adds 19 circuits.</p>
+<div class="row"><label for="block">Block</label><input id="block" type="number" min="0" max="1000000000" step="1" value="1"><button type="button" id="back" aria-label="Previous block">−</button><button type="button" id="next" aria-label="Next block">+</button></div>
+<div class="grid" aria-live="polite">
+<div><small>Moves</small><output id="moves"></output></div>
+<div><small>Visited</small><output id="area"></output></div>
+<div><small>Box</small><output id="box"></output></div>
+<div><small>Unvisited in box</small><output id="holes"></output></div>
+</div>
+<div class="note" id="head"></div>
+</div></div>
+<p>From the first certified entrance, the ant crosses each of four strips 19 times per block. Each passage takes 76 moves. The copied path reconnects to the same corner pattern, with the same heading and transverse position. Checking colours and visit flags takes 4,245,122 comparisons, including the blank exterior.</p>
+<div tabindex="0" class="roll"><table><thead><tr><th>Evidence</th><th>Moves</th><th>Visited</th><th>Width × height</th><th>Head (east, north)</th></tr></thead><tbody><tr class=""><td>Original cap</td><td>21,664,540,532</td><td>5,000,001,203</td><td>70,723 × 70,712</td><td>(8,128, −35,364)</td></tr><tr class=""><td>Later replay</td><td>22,875,207,534</td><td>5,604,886,606</td><td>74,878 × 74,867</td><td>(30,857, 37,425)</td></tr><tr class=""><td>Recurrence</td><td>100,000,000,000</td><td>44,152,692,829</td><td>210,134 × 210,122</td><td>(105,076, −42,112)</td></tr><tr class=""><td>Recurrence</td><td>1,000,000,000,000</td><td>494,099,535,873</td><td>702,929 × 702,917</td><td>(−351,454, −79,778)</td></tr></tbody></table></div>
+<p class="note">The square is a separate case, outside the 95-word comparison. The first two rows agree with direct simulation. All rows are exact consequences of the recurrence. The final two use the recurrence alone.</p>
+<p class="links"><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/square/PROOF.md">Written proof</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion/square">Blank replay and checker</a> · <a href="../../../data/short-sweep/trillion/square/queries.csv">Exact clocks</a></p>
+<details><summary>Read the proof and reproduction steps</summary><div id="proof"><p><strong>Computer-assisted proof for review · 12 December 2026</strong></p>
+<p>One ant starts at the origin, facing north on a blank square lattice. It reads colour c, turns according to letter c of LRRRRLLR (indexed from zero), increments the colour modulo eight, then moves one unit. Positive coordinates point east and north. Let A(t) count all distinct cells occupied through the arrival at time t. The visited flag is independent of colour, including colour zero.</p>
+<h2>Claim</h2>
+<p>There is an exact expanding regime from the following entrance. This is a sufficient entrance, with no claim that it is the first one. For integers n ≥ 0 define</p>
+<ul>
+<li>T(n) = 14,997,281,622 + 6,223,630 n + 2,888 n(n − 1)</li>
+<li>A(T(n)) = 1,669,590,584 + 3,107,716 n + 1,444 n(n − 1).</li>
+</ul>
+<p>At T(n) the head is at (13,857 + 19n, 20,425 + 19n), heading north. The visited box has width 40,878 + 38n and height 40,867 + 38n. Its four sides move out by 19 cells each over the next block of 19 circuits. The number of unvisited sites inside the box at T(n) is 970,642 + 38n.</p>
+<p>Consequently <strong>A(t)/t tends to 1/2</strong> and <strong>the fraction of the box visited tends to 1</strong>. Every fixed cell is eventually left behind. The claim concerns the visited set. The entire colour field need not converge to a uniform square.</p>
+<h2>Why the expansion works</h2>
+<p>The long straight parts of the path can be lengthened. Several small patterns on the sides must stay attached to particular corners. Inserting strips at the coordinate axes fails a colour comparison. The insertion sites below work for all 19 circuits taken together.</p>
+<h3>1. Expand the plane</h3>
+<p>Take s = 19 and w = 2s = 38. On the x axis set c = 4,000 and on the y axis set c = −8,000. Split each axis into the part before c, the w integers starting at c, and the part after them. Define Eₙ on each coordinate v by the following disjoint images.</p>
+<div tabindex="0" class="roll"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v &lt; c</td>
+<td>v − sn</td>
+</tr>
+<tr>
+<td>c ≤ v &lt; c + w</td>
+<td>v − sn + wk for k = 0,…,n</td>
+</tr>
+<tr>
+<td>v ≥ c + w</td>
+<td>v + sn</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use the Cartesian product on cells. Each image cell inherits its source value. Every target coordinate has exactly one source. E₀ is the identity. Crucially, <strong>Eₙ(E₁(z)) = Eₙ₊₁(z)</strong>. For a middle coordinate, E₁ gives two points w apart. Exactly one is in the original middle interval. Expanding that one produces n + 1 copies, and the other point supplies the last copy at the correct end. The two outer intervals translate directly. The same argument holds for every set of labelled cells, including the exterior of a box containing both cuts.</p>
+<p>The two strips cut the plane into nine regions. The four outer corner regions translate rigidly. Each of the four side regions becomes n + 1 consecutive copies. No step in the reference trace touches the central region.</p>
+<h3>2. Check a single reference trace from blank</h3>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/square/entrance.cpp">entrance.cpp</a> turns and moves from blank for exactly T(0) steps. It checks the allocation limits on every move and verifies the endpoint, box and area by scanning the grid. Let C be the entrance box expanded by 19 on each side, namely [−20,448, 20,467] × [−20,460, 20,444], endpoints included. Outside C everything is virgin. Only the outer 96 layers inside C are exported. The unchecked interior will never be needed.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/square/check.py">check.py</a> reads the exported values, including the visit flags, and executes 6,223,630 moves. It rejects any read in the omitted interior or outside C. The final head is 19 cells east and north of the initial head, with the same heading. The box expands in the order west, south, east, north, repeated 19 times. All changes of box extent occur in the corner regions. There are 3,107,716 new cells.</p>
+<p>On each entry to a side region, the head enters from a corner and points across the strip. Its first position outside the strip is the entry position translated by 38 along that heading, with the same heading. The checker verifies the crossings, including transverse position. There are 19 passages in each direction, 5,776 moves in strips, and 2,888 first visits attributable to those strips.</p>
+<h3>3. Close the set of cells on which the proof depends</h3>
+<p>Let U be the set of sites read in the reference block together with its terminal site. Form the smallest P containing U and closed under including every image in E₁(P) that lies in C. On this rim, moving to any E₁ image reduces depth from the nearest edge by 19. The checker verifies this decrease for each image as it scans from depth 95 down to zero. Hence no newly required point has been skipped. Images outside C are in known virgin territory.</p>
+<p>Write B for the initial symbol and visit flag, and F for the state after the reference block. The finite test is</p>
+<blockquote>
+<p>For each z in P and every q in E₁(z), F(q) = B(z).</p>
+</blockquote>
+<p>The trace and closure succeed on <strong>4,242,044 sites</strong>, with <strong>4,245,122 image comparisons</strong>, including <strong>3,110,642 outside C</strong>. The equality includes the visited flag. These counts come from the checker. Timing and area alone would give no such guarantee.</p>
+<h3>4. Induct</h3>
+<p>At block n require the expanded initial values on Eₙ(P), virgin cells outside Eₙ(C), the stated head and heading, and the entrance box enlarged by sn on all sides. The blank computation proves the base case.</p>
+<p>Follow the reference trace in order. Translate each corner segment and traverse each encountered side segment in each of its n + 1 copies, in the direction of travel. At every crossing, the exit from one copy is the translated entrance of the next, or the translated continuation in the adjacent corner. Each copy sees its own earlier passages in exactly the original order. Its state therefore agrees when a cell is read, even on revisits. This establishes every move without needing a hypothesis on the omitted interior. Every box extension is in a corner, and the translated extrema give precisely the claimed next box.</p>
+<p>At the end, the field on Eₙ(P) agrees with the expansion of F there. Anything outside Eₙ(C) is still virgin. Since E₁(P) lies in P or outside C, the comparison in step 3 gives the required values on Eₙ(E₁(P)) = Eₙ₊₁(P). The exterior of Eₙ₊₁(C) remains virgin. The head is in the northeast corner, so its final translation also gives the next entrance exactly. This closes the induction.</p>
+<p>Count discoveries on the first departure from each virgin site and include the terminal arrival separately if needed. The initial head already counts as visited. The terminal head is in a corner and is counted just once. Every extra copy of the four side regions adds precisely the reference strip totals, giving</p>
+<ul>
+<li>T(n + 1) − T(n) = 6,223,630 + 5,776n</li>
+<li>A(T(n + 1)) − A(T(n)) = 3,107,716 + 2,888n.</li>
+</ul>
+<p>Summation gives the formulas. Subtraction from the box area gives the unvisited count. The interval between consecutive entrances is O(n), whereas elapsed time, visited area and box area are all of order n². Monotonicity between successive entrances implies both limits at all integer times. Each expanded read set lies within 96 layers of a boundary moving out by 19 per block. Hence any fixed site is read only finitely often. This expanding path cannot be a fixed-period translating highway, which would stay in a strip of bounded transverse width.</p>
+<h2>Reproduce and challenge</h2>
+<p>Use a 64-bit host with Python 3 and a C++17 compiler. The independent blank replay needs about 2 GB of memory. From a fresh writable copy of the square directory, run the following.</p>
+<pre><code class="language-sh">c++ -std=c++17 -O3 entrance.cpp -o entrance
+./entrance &gt; fresh.bin
+python3 check.py fresh.bin
+python3 check.py rim.bin.gz
+python3 query.py 21664540532 100000000000 1000000000000
+</code></pre>
+<p>The decompressed rim SHA-256 must equal 456b63b27c508fa078c6127455dbacf4388370babc04700fd0bca3d353fb22e1 to confirm the supplied rim against the blank run. The quick check alone proves propagation conditional on that rim. The separate blank replay connects it to the specified initial condition. The two programs are independent of TurmiteCore and Golly. This is a computational proof with a written induction, pending independent review.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/square/query.py">query.py</a> locates a block by integer binary search and resolves a partial circuit by repeating the crossed strips. It returns the exact move count, area, box dimensions, head coordinates, heading (NESW = 0123), symbol about to be read and block index. <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/square/queries.csv">Checkpoints</a> beyond the direct trajectory are consequences of the recurrence. They should stay distinct from physical simulations.</p>
+<p>As a separate test, a second implementation matched 139,044 distinct recorded times through 21,664,540,532 moves. It continued from an earlier saved state for 20,000 circuits. Beyond the reference block the expansion predicted all 67,929 subsequent changes of box extent tested, 149 additional pose and area records and 181 further archived area and box records. The exploratory run helped identify the pattern, so these are consistency checks. The proof rests on the blank entrance, finite checks and induction above.</p>
+</div></details>
+</section>
+<section id="reports">
+<div class="kicker">03 &nbsp; / &nbsp; From reports to verified paths</div>
+<h2>All 22 reported highways check out</h2>
+<p>Tim McNamara reported these paths for seven nine-letter and fifteen ten-letter words. A search near each reported onset recovered the period and signed drift without those parameters as inputs. Ten paths began after 10 billion moves. Both a forward-ray check and a separate additive count of earlier visits reproduced all 22 paths and both controls.</p>
+<p>The <a href="https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/data/coverage/rules.csv">pinned ledger</a> already had 119 proofs for the 747 primitive words of these lengths. These checks bring the supported total to <strong>141</strong> on that baseline. The two controls are included in the earlier 119. Another 67 have exclusion evidence and 539 have finite searches only.</p>
+<div class="mast"><label>Filter by word &nbsp;<input type="search" id="filter" placeholder="e.g. LLLRRR"></label><span class="note" id="found" aria-live="polite"></span></div>
+<div tabindex="0" class="roll"><table id="paths"><thead><tr><th>Word · source</th><th>Period</th><th>East, north</th><th>Path onset</th><th>Pose onset</th><th>Full onset</th></tr></thead><tbody><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RRRRRRLLLR.csv#L2">LLLLLLRRRL</a></td><td>812</td><td>−2, 2</td><td>98,645,078</td><td>98,645,079</td><td>98,645,082</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RLRLRLRLLR.csv#L2">LRLRLRLRRL</a></td><td>392</td><td>4, 4</td><td>287,240,145</td><td>287,240,146</td><td>287,240,146</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/active/2026-11-late-highway-1e8-board-check/results/recheck_65536/RLRLLLRLLL.csv#L2">LRLRRRLRRR</a></td><td>362</td><td>1, 3</td><td>643,494,213</td><td>643,494,214</td><td>643,494,214</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRRRLLR.csv#L2">LLRLLLRRL</a></td><td>324</td><td>2, 2</td><td>1,535,478,707</td><td>1,535,478,708</td><td>1,535,478,708</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRLRLLR.csv#L2">LLLLLRLRRL</a></td><td>1,772</td><td>−6, 6</td><td>1,694,722,459</td><td>1,694,722,460</td><td>1,694,722,460</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLLLRLLL.csv#L2">LRRRRLRRR</a></td><td>280</td><td>2, 2</td><td>1,761,486,519</td><td>1,761,486,520</td><td>1,761,486,564</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRRRLR.csv#L2">LLLLLLLLRL</a></td><td>508</td><td>−2, 2</td><td>2,129,849,669</td><td>2,129,849,670</td><td>2,129,849,732</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLLRLRL.csv#L2">LLRLRRLRLR</a></td><td>400</td><td>−2, −2</td><td>6,067,908,613</td><td>6,067,908,614</td><td>6,067,908,626</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRRRLLRL.csv#L2">LLLLLLRRLR</a></td><td>564</td><td>2, 2</td><td>6,342,847,330</td><td>6,342,847,331</td><td>6,342,847,526</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRRRLRR.csv#L2">LLRLLLRLL</a></td><td>308</td><td>−2, 2</td><td>7,616,653,866</td><td>7,616,653,867</td><td>7,616,654,026</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLRLRLRL.csv#L2">LRRLRLRLR</a></td><td>212</td><td>2, 2</td><td>7,907,580,691</td><td>7,907,580,692</td><td>7,907,580,692</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLRRLRLRRR.csv#L2">LRLLRLRLLL</a></td><td>592</td><td>4, −4</td><td>9,843,070,163</td><td>9,843,070,164</td><td>9,843,070,164</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLLLRLLRL.csv#L2">LLRRRLRRLR</a></td><td>260</td><td>2, 2</td><td>10,626,759,997</td><td>10,626,759,998</td><td>10,626,759,998</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLLRLRRL.csv#L2">LLLRRLRLLR</a></td><td>114</td><td>1, −1</td><td>12,481,568,645</td><td>12,481,568,646</td><td>12,481,568,647</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLRRRLRLRR.csv#L2">LRLLLRLRLL</a></td><td>248</td><td>−2, −2</td><td>13,868,369,365</td><td>13,868,369,366</td><td>13,868,369,366</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLLLRLRRR.csv#L2">LLRRRLRLLL</a></td><td>488</td><td>2, 2</td><td>26,000,686,172</td><td>26,000,686,173</td><td>26,000,686,183</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RLLRLRRLLL.csv#L2">LRRLRLLRRR</a></td><td>264</td><td>−2, −2</td><td>31,497,237,342</td><td>31,497,237,343</td><td>31,497,237,347</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRLRLRLLR.csv#L2">LLRLRLRRL</a></td><td>260</td><td>−2, −2</td><td>32,293,738,264</td><td>32,293,738,265</td><td>32,293,738,265</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLRLLLLL.csv#L2">LLLRLRRRRR</a></td><td>416</td><td>−2, 2</td><td>45,934,134,871</td><td>45,934,134,872</td><td>45,934,134,903</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLLLRRL.csv#L2">LLLRRRLLR</a></td><td>232</td><td>−2, −2</td><td>47,916,551,358</td><td>47,916,551,359</td><td>47,916,551,359</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRLRRLRRL.csv#L2">LLLRLLRLLR</a></td><td>288</td><td>−2, −2</td><td>59,167,953,343</td><td>59,167,953,344</td><td>59,167,953,627</td></tr><tr class=""><td><a class="word" href="https://github.com/timClicks/turmite-autoresearch/blob/e56a649706e0209c734ec5cc7a9ae3b0a064cba2/experiments/archive/2026-10-late-highway-board-check/results/recheck/RRRRLRLLR.csv#L2">LLLLRLRRL</a></td><td>484</td><td>2, −2</td><td>61,403,828,133</td><td>61,403,828,134</td><td>61,403,828,358</td></tr><tr class="ctrl"><td><a class="word" href="https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/rules/09/LRRRLRRRR.md">LRRRLRRRR</a> · control</td><td>832</td><td>4, −4</td><td>33,024,051,963</td><td>33,024,051,964</td><td>33,024,051,964</td></tr><tr class="ctrl"><td><a class="word" href="https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/rules/09/LLRRRLRLR.md">LLRRRLRLR</a> · control</td><td>17,552</td><td>−42, −42</td><td>81,400,137,460</td><td>81,400,137,461</td><td>81,400,137,461</td></tr></tbody></table></div>
+<p class="note">The two tinted control rows test the detector. The 17,552-step period exceeds the earlier 4,096 limit. All coordinates use the atlas convention. Word links lead to the original report or control record.</p>
+<p class="links"><a href="../../../data/short-sweep/trillion/highways/verified.csv">All 24 onset records</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion/highways/traces">Period traces</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/HIGHWAYS.md">Both verification methods</a></p>
+<details><summary>How a highway is certified</summary>
+<p>The path clock marks the first permanently translated position sequence. Pose adds the incoming heading. Full adds the symbol read on arrival. Twelve reports have a full onset later than their pose onset. The largest gap is 283 moves for LLLRLLRLLR.</p>
+<p>Start with the blank board and the ant facing north. Search 262,144 consecutive headings near the reported time. The prefix function gives the shortest candidate period through 65,536. Obtain the signed drift from the positions one period apart. Check that the pose translates and the next field at every shifted point equals the original field along all forward rays through a period. This supplies induction for every future repetition. Reverse to the last mismatch of each kind and recheck at the full onset. Exclude shorter heading periods by testing proper divisors.</p>
+<p>The original larger-board reports use the reflected word and a downward vertical coordinate. The fixed conversion reverses both signed components. Every listed path onset agrees. No period estimate or board stop was accepted as proof.</p>
+</details>
+</section>
+<section id="depth">
+<div class="kicker">04 &nbsp; / &nbsp; Fixed cohort · 95 words · 22 cycles</div>
+<h2>Does the growth exponent move closer to ⅔?</h2>
+<p>For a visited area A(t), the exponent β is the slope of log A against log t. The paired comparison uses nine samples in each interval, 10¹⁰–10¹¹ and 10¹¹–10¹² moves, for the same words. Giving each word a vote favours larger cyclic families. The second estimate averages within a cycle first.</p>
+<h3>Comparing the same 92 walks</h3><p>Of the 95 words, <strong>92 reached 10¹² moves directly</strong> and all 92 still met the compact criteria, including the separate shape check. The other three runs stopped when their highway tests succeeded. All 6,175 observations from the earlier survey agreed in visited count, box dimensions and head position. The table compares the same 92 finishers in both decades. Each of the 22 cycles still has a representative.</p>
+<p>The mean moved closer to ⅔ with both weightings. The decline was 2.32 descriptive standard errors by word and 2.68 by cycle. The sign stays negative when any one cycle is omitted. The new means remain more than seven descriptive standard errors above ⅔. This is evidence of a decline over the observed decade. Whether the limiting exponent is exactly ⅔ remains open.</p>
+<div tabindex="0" class="roll"><table><thead><tr><th>Weight</th><th>Count</th><th>Earlier β</th><th>New β</th><th>Paired change ± SE</th><th>New β − ⅔ ± SE</th><th>Above ⅔</th></tr></thead><tbody><tr><td>Word</td><td>92</td><td>0.672225</td><td>0.670388</td><td>−0.001836 ± 0.000790</td><td>+0.003722 ± 0.000445</td><td>73</td></tr>
+<tr><td>Cycle</td><td>22</td><td>0.672657</td><td>0.670268</td><td>−0.002389 ± 0.000891</td><td>+0.003601 ± 0.000457</td><td>21</td></tr></tbody></table></div>
+<p class="note">β is the fitted log–log slope. Each cycle contributes the mean of its continuing words. The final column counts units above ⅔ under each weighting.</p>
+<div id="compare" class="compare panel" hidden>
+  <figure>
+    <svg viewBox="0 0 444 432" role="img" aria-labelledby="compare-title compare-desc">
+      <title id="compare-title">Growth exponent for the 92 direct finishers</title>
+      <desc id="compare-desc">The horizontal axis gives the earlier exponent, and the vertical axis the later exponent. 57 points fall below the diagonal and 35 above it.</desc>
+      <rect x="68" y="12" width="356" height="356" fill="#fffef9"/>
+      <g id="axes" fill="#425852" text-anchor="middle" font-size="14"></g>
+      <path d="M68 12V368H424" stroke="#425852" fill="none"/>
+      <path d="M68 368L424 12" stroke="#56716b" stroke-width="1.6"/>
+      <text x="245" y="419" text-anchor="middle" font-size="15" fill="#142b32">β from 10¹⁰ to 10¹¹ moves</text>
+      <text transform="translate(17,190) rotate(-90)" text-anchor="middle" font-size="15" fill="#142b32">β from 10¹¹ to 10¹² moves</text>
+      <g id="marks"></g>
+      <circle id="chosen" r="8" stroke="#122f39" stroke-width="2" fill="none" pointer-events="none"/>
+    </svg>
+  </figure>
+  <div>
+    <strong>Inspect one of the 92 words</strong>
+    <p>Each dot shows the same word over two decades. The fitted slope fell for <strong style="color:#006c65">57 words below the diagonal</strong> and rose for <strong style="color:#a84314">35 above it</strong>. The dashed guides mark ⅔.</p>
+    <label for="pick">Word</label> <select id="pick"></select>
+    <output id="change" aria-live="polite" for="pick"></output>
+    <p class="note">Select a word or a dot to see its two slopes. All three highway exits appear separately in the calculation below.</p>
+  </div>
+</div>
+<details><summary>Compare the 22 cyclic families</summary><div tabindex="0" class="roll"><table><thead><tr><th>Cycle</th><th>Finishers</th><th>Earlier β</th><th>New β</th><th>Change</th><th>Highway exits</th></tr></thead><tbody><tr><td><code>LLLLR</code></td><td>2</td><td>0.670738</td><td>0.669908</td><td>−0.000829</td><td>–</td></tr>
+<tr><td><code>LLRLR</code></td><td>3</td><td>0.677786</td><td>0.673824</td><td>−0.003963</td><td>LRLRL, LRRLR</td></tr>
+<tr><td><code>LLLLLR</code></td><td>4</td><td>0.670970</td><td>0.664188</td><td>−0.006782</td><td>–</td></tr>
+<tr><td><code>LLLRLR</code></td><td>2</td><td>0.674695</td><td>0.669135</td><td>−0.005561</td><td>–</td></tr>
+<tr><td><code>LLRLRR</code></td><td>6</td><td>0.672560</td><td>0.671261</td><td>−0.001300</td><td>–</td></tr>
+<tr><td><code>LLLLLLR</code></td><td>4</td><td>0.667549</td><td>0.667738</td><td>+0.000189</td><td>–</td></tr>
+<tr><td><code>LLLRLLR</code></td><td>5</td><td>0.671992</td><td>0.671035</td><td>−0.000957</td><td>–</td></tr>
+<tr><td><code>LLLRLRR</code></td><td>5</td><td>0.671910</td><td>0.670358</td><td>−0.001552</td><td>–</td></tr>
+<tr><td><code>LLLRRLR</code></td><td>3</td><td>0.667987</td><td>0.668950</td><td>+0.000963</td><td>–</td></tr>
+<tr><td><code>LLRLRLR</code></td><td>6</td><td>0.679413</td><td>0.671870</td><td>−0.007543</td><td>–</td></tr>
+<tr><td><code>LLLLLLLR</code></td><td>4</td><td>0.668618</td><td>0.671300</td><td>+0.002682</td><td>–</td></tr>
+<tr><td><code>LLLLLRRR</code></td><td>2</td><td>0.678775</td><td>0.669396</td><td>−0.009378</td><td>–</td></tr>
+<tr><td><code>LLLLRLLR</code></td><td>6</td><td>0.672504</td><td>0.670042</td><td>−0.002462</td><td>–</td></tr>
+<tr><td><code>LLLLRLRR</code></td><td>4</td><td>0.671700</td><td>0.669919</td><td>−0.001780</td><td>–</td></tr>
+<tr><td><code>LLLLRRLR</code></td><td>1</td><td>0.680558</td><td>0.671725</td><td>−0.008833</td><td>–</td></tr>
+<tr><td><code>LLLRLLRR</code></td><td>5</td><td>0.668651</td><td>0.669199</td><td>+0.000548</td><td>–</td></tr>
+<tr><td><code>LLLRLRLR</code></td><td>6</td><td>0.668696</td><td>0.674213</td><td>+0.005517</td><td>–</td></tr>
+<tr><td><code>LLLRLRRR</code></td><td>4</td><td>0.673415</td><td>0.668758</td><td>−0.004657</td><td>–</td></tr>
+<tr><td><code>LLLRRLLR</code></td><td>3</td><td>0.668868</td><td>0.672565</td><td>+0.003697</td><td>LRRLRRRL</td></tr>
+<tr><td><code>LLRLLRLR</code></td><td>6</td><td>0.670334</td><td>0.671848</td><td>+0.001513</td><td>–</td></tr>
+<tr><td><code>LLRLRLRR</code></td><td>8</td><td>0.673352</td><td>0.669825</td><td>−0.003527</td><td>–</td></tr>
+<tr><td><code>LLRLRRLR</code></td><td>3</td><td>0.677379</td><td>0.668841</td><td>−0.008539</td><td>–</td></tr></tbody></table></div></details><p class="links"><a href="../../../data/short-sweep/trillion/depth/estimates.csv">Paired estimates</a> · <a href="../../../data/short-sweep/trillion/depth/fits.csv">92 fitted slopes</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/data/short-sweep/trillion/depth/REGISTRATION.md">Original analysis plan</a></p>
+<h3>What changes when the highways count?</h3><p><strong>The mean rises, but the median still falls.</strong> Across the full 95, mean β rises from 0.672359 to 0.733480, even though 57 words have a lower slope. The three highways account for the reversal. Those abrupt transitions produce finite-decade slopes of 4.1824 for <code>LRRLRRRL</code>, 2.7397 for <code>LRRLR</code> and 1.0828 for <code>LRLRL</code>. Each eventually grows linearly. A sudden increase in the rate of discovery can give a fitted slope above one while the ant still visits at most one new cell per move.</p>
+<p><code>LRLRL</code> stays below the cell ceiling. The other two would reach it at moves 296,915,141,218 for <code>LRRLRRRL</code> and 609,078,873,810 for <code>LRRLR</code>. The registered stop times remain intact. The last row follows the three pathways mathematically, including the two beyond the ceiling.</p>
+<div tabindex="0" class="roll"><table><thead><tr><th>Included paths</th><th>Words</th><th>Mean Δβ by word</th><th>Mean Δβ by cycle</th><th>Median Δβ by word</th></tr></thead><tbody><tr><td>Direct finishers</td><td>92</td><td>−0.001836</td><td>−0.002389</td><td>−0.002076</td></tr>
+<tr><td>Including paths below cell limit</td><td>93</td><td>+0.002603</td><td>+0.002327</td><td>−0.001866</td></tr>
+<tr><td>All exact endpoints</td><td>95</td><td>+0.061121</td><td>+0.059940</td><td>−0.001619</td></tr></tbody></table></div>
+<p class="note">This extra analysis was chosen after the highway exits. Each translated path gives exact missing sample counts. Two mathematical continuations exceed the physical area ceiling of two billion cells.</p>
+<p class="note">The standard errors describe variation within this selected cohort. They do not measure the uncertainty of a random sample of all turmites. Of 106 words originally classified as compact, 96 finished the earlier sweep in that class. Removing LLLRRRRL under the earlier study’s convention leaves the same 95 words in both decades.</p>
+</section>
+<section id="evidence">
+<div class="kicker">Reproduction</div>
+<h2>Data, proofs and checks</h2>
+<p>The 95 blank-start runs account for 93,870,605,491,268 physical moves. Of 6,935 scheduled observations, 6,927 came from simulation. Exact translations supply the eight remaining observations for the supplementary comparison.</p>
+<div class="row"><a class="download" href="evidence.zip" download>Download evidence · 2.2 MiB</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion/">Browse the files on GitHub ↗</a></div>
+<ul>
+<li><a href="../../../data/short-sweep/trillion/depth/endpoints.csv">All 95 physical stops</a> and <a href="../../../data/short-sweep/trillion/late/last-decade.csv">last-decade samples by method</a></li>
+<li><a href="../../../data/short-sweep/trillion/late/comparison.csv">All 95 slope comparisons</a> and <a href="../../../data/short-sweep/trillion/late/sensitivity.csv">sensitivity to highway exits</a></li>
+<li><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/trillion/late/golly">Golly 5.0 seed checks</a> · 776 finite-state comparisons for the three highways and 81 for the square. These check local motion on finite seeds. They do not measure the visited area.</li>
+</ul>
+<p><a href="../">Return to the 236-word survey</a> · <a href="../#lookup">Search by word or cycle</a></p>
+</section>
+<footer>One ant, blank square grid, facing north. Each move turns on the old symbol, increments the colour and steps forward. Visited area includes the first and final positions. <a href="https://github.com/lcww1/turmite-field-atlas/tree/418d722c3c4c8c0fc264b9e171241bf27ced81c0/data/short-sweep">Original data and methods</a>.</footer>
+</main>
+
+</body>
+</html>

@@ -2,7 +2,11 @@
 
 [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Search by word or cycle](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Download the summary](rules.csv)
 
-The first survey classified 236 primitive L-first words. Eleven had a different label at their last observation. Seven started highways, two crossed the sprawl threshold and two reached a cell limit. **All 45 highway detections in this survey passed a separate blank-start propagation check.** The remaining growth labels describe finite observations.
+**[Trillion-move follow-up · 13 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/trillion/)**. Of the 95 words followed from 100 billion, 92 remained compact and three entered highways. This raises the total to 48 of 236. [Follow-up data and verification](trillion/) · [New onsets](trillion/late/highways.csv) · [Square proof](trillion/square/PROOF.md) · [22 longer-word checks](trillion/HIGHWAYS.md)
+
+## Survey through 100 billion moves
+
+The following maps and tables retain their original observation windows. The first survey classified 236 primitive L-first words. Eleven had a different label at their last observation. Seven started highways, two crossed the sprawl threshold and two reached a cell limit. **All 45 highway detections in this survey passed a separate blank-start propagation check.** The remaining growth labels describe finite observations.
 
 [![Path onsets and eight periods of the seven later highways](../../studies/short-sweep/seven-highways.png)](highways.csv)
 
@@ -112,9 +116,9 @@ c++ -O3 -std=c++17 ../highway-check/tools/replay.cpp -o ../highway-check/replay
 python3 tools/verify_short_sweep.py --replay ../highway-check/replay
 ```
 
-## Planning a wider sweep
+## Longer words and subsequent tests
 
-The [pinned coverage ledger](https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/data/coverage/rules.csv) and its [evidence definitions](https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/coverage-notes.html) give a useful starting point. Selecting lengths nine and ten and removing exact repetitions gives the same 747 words as the earlier survey. These evidence categories concern permanent highways. The original growth labels answer a different question.
+The [pinned coverage ledger](https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/data/coverage/rules.csv) and its [evidence definitions](https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/coverage-notes.html) give a useful starting point. Selecting lengths nine and ten and removing exact repetitions gives the same 747 words as the earlier survey. These are the evidence categories **before** the 22 rechecks. They concern permanent highways. The original growth labels answer a different question.
 
 | Length | Illustrated proof | External proof | Excluded | Report | Finite only | Total |
 |---|---:|---:|---:|---:|---:|---:|
@@ -122,8 +126,6 @@ The [pinned coverage ledger](https://github.com/lcww1/turmite-highway-atlas/blob
 | 10 | 26 | 54 | 56 | 15 | 344 | 495 |
 | Both | 40 | 79 | 67 | 22 | 539 | 747 |
 
-1. **Check the [22 reports](candidates.csv) first.** These are Tim McNamara’s larger-board rechecks as indexed by the companion ledger, ordered by board stop. Displacements use the atlas convention. The recorded stop gives a place to search. Exact onset requires a separate check. Replay each word from blank with a guard large enough to avoid the old boundary. Test the proposed period and signed drift on forward rays, then find the exact clocks. A failed witness leaves the word open.
-2. **Calibrate longer searches.** Include known controls [LRRRLRRRR](https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/rules/09/LRRRLRRRR.md) and [LLRRRLRLR](https://github.com/lcww1/turmite-highway-atlas/blob/901bd64bde359fea2e829d55aea178436f0924c6/rules/09/LLRRRLRLR.md). A ten-billion budget misses both path onsets. A 4,096-move detector misses the second period even at 100 billion. Compare detector response with the proved clocks. Retain earlier negative searches, their horizons and period limits alongside any new data for the 539 finite-only words.
-3. **Separate mechanism and growth questions.** Compare successive square circuits for `LRRRRLLR` to test whether a fixed corner state survives simultaneous row and column insertion. For an exponent study, predeclare the 95-word cohort, report every exit and cell cap and compare 10¹¹–10¹² against 10¹⁰–10¹¹ with both word and cycle weights. A targeted subset can test mechanisms but cannot replace the cohort estimate.
+The follow-up verified all [22 reports](candidates.csv) from Tim McNamara by two methods, giving 141 supported highways on this baseline. The 67 exclusions and 539 finite-only cases are unchanged. The two known controls are included in the earlier 119. [Exact onsets, signed displacements and traces](trillion/HIGHWAYS.md)
 
-These are proposed tests. No new campaign on the longer words or to 10¹² was run for this study.
+The other two proposed tests are also complete. The [square construction](trillion/square/PROOF.md) checks 19 circuits from a blank-start entrance, including the symbols needed in every future enlargement. The [paired comparison](trillion/depth/RESULTS.md) covers the 92 direct finishers. The [additional analysis](trillion/late/README.md) counts all 95 by extending the three highways exactly, including two paths beyond the physical cell ceiling.

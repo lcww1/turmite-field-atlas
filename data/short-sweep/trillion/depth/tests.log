@@ -1,0 +1,5 @@
+LR 104 2 -2
+shadow noninterference OK
+Resume matches uninterrupted run, all samples and checkpoint identical
+CRC
+Corrupted checkpoint rejected

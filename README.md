@@ -22,7 +22,9 @@ In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, the
 
 ## What changed after a billion moves?
 
-Seven of 106 compact words entered highways between one and ten billion moves. The revised survey places all 236 short words in 38 turn cycles and compares their starting colours. Blank-start checks establish the exact onsets and periods of all 45 highways in the sweep. [Read the field study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Find a word](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Inspect the data and checks](data/short-sweep/)
+Seven of 106 compact words entered highways between one and ten billion moves. The revised survey places all 236 short words in 38 turn cycles and compares their starting colours. Blank-start checks established 45 highways through the 100-billion stage. [Read the field study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Find a word](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Inspect the data and checks](data/short-sweep/)
+
+**[One trillion moves · 13 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/trillion/)**. Three more highways appeared among 95 compact walks, bringing the total to **48 of 236**. The other 92 stayed compact. The mean growth exponent fell towards ⅔ under both word and cycle weighting. A [computer-assisted proof](data/short-sweep/trillion/square/PROOF.md) explains why `LRRRRLLR` keeps adding square layers. Separate checks confirmed [22 longer-word reports](data/short-sweep/trillion/HIGHWAYS.md). [Browse the new evidence](data/short-sweep/trillion/) · [Download the checks and records](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/trillion/evidence.zip)
 
 [![Eight periods of each of seven late highways, arranged by path onset](studies/short-sweep/seven-highways.png)](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/)
 
