@@ -20,6 +20,10 @@ In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, the
 | [23–30](plates/23-behaviour-guide.png) | Deep portraits of five behaviours and three equal-size footprints |
 | [31–36](editions/Geometry-of-Turmite-Proofs.pdf) | Geometric explanations of Lean results for growing squares, permanent symbols and late highways |
 
+## How can two writes prepare a crossing?
+
+A wait of 113.8 billion moves ended in a 490-move crossing. Twenty-five of the other 142 rules in Tim McNamara’s slow-growth census showed the same two-write pattern with varying first-leg lengths. [Read the working note](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/) · [Check the conditional Lean proof](studies/paired-growth/lean/) · [Replay the evidence](studies/paired-growth/METHODS.md)
+
 ## What changed after a billion moves?
 
 Seven of 106 compact words entered highways between one and ten billion moves. The revised survey places all 236 short words in 38 turn cycles and compares their starting colours. Blank-start checks established 45 highways through the 100-billion stage. [Read the field study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Find a word](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Inspect the data and checks](data/short-sweep/)

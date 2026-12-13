@@ -1,0 +1,16 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/lcww1/turmite-lean.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "30f6df454a2486792c827ac919639b26f2efd7bf",
+   "name": "TurmiteLean",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "30f6df454a2486792c827ac919639b26f2efd7bf",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "PairedGrowth",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

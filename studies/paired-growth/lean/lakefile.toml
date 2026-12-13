@@ -1,0 +1,11 @@
+name = "PairedGrowth"
+version = "0.1.0"
+defaultTargets = ["PairedGrowth"]
+
+[[require]]
+name = "TurmiteLean"
+git = "https://github.com/lcww1/turmite-lean.git"
+rev = "30f6df454a2486792c827ac919639b26f2efd7bf"
+
+[[lean_lib]]
+name = "PairedGrowth"

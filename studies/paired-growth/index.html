@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two writes between long waits and fast crossings · Turmite Field Atlas</title>
+<meta name="description" content="A conditional proof and CPU and GPU study of Tim McNamara’s 143 slow growers, with 48 later crossings in five selected rules.">
+<style>
+:root{--ink:#142b32;--leaf:#0f635b;--paper:#fbfaf5;--line:#cdd4cd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.1rem/1.65 system-ui,sans-serif}
+header{background:var(--ink);color:var(--paper)}
+nav,main,footer{width:min(91vw,830px);margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;padding:1.2rem 0;font-size:.94rem}
+nav a{color:inherit}
+nav a:first-child{margin-right:auto;font-weight:700}
+main{padding-top:clamp(2.5rem,6vw,5.5rem)}
+main:before{content:"FIELD STUDY   /   143 SLOW GROWERS";font-size:.8rem;letter-spacing:.15em;color:var(--leaf);font-weight:bold}
+h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.13}
+h1{font-size:clamp(2.4rem,6.1vw,4.8rem);margin:.45em 0}
+h1+p,h1+p+p{margin:.3em 0;color:var(--leaf);font-size:1rem}
+h1+p+p+p{font:1.28em/1.55 Georgia,serif}
+h2{font-size:clamp(1.9rem,4vw,2.85rem);border-top:1px solid var(--line);padding-top:.9em;margin-top:1.5em}
+h3{font-size:1.7rem}
+strong{font-weight:680}
+code{font: .91em ui-monospace,monospace;overflow-wrap:anywhere;background:#e9efeb;padding:.08em .2em}
+a{color:var(--leaf);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:focus-visible,summary:focus-visible{outline:3px solid #ce7029;outline-offset:4px}
+img{width:100%;height:auto;display:block;margin:2rem auto}
+@media(min-width:1100px){img{width:120%;margin-left:-10%}}
+.scroll{overflow:auto;margin:1.5em 0}
+table{border-collapse:collapse;width:100%;font-size:.91rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.65em .75em;border-bottom:1px solid var(--line)}
+th{background:#e5eee7}
+td code{white-space:nowrap}
+details{padding:.85em 1.05em;border:1px solid var(--line);border-radius:7px;background:#fff}
+details .scroll{max-height:62vh}
+details th{position:sticky;top:0}
+details td{text-align:right;font-family:monospace}
+details td:nth-child(-n+2){text-align:left}
+details tr:hover,details tbody tr:first-child{background:#eff4ee}
+summary{cursor:pointer;font-weight:bold;color:var(--leaf)}
+footer{margin:3rem auto;padding:1rem 0;border-top:1px solid var(--line);font-size:.95rem}
+@media(max-width:580px){body{font-size:1rem}nav a:first-child{width:100%}td,th{padding:.45em}h1+p+p+p{font-size:1.17em}}
+@media print{header,footer,details{display:none}body{font-size:10pt}img,table{break-inside:avoid}h2,h3{break-after:avoid}}
+</style></head><body>
+<header><nav aria-label="Sections"><a href="../../">← Turmite Field Atlas</a><a href="#proof">Proof</a><a href="#comparison">Results</a><a href="#replay">Joint check</a><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth">GitHub</a></nav></header>
+<main>
+<h1>Two writes between long waits and fast crossings</h1>
+<p><strong>A working note for discussion with Tim McNamara</strong></p>
+<p>Liam Welsh (lcww1) · 13 December 2026 · Draft for joint review</p>
+<p>After waiting <strong>113,830,284,584 moves</strong> to reach side 127, one ant needed just <strong>490 moves</strong> to reach side 128. The striking part is how little changed along its future route during that wait. Of 489 cells it would read, the ant wrote to just two, once each. The rest were ready.</p>
+<p>Tim McNamara <a href="https://github.com/timClicks/turmite-autoresearch/blob/9f933d66bcbdf405a81095a7c95a655773cf95b4/experiments/active/2026-11-survivor-slow-growers/README.md#L273-L300">highlighted the jump and plateau of <code>RLLLLRRRR</code></a> in his slow-growth census. This study asks what happens between his measurements. <strong>25 of his other 142 rules</strong> used the same two-write pattern at least once with varying first-leg lengths. <strong>20</strong> showed it on consecutive crossings. The precise length formula of the original ant was much rarer.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/code/small.py">Try two small cases</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/data/rules.csv">Inspect all 143 rules</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/lean/PairedGrowth.lean">Read the Lean proof</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/METHODS.md">Reproduce the measurements</a></p>
+<h2>What happens between two measurements?</h2>
+<p>Let <code>T(s)</code> be the first completed move on which the longer side of the rectangle enclosing all visited cells reaches <code>s</code>. Count both endpoints of each axis, including the current head. Start at the origin on a blank grid facing north. Tables name rules as Tim writes them. In the atlas we swap every L and R, reflecting east and west, so his <code>RLLLLRRRR</code> is our <code>LRRRRLLLL</code>. Coordinates below use the atlas convention unless stated otherwise.</p>
+<p>At <code>T(126)</code> the ant was at <code>(−63,−63)</code>. Most of the next route had already been laid down. It made two changes on that route before <code>T(127)</code>.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th style="text-align:right">Departure clock</th>
+<th>Cell</th>
+<th>Colour change</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">25,401,577,862</td>
+<td>(−63,−63)</td>
+<td>0 → 1</td>
+<td>First departure at side 126</td>
+</tr>
+<tr>
+<td style="text-align:right">139,231,862,444</td>
+<td>(54,62)</td>
+<td>1 → 2</td>
+<td>Two moves before side 127</td>
+</tr>
+</tbody>
+</table></div>
+<p>At <strong>139,231,862,446</strong> the ant reached <code>(55,63)</code> facing north. It zigzagged across the top and down the left edge, landing at <code>(−64,−64)</code> facing south at <strong>139,231,862,936</strong>. The <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/control/hypothesis.txt">recorded prediction</a> specified both poses, the 490 moves, the ordered turns, the colours and the two writes. All matched.</p>
+<p><img src="control/waits-and-crossings.png" alt="Nine long waits from side 124 onwards and crossings growing from 482 to 546 moves." /></p>
+<p>All <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/control/paired-crossings.csv">nine pairs from 125→126 through 141→142</a> matched. The first was already known, 127→128 was the primary prediction and 129→130 was a separate follow-up. At one trillion moves, side 142 had lasted 194,550,695,562 moves. The next arrival remains open. A <a href="control/entry-and-crossing.png">close look at an earlier approach</a> shows how a single changed turn can delay a crossing.</p>
+<h2 id="proof">What the proof establishes</h2>
+<p>Write the odd side as <code>s = 2n+1</code>. In coordinates with the entry heading north, the ant starts at <code>(n−2d,n)</code>. The integer <code>d</code> controls how far along the top edge the crossing starts. With the four strips of colours specified in <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/lean/PairedGrowth.lean">Ready</a>, the ant takes <code>n−d</code> four-move blocks across, turns a corner in four moves, makes <code>n−1</code> four-move blocks down and takes two final steps.</p>
+<p><strong>Crossing time = 4(n−d) + 4 + 4(n−1) + 2 = 4s − 4d − 2.</strong> The original case has <code>d = 4</code> and hence <code>4s − 18</code>. Increasing the odd side by two adds eight moves while the inset stays fixed.</p>
+<p>The <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/lean/README.md">Lean formalisation</a> covers <strong>every atlas word beginning <code>LRR</code></strong>, with <code>n ≥ 10</code> and <code>1 ≤ d &lt; n</code>. Only colours 0, 1 and 2 are needed along the crossing. Given the stated bounds on prior visits, the last move is the first increase in side. With a blank exterior, the crossing also prepares the next pair of edges. If the head returns to the prescribed pose and the waiting walk increments just the two specified cells on the next route, the next crossing follows. It can write freely elsewhere.</p>
+<p>The conditional result leaves the difficult part open. <strong>Will the ant return in that state, and when?</strong> The proof supplies neither a return guarantee nor an asymptotic growth law. The exact times of the two writes are additional observations. The proof needs only their effect on the required cells.</p>
+<h2 id="comparison">How common is it?</h2>
+<p>The CPU ran all 143 rules from blank to ten billion moves each. All <strong>572</strong> side measurements at ten million, one hundred million, one billion and ten billion agreed with <a href="https://github.com/timClicks/turmite-autoresearch/blob/9f933d66bcbdf405a81095a7c95a655773cf95b4/experiments/active/2026-11-survivor-slow-growers/results/growth_fit.csv">Tim’s table</a>. The GPU independently replayed the first 1,048,576 moves of every rule and checked the recorded crossing windows. The <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/METHODS.md">methods</a> distinguish the full simulations from these checks.</p>
+<p>The discovery rule is a positive control. It matched all 52 predicted turn sequences, 50 colour sequences and 49 two-write tests through ten billion moves. The following counts <strong>exclude</strong> that rule.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test on the other 142 rules</th>
+<th style="text-align:right">Occurrences</th>
+<th style="text-align:right">Rules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original timing alone, <code>4s − 18</code></td>
+<td style="text-align:right">102</td>
+<td style="text-align:right">21</td>
+</tr>
+<tr>
+<td>Original timing and ordered turns</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>Original turns, colours and two writes</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Either leg length allowed, same ordered shape</td>
+<td style="text-align:right">619</td>
+<td style="text-align:right">39</td>
+</tr>
+<tr>
+<td>Same shape and corresponding colour sequence</td>
+<td style="text-align:right">286</td>
+<td style="text-align:right">26</td>
+</tr>
+<tr>
+<td>Same shape, colours and two writes</td>
+<td style="text-align:right">277</td>
+<td style="text-align:right">25</td>
+</tr>
+<tr>
+<td>Links between consecutive such crossings at the same inset and shifted pose</td>
+<td style="text-align:right">211</td>
+<td style="text-align:right">20</td>
+</tr>
+</tbody>
+</table></div>
+<p>There were 6,964 odd arrivals at side 21 or above. Of these, 6,933 reached the next side within the run. The other 31 had already outlasted the short prediction. In the broader search, every matching second leg happened to have exactly <code>n−1</code> blocks. All 277 two-write cases also matched the corresponding colour sequence and the geometric entry tests. Three lacked the usual shift from the previous odd pose. The last row counts only links whose two endpoints both passed and retained the same inset.</p>
+
+<details id="lookup"><summary>Browse all 143 rules in both conventions</summary>
+<p>Through ten billion moves per rule. The first row is the control. The remaining rows are ordered by the longest run of consecutive two-write matches. Strict turns use the original inset of four.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Tim</th><th>Atlas</th><th>Odd entries</th><th>Strict turns</th><th>Shape</th><th>Two writes</th><th>Streak</th></tr></thead>
+<tbody><tr><td>RLLLLRRRR</td><td>LRRRRLLLL</td><td>52</td><td>52</td><td>52</td><td>49</td><td>32</td></tr><tr><td>RLLLLRRRRR</td><td>LRRRRLLLLL</td><td>48</td><td>0</td><td>48</td><td>46</td><td>42</td></tr><tr><td>RLLRRLLRRR</td><td>LRRLLRRLLL</td><td>32</td><td>0</td><td>32</td><td>30</td><td>30</td></tr><tr><td>RLLRRLLLLR</td><td>LRRLLRRRRL</td><td>36</td><td>0</td><td>30</td><td>26</td><td>25</td></tr><tr><td>RLLRRR</td><td>LRRLLL</td><td>24</td><td>0</td><td>24</td><td>20</td><td>20</td></tr><tr><td>RLLRRRRLLR</td><td>LRRLLLLRRL</td><td>34</td><td>0</td><td>34</td><td>25</td><td>18</td></tr><tr><td>RLLLLLRRLR</td><td>LRRRRRLLRL</td><td>19</td><td>0</td><td>19</td><td>11</td><td>5</td></tr><tr><td>RLLLLRR</td><td>LRRRRLL</td><td>1272</td><td>0</td><td>5</td><td>5</td><td>5</td></tr><tr><td>RLLLLRRLLR</td><td>LRRRRLLRRL</td><td>28</td><td>0</td><td>28</td><td>20</td><td>5</td></tr><tr><td>RLLLLLLRL</td><td>LRRRRRRLR</td><td>26</td><td>0</td><td>19</td><td>10</td><td>4</td></tr><tr><td>RLLLLLLRRR</td><td>LRRRRRRLLL</td><td>26</td><td>0</td><td>26</td><td>19</td><td>4</td></tr><tr><td>RLLLLLRRR</td><td>LRRRRRLLL</td><td>27</td><td>0</td><td>25</td><td>12</td><td>4</td></tr><tr><td>RLLLRRR</td><td>LRRRLLL</td><td>245</td><td>0</td><td>8</td><td>5</td><td>4</td></tr><tr><td>RLLLLLLLLR</td><td>LRRRRRRRRL</td><td>4</td><td>0</td><td>4</td><td>3</td><td>3</td></tr><tr><td>RLLLLLLLR</td><td>LRRRRRRRL</td><td>6</td><td>0</td><td>6</td><td>3</td><td>3</td></tr><tr><td>RLLLLLLR</td><td>LRRRRRRL</td><td>8</td><td>0</td><td>8</td><td>5</td><td>3</td></tr><tr><td>RLLLLLR</td><td>LRRRRRL</td><td>9</td><td>0</td><td>9</td><td>4</td><td>3</td></tr><tr><td>RLLLLRRLR</td><td>LRRRRLLRL</td><td>26</td><td>0</td><td>8</td><td>6</td><td>3</td></tr><tr><td>RLLLR</td><td>LRRRL</td><td>21</td><td>0</td><td>3</td><td>3</td><td>3</td></tr><tr><td>RLLLLR</td><td>LRRRRL</td><td>16</td><td>0</td><td>16</td><td>8</td><td>2</td></tr><tr><td>RLLLRRLLR</td><td>LRRRLLRRL</td><td>28</td><td>0</td><td>16</td><td>7</td><td>2</td></tr><tr><td>RLLLLLLLRL</td><td>LRRRRRRRLR</td><td>18</td><td>0</td><td>18</td><td>3</td><td>1</td></tr><tr><td>RLLLLLRL</td><td>LRRRRRLR</td><td>42</td><td>0</td><td>39</td><td>2</td><td>1</td></tr><tr><td>RLLLRRLR</td><td>LRRRLLRL</td><td>47</td><td>0</td><td>6</td><td>2</td><td>1</td></tr><tr><td>RLLRLLRRR</td><td>LRRLRRLLL</td><td>37</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>RLLRRLL</td><td>LRRLLRR</td><td>257</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>RLLLLRL</td><td>LRRRRLR</td><td>203</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRLLR</td><td>LRRLRRL</td><td>251</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRLLRR</td><td>LRRLRRLL</td><td>61</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRLLRRRR</td><td>LRRLRRLLLL</td><td>32</td><td>0</td><td>2</td><td>0</td><td>0</td></tr><tr><td>RLLRR</td><td>LRRLL</td><td>22</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRLLLR</td><td>LRRLLRRRL</td><td>31</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRLLRR</td><td>LRRLLRRLL</td><td>34</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>RLLRRLR</td><td>LRRLLRL</td><td>265</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRLL</td><td>LRRLLLRR</td><td>50</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRLLR</td><td>LRRLLLRRL</td><td>35</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRR</td><td>LRRLLLL</td><td>16</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRRLL</td><td>LRRLLLLRR</td><td>31</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRRR</td><td>LRRLLLLL</td><td>14</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRRRLL</td><td>LRRLLLLLRR</td><td>27</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRRRR</td><td>LRRLLLLLL</td><td>10</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLLRRRRRRR</td><td>LRRLLLLLLL</td><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLLLL</td><td>LRLRRRR</td><td>187</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLLLLL</td><td>LRLRRRRR</td><td>45</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLLLLLL</td><td>LRLRRRRRR</td><td>28</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLLLLLLL</td><td>LRLRRRRRRR</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLRRR</td><td>LRLRLLL</td><td>283</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLRRRR</td><td>LRLRLLLL</td><td>54</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLRRRRR</td><td>LRLRLLLLL</td><td>33</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRLRRRRRR</td><td>LRLRLLLLLL</td><td>23</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRRLLLLLR</td><td>LRLLRRRRRL</td><td>31</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRRLLLLR</td><td>LRLLRRRRL</td><td>33</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RLRRLLLR</td><td>LRLLRRRL</td><td>59</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLL</td><td>LLRRR</td><td>24</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLLL</td><td>LLRRRR</td><td>16</td><td>0</td><td>16</td><td>0</td><td>0</td></tr><tr><td>RRLLLLL</td><td>LLRRRRR</td><td>10</td><td>0</td><td>10</td><td>0</td><td>0</td></tr><tr><td>RRLLLLLL</td><td>LLRRRRRR</td><td>9</td><td>0</td><td>9</td><td>0</td><td>0</td></tr><tr><td>RRLLLLLLL</td><td>LLRRRRRRR</td><td>6</td><td>0</td><td>6</td><td>0</td><td>0</td></tr><tr><td>RRLLLLLLLL</td><td>LLRRRRRRRR</td><td>4</td><td>0</td><td>4</td><td>0</td><td>0</td></tr><tr><td>RRLLLLLLRR</td><td>LLRRRRRRLL</td><td>25</td><td>0</td><td>25</td><td>0</td><td>0</td></tr><tr><td>RRLLLLLRR</td><td>LLRRRRRLL</td><td>28</td><td>0</td><td>7</td><td>0</td><td>0</td></tr><tr><td>RRLLLLLRRL</td><td>LLRRRRRLLR</td><td>20</td><td>0</td><td>11</td><td>0</td><td>0</td></tr><tr><td>RRLLLLR</td><td>LLRRRRL</td><td>243</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLLLRRL</td><td>LLRRRRLLR</td><td>28</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLLLRRLL</td><td>LLRRRRLLRR</td><td>26</td><td>0</td><td>26</td><td>0</td><td>0</td></tr><tr><td>RRLLLLRRR</td><td>LLRRRRLLL</td><td>34</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLLLRRRR</td><td>LLRRRRLLLL</td><td>33</td><td>0</td><td>33</td><td>0</td><td>0</td></tr><tr><td>RRLLLRRL</td><td>LLRRRLLR</td><td>76</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLLRRLL</td><td>LLRRRLLRR</td><td>33</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLR</td><td>LLRRL</td><td>19</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRLL</td><td>LLRRLRR</td><td>198</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRLLR</td><td>LLRRLRRL</td><td>47</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRLLRR</td><td>LLRRLRRLL</td><td>28</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRLLRRR</td><td>LLRRLRRLLL</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRR</td><td>LLRRLL</td><td>13</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRLLL</td><td>LLRRLLRRR</td><td>35</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRLLLL</td><td>LLRRLLRRRR</td><td>35</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRLLR</td><td>LLRRLLRRL</td><td>28</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRLLRR</td><td>LLRRLLRRLL</td><td>22</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRR</td><td>LLRRLLL</td><td>9</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRRLL</td><td>LLRRLLLRR</td><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRRR</td><td>LLRRLLLL</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRRRLL</td><td>LLRRLLLLRR</td><td>22</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRRRR</td><td>LLRRLLLLL</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLLRRRRRR</td><td>LLRRLLLLLL</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLRLRRR</td><td>LLRLRLLL</td><td>48</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLRLRRRR</td><td>LLRLRLLLL</td><td>30</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRLRLRRRRR</td><td>LLRLRLLLLL</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLL</td><td>LLLRR</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLLL</td><td>LLLRRRR</td><td>191</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLLLLLR</td><td>LLLRRRRRRL</td><td>26</td><td>0</td><td>26</td><td>0</td><td>0</td></tr><tr><td>RRRLLLLLR</td><td>LLLRRRRRL</td><td>32</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLLLRR</td><td>LLLRRRRLL</td><td>27</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLLLRRR</td><td>LLLRRRRLLL</td><td>22</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLR</td><td>LLLRRL</td><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRLL</td><td>LLLRRLRR</td><td>44</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRLLR</td><td>LLLRRLRRL</td><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRLLRR</td><td>LLLRRLRRLL</td><td>19</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRR</td><td>LLLRRLL</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRRLL</td><td>LLLRRLLRR</td><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRRLLR</td><td>LLLRRLLRRL</td><td>22</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRRR</td><td>LLLRRLLL</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRRRR</td><td>LLLRRLLLL</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLLRRRRR</td><td>LLLRRLLLLL</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLRLR</td><td>LLLRLRL</td><td>209</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLRLRR</td><td>LLLRLRLL</td><td>48</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLRLRRR</td><td>LLLRLRLLL</td><td>30</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRLRLRRRR</td><td>LLLRLRLLLL</td><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLL</td><td>LLLLRR</td><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLLLLL</td><td>LLLLRRRRRR</td><td>29</td><td>0</td><td>10</td><td>0</td><td>0</td></tr><tr><td>RRRRLLLLR</td><td>LLLLRRRRL</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLLLRR</td><td>LLLLRRRRLL</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLR</td><td>LLLLRRL</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLRLL</td><td>LLLLRRLRR</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLRLLR</td><td>LLLLRRLRRL</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLRR</td><td>LLLLRRLL</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLRRLL</td><td>LLLLRRLLRR</td><td>21</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLRRR</td><td>LLLLRRLLL</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLLRRRR</td><td>LLLLRRLLLL</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLRL</td><td>LLLLRLR</td><td>174</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLRLR</td><td>LLLLRLRL</td><td>42</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLRLRR</td><td>LLLLRLRLL</td><td>26</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRLRLRRR</td><td>LLLLRLRLLL</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLL</td><td>LLLLLRR</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLLLL</td><td>LLLLLRRRR</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLLLLR</td><td>LLLLLRRRRL</td><td>21</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLLR</td><td>LLLLLRRL</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLLRLL</td><td>LLLLLRRLRR</td><td>17</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLLRR</td><td>LLLLLRRLL</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLLRRR</td><td>LLLLLRRLLL</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLRL</td><td>LLLLLRLR</td><td>42</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLRLR</td><td>LLLLLRLRL</td><td>25</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRLRLRR</td><td>LLLLLRLRLL</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRLL</td><td>LLLLLLRR</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRLLLL</td><td>LLLLLLRRRR</td><td>20</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRLLR</td><td>LLLLLLRRL</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRLLRR</td><td>LLLLLLRRLL</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRLRL</td><td>LLLLLLRLR</td><td>24</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRLRLR</td><td>LLLLLLRLRL</td><td>18</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRRLL</td><td>LLLLLLLRR</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRRLLR</td><td>LLLLLLLRRL</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRRLRL</td><td>LLLLLLLRLR</td><td>17</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>RRRRRRRRLL</td><td>LLLLLLLLRR</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div></details><h3>A 5,000-move cross-check</h3>
+<p>Two rules first reach side 22 exactly 66 moves after side 21, with identical turns. Both crossings read 65 distinct cells. The histories are different.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tim’s word</th>
+<th style="text-align:right">T(21)</th>
+<th style="text-align:right">T(22)</th>
+<th>First eight reads</th>
+<th style="text-align:right">Writes on those cells during the wait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RLLRRLL</code></td>
+<td style="text-align:right">4,175</td>
+<td style="text-align:right">4,241</td>
+<td><code>00210011</code></td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td><code>RLLRRLLRR</code></td>
+<td style="text-align:right">4,881</td>
+<td style="text-align:right">4,947</td>
+<td><code>00220022</code></td>
+<td style="text-align:right">30</td>
+</tr>
+</tbody>
+</table></div>
+<p>Run <code>python3 code/small.py</code>. It uses Tim’s literal words and needs no data files. The two paths separate a match in turns from a match in the underlying colours and earlier writes.</p>
+<h2>A longer test of five candidates</h2>
+<p>After the uniform screen we chose the five longest streaks and the two isolated original-path matches for <a href="followup.txt">a selected follow-up</a>. We carried forward the last observed inset in each streak. Tim’s final side at 100 billion moves was already public. The new test concerned the intermediate clocks, turns, colours and writes.</p>
+<p><img src="streaks.png" alt="The five selected rules, with their earlier matches in green and 48 later matches in blue." /></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tim’s word</th>
+<th style="text-align:right">Inset d</th>
+<th>Predicted moves</th>
+<th style="text-align:right">Longest streak by 10 billion</th>
+<th style="text-align:right">New matches / completed pairs to 100 billion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RLLLLRRRRR</code></td>
+<td style="text-align:right">10</td>
+<td>4s − 42</td>
+<td style="text-align:right">42</td>
+<td style="text-align:right">16/16</td>
+</tr>
+<tr>
+<td><code>RLLRRLLRRR</code></td>
+<td style="text-align:right">7</td>
+<td>4s − 30</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">8/8</td>
+</tr>
+<tr>
+<td><code>RLLRRLLLLR</code></td>
+<td style="text-align:right">15</td>
+<td>4s − 62</td>
+<td style="text-align:right">25</td>
+<td style="text-align:right">12/12</td>
+</tr>
+<tr>
+<td><code>RLLRRR</code></td>
+<td style="text-align:right">9</td>
+<td>4s − 38</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">6/6</td>
+</tr>
+<tr>
+<td><code>RLLRRRRLLR</code></td>
+<td style="text-align:right">5</td>
+<td>4s − 22</td>
+<td style="text-align:right">18</td>
+<td style="text-align:right">6/6</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five streaks continued through <strong>48 of 48</strong> new pairs. The two short cases above produced <strong>zero</strong> further matches in 57 and 7 completed pairs respectively. One further odd entry remained open. Counts use only odd arrivals after ten billion. These are selected trajectories with dependent observations. They cannot estimate a success probability for the entire census.</p>
+<h2 id="replay">A proposed joint check</h2>
+<p>The best candidate for independent replay is <strong><code>RLLLLRRRRR</code></strong>, one R longer than the original. Its inset changed early, then held at 10 for <strong>58 consecutive pairs</strong>, from 33→34 through 147→148. For Tim’s R-first walk, with east and north positive, the final check is a northward landing at <code>(−53,73)</code> on move <strong>55,329,651,274</strong>, followed by a southward landing at <code>(74,−74)</code> on move <strong>55,329,651,820</strong>. The gap is <strong>546</strong>. Of 545 departure cells, only two should receive a write during the preceding wait, on moves 55,329,650,418 and 55,329,651,272.</p>
+<p>An independent run could log the first arrivals and the two departures, then compare with the <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/data/later-windows.csv">recorded windows</a>. A useful joint next experiment would fix the five insets before extending any runs, then log the first failed condition separately for the return pose, the boundary colours and the waiting writes. A failure could explain why one regime gives way to another.</p>
+<p><strong>Contributions.</strong> Tim McNamara (timClicks) published the <a href="https://github.com/timClicks/turmite-autoresearch/tree/9f933d66bcbdf405a81095a7c95a655773cf95b4/experiments/active/2026-11-survivor-slow-growers">census and slow-growth classification</a> and drew attention to the original rule. Liam Welsh (lcww1) prepared this draft, the crossing analysis, Lean results and comparative runs. The proposed collaboration is open for Tim’s review.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/METHODS.md">Methods and reproducibility</a> · <a href="data/observations.zip">Raw observations</a> · <a href="control/rllllrrrr-trillion-evidence.zip">One-trillion-move control archive</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/lean/PairedGrowth.lean">Formal proof</a></p>
+</main><footer><a href="../../">Turmite Field Atlas</a> · Liam Welsh · 13 December 2026</footer></body></html>

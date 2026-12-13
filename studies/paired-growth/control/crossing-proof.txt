@@ -1,0 +1,16 @@
+How a prepared edge gives a 4s−18 crossing
+Atlas convention LRRRRLLLL, with east and north positive
+
+Claim. Let s=2n+1 with n≥10. Suppose the head is at (n−8,n) facing north at T(s), the first time the longer inclusive side of the visited rectangle reaches s. Suppose further that its vertical range is [−n,n] and its horizontal range has left end −n and right end b≤n−1. Require the following initial colours, where the four-digit strings specify reads in departure order. First visits prescribe the corresponding initial colours. The one revisit is checked below.
+
+    0021  (0011)^(n−5)  0002  (1001)^(n−1)  10
+
+Under these conditions the next increase takes 4s−18 moves and the head arrives at (−n−1,−n−1) facing south. For path timing alone it suffices to produce the same turns at every departure, including the revisit.
+
+Proof. A zero turns left and 1 and 2 turn right. Starting north, 0021 and 0011 each give LLRR. From (x,n) this visits (x,n), (x−1,n), (x−1,n−1), (x−2,n−1) and lands two units west facing north. After n−4 such blocks the head is at (−n,n). The corner word 0002 gives LLLR, visiting (−n,n), (−n−1,n), (−n−1,n−1), (−n,n−1). The last of these was the last departure of the preceding block with colour 1 and has just become 2. This is the only repeated departure cell. The corner lands at (−n,n−2), facing south.
+
+Each 1001 gives RLLR from (−n,y) and visits (−n,y), (−n−1,y), (−n−1,y−1), (−n,y−1), then lands two cells south. The n−1 blocks finish at (−n,−n). The final 10 gives RL via (−n−1,−n) to (−n−1,−n−1). Until this last move the height is s and the width is at most b+n+2≤s. Thus this is the first landing at side s+1. The length is 4(n−4)+4+4(n−1)+2 = 8n−14 = 4s−18. There are 8n−15 distinct departure cells.
+
+What the crossing prepares. For the next value n+1 the required rows are y=n+1 and y=n and the columns x=−n−1 and x=−n−2. The crossing just proved writes 1 on row y=n from x=n−8 down to −n−1 and on column x=−n−1 from y=n through −n. Their union has 4n−6 cells. Each contributes the correct first-read colour to the next route except (n−8,n), which needs 2. The two outer lines were beyond the old visited rectangle and are still blank. The last landing (−n−1,−n−1) is also blank, and its first departure writes the required 1. The new top-right approach, if it arrives through (n−8,n) reading 1 then (n−7,n) reading 0 and lands facing north, makes the missing increment. This proves the two discrepancies at the even landing for the stated exact word. It proves transfer to the next crossing conditional on that approach, the next box bounds, and preservation of the other required colours until entry. Timing alone does not imply the exact word. The waiting time for a suitable approach remains a separate question.
+
+The accompanying geometry.py instantiates the coordinates, unique revisit, sizes and exact colour transfer for n=10 through 120. For the specific n=62 transition it compares the next route's 489 cells with the actual T(126) board. All formulas are about physical moves of one ant.

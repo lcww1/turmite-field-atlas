@@ -1,0 +1,7 @@
+RLLLLRRRR in Tim's convention, LRRRRLLLL in the atlas. Coordinates east/north. 12 December 2026.
+
+Proposed test from the unedited side-126 arrival. The source campaign stopped at T(126), and Tim's published side measure is 126 at 100 billion. This hypothesis uses the recorded side-126 board and the earlier crossings. Clock predictions refer to first visits of the maximum inclusive side, with a visit counted on landing.
+
+Let T(s) denote the first arrival at side s. I predict side 127 first appears at (55,63) heading north, and side 128 follows exactly 490 moves later at (-64,-64) heading south. Predict turns (LLRR)^59 LLLR (RLLR)^62 RL. Separately predict the raw word 0021 (0011)^58 0002 (1001)^62 10, with exponents denoting repetition. Score time, pose, turns and colours separately. If the arrival is outside a finite run, report it as censored.
+
+The 489 distinct first-read cells of that candidate path have just two discrepancies at T(126). The entry at (-63,-63) then holds 0 and needs 1. The cell (54,62) holds 1 and needs 2. Test whether these are the only two cells written from T(126) inclusive to T(127) exclusive in that set, once each at T(126) and T(127)-2. A write that eventually restores its initial colour counts as an intervening write. This is a prospective conjecture about the next natural path.
