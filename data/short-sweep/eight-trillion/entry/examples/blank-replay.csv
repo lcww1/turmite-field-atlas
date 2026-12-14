@@ -1,0 +1,8 @@
+id,stage,guard,changes,verdict,first_failure,failure_x,failure_y,failure_read,copies_before_test,read_checks
+07-5,landmark,861,1,permanent,0,,,,1,5714
+41-5,follow,1840,1,permanent,0,,,,1,20440
+10-3,follow,3305,1,break,6,-948,-697,4,0,0
+10-3,follow,3305,2,permanent,0,,,,0,103880
+15-3,follow,3614,1,break,2,751,-1235,4,0,0
+15-3,follow,3614,6,break,545,747,-1238,2,0,0
+15-3,follow,3614,7,permanent,0,,,,1,105524

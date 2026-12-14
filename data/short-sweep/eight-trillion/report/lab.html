@@ -1,0 +1,14 @@
+<figure class="lab" id="construction">
+<div class="stage"><svg id="walk" viewBox="0 0 420 450" role="img" aria-label="The exact square-lattice path"></svg></div>
+<div class="panel"><div class="kicker">Explore the proof</div>
+<h3>How a 64-step strip fits</h3>
+<p>The ant starts at the origin, facing north. Each added strip lifts the upper excursions four cells while preserving the final pose. Move through one period to see how the ant crosses the joins.</p>
+<div class="slider"><label for="bands">Inserted strips <i>k</i></label><output id="count" for="bands">1</output></div>
+<input id="bands" type="range" min="0" max="6" value="1" step="1">
+<div class="slider"><label for="clock">Moves</label><output id="position" for="clock"></output></div>
+<input id="clock" type="range" min="0" max="336" value="336" step="1">
+<div class="tools"><button id="start">Start</button><button id="back" aria-label="One move back">−1</button><button id="next" aria-label="One move forward">+1</button><button id="finish">End</button></div>
+<div class="slider"><label for="layer">Show</label><select id="layer"><option value="path">Path and joins</option><option value="colours">Cell colours</option></select></div>
+<p id="identity" aria-live="polite"></p><p id="readout"></p>
+</div>
+<figcaption id="legend"></figcaption></figure>

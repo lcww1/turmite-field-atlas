@@ -1,0 +1,4 @@
+mode,later_targets,paired_cases,informative_parents,pairs,edit_wins,length_wins,edit_concordance,length_concordance,difference,equal_parent_edit,equal_parent_length,equal_parent_difference,omit_min,omit_max,lower,upper,undefined_draws,verdict,reason
+primary,0,0,0,0,0.0,0.0,,,,,,,,,,,20000,inconclusive,fewer than 16 paired cases | fewer than 12 informative parents | undefined interval
+competing_as_negative,0,0,0,0,0.0,0.0,,,,,,,,,,,20000,inconclusive,fewer than 16 paired cases | fewer than 12 informative parents | undefined interval
+blocked_and_missing,0,0,0,0,0.0,0.0,,,,,,,,,,,20000,inconclusive,fewer than 16 paired cases | fewer than 12 informative parents | undefined interval

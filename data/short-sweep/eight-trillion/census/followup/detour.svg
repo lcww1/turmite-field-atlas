@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 646" width="1320" height="646" role="img" aria-labelledby="title desc">
+<title id="title">Where the eight extra moves came from</title><desc id="desc">At the third visit to cell (97,33) after side 406, the head turns west instead of east, circles two adjacent squares and takes the projected eastward step after eight extra moves.</desc>
+<rect width="1320" height="646" fill="#fafaf6"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="47" text-anchor="start" font-size="32" font-weight="700" fill="#193645">Where the eight extra moves came from</text>
+<text x="36" y="79" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">Eleven letters, gap 3, K = 4. The first five read mismatches at one site preserve the turns. The sixth changes a turn.</text>
+<rect x="52" y="117" width="23" height="5" fill="#a64218" rx="2"/>
+<text x="85" y="125" text-anchor="start" font-size="17" font-weight="600" fill="#193645">First loop</text>
+<rect x="243" y="117" width="23" height="5" fill="#234868" rx="2"/>
+<text x="276" y="125" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Second loop</text>
+<rect x="454" y="117" width="23" height="5" fill="#006c5e" rx="2"/>
+<text x="487" y="125" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Step east</text>
+<text x="136" y="525" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">96</text>
+<rect x="136" y="168" width="1" height="332" fill="#b4c7c7" rx="0"/>
+<text x="316" y="525" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">97</text>
+<rect x="316" y="168" width="1" height="332" fill="#b4c7c7" rx="0"/>
+<text x="496" y="525" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">98</text>
+<rect x="496" y="168" width="1" height="332" fill="#b4c7c7" rx="0"/>
+<text x="81" y="489" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">32</text>
+<rect x="117" y="483" width="400" height="1" fill="#b4c7c7" rx="0"/>
+<text x="81" y="341" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">33</text>
+<rect x="117" y="335" width="400" height="1" fill="#b4c7c7" rx="0"/>
+<text x="81" y="193" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">34</text>
+<rect x="117" y="187" width="400" height="1" fill="#b4c7c7" rx="0"/>
+<path d="M316 340 L136 340" fill="none" stroke="#a64218" stroke-linecap="round" stroke-width="5"/>
+<path d="M215.0 340.0 l18.0 -8.0 l0.0 16.0 Z" fill="#a64218"/>
+<path d="M136 335 L136 483" fill="none" stroke="#a64218" stroke-linecap="round" stroke-width="5"/>
+<path d="M136.0 420.0 l-8.0 -18.0 l16.0 -0.0 Z" fill="#a64218"/>
+<path d="M136 483 L316 483" fill="none" stroke="#a64218" stroke-linecap="round" stroke-width="5"/>
+<path d="M237.0 483.0 l-18.0 8.0 l0.0 -16.0 Z" fill="#a64218"/>
+<path d="M316 483 L316 335" fill="none" stroke="#a64218" stroke-linecap="round" stroke-width="5"/>
+<path d="M316.0 398.0 l8.0 18.0 l-16.0 -0.0 Z" fill="#a64218"/>
+<path d="M316 330 L136 330" fill="none" stroke="#234868" stroke-linecap="round" stroke-width="5"/>
+<path d="M215.0 330.0 l18.0 -8.0 l0.0 16.0 Z" fill="#234868"/>
+<path d="M136 335 L136 187" fill="none" stroke="#234868" stroke-linecap="round" stroke-width="5"/>
+<path d="M136.0 250.0 l8.0 18.0 l-16.0 -0.0 Z" fill="#234868"/>
+<path d="M136 187 L316 187" fill="none" stroke="#234868" stroke-linecap="round" stroke-width="5"/>
+<path d="M237.0 187.0 l-18.0 8.0 l0.0 -16.0 Z" fill="#234868"/>
+<path d="M316 187 L316 335" fill="none" stroke="#234868" stroke-linecap="round" stroke-width="5"/>
+<path d="M316.0 272.0 l-8.0 -18.0 l16.0 -0.0 Z" fill="#234868"/>
+<path d="M316 335 L496 335" fill="none" stroke="#006c5e" stroke-linecap="round" stroke-width="5"/>
+<path d="M417.0 335.0 l-18.0 8.0 l0.0 -16.0 Z" fill="#006c5e"/>
+<circle cx="136" cy="483" fill="#fafaf6" r="5" stroke="#193645" stroke-width="2"/>
+<circle cx="136" cy="335" fill="#fafaf6" r="5" stroke="#193645" stroke-width="2"/>
+<circle cx="136" cy="187" fill="#fafaf6" r="5" stroke="#193645" stroke-width="2"/>
+<circle cx="316" cy="483" fill="#fafaf6" r="5" stroke="#193645" stroke-width="2"/>
+<circle cx="316" cy="335" fill="#193645" r="11" stroke="#193645" stroke-width="2"/>
+<circle cx="316" cy="187" fill="#fafaf6" r="5" stroke="#193645" stroke-width="2"/>
+<circle cx="496" cy="335" fill="#fafaf6" r="5" stroke="#193645" stroke-width="2"/>
+<text x="226" y="267" text-anchor="middle" font-size="24" font-weight="700" fill="#234868">2</text>
+<text x="226" y="419" text-anchor="middle" font-size="24" font-weight="700" fill="#a64218">1</text>
+<text x="337" y="314" text-anchor="start" font-size="16" font-weight="600" fill="#193645">(97, 33)</text>
+<text x="354" y="213" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">Faces south</text>
+<path d="M354 226 v41 m-6 -8 l6 8 l6 -8" stroke="#47636c" stroke-width="2" fill="none"/>
+<text x="650" y="128" text-anchor="start" font-size="22" font-weight="700" fill="#193645">First three reads at (97, 33)</text>
+<text x="650" y="180" text-anchor="start" font-size="16" font-weight="600" fill="#47636c">Starting side</text>
+<text x="873" y="180" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">Expected</text>
+<text x="1032" y="180" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">Observed</text>
+<text x="1208" y="180" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">Turn 3</text>
+<rect x="650" y="194" width="613" height="1" fill="#b4c7c7" rx="0"/>
+<text x="650" y="228" text-anchor="start" font-size="19" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">404</text>
+<text x="873" y="228" text-anchor="middle" font-size="19" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">8  9  10</text>
+<text x="1032" y="228" text-anchor="middle" font-size="19" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">9  10  0</text>
+<text x="1208" y="228" text-anchor="middle" font-size="19" font-weight="600" fill="#193645">L → L</text>
+<rect x="650" y="249" width="613" height="1" fill="#b4c7c7" rx="0"/>
+<text x="650" y="283" text-anchor="start" font-size="19" font-weight="600" fill="#a64218" font-family="Menlo,Consolas,monospace">406</text>
+<text x="873" y="283" text-anchor="middle" font-size="19" font-weight="600" fill="#a64218" font-family="Menlo,Consolas,monospace">0  1  2</text>
+<text x="1032" y="283" text-anchor="middle" font-size="19" font-weight="600" fill="#a64218" font-family="Menlo,Consolas,monospace">1  2  3</text>
+<text x="1208" y="283" text-anchor="middle" font-size="19" font-weight="600" fill="#a64218">L → R</text>
+<text x="650" y="351" text-anchor="start" font-size="21" font-weight="700" fill="#193645">After 31,376,187,418 moves</text>
+<text x="650" y="390" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">The head faces south. Reading 3 sends it west.</text>
+<text x="650" y="420" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">It makes two four-move loops before taking</text>
+<text x="650" y="450" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">the eastward step. The remaining 3,959 reads</text>
+<text x="650" y="480" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">then agree with the projected sequence.</text>
+<rect x="36" y="555" width="1246" height="1" fill="#b4c7c7" rx="0"/>
+<text x="36" y="589" text-anchor="start" font-size="17" font-weight="600" fill="#193645">On a copy of the side-404 field, changing only (97, 33) from 9 to 8 removes both loops. Side 407 arrives eight moves earlier.</text>
+<text x="36" y="620" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">This is a local test on an edited state. The blank walk is the one with both loops.</text>
+</g></svg>

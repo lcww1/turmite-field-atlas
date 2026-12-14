@@ -15,15 +15,24 @@ async function table(name, expected) {
 }
 
 async function init() {
-  const [words, highways, results, exits, doubles] = await Promise.all([
+  const [words, highways, results, exits, doubles, deeper] = await Promise.all([
     table('rules', 236), table('highways', 45),
     table('trillion/late/comparison', 95), table('trillion/late/highways', 3),
-    table('two-trillion/forecast/analysis/tables/endpoint', 92)
+    table('two-trillion/forecast/analysis/tables/endpoint', 92),
+    table('eight-trillion/depth/analysis/tables/endpoint', 66)
   ]);
   const follow = new Map(results.map(r => [r.rule, r]));
   const late = new Map(exits.map(r => [r.rule, r.period]));
   const extended = new Map(doubles.map(r => [r.rule, r]));
   if (extended.get('LLRRRLRR')?.regime !== 'highway') throw new Error('2T exit');
+  const toEight = new Map();
+  for (const row of deeper) {
+    if (row.regime !== 'compact' || extended.get(row.rule)?.regime !== 'compact') throw new Error('8T cohort');
+    if (!toEight.has(row.rule)) toEight.set(row.rule, new Map());
+    toEight.get(row.rule).set(row.horizon, Number(row.beta));
+  }
+  if (toEight.size !== 22 || [...toEight.values()].some(m =>
+    !['2', '4', '8'].every(t => Number.isFinite(m.get(t))))) throw new Error('8T endpoints');
   late.set('LLRRRLRR', '1940');
   const periods = new Map(highways.map(row => [row.rule, row.period]));
   const byId = id => document.getElementById(id);
@@ -43,6 +52,7 @@ async function init() {
       if (filter === 'cohort') return follow.has(row.rule);
       if (filter === 'finish') return follow.get(row.rule)?.status === 'complete';
       if (filter === 'finish2') return extended.get(row.rule)?.regime === 'compact';
+      if (filter === 'finish8') return toEight.has(row.rule);
       if (filter === 'proof') return ['LRRRRLLR', 'LRRRLR'].includes(row.rule);
       if (filter === 'changes') return row.baseline !== row.display;
       if (filter === 'interim') return row.baseline !== row.display || (row.stage1 && row.stage1 !== row.baseline);
@@ -82,6 +92,14 @@ async function init() {
           more.href = 'two-trillion/#endpoints';
           more.textContent = '2T β ' + Number(last.doubling_beta).toFixed(5);
           cell.append(document.createElement('br'), more);
+          const horizons = toEight.get(row.rule);
+          if (horizons) {
+            const lab = document.createElement('a');
+            lab.href = 'eight-trillion/?rule=' + row.rule + '#depth-lab';
+            lab.append('4T β ' + horizons.get('4').toFixed(5), document.createElement('br'),
+                       '8T β ' + horizons.get('8').toFixed(5));
+            cell.append(document.createElement('br'), lab);
+          }
         }
       } else {
         cell.textContent = '—';

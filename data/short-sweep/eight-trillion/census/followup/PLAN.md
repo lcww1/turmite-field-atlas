@@ -1,0 +1,7 @@
+# Exploratory matched follow-up on gap three
+
+At length 11 the cyclic rule LLLLLLLRLLR already has a known highway and two square exclusions. In the new measurements through 100 billion, K = 0–3 all have a last-decade side slope below 0.10. K = 4 grew from 272 to 469, giving a slope above 0.225. Both it and its nearest preceding phase K = 3 fit the old board. This follow-up was chosen after these measurements and before extending either phase.
+
+Restart the two words LLLLRLLRLLL (K = 3) and LLLRLLRLLLL (K = 4) together from blank, in atlas orientation, through one trillion. Compare all six common power-of-ten states with the census before assessing the extra decade. Use the same logarithmic side slope and 0.20 cutoff. Ask whether they still differ in the decade from 100 billion to one trillion. Also compare the area slopes, first side arrivals, longest waits and rolling decade ratios. Sample the same physical clocks at both phases, from one million to one trillion using three significant digits, and record the first arrival at every side reached. The rolling windows overlap. Treat them as trajectory descriptions.
+
+Use one core with two bounded 8,192 by 8,192 planes. Stop at the first guard rather than use periodic boundaries. A resource stop only supplies a lower bound on an unfinished interval. This is a descriptive side-history test. No new highway or non-highway claim follows from it. Do not replace these starts or revise their 100-billion census labels.

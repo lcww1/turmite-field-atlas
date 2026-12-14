@@ -1,0 +1,6 @@
+✔ [2/5] Built Trajectory (738ms)
+✔ [3/5] Built Band (1.3s)
+ℹ [4/5] Built Family (682ms)
+info: Family.lean:308:0: 'Strip.eight_letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Family.lean:309:0: 'Strip.full_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5 jobs).

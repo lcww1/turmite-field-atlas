@@ -1,0 +1,537 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 742" width="1320" height="742" role="img" aria-labelledby="title desc">
+<title id="title">Two minority turns, 115 starting colours</title><desc id="desc">Ten cyclic families at lengths eleven and twelve, in order of the shorter gap between right turns. Each column selects the initial background. Every value is in census.csv.</desc>
+<rect width="1320" height="742" fill="#fafaf6"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="47" text-anchor="start" font-size="32" font-weight="700" fill="#193645">Two minority turns, 115 starting colours</text>
+<text x="36" y="79" text-anchor="start" font-size="19" font-weight="400" fill="#47636c">Each row shows one cyclic rule. K rotates it left by that many places, selecting the starting colour.</text>
+<rect x="36" y="103" width="20" height="20" fill="#234868" rx="3"/>
+<text x="66" y="119" text-anchor="start" font-size="17" font-weight="600" fill="#193645">S   Slow  (61)</text>
+<rect x="270" y="103" width="20" height="20" fill="#006c5e" rx="3"/>
+<text x="300" y="119" text-anchor="start" font-size="17" font-weight="600" fill="#193645">G   Growing  (43)</text>
+<rect x="536" y="103" width="20" height="20" fill="#a64218" rx="3"/>
+<text x="566" y="119" text-anchor="start" font-size="17" font-weight="600" fill="#193645">H   Highway  (11)</text>
+<path fill="#193645" d="M814 103 h18 v18 Z"/>
+<text x="844" y="119" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Beyond the earlier 32,768-square board</text>
+<text x="36" y="162" text-anchor="start" font-size="16" font-weight="600" fill="#193645">Cyclic rule</text>
+<text x="171" y="162" text-anchor="start" font-size="16" font-weight="600" fill="#193645">Gap</text>
+<text x="220" y="162" text-anchor="start" font-size="16" font-weight="600" fill="#193645">Sample</text>
+<text x="341" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 0</text>
+<text x="423" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 1</text>
+<text x="505" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 2</text>
+<text x="587" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 3</text>
+<text x="669" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 4</text>
+<text x="751" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 5</text>
+<text x="833" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 6</text>
+<text x="915" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 7</text>
+<text x="997" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 8</text>
+<text x="1079" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 9</text>
+<text x="1161" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 10</text>
+<text x="1243" y="162" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">K 11</text>
+<text x="36" y="202" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLLLRR</text>
+<text x="186" y="202" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">1</text>
+<text x="220" y="202" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">earlier</text>
+<g><title>LLLLLLLLLRR · slow · 0.0669467896 · earlier</title>
+<rect x="302" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="341" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLLLLLLLRRL · slow · 0.0492180227 · earlier</title>
+<rect x="384" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="423" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLLLLLRRLL · slow · 0.0492180227 · earlier</title>
+<rect x="466" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="505" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLLLLRRLLL · slow · 0.0321846834 · earlier</title>
+<rect x="548" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="587" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLLRRLLLL · slow · 0.0321846834 · earlier</title>
+<rect x="630" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="669" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLRRLLLLL · slow · 0.0321846834 · earlier</title>
+<rect x="712" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="751" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLRRLLLLLL · slow · 0.0474246499 · earlier</title>
+<rect x="794" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="833" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLRRLLLLLLL · slow · 0.0621479067 · earlier</title>
+<rect x="876" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="915" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LRRLLLLLLLL · slow · 0.0000000000 · earlier</title>
+<rect x="958" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="997" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.00</text>
+</g>
+<g><title>LLRRRRRRRRR · slow · 0.0579919470 · earlier</title>
+<rect x="1040" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1079" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LRRRRRRRRRL · slow · 0.0621479067 · earlier</title>
+<rect x="1122" y="177" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1161" y="202" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<text x="36" y="246" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLLRLR</text>
+<text x="186" y="246" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">2</text>
+<text x="220" y="246" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">new</text>
+<g><title>LLLLLLLLRLR · slow · 0.0532455120 · new</title>
+<rect x="302" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="341" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLLLLLRLRL · slow · 0.0532455120 · new</title>
+<rect x="384" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="423" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLLLLRLRLL · slow · 0.0532455120 · new</title>
+<rect x="466" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="505" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLLLRLRLLL · slow · 0.0511525224 · new</title>
+<rect x="548" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="587" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLLRLRLLLL · slow · 0.0511525224 · new</title>
+<rect x="630" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="669" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LLLRLRLLLLL · slow · 0.1058037262 · new</title>
+<rect x="712" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="751" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.11</text>
+</g>
+<g><title>LLRLRLLLLLL · slow · 0.0474246499 · new</title>
+<rect x="794" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="833" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LRLRLLLLLLL · slow · 0.0843208857 · new</title>
+<rect x="876" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="915" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.08</text>
+</g>
+<g><title>LRLRRRRRRRR · slow · 0.0558578175 · new</title>
+<rect x="958" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="997" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LRLLLLLLLLR · growing · 0.5000291265 · new</title>
+<rect x="1040" y="221" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1102 224 h13 v13 Z"/>
+<text x="1079" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRRRRRRRRLR · slow · 0.0669467896 · new</title>
+<rect x="1122" y="221" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1161" y="246" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<text x="36" y="290" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLRLLR</text>
+<text x="186" y="290" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">3</text>
+<text x="220" y="290" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">new</text>
+<g><title>LLLLLLLRLLR · slow · 0.0687158124 · new</title>
+<rect x="302" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="341" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLLLLLRLLRL · slow · 0.0746336183 · new</title>
+<rect x="384" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="423" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLLLLRLLRLL · slow · 0.0911400474 · new</title>
+<rect x="466" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="505" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.09</text>
+</g>
+<g><title>LLLLRLLRLLL · slow · 0.0774122233 · new</title>
+<rect x="548" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="587" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.08</text>
+</g>
+<g><title>LLLRLLRLLLL · growing · 0.2366039387 · new</title>
+<rect x="630" y="265" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="669" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.24</text>
+</g>
+<g><title>LLRLLRLLLLL · highway · 18 · new</title>
+<rect x="712" y="265" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="751" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 18</text>
+</g>
+<g><title>LRLLRLLLLLL · slow · 0.0662862656 · new</title>
+<rect x="794" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="833" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LRRLRRRRRRR · slow · 0.0918786357 · new</title>
+<rect x="876" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="915" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.09</text>
+</g>
+<g><title>LLRLLLLLLLR · growing · 0.4999782281 · new</title>
+<rect x="958" y="265" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1020 268 h13 v13 Z"/>
+<text x="997" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLLLLRL · growing · 0.4999765659 · new</title>
+<rect x="1040" y="265" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1102 268 h13 v13 Z"/>
+<text x="1079" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRRRRRRRLRR · slow · 0.0717992924 · new</title>
+<rect x="1122" y="265" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1161" y="290" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<text x="36" y="334" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLRLLLR</text>
+<text x="186" y="334" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">4</text>
+<text x="220" y="334" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">new</text>
+<g><title>LLLLLLRLLLR · growing · 0.3338737250 · new</title>
+<rect x="302" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="341" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLLLRLLLRL · growing · 0.3224818949 · new</title>
+<rect x="384" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="423" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.32</text>
+</g>
+<g><title>LLLLRLLLRLL · highway · 420 · new</title>
+<rect x="466" y="309" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="505" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 420</text>
+</g>
+<g><title>LLLRLLLRLLL · highway · 52 · new</title>
+<rect x="548" y="309" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="587" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 52</text>
+</g>
+<g><title>LLRLLLRLLLL · highway · 276 · new</title>
+<rect x="630" y="309" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="669" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 276</text>
+</g>
+<g><title>LRLLLRLLLLL · growing · 0.3315273101 · new</title>
+<rect x="712" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="751" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LRRRLRRRRRR · growing · 0.3432527032 · new</title>
+<rect x="794" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="833" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.34</text>
+</g>
+<g><title>LLLRLLLLLLR · growing · 0.3251964803 · new</title>
+<rect x="876" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="915" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLRLLLLLLRL · growing · 0.5000073229 · new</title>
+<rect x="958" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1020 312 h13 v13 Z"/>
+<text x="997" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLLLRLL · growing · 0.4999765659 · new</title>
+<rect x="1040" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1102 312 h13 v13 Z"/>
+<text x="1079" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRRRRRRLRRR · growing · 0.3262069832 · new</title>
+<rect x="1122" y="309" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="1161" y="334" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<text x="36" y="378" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLRLLLLR</text>
+<text x="186" y="378" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">5</text>
+<text x="220" y="378" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">earlier</text>
+<g><title>LLLLLRLLLLR · growing · 0.3301863770 · earlier</title>
+<rect x="302" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="341" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLLRLLLLRL · highway · 68 · earlier</title>
+<rect x="384" y="353" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="423" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 68</text>
+</g>
+<g><title>LLLRLLLLRLL · highway · 1152 · earlier</title>
+<rect x="466" y="353" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="505" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 1152</text>
+</g>
+<g><title>LLRLLLLRLLL · growing · 0.4999709550 · earlier</title>
+<rect x="548" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M610 356 h13 v13 Z"/>
+<text x="587" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLRLLLL · growing · 0.3379653899 · earlier</title>
+<rect x="630" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="669" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.34</text>
+</g>
+<g><title>LRRRRLRRRRR · growing · 0.3341727787 · earlier</title>
+<rect x="712" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="751" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLLRLLLLLR · highway · 396 · earlier</title>
+<rect x="794" y="353" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="833" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 396</text>
+</g>
+<g><title>LLLRLLLLLRL · growing · 0.3307297807 · earlier</title>
+<rect x="876" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="915" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLRLLLLLRLL · growing · 0.4999782281 · earlier</title>
+<rect x="958" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1020 356 h13 v13 Z"/>
+<text x="997" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLLRLLL · growing · 0.3346150674 · earlier</title>
+<rect x="1040" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="1079" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LRRRRRLRRRR · growing · 0.3295932356 · earlier</title>
+<rect x="1122" y="353" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="1161" y="378" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<text x="36" y="440" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLLLLRR</text>
+<text x="186" y="440" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">1</text>
+<text x="220" y="440" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">earlier</text>
+<g><title>LLLLLLLLLLRR · slow · 0.0347621063 · earlier</title>
+<rect x="302" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="341" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLLLLLLRRL · slow · 0.0347621063 · earlier</title>
+<rect x="384" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="423" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLLLLLRRLL · slow · 0.0347621063 · earlier</title>
+<rect x="466" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="505" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLLLLRRLLL · slow · 0.0347621063 · earlier</title>
+<rect x="548" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="587" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLLLRRLLLL · slow · 0.0347621063 · earlier</title>
+<rect x="630" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="669" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LLLLLRRLLLLL · slow · 0.0669467896 · earlier</title>
+<rect x="712" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="751" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLLLRRLLLLLL · slow · 0.0669467896 · earlier</title>
+<rect x="794" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="833" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLLRRLLLLLLL · slow · 0.0669467896 · earlier</title>
+<rect x="876" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="915" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLRRLLLLLLLL · slow · 0.0321846834 · earlier</title>
+<rect x="958" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="997" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LRRLLLLLLLLL · slow · 0.0000000000 · earlier</title>
+<rect x="1040" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1079" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.00</text>
+</g>
+<g><title>LLRRRRRRRRRR · slow · 0.0299632234 · earlier</title>
+<rect x="1122" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1161" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.03</text>
+</g>
+<g><title>LRRRRRRRRRRL · slow · 0.0000000000 · earlier</title>
+<rect x="1204" y="415" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1243" y="440" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.00</text>
+</g>
+<text x="36" y="484" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLLLRLR</text>
+<text x="186" y="484" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">2</text>
+<text x="220" y="484" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">new</text>
+<g><title>LLLLLLLLLRLR · slow · 0.0606978404 · new</title>
+<rect x="302" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="341" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLLLLLRLRL · slow · 0.0606978404 · new</title>
+<rect x="384" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="423" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLLLLRLRLL · slow · 0.0395085413 · new</title>
+<rect x="466" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="505" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.04</text>
+</g>
+<g><title>LLLLLLRLRLLL · slow · 0.0593140012 · new</title>
+<rect x="548" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="587" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLLRLRLLLL · slow · 0.0579919470 · new</title>
+<rect x="630" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="669" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLRLRLLLLL · slow · 0.0579919470 · new</title>
+<rect x="712" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="751" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLRLRLLLLLL · slow · 0.0000000000 · new</title>
+<rect x="794" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="833" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.00</text>
+</g>
+<g><title>LLRLRLLLLLLL · slow · 0.0927540532 · new</title>
+<rect x="876" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="915" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.09</text>
+</g>
+<g><title>LRLRLLLLLLLL · slow · 0.0000000000 · new</title>
+<rect x="958" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="997" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.00</text>
+</g>
+<g><title>LRLRRRRRRRRR · slow · 0.0532455120 · new</title>
+<rect x="1040" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1079" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LRLLLLLLLLLR · slow · 0.0532455120 · new</title>
+<rect x="1122" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1161" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.05</text>
+</g>
+<g><title>LRRRRRRRRRLR · slow · 0.0377885609 · new</title>
+<rect x="1204" y="459" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1243" y="484" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.04</text>
+</g>
+<text x="36" y="528" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLLRLLR</text>
+<text x="186" y="528" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">3</text>
+<text x="220" y="528" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">earlier</text>
+<g><title>LLLLLLLLRLLR · slow · 0.0558578175 · earlier</title>
+<rect x="302" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="341" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLLLLRLLRL · slow · 0.0644579892 · earlier</title>
+<rect x="384" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="423" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLLLRLLRLL · slow · 0.0638644880 · earlier</title>
+<rect x="466" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="505" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLLLRLLRLLL · slow · 0.0380900496 · earlier</title>
+<rect x="548" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="587" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.04</text>
+</g>
+<g><title>LLLLRLLRLLLL · slow · 0.0579919470 · earlier</title>
+<rect x="630" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="669" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLLRLLRLLLLL · slow · 0.0561159420 · earlier</title>
+<rect x="712" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="751" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LLRLLRLLLLLL · highway · 18 · earlier</title>
+<rect x="794" y="503" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="833" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 18</text>
+</g>
+<g><title>LRLLRLLLLLLL · slow · 0.0589778600 · earlier</title>
+<rect x="876" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="915" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<g><title>LRRLRRRRRRRR · slow · 0.0725506671 · earlier</title>
+<rect x="958" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="997" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.07</text>
+</g>
+<g><title>LLRLLLLLLLLR · growing · 0.4999675911 · earlier</title>
+<rect x="1040" y="503" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1102 506 h13 v13 Z"/>
+<text x="1079" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLLLLLRL · growing · 0.5003204279 · earlier</title>
+<rect x="1122" y="503" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1184 506 h13 v13 Z"/>
+<text x="1161" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRRRRRRRRLRR · slow · 0.0632818355 · earlier</title>
+<rect x="1204" y="503" width="78" height="39" fill="#234868" rx="4"/>
+<text x="1243" y="528" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">S 0.06</text>
+</g>
+<text x="36" y="572" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLLRLLLR</text>
+<text x="186" y="572" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">4</text>
+<text x="220" y="572" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">new</text>
+<g><title>LLLLLLLRLLLR · growing · 0.3283427052 · new</title>
+<rect x="302" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="341" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLLLLRLLLRL · growing · 0.3364922042 · new</title>
+<rect x="384" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="423" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.34</text>
+</g>
+<g><title>LLLLLRLLLRLL · growing · 0.3293930165 · new</title>
+<rect x="466" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="505" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLLRLLLRLLL · growing · 0.3426629231 · new</title>
+<rect x="548" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="587" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.34</text>
+</g>
+<g><title>LLLRLLLRLLLL · highway · 52 · new</title>
+<rect x="630" y="547" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="669" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 52</text>
+</g>
+<g><title>LLRLLLRLLLLL · growing · 0.3210262098 · new</title>
+<rect x="712" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="751" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.32</text>
+</g>
+<g><title>LRLLLRLLLLLL · growing · 0.4999765659 · new</title>
+<rect x="794" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M856 550 h13 v13 Z"/>
+<text x="833" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRRRLRRRRRRR · growing · 0.5874013769 · new</title>
+<rect x="876" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="915" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.59</text>
+</g>
+<g><title>LLLRLLLLLLLR · growing · 0.3298188782 · new</title>
+<rect x="958" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="997" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLRLLLLLLLRL · growing · 0.4999748641 · new</title>
+<rect x="1040" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1102 550 h13 v13 Z"/>
+<text x="1079" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLLLLRLL · growing · 0.4999765659 · new</title>
+<rect x="1122" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1184 550 h13 v13 Z"/>
+<text x="1161" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRRRRRRRLRRR · growing · 0.3189832827 · new</title>
+<rect x="1204" y="547" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="1243" y="572" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.32</text>
+</g>
+<text x="36" y="616" text-anchor="start" font-size="17" font-weight="600" fill="#193645" font-family="Menlo,Consolas,monospace">LLLLLLRLLLLR</text>
+<text x="186" y="616" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">5</text>
+<text x="220" y="616" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">new</text>
+<g><title>LLLLLLRLLLLR · growing · 0.3424924302 · new</title>
+<rect x="302" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="341" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.34</text>
+</g>
+<g><title>LLLLLRLLLLRL · growing · 0.3348425934 · new</title>
+<rect x="384" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="423" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLLRLLLLRLL · highway · 68 · new</title>
+<rect x="466" y="591" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="505" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 68</text>
+</g>
+<g><title>LLLRLLLLRLLL · highway · 380 · new</title>
+<rect x="548" y="591" width="78" height="39" fill="#a64218" rx="4"/>
+<text x="587" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">H 380</text>
+</g>
+<g><title>LLRLLLLRLLLL · growing · 0.4999709550 · new</title>
+<rect x="630" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M692 594 h13 v13 Z"/>
+<text x="669" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLRLLLLL · growing · 0.3381007097 · new</title>
+<rect x="712" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="751" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.34</text>
+</g>
+<g><title>LRRRRLRRRRRR · growing · 0.3238928786 · new</title>
+<rect x="794" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="833" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.32</text>
+</g>
+<g><title>LLLLRLLLLLLR · growing · 0.3300877598 · new</title>
+<rect x="876" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="915" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLLRLLLLLLRL · growing · 0.3269326834 · new</title>
+<rect x="958" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="997" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<g><title>LLRLLLLLLRLL · growing · 0.4999782281 · new</title>
+<rect x="1040" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<path fill="white" d="M1102 594 h13 v13 Z"/>
+<text x="1079" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.50</text>
+</g>
+<g><title>LRLLLLLLRLLL · growing · 0.3246996566 · new</title>
+<rect x="1122" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="1161" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.32</text>
+</g>
+<g><title>LRRRRRRLRRRR · growing · 0.3333959884 · new</title>
+<rect x="1204" y="591" width="78" height="39" fill="#006c5e" rx="4"/>
+<text x="1243" y="616" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff" font-family="Menlo,Consolas,monospace">G 0.33</text>
+</g>
+<rect x="36" y="403" width="1248" height="1" fill="#b4c7c7" rx="0"/>
+<text x="36" y="668" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">Gap is the shortest cyclic distance between the R turns. Adjacent R turns have gap 1. H gives the period in moves.</text>
+<text x="36" y="696" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">S and G give log₁₀ of the ratio of the longer visited side at 100 billion and 10 billion moves. S is below 0.20.</text>
+<text x="36" y="723" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">The earlier sample supplied four rows. All six remaining rows were measured here. The repeated 12-letter rule at gap 6 is omitted.</text>
+</g></svg>

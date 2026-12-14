@@ -1,0 +1,10 @@
+file,sha256,field,rows,max_length
+entry/data/roster.csv,43db21db28f24037dd5cdfbffdc6751ca7c6808283057bf29f69aeeed4425c2a,word,431,29
+archive/data/comparisons.csv.gz,c34f521b1c53ed72c0324d4260b058b3b605688e0773ddff01140aa0d024957f,literal,40724,29
+archive/data/extension.csv,401599de9f017d4dd704c4d642bfbc891d312f50fa6c7a6b72bd83015f4251b5,literal,88,27
+archive/data/compatible.csv,b0c572870dd6ad02dc5c078d3e7cf16748a4a02a19d10ab204276093d1acc3ce,spelling,2,9
+archive/depth1/data/compatible.csv,bd9d86700133d7267447c2e2ed3b1ecb8e6ed7923ab7342ef56975e7e60666ff,spelling,2,44
+archive/panel2/data/compatible.csv,191cbec7265464e0f0bca86b293985e2420f88f8a50ade5566578d940c4e1605,spelling,6,31
+archive/panel3/data/compatible.csv,ac14c45843baa80b5c2bff16becf44b576f5f44cce4adeaba769d3ee53ff2401,spelling,3,38
+archive/panel2/data/related.csv,4a8a6a248bab4d94b7b0fbba54c962a123837ae8f58d8503b9b89615941ca0f6,number,29,29
+archive/panel3/data/related.csv,87fc980cdbf2527ba65944786a43aad0e6a6221dfb3bfdee958338340e022957,number,1,29

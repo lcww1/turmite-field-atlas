@@ -1,0 +1,12 @@
+22 selected from 91 compact starts
+Horizon 8 T, 132000000000000 new moves, 0 flags, 1056 state hashes
+{'cohort': 'matched', 'horizon': 4, 'model': 'pooled', 'n': 22, 'mape': 0.3410681784045229, 'median_absolute': 0.26983809370857426, 'bias': 0.17018496613175238, 'median_signed': 0.22384641633055313}
+{'cohort': 'matched', 'horizon': 4, 'model': 'fixed', 'n': 22, 'mape': 0.2961351758520515, 'median_absolute': 0.2507733599559303, 'bias': -0.04666038005389481, 'median_signed': -0.0004991451828584292}
+{'cohort': 'matched', 'horizon': 4, 'model': 'own', 'n': 22, 'mape': 0.4983071165558093, 'median_absolute': 0.36331081648134367, 'bias': 0.2968036357065319, 'median_signed': 0.2540585833516462}
+{'cohort': 'matched', 'horizon': 4, 'model': 'decade', 'n': 22, 'mape': 0.36212289170873974, 'median_absolute': 0.3218067608437791, 'bias': 0.2089907735890588, 'median_signed': 0.25754622970246555}
+{'cohort': 'matched', 'horizon': 8, 'model': 'pooled', 'n': 22, 'mape': 0.4614305851164311, 'median_absolute': 0.35856541668184416, 'bias': 0.2640726509092538, 'median_signed': 0.2711589503865408}
+{'cohort': 'matched', 'horizon': 8, 'model': 'fixed', 'n': 22, 'mape': 0.4013073936769751, 'median_absolute': 0.2643463462620399, 'bias': -0.16954636060421135, 'median_signed': -0.17508450173128187}
+{'cohort': 'matched', 'horizon': 8, 'model': 'own', 'n': 22, 'mape': 0.8854048469696664, 'median_absolute': 0.7062458755553114, 'bias': 0.5191334125526581, 'median_signed': 0.6017792115878495}
+{'cohort': 'matched', 'horizon': 8, 'model': 'decade', 'n': 22, 'mape': 0.5229143165875779, 'median_absolute': 0.40022225060132866, 'bias': 0.34178447074673807, 'median_signed': 0.3578817759273156}
+{'matched': 22, 'both_up': 10, 'both_down': 4, 'gap': 0.06012319143945601, 'stable_score_trigger': 1, 'growth_trigger': 0, 'exits': 0, 'eligible': 1}
+Verified 69 unrun forecasts in 21 cycles at both horizons.

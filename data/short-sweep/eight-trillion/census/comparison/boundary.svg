@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 623" width="1320" height="623" role="img" aria-labelledby="title desc">
+<title id="title">Where does slow growth appear among two-turn families?</title><desc id="desc">Each cell reports slow walks divided by measured walks with finite status in the ledger. The outline shows a retrospective threshold, tested on the same observations that suggested it.</desc>
+<rect width="1320" height="623" fill="#fafaf6"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="47" text-anchor="start" font-size="32" font-weight="700" fill="#193645">Where does slow growth appear among two-turn families?</text>
+<text x="36" y="79" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">Slow starts / direct finishers with finite evidence in the ledger. The counts use the decade from 10 to 100 billion.</text>
+<rect x="37" y="107" width="23" height="22" fill="#234868" rx="3"/>
+<text x="71" y="124" text-anchor="start" font-size="17" font-weight="600" fill="#193645">All slow</text>
+<rect x="224" y="107" width="23" height="22" fill="#006c5e" rx="3"/>
+<text x="258" y="124" text-anchor="start" font-size="17" font-weight="600" fill="#193645">All growing</text>
+<rect x="450" y="107" width="23" height="22" fill="#a64218" rx="3"/>
+<text x="484" y="124" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Both</text>
+<rect x="639" y="107" width="23" height="22" fill="#dfe9e9" rx="3"/>
+<text x="673" y="124" text-anchor="start" font-size="17" font-weight="600" fill="#193645">No finite pair</text>
+<rect x="915" y="107" width="27" height="22" rx="4" fill="none" stroke="#193645" stroke-width="2.5"/>
+<text x="954" y="124" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Fitted region   n ≥ 4g − 1</text>
+<text x="36" y="170" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Gap g</text>
+<text x="214" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 5</text>
+<text x="357" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 6</text>
+<text x="500" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 7</text>
+<text x="643" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 8</text>
+<text x="786" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 9</text>
+<text x="929" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 10</text>
+<text x="1072" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 11</text>
+<text x="1215" y="170" text-anchor="middle" font-size="17" font-weight="600" fill="#193645">n = 12</text>
+<text x="62" y="218" text-anchor="middle" font-size="20" font-weight="600" fill="#193645">1</text>
+<rect x="144" y="182" width="1140" height="57" rx="7" fill="none" stroke="#193645" stroke-width="2.5"/>
+<text x="62" y="279" text-anchor="middle" font-size="20" font-weight="600" fill="#193645">2</text>
+<rect x="430" y="243" width="854" height="57" rx="7" fill="none" stroke="#193645" stroke-width="2.5"/>
+<text x="62" y="340" text-anchor="middle" font-size="20" font-weight="600" fill="#193645">3</text>
+<rect x="1002" y="304" width="282" height="57" rx="7" fill="none" stroke="#193645" stroke-width="2.5"/>
+<text x="62" y="401" text-anchor="middle" font-size="20" font-weight="600" fill="#193645">4</text>
+<text x="62" y="462" text-anchor="middle" font-size="20" font-weight="600" fill="#193645">5</text>
+<g><title>LLLRR · finite 5 · measured 5 · slow 5</title>
+<rect x="148" y="186" width="131" height="49" fill="#234868" rx="4"/>
+<text x="213.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">5 / 5</text>
+</g>
+<g><title>LLRLR · finite 3 · measured 3 · slow 0</title>
+<rect x="148" y="247" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="213.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 3</text>
+</g>
+<g><title>LLLLRR · finite 0 · measured 0 · slow 0</title>
+<rect x="291" y="186" width="131" height="49" fill="#dfe9e9" rx="4"/>
+<text x="356.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="#47636c" font-family="Menlo,Consolas,monospace">–</text>
+</g>
+<g><title>LLLRLR · finite 3 · measured 2 · slow 0</title>
+<rect x="291" y="247" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="356.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 2 *</text>
+</g>
+<g><title>LLLLLRR · finite 7 · measured 7 · slow 7</title>
+<rect x="434" y="186" width="131" height="49" fill="#234868" rx="4"/>
+<text x="499.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">7 / 7</text>
+</g>
+<g><title>LLLLRLR · finite 5 · measured 5 · slow 5</title>
+<rect x="434" y="247" width="131" height="49" fill="#234868" rx="4"/>
+<text x="499.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">5 / 5</text>
+</g>
+<g><title>LLLRLLR · finite 5 · measured 5 · slow 0</title>
+<rect x="434" y="308" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="499.5" y="340" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 5</text>
+</g>
+<g><title>LLLLLLRR · finite 0 · measured 0 · slow 0</title>
+<rect x="577" y="186" width="131" height="49" fill="#dfe9e9" rx="4"/>
+<text x="642.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="#47636c" font-family="Menlo,Consolas,monospace">–</text>
+</g>
+<g><title>LLLLLRLR · finite 7 · measured 7 · slow 7</title>
+<rect x="577" y="247" width="131" height="49" fill="#234868" rx="4"/>
+<text x="642.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">7 / 7</text>
+</g>
+<g><title>LLLLRLLR · finite 7 · measured 7 · slow 0</title>
+<rect x="577" y="308" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="642.5" y="340" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 7</text>
+</g>
+<g><title>LLLLLLLRR · finite 9 · measured 9 · slow 9</title>
+<rect x="720" y="186" width="131" height="49" fill="#234868" rx="4"/>
+<text x="785.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">9 / 9</text>
+</g>
+<g><title>LLLLLLRLR · finite 8 · measured 8 · slow 8</title>
+<rect x="720" y="247" width="131" height="49" fill="#234868" rx="4"/>
+<text x="785.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">8 / 8</text>
+</g>
+<g><title>LLLLLRLLR · finite 7 · measured 7 · slow 0</title>
+<rect x="720" y="308" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="785.5" y="340" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 7</text>
+</g>
+<g><title>LLLLRLLLR · finite 5 · measured 5 · slow 0</title>
+<rect x="720" y="369" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="785.5" y="401" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 5</text>
+</g>
+<g><title>LLLLLLLLRR · finite 0 · measured 0 · slow 0</title>
+<rect x="863" y="186" width="131" height="49" fill="#dfe9e9" rx="4"/>
+<text x="928.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="#47636c" font-family="Menlo,Consolas,monospace">–</text>
+</g>
+<g><title>LLLLLLLRLR · finite 9 · measured 9 · slow 9</title>
+<rect x="863" y="247" width="131" height="49" fill="#234868" rx="4"/>
+<text x="928.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">9 / 9</text>
+</g>
+<g><title>LLLLLLRLLR · finite 6 · measured 6 · slow 0</title>
+<rect x="863" y="308" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="928.5" y="340" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 6</text>
+</g>
+<g><title>LLLLLRLLLR · finite 7 · measured 7 · slow 0</title>
+<rect x="863" y="369" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="928.5" y="401" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 7</text>
+</g>
+<g><title>LLLLLLLLLRR · finite 11 · measured 11 · slow 11</title>
+<rect x="1006" y="186" width="131" height="49" fill="#234868" rx="4"/>
+<text x="1071.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">11 / 11</text>
+</g>
+<g><title>LLLLLLLLRLR · finite 10 · measured 10 · slow 10</title>
+<rect x="1006" y="247" width="131" height="49" fill="#234868" rx="4"/>
+<text x="1071.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">10 / 10</text>
+</g>
+<g><title>LLLLLLLRLLR · finite 8 · measured 8 · slow 7</title>
+<rect x="1006" y="308" width="131" height="49" fill="#a64218" rx="4"/>
+<text x="1071.5" y="340" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">7 / 8</text>
+</g>
+<g><title>LLLLLLRLLLR · finite 6 · measured 6 · slow 0</title>
+<rect x="1006" y="369" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="1071.5" y="401" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 6</text>
+</g>
+<g><title>LLLLLRLLLLR · finite 6 · measured 6 · slow 0</title>
+<rect x="1006" y="430" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="1071.5" y="462" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 6</text>
+</g>
+<g><title>LLLLLLLLLLRR · finite 0 · measured 0 · slow 0</title>
+<rect x="1149" y="186" width="131" height="49" fill="#dfe9e9" rx="4"/>
+<text x="1214.5" y="218" text-anchor="middle" font-size="19" font-weight="600" fill="#47636c" font-family="Menlo,Consolas,monospace">–</text>
+</g>
+<g><title>LLLLLLLLLRLR · finite 12 · measured 12 · slow 12</title>
+<rect x="1149" y="247" width="131" height="49" fill="#234868" rx="4"/>
+<text x="1214.5" y="279" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">12 / 12</text>
+</g>
+<g><title>LLLLLLLLRLLR · finite 9 · measured 9 · slow 9</title>
+<rect x="1149" y="308" width="131" height="49" fill="#234868" rx="4"/>
+<text x="1214.5" y="340" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">9 / 9</text>
+</g>
+<g><title>LLLLLLLRLLLR · finite 8 · measured 8 · slow 0</title>
+<rect x="1149" y="369" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="1214.5" y="401" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 8</text>
+</g>
+<g><title>LLLLLLRLLLLR · finite 8 · measured 8 · slow 0</title>
+<rect x="1149" y="430" width="131" height="49" fill="#006c5e" rx="4"/>
+<text x="1214.5" y="462" text-anchor="middle" font-size="19" font-weight="600" fill="white" font-family="Menlo,Consolas,monospace">0 / 8</text>
+</g>
+<text x="36" y="518" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">A gap is the shorter cyclic distance between the minority turns. Blank cells have no primitive family with that length and gap.</text>
+<text x="36" y="549" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">* One six-letter start stopped early. A dash marks an even-run family with no finite-status entry. All proof exclusions are separate.</text>
+<text x="36" y="580" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">The line was chosen after examining these data. Steps at gaps 4 and 5 would occur beyond the longest word measured here.</text>
+</g></svg>

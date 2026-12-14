@@ -1,0 +1,3868 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 927" width="1320" height="927" role="img" aria-labelledby="title desc">
+<title id="title">Do two-write crossings persist?</title><desc id="desc">First arrivals for odd sides from 21 upwards. One mark per arrival, in side order. The primary study and independent extension appear separately. Forecast scores exclude open crossings and missing predictions.</desc>
+<rect width="1320" height="927" fill="#fafaf6"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="47" text-anchor="start" font-size="32" font-weight="700" fill="#193645">Do two-write crossings persist?</text>
+<text x="36" y="79" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">Each strip begins at the first eligible odd arrival in its interval. Marks follow side order, with a wider scale on the right.</text>
+<rect x="36" y="102" width="19" height="19" fill="#006c5e" rx="3"/>
+<text x="66" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Early match or later hit</text>
+<rect x="311" y="102" width="19" height="19" fill="#5d53b5" rx="3"/>
+<text x="341" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Later match at new d</text>
+<rect x="570" y="102" width="19" height="19" fill="#c5d0d6" rx="3"/>
+<text x="600" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Other crossing</text>
+<rect x="772" y="102" width="19" height="19" fill="#a64218" rx="3"/>
+<text x="802" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Open crossing</text>
+<text x="1002" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#193645">–   No forecast or no score</text>
+<rect x="34" y="143" width="1251" height="1" fill="#b4c7c7" rx="0"/>
+<text x="36" y="170" text-anchor="start" font-size="18" font-weight="700" fill="#193645">Primary panel</text>
+<text x="245" y="170" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Through 10 billion</text>
+<text x="703" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Inset</text>
+<text x="756" y="170" text-anchor="start" font-size="17" font-weight="600" fill="#193645">From 10 to 100 billion</text>
+<text x="1123" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Hits / tests</text>
+<text x="1241" y="170" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Longest</text>
+<text x="36" y="201" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLLLLLLLL</text>
+<rect x="245" y="194" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLLLLLLL · side 21 · 415622 moves</title>
+<rect x="245.0" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 23 · 40681526 moves</title>
+<rect x="247.88" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 25 · 75789054 moves</title>
+<rect x="250.75" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 27 · 2984430 moves</title>
+<rect x="253.63" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 29 · 986506 moves</title>
+<rect x="256.51" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 31 · 26618146 moves</title>
+<rect x="259.38" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 33 · 151457190 moves</title>
+<rect x="262.26" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 35 · 134 moves</title>
+<rect x="265.14" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 37 · 142 moves</title>
+<rect x="268.01" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 39 · 150 moves</title>
+<rect x="270.89" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 41 · 158 moves</title>
+<rect x="273.77" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLL · side 43 · 166 moves</title>
+<rect x="276.64" y="185" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="194" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<text x="703" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="201" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="230" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRRRL</text>
+<rect x="245" y="223" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRRL · side 21 · 58 moves · d = 6</title>
+<rect x="245.0" y="214" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRL · side 23 · 62 moves</title>
+<rect x="247.88" y="214" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRL · side 25 · 70 moves · d = 7</title>
+<rect x="250.75" y="214" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="223" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRRL · side 27 · 78 moves</title>
+<rect x="756.0" y="214" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRL · side 29 · 86 moves</title>
+<rect x="766.1" y="214" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="230" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">7</text>
+<text x="1123" y="230" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 2</text>
+<text x="1241" y="230" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">1</text>
+<text x="36" y="259" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRLLL</text>
+<rect x="245" y="252" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRLLL · side 21 · 62 moves</title>
+<rect x="245.0" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 23 · 62 moves · d = 7</title>
+<rect x="247.88" y="243" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 25 · 74 moves</title>
+<rect x="250.75" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 27 · 82 moves</title>
+<rect x="253.63" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 29 · 78 moves</title>
+<rect x="256.51" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 31 · 86 moves · d = 9</title>
+<rect x="259.38" y="243" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 33 · 94 moves</title>
+<rect x="262.26" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 35 · 102 moves</title>
+<rect x="265.14" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 37 · 106 moves</title>
+<rect x="268.01" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 39 · 114 moves · d = 10</title>
+<rect x="270.89" y="243" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 41 · 122 moves · d = 10</title>
+<rect x="273.77" y="243" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 43 · 134 moves</title>
+<rect x="276.64" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 45 · 142 moves</title>
+<rect x="279.52" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 47 · 130 moves</title>
+<rect x="282.4" y="243" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 49 · 138 moves · d = 14</title>
+<rect x="285.27" y="243" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="252" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRLLL · side 51 · 138 moves</title>
+<rect x="756.0" y="243" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 53 · 146 moves · d = 16</title>
+<rect x="766.1" y="243" width="8.6" height="19" fill="#5d53b5" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 55 · 154 moves · d = 16</title>
+<rect x="776.2" y="243" width="8.6" height="19" fill="#5d53b5" rx="0"/>
+</g>
+<g><title>LRRRRRRRLLL · side 57 · 162 moves · d = 16</title>
+<rect x="786.3" y="243" width="8.6" height="19" fill="#5d53b5" rx="0"/>
+</g>
+<text x="703" y="259" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">14</text>
+<text x="1123" y="259" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 4</text>
+<text x="1241" y="259" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">3</text>
+<text x="36" y="288" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRLLLLLL</text>
+<rect x="245" y="281" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRLLLLLL · side 21 · 54 moves · d = 7</title>
+<rect x="245.0" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 23 · 62 moves · d = 7</title>
+<rect x="247.88" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 25 · 70 moves · d = 7</title>
+<rect x="250.75" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 27 · 78 moves · d = 7</title>
+<rect x="253.63" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 29 · 86 moves · d = 7</title>
+<rect x="256.51" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 31 · 94 moves · d = 7</title>
+<rect x="259.38" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 33 · 102 moves · d = 7</title>
+<rect x="262.26" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 35 · 110 moves · d = 7</title>
+<rect x="265.14" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 37 · 118 moves · d = 7</title>
+<rect x="268.01" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 39 · 126 moves · d = 7</title>
+<rect x="270.89" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 41 · 134 moves · d = 7</title>
+<rect x="273.77" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 43 · 142 moves · d = 7</title>
+<rect x="276.64" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 45 · 150 moves · d = 7</title>
+<rect x="279.52" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 47 · 158 moves · d = 7</title>
+<rect x="282.4" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 49 · 166 moves · d = 7</title>
+<rect x="285.27" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 51 · 174 moves · d = 7</title>
+<rect x="288.15" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 53 · 182 moves · d = 7</title>
+<rect x="291.03" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 55 · 190 moves · d = 7</title>
+<rect x="293.9" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 57 · 198 moves · d = 7</title>
+<rect x="296.78" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 59 · 206 moves · d = 7</title>
+<rect x="299.66" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 61 · 214 moves · d = 7</title>
+<rect x="302.53" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 63 · 222 moves · d = 7</title>
+<rect x="305.41" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 65 · 230 moves · d = 7</title>
+<rect x="308.29" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 67 · 238 moves · d = 7</title>
+<rect x="311.16" y="272" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="281" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRLLLLLL · side 69 · 246 moves · d = 7</title>
+<rect x="756.0" y="272" width="8.6" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLL · side 71 · 254 moves · d = 7</title>
+<rect x="766.1" y="272" width="8.6" height="19" fill="#006c5e" rx="0"/>
+</g>
+<text x="703" y="288" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">7</text>
+<text x="1123" y="288" text-anchor="middle" font-size="16" font-weight="600" fill="#006c5e">2 / 2</text>
+<text x="1241" y="288" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">26</text>
+<text x="36" y="317" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLLRRRRLL</text>
+<rect x="245" y="310" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLRRRRLL · side 21 · 70 moves</title>
+<rect x="245.0" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 23 · 78 moves</title>
+<rect x="247.88" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 25 · 86 moves</title>
+<rect x="250.75" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 27 · 354 moves</title>
+<rect x="253.63" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 29 · 110 moves</title>
+<rect x="256.51" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 31 · 118 moves</title>
+<rect x="259.38" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 33 · 126 moves</title>
+<rect x="262.26" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 35 · 142 moves</title>
+<rect x="265.14" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 37 · 422 moves</title>
+<rect x="268.01" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 39 · 290 moves</title>
+<rect x="270.89" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 41 · 158 moves</title>
+<rect x="273.77" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 43 · 154 moves</title>
+<rect x="276.64" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 45 · 162 moves</title>
+<rect x="279.52" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 47 · 162 moves</title>
+<rect x="282.4" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 49 · 210 moves</title>
+<rect x="285.27" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 51 · 1482 moves</title>
+<rect x="288.15" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 53 · 214 moves</title>
+<rect x="291.03" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 55 · 370 moves</title>
+<rect x="293.9" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 57 · 1690 moves</title>
+<rect x="296.78" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 59 · 302 moves</title>
+<rect x="299.66" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 61 · 246 moves</title>
+<rect x="302.53" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 63 · 4602 moves</title>
+<rect x="305.41" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 65 · 2278 moves</title>
+<rect x="308.29" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 67 · 3102 moves</title>
+<rect x="311.16" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 69 · 318 moves</title>
+<rect x="314.04" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 71 · 326 moves</title>
+<rect x="316.92" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 73 · 334 moves</title>
+<rect x="319.79" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 75 · 598 moves</title>
+<rect x="322.67" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 77 · 306 moves</title>
+<rect x="325.55" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 79 · 6810 moves</title>
+<rect x="328.42" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 81 · 326 moves</title>
+<rect x="331.3" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 83 · 318 moves</title>
+<rect x="334.18" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 85 · 663 moves</title>
+<rect x="337.05" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 87 · 346 moves</title>
+<rect x="339.93" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 89 · 354 moves</title>
+<rect x="342.81" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 91 · 362 moves</title>
+<rect x="345.68" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 93 · 370 moves</title>
+<rect x="348.56" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 95 · 378 moves</title>
+<rect x="351.44" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 97 · 386 moves</title>
+<rect x="354.32" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 99 · 394 moves</title>
+<rect x="357.19" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 101 · 402 moves</title>
+<rect x="360.07" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 103 · 410 moves</title>
+<rect x="362.95" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 105 · 418 moves</title>
+<rect x="365.82" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 107 · 426 moves</title>
+<rect x="368.7" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 109 · 434 moves</title>
+<rect x="371.58" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 111 · 442 moves</title>
+<rect x="374.45" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 113 · 450 moves</title>
+<rect x="377.33" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 115 · 458 moves</title>
+<rect x="380.21" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 117 · 466 moves</title>
+<rect x="383.08" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 119 · 474 moves</title>
+<rect x="385.96" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 121 · 482 moves</title>
+<rect x="388.84" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 123 · 554 moves</title>
+<rect x="391.71" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 125 · 1566 moves</title>
+<rect x="394.59" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 127 · 8218 moves</title>
+<rect x="397.47" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 129 · 4158 moves</title>
+<rect x="400.34" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 131 · 582 moves</title>
+<rect x="403.22" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 133 · 8030 moves</title>
+<rect x="406.1" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 135 · 554 moves</title>
+<rect x="408.97" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 137 · 4658 moves</title>
+<rect x="411.85" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 139 · 562 moves</title>
+<rect x="414.73" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 141 · 570 moves</title>
+<rect x="417.6" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 143 · 554 moves</title>
+<rect x="420.48" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 145 · 586 moves</title>
+<rect x="423.36" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 147 · 594 moves</title>
+<rect x="426.23" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 149 · 602 moves</title>
+<rect x="429.11" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 151 · 610 moves</title>
+<rect x="431.99" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 153 · 618 moves</title>
+<rect x="434.86" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 155 · 662 moves</title>
+<rect x="437.74" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 157 · 602 moves</title>
+<rect x="440.62" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 159 · 706 moves</title>
+<rect x="443.49" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 161 · 762 moves</title>
+<rect x="446.37" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 163 · 774 moves</title>
+<rect x="449.25" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 165 · 854 moves</title>
+<rect x="452.12" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 167 · 730 moves</title>
+<rect x="455.0" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 169 · 1062 moves</title>
+<rect x="457.88" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 171 · 3950 moves</title>
+<rect x="460.75" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 173 · 921442 moves</title>
+<rect x="463.63" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 175 · 2586 moves</title>
+<rect x="466.51" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 177 · 56078 moves</title>
+<rect x="469.38" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 179 · 618 moves</title>
+<rect x="472.26" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 181 · 822 moves</title>
+<rect x="475.14" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 183 · 1018 moves</title>
+<rect x="478.01" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 185 · 810 moves</title>
+<rect x="480.89" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 187 · 842 moves</title>
+<rect x="483.77" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 189 · 754 moves</title>
+<rect x="486.64" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 191 · 918 moves</title>
+<rect x="489.52" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 193 · 918 moves</title>
+<rect x="492.4" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 195 · 918 moves</title>
+<rect x="495.27" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 197 · 926 moves</title>
+<rect x="498.15" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 199 · 934 moves</title>
+<rect x="501.03" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 201 · 942 moves</title>
+<rect x="503.9" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 203 · 950 moves</title>
+<rect x="506.78" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 205 · 1138 moves</title>
+<rect x="509.66" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 207 · 1082 moves</title>
+<rect x="512.53" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 209 · 986 moves</title>
+<rect x="515.41" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 211 · 994 moves</title>
+<rect x="518.29" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 213 · 990 moves</title>
+<rect x="521.16" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 215 · 998 moves</title>
+<rect x="524.04" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 217 · 914 moves</title>
+<rect x="526.92" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 219 · 922 moves</title>
+<rect x="529.79" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 221 · 930 moves</title>
+<rect x="532.67" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 223 · 938 moves</title>
+<rect x="535.55" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 225 · 946 moves</title>
+<rect x="538.42" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 227 · 954 moves</title>
+<rect x="541.3" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 229 · 962 moves</title>
+<rect x="544.18" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 231 · 18265 moves</title>
+<rect x="547.05" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 233 · 646 moves</title>
+<rect x="549.93" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 235 · 646 moves</title>
+<rect x="552.81" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 237 · 646 moves</title>
+<rect x="555.68" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 239 · 654 moves</title>
+<rect x="558.56" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 241 · 662 moves</title>
+<rect x="561.44" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 243 · 670 moves</title>
+<rect x="564.32" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 245 · 1138 moves</title>
+<rect x="567.19" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 247 · 77830194 moves</title>
+<rect x="570.07" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 249 · 48766270 moves</title>
+<rect x="572.95" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 251 · 98320798 moves</title>
+<rect x="575.82" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 253 · 1302 moves</title>
+<rect x="578.7" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 255 · 1302 moves</title>
+<rect x="581.58" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 257 · 1310 moves</title>
+<rect x="584.45" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 259 · 9170834 moves</title>
+<rect x="587.33" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 261 · 1334 moves</title>
+<rect x="590.21" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 263 · 52134114 moves</title>
+<rect x="593.08" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 265 · 970 moves</title>
+<rect x="595.96" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 267 · 978 moves</title>
+<rect x="598.84" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 269 · 946 moves</title>
+<rect x="601.71" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 271 · 23122 moves</title>
+<rect x="604.59" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 273 · 2686 moves</title>
+<rect x="607.47" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 275 · 1266 moves</title>
+<rect x="610.34" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 277 · 978 moves</title>
+<rect x="613.22" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 279 · 978 moves</title>
+<rect x="616.1" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 281 · 986 moves</title>
+<rect x="618.97" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 283 · 994 moves</title>
+<rect x="621.85" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 285 · 994 moves</title>
+<rect x="624.73" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 287 · 1002 moves</title>
+<rect x="627.6" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 289 · 898820829 moves</title>
+<rect x="630.48" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 291 · 814 moves</title>
+<rect x="633.36" y="301" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="310" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLRRRRLL · side 293 · 842 moves</title>
+<rect x="756.0" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 295 · 372422995 moves</title>
+<rect x="766.1" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 297 · 15390 moves</title>
+<rect x="776.2" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 299 · 1362 moves</title>
+<rect x="786.3" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 301 · 854 moves</title>
+<rect x="796.4" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 303 · 862 moves</title>
+<rect x="806.5" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 305 · 870 moves</title>
+<rect x="816.6" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 307 · 878 moves</title>
+<rect x="826.7" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 309 · 886 moves</title>
+<rect x="836.8" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 311 · 894 moves</title>
+<rect x="846.9" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 313 · 902 moves</title>
+<rect x="857.0" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 315 · 910 moves</title>
+<rect x="867.1" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 317 · 2422 moves</title>
+<rect x="877.2" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 319 · 2038 moves</title>
+<rect x="887.3" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 321 · 1298 moves</title>
+<rect x="897.4" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 323 · 1290 moves</title>
+<rect x="907.5" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 325 · 1298 moves</title>
+<rect x="917.6" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 327 · 1306 moves</title>
+<rect x="927.7" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 329 · 2718 moves</title>
+<rect x="937.8" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 331 · 4910 moves</title>
+<rect x="947.9" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 333 · 7370 moves</title>
+<rect x="958.0" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 335 · 1386 moves</title>
+<rect x="968.1" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 337 · 1546 moves</title>
+<rect x="978.2" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 339 · 1406 moves</title>
+<rect x="988.3" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 341 · 1426 moves</title>
+<rect x="998.4" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 343 · 22006 moves</title>
+<rect x="1008.5" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 345 · 1146 moves</title>
+<rect x="1018.6" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 347 · 1146 moves</title>
+<rect x="1028.7" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 349 · 1154 moves</title>
+<rect x="1038.8" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRLL · side 351 · 1162 moves</title>
+<rect x="1048.9" y="301" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="317" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="317" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="317" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="346" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRLLRRLLL</text>
+<rect x="245" y="339" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRLLRRLLL · side 21 · 62 moves · d = 5</title>
+<rect x="245.0" y="330" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 23 · 226 moves</title>
+<rect x="247.88" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 25 · 110 moves</title>
+<rect x="250.75" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 27 · 118 moves</title>
+<rect x="253.63" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 29 · 146 moves</title>
+<rect x="256.51" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 31 · 134 moves</title>
+<rect x="259.38" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 33 · 146 moves</title>
+<rect x="262.26" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 35 · 110 moves</title>
+<rect x="265.14" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 37 · 126 moves</title>
+<rect x="268.01" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 39 · 134 moves</title>
+<rect x="270.89" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 41 · 142 moves</title>
+<rect x="273.77" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 43 · 182 moves</title>
+<rect x="276.64" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 45 · 154 moves</title>
+<rect x="279.52" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 47 · 162 moves</title>
+<rect x="282.4" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 49 · 170 moves</title>
+<rect x="285.27" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 51 · 134 moves</title>
+<rect x="288.15" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 53 · 142 moves</title>
+<rect x="291.03" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 55 · 150 moves</title>
+<rect x="293.9" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 57 · 162 moves</title>
+<rect x="296.78" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 59 · 170 moves</title>
+<rect x="299.66" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 61 · 178 moves</title>
+<rect x="302.53" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 63 · 194 moves</title>
+<rect x="305.41" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 65 · 202 moves</title>
+<rect x="308.29" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 67 · 202 moves</title>
+<rect x="311.16" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 69 · 210 moves</title>
+<rect x="314.04" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 71 · 354 moves</title>
+<rect x="316.92" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 73 · 210 moves</title>
+<rect x="319.79" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 75 · 218 moves</title>
+<rect x="322.67" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 77 · 242 moves</title>
+<rect x="325.55" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 79 · 490 moves</title>
+<rect x="328.42" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 81 · 474 moves</title>
+<rect x="331.3" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 83 · 1206 moves</title>
+<rect x="334.18" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 85 · 78 moves</title>
+<rect x="337.05" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 87 · 1786 moves</title>
+<rect x="339.93" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 89 · 282 moves</title>
+<rect x="342.81" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 91 · 290 moves</title>
+<rect x="345.68" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 93 · 298 moves</title>
+<rect x="348.56" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 95 · 298 moves</title>
+<rect x="351.44" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 97 · 662 moves</title>
+<rect x="354.32" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 99 · 590 moves</title>
+<rect x="357.19" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 101 · 322 moves</title>
+<rect x="360.07" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 103 · 378 moves</title>
+<rect x="362.95" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 105 · 506 moves</title>
+<rect x="365.82" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 107 · 1106 moves</title>
+<rect x="368.7" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 109 · 838 moves</title>
+<rect x="371.58" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 111 · 346 moves</title>
+<rect x="374.45" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 113 · 682 moves</title>
+<rect x="377.33" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 115 · 422 moves</title>
+<rect x="380.21" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 117 · 386 moves</title>
+<rect x="383.08" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 119 · 394 moves</title>
+<rect x="385.96" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 121 · 462 moves</title>
+<rect x="388.84" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 123 · 458 moves</title>
+<rect x="391.71" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 125 · 466 moves</title>
+<rect x="394.59" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 127 · 474 moves</title>
+<rect x="397.47" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 129 · 642 moves</title>
+<rect x="400.34" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 131 · 610 moves</title>
+<rect x="403.22" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 133 · 390 moves</title>
+<rect x="406.1" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 135 · 618 moves</title>
+<rect x="408.97" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 137 · 626 moves</title>
+<rect x="411.85" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 139 · 410 moves</title>
+<rect x="414.73" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 141 · 634 moves</title>
+<rect x="417.6" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 143 · 650 moves</title>
+<rect x="420.48" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 145 · 650 moves</title>
+<rect x="423.36" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 147 · 658 moves</title>
+<rect x="426.23" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 149 · 666 moves</title>
+<rect x="429.11" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 151 · 674 moves</title>
+<rect x="431.99" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 153 · 682 moves</title>
+<rect x="434.86" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 155 · 690 moves</title>
+<rect x="437.74" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 157 · 746 moves</title>
+<rect x="440.62" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 159 · 762 moves</title>
+<rect x="443.49" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 161 · 562 moves</title>
+<rect x="446.37" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 163 · 802 moves</title>
+<rect x="449.25" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 165 · 782 moves</title>
+<rect x="452.12" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 167 · 854 moves</title>
+<rect x="455.0" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 169 · 754 moves</title>
+<rect x="457.88" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 171 · 590 moves</title>
+<rect x="460.75" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 173 · 598 moves</title>
+<rect x="463.63" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 175 · 942 moves</title>
+<rect x="466.51" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 177 · 778 moves</title>
+<rect x="469.38" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 179 · 786 moves</title>
+<rect x="472.26" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 181 · 794 moves</title>
+<rect x="475.14" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 183 · 802 moves</title>
+<rect x="478.01" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 185 · 810 moves</title>
+<rect x="480.89" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 187 · 818 moves</title>
+<rect x="483.77" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 189 · 826 moves</title>
+<rect x="486.64" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 191 · 834 moves</title>
+<rect x="489.52" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 193 · 842 moves</title>
+<rect x="492.4" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 195 · 850 moves</title>
+<rect x="495.27" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 197 · 858 moves</title>
+<rect x="498.15" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 199 · 866 moves</title>
+<rect x="501.03" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 201 · 874 moves</title>
+<rect x="503.9" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 203 · 882 moves</title>
+<rect x="506.78" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 205 · 890 moves</title>
+<rect x="509.66" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 207 · 898 moves</title>
+<rect x="512.53" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 209 · 906 moves</title>
+<rect x="515.41" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 211 · 914 moves</title>
+<rect x="518.29" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 213 · 922 moves</title>
+<rect x="521.16" y="330" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="339" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRLLRRLLL · side 215 · 710 moves</title>
+<rect x="756.0" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 217 · 718 moves</title>
+<rect x="766.1" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 219 · 726 moves</title>
+<rect x="776.2" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 221 · 734 moves</title>
+<rect x="786.3" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 223 · 742 moves</title>
+<rect x="796.4" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 225 · 970 moves</title>
+<rect x="806.5" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 227 · 726 moves</title>
+<rect x="816.6" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 229 · 986 moves</title>
+<rect x="826.7" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 231 · 794 moves</title>
+<rect x="836.8" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 233 · 802 moves</title>
+<rect x="846.9" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 235 · 790 moves</title>
+<rect x="857.0" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 237 · 1114 moves</title>
+<rect x="867.1" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 239 · 1026 moves</title>
+<rect x="877.2" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 241 · 1034 moves</title>
+<rect x="887.3" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRLLRRLLL · side 243 · 1042 moves</title>
+<rect x="897.4" y="330" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="346" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">5</text>
+<text x="1123" y="346" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 15</text>
+<text x="1241" y="346" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">1</text>
+<text x="36" y="375" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRLLLRRL</text>
+<rect x="245" y="368" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRLLLRRL · side 21 · 54 moves</title>
+<rect x="245.0" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 23 · 54 moves</title>
+<rect x="247.88" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 25 · 62 moves · d = 9</title>
+<rect x="250.75" y="359" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 27 · 86 moves</title>
+<rect x="253.63" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 29 · 62 moves · d = 13</title>
+<rect x="256.51" y="359" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 31 · 70 moves</title>
+<rect x="259.38" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 33 · 118 moves</title>
+<rect x="262.26" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 35 · 118 moves</title>
+<rect x="265.14" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 37 · 30 moves</title>
+<rect x="268.01" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 39 · 1278 moves</title>
+<rect x="270.89" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 41 · 126 moves</title>
+<rect x="273.77" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 43 · 134 moves · d = 9</title>
+<rect x="276.64" y="359" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 45 · 1314 moves</title>
+<rect x="279.52" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 47 · 322 moves</title>
+<rect x="282.4" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 49 · 1110 moves</title>
+<rect x="285.27" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 51 · 270 moves</title>
+<rect x="288.15" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 53 · 282 moves</title>
+<rect x="291.03" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 55 · 198 moves</title>
+<rect x="293.9" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 57 · 474 moves</title>
+<rect x="296.78" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 59 · 274 moves</title>
+<rect x="299.66" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 61 · 274 moves</title>
+<rect x="302.53" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 63 · 174 moves</title>
+<rect x="305.41" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 65 · 182 moves</title>
+<rect x="308.29" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 67 · 230 moves</title>
+<rect x="311.16" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 69 · 238 moves</title>
+<rect x="314.04" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 71 · 2094 moves</title>
+<rect x="316.92" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 73 · 1414 moves</title>
+<rect x="319.79" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 75 · 338 moves</title>
+<rect x="322.67" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 77 · 326 moves</title>
+<rect x="325.55" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 79 · 334 moves</title>
+<rect x="328.42" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 81 · 3514 moves</title>
+<rect x="331.3" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 83 · 6793 moves</title>
+<rect x="334.18" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 85 · 2462 moves</title>
+<rect x="337.05" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 87 · 330 moves</title>
+<rect x="339.93" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 89 · 8062 moves</title>
+<rect x="342.81" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 91 · 410 moves</title>
+<rect x="345.68" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 93 · 202 moves</title>
+<rect x="348.56" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 95 · 10298 moves</title>
+<rect x="351.44" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 97 · 31450 moves</title>
+<rect x="354.32" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 99 · 414 moves</title>
+<rect x="357.19" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 101 · 422 moves</title>
+<rect x="360.07" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 103 · 1022 moves</title>
+<rect x="362.95" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 105 · 7126 moves</title>
+<rect x="365.82" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 107 · 958 moves</title>
+<rect x="368.7" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 109 · 8262 moves</title>
+<rect x="371.58" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 111 · 374 moves</title>
+<rect x="374.45" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 113 · 46 moves</title>
+<rect x="377.33" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 115 · 382 moves</title>
+<rect x="380.21" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 117 · 338 moves</title>
+<rect x="383.08" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 119 · 346 moves</title>
+<rect x="385.96" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 121 · 18194 moves</title>
+<rect x="388.84" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 123 · 618 moves</title>
+<rect x="391.71" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 125 · 362 moves</title>
+<rect x="394.59" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 127 · 370 moves</title>
+<rect x="397.47" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 129 · 650 moves</title>
+<rect x="400.34" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 131 · 3342 moves</title>
+<rect x="403.22" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 133 · 5018 moves</title>
+<rect x="406.1" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 135 · 402 moves</title>
+<rect x="408.97" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 137 · 638 moves</title>
+<rect x="411.85" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 139 · 646 moves</title>
+<rect x="414.73" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 141 · 650 moves</title>
+<rect x="417.6" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 143 · 882 moves</title>
+<rect x="420.48" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 145 · 1810 moves</title>
+<rect x="423.36" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 147 · 458 moves</title>
+<rect x="426.23" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 149 · 682 moves</title>
+<rect x="429.11" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 151 · 722 moves</title>
+<rect x="431.99" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 153 · 730 moves</title>
+<rect x="434.86" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 155 · 738 moves</title>
+<rect x="437.74" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 157 · 746 moves</title>
+<rect x="440.62" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 159 · 506 moves</title>
+<rect x="443.49" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 161 · 514 moves</title>
+<rect x="446.37" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 163 · 522 moves</title>
+<rect x="449.25" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 165 · 530 moves</title>
+<rect x="452.12" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 167 · 538 moves</title>
+<rect x="455.0" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 169 · 546 moves</title>
+<rect x="457.88" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 171 · 21538 moves</title>
+<rect x="460.75" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 173 · 1347246 moves</title>
+<rect x="463.63" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 175 · 14158 moves</title>
+<rect x="466.51" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 177 · 6914 moves</title>
+<rect x="469.38" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 179 · 743266 moves</title>
+<rect x="472.26" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 181 · 526846 moves</title>
+<rect x="475.14" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 183 · 825650 moves</title>
+<rect x="478.01" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 185 · 718 moves</title>
+<rect x="480.89" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 187 · 1150 moves</title>
+<rect x="483.77" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 189 · 11706 moves</title>
+<rect x="486.64" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 191 · 5114 moves</title>
+<rect x="489.52" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 193 · 3910 moves</title>
+<rect x="492.4" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 195 · 1182658 moves</title>
+<rect x="495.27" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 197 · 16362 moves</title>
+<rect x="498.15" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 199 · 610 moves</title>
+<rect x="501.03" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 201 · 618 moves</title>
+<rect x="503.9" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 203 · 2482 moves</title>
+<rect x="506.78" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 205 · 194786 moves</title>
+<rect x="509.66" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 207 · 1582 moves</title>
+<rect x="512.53" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 209 · 1294 moves</title>
+<rect x="515.41" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 211 · 822 moves</title>
+<rect x="518.29" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 213 · 21598 moves</title>
+<rect x="521.16" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 215 · 2156534 moves</title>
+<rect x="524.04" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 217 · 3761402 moves</title>
+<rect x="526.92" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 219 · 9194 moves</title>
+<rect x="529.79" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 221 · 16438 moves</title>
+<rect x="532.67" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 223 · 4811378 moves</title>
+<rect x="535.55" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 225 · 14466 moves</title>
+<rect x="538.42" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 227 · 1178 moves</title>
+<rect x="541.3" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 229 · 9346 moves</title>
+<rect x="544.18" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 231 · 13074 moves</title>
+<rect x="547.05" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 233 · 4352462 moves</title>
+<rect x="549.93" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 235 · 17130 moves</title>
+<rect x="552.81" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 237 · 4650 moves</title>
+<rect x="555.68" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 239 · 96736726 moves</title>
+<rect x="558.56" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 241 · 7605670 moves</title>
+<rect x="561.44" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 243 · 80854798 moves</title>
+<rect x="564.32" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 245 · 8506 moves</title>
+<rect x="567.19" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 247 · 11058 moves</title>
+<rect x="570.07" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 249 · 1222 moves</title>
+<rect x="572.95" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 251 · 142368646 moves</title>
+<rect x="575.82" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 253 · 637424074 moves</title>
+<rect x="578.7" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 255 · 5466 moves</title>
+<rect x="581.58" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 257 · 152828370 moves</title>
+<rect x="584.45" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 259 · 6818 moves</title>
+<rect x="587.33" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 261 · 531507478 moves</title>
+<rect x="590.21" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 263 · 263393994 moves</title>
+<rect x="593.08" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 265 · 589173334 moves</title>
+<rect x="595.96" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 267 · 950 moves</title>
+<rect x="598.84" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 269 · 12990 moves</title>
+<rect x="601.71" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 271 · 21190 moves</title>
+<rect x="604.59" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 273 · 19278 moves</title>
+<rect x="607.47" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 275 · 204311910 moves</title>
+<rect x="610.34" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 277 · 5182 moves</title>
+<rect x="613.22" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 279 · 80146970 moves</title>
+<rect x="616.1" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 281 · 20286 moves</title>
+<rect x="618.97" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 283 · 1470 moves</title>
+<rect x="621.85" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 285 · 7510 moves</title>
+<rect x="624.73" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 287 · 4322 moves</title>
+<rect x="627.6" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 289 · 259831650 moves</title>
+<rect x="630.48" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 291 · 1577291294 moves</title>
+<rect x="633.36" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 293 · 3122 moves</title>
+<rect x="636.23" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 295 · 1318 moves</title>
+<rect x="639.11" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 297 · 1326 moves</title>
+<rect x="641.99" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 299 · 13938 moves</title>
+<rect x="644.86" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 301 · 215096934 moves</title>
+<rect x="647.74" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 303 · 30646 moves</title>
+<rect x="650.62" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 305 · 1294 moves</title>
+<rect x="653.49" y="359" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="368" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRLLLRRL · side 307 · 1391663930 moves</title>
+<rect x="756.0" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 309 · 5498 moves</title>
+<rect x="766.1" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 311 · 28146 moves</title>
+<rect x="776.2" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 313 · 2000802318 moves</title>
+<rect x="786.3" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 315 · 4450 moves</title>
+<rect x="796.4" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 317 · 7768160974 moves</title>
+<rect x="806.5" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 319 · 6278 moves</title>
+<rect x="816.6" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 321 · 5015681886 moves</title>
+<rect x="826.7" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 323 · 8458 moves</title>
+<rect x="836.8" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 325 · 14138 moves</title>
+<rect x="846.9" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 327 · 11077710678 moves</title>
+<rect x="857.0" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 329 · 238061538 moves</title>
+<rect x="867.1" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRLLLRRL · side 331 · 4692217898 moves</title>
+<rect x="877.2" y="359" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="375" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">9</text>
+<text x="1123" y="375" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 13</text>
+<text x="1241" y="375" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">1</text>
+<text x="36" y="404" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLLLLRRRL</text>
+<rect x="245" y="397" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLLLRRRL · side 21 · 394 moves</title>
+<rect x="245.0" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 23 · 338 moves</title>
+<rect x="247.88" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 25 · 118 moves</title>
+<rect x="250.75" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 27 · 114 moves</title>
+<rect x="253.63" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 29 · 122 moves</title>
+<rect x="256.51" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 31 · 298 moves</title>
+<rect x="259.38" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 33 · 122 moves</title>
+<rect x="262.26" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 35 · 130 moves</title>
+<rect x="265.14" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 37 · 138 moves</title>
+<rect x="268.01" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 39 · 146 moves</title>
+<rect x="270.89" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 41 · 154 moves</title>
+<rect x="273.77" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 43 · 162 moves</title>
+<rect x="276.64" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 45 · 170 moves</title>
+<rect x="279.52" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 47 · 178 moves</title>
+<rect x="282.4" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 49 · 186 moves</title>
+<rect x="285.27" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 51 · 194 moves</title>
+<rect x="288.15" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 53 · 202 moves</title>
+<rect x="291.03" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 55 · 210 moves</title>
+<rect x="293.9" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 57 · 218 moves</title>
+<rect x="296.78" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 59 · 226 moves</title>
+<rect x="299.66" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 61 · 234 moves</title>
+<rect x="302.53" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 63 · 242 moves</title>
+<rect x="305.41" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 65 · 250 moves</title>
+<rect x="308.29" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 67 · 258 moves</title>
+<rect x="311.16" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 69 · 266 moves</title>
+<rect x="314.04" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 71 · 274 moves</title>
+<rect x="316.92" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 73 · 282 moves</title>
+<rect x="319.79" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 75 · 206 moves</title>
+<rect x="322.67" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 77 · 214 moves</title>
+<rect x="325.55" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 79 · 222 moves</title>
+<rect x="328.42" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 81 · 230 moves</title>
+<rect x="331.3" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 83 · 238 moves</title>
+<rect x="334.18" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 85 · 246 moves</title>
+<rect x="337.05" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 87 · 254 moves</title>
+<rect x="339.93" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 89 · 354 moves</title>
+<rect x="342.81" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 91 · 362 moves</title>
+<rect x="345.68" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 93 · 370 moves</title>
+<rect x="348.56" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 95 · 378 moves</title>
+<rect x="351.44" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 97 · 386 moves</title>
+<rect x="354.32" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 99 · 394 moves</title>
+<rect x="357.19" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 101 · 402 moves</title>
+<rect x="360.07" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 103 · 410 moves</title>
+<rect x="362.95" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 105 · 418 moves</title>
+<rect x="365.82" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 107 · 350 moves</title>
+<rect x="368.7" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 109 · 310 moves</title>
+<rect x="371.58" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 111 · 318 moves</title>
+<rect x="374.45" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 113 · 326 moves</title>
+<rect x="377.33" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 115 · 334 moves</title>
+<rect x="380.21" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 117 · 342 moves</title>
+<rect x="383.08" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 119 · 350 moves</title>
+<rect x="385.96" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 121 · 358 moves</title>
+<rect x="388.84" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 123 · 366 moves</title>
+<rect x="391.71" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 125 · 9430 moves</title>
+<rect x="394.59" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 127 · 4338 moves</title>
+<rect x="397.47" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 129 · 6450 moves</title>
+<rect x="400.34" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 131 · 2670 moves</title>
+<rect x="403.22" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 133 · 2038 moves</title>
+<rect x="406.1" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 135 · 11566 moves</title>
+<rect x="408.97" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 137 · 2030 moves</title>
+<rect x="411.85" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 139 · 1106 moves</title>
+<rect x="414.73" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 141 · 10070 moves</title>
+<rect x="417.6" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 143 · 1214 moves</title>
+<rect x="420.48" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 145 · 2598 moves</title>
+<rect x="423.36" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 147 · 4586 moves</title>
+<rect x="426.23" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 149 · 4838 moves</title>
+<rect x="429.11" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 151 · 120338 moves</title>
+<rect x="431.99" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 153 · 86070 moves</title>
+<rect x="434.86" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 155 · 946 moves</title>
+<rect x="437.74" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 157 · 6270 moves</title>
+<rect x="440.62" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 159 · 228906 moves</title>
+<rect x="443.49" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 161 · 6390 moves</title>
+<rect x="446.37" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 163 · 778 moves</title>
+<rect x="449.25" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 165 · 1162 moves</title>
+<rect x="452.12" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 167 · 82 moves</title>
+<rect x="455.0" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 169 · 1550 moves</title>
+<rect x="457.88" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 171 · 161278 moves</title>
+<rect x="460.75" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 173 · 108422 moves</title>
+<rect x="463.63" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 175 · 642 moves</title>
+<rect x="466.51" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 177 · 650 moves</title>
+<rect x="469.38" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 179 · 658 moves</title>
+<rect x="472.26" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 181 · 650 moves</title>
+<rect x="475.14" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 183 · 658 moves</title>
+<rect x="478.01" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 185 · 666 moves</title>
+<rect x="480.89" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 187 · 674 moves</title>
+<rect x="483.77" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 189 · 682 moves</title>
+<rect x="486.64" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 191 · 622 moves</title>
+<rect x="489.52" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 193 · 630 moves</title>
+<rect x="492.4" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 195 · 638 moves</title>
+<rect x="495.27" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 197 · 646 moves</title>
+<rect x="498.15" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 199 · 654 moves</title>
+<rect x="501.03" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 201 · 662 moves</title>
+<rect x="503.9" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 203 · 670 moves</title>
+<rect x="506.78" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 205 · 678 moves</title>
+<rect x="509.66" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 207 · 686 moves</title>
+<rect x="512.53" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 209 · 694 moves</title>
+<rect x="515.41" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 211 · 702 moves</title>
+<rect x="518.29" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 213 · 710 moves</title>
+<rect x="521.16" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 215 · 718 moves</title>
+<rect x="524.04" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 217 · 726 moves</title>
+<rect x="526.92" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 219 · 734 moves</title>
+<rect x="529.79" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 221 · 742 moves</title>
+<rect x="532.67" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 223 · 750 moves</title>
+<rect x="535.55" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 225 · 15162898 moves</title>
+<rect x="538.42" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 227 · 3177546 moves</title>
+<rect x="541.3" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 229 · 7382 moves</title>
+<rect x="544.18" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 231 · 31532574 moves</title>
+<rect x="547.05" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 233 · 130074286 moves</title>
+<rect x="549.93" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 235 · 4746 moves</title>
+<rect x="552.81" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 237 · 3722 moves</title>
+<rect x="555.68" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 239 · 3046 moves</title>
+<rect x="558.56" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 241 · 1070 moves</title>
+<rect x="561.44" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 243 · 2367 moves</title>
+<rect x="564.32" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 245 · 818 moves</title>
+<rect x="567.19" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 247 · 826 moves</title>
+<rect x="570.07" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 249 · 834 moves</title>
+<rect x="572.95" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 251 · 842 moves</title>
+<rect x="575.82" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 253 · 850 moves</title>
+<rect x="578.7" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 255 · 850 moves</title>
+<rect x="581.58" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 257 · 858 moves</title>
+<rect x="584.45" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 259 · 866 moves</title>
+<rect x="587.33" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 261 · 874 moves</title>
+<rect x="590.21" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 263 · 882 moves</title>
+<rect x="593.08" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 265 · 890 moves</title>
+<rect x="595.96" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 267 · 898 moves</title>
+<rect x="598.84" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 269 · 906 moves</title>
+<rect x="601.71" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 271 · 914 moves</title>
+<rect x="604.59" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 273 · 922 moves</title>
+<rect x="607.47" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 275 · 930 moves</title>
+<rect x="610.34" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 277 · 938 moves</title>
+<rect x="613.22" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 279 · 946 moves</title>
+<rect x="616.1" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 281 · 840964326 moves</title>
+<rect x="618.97" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 283 · 12934 moves</title>
+<rect x="621.85" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 285 · 16714 moves</title>
+<rect x="624.73" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 287 · 12370 moves</title>
+<rect x="627.6" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 289 · 9866 moves</title>
+<rect x="630.48" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 291 · 13234 moves</title>
+<rect x="633.36" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 293 · 24414 moves</title>
+<rect x="636.23" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 295 · 2846 moves</title>
+<rect x="639.11" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 297 · 10966 moves</title>
+<rect x="641.99" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 299 · 9790 moves</title>
+<rect x="644.86" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 301 · 4278 moves</title>
+<rect x="647.74" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 303 · 13842 moves</title>
+<rect x="650.62" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 305 · 3482 moves</title>
+<rect x="653.49" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 307 · 4330 moves</title>
+<rect x="656.37" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 309 · 3450 moves</title>
+<rect x="659.25" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 311 · 19646 moves</title>
+<rect x="662.12" y="388" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="397" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLLLRRRL · side 313 · 4134 moves</title>
+<rect x="756.0" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 315 · 6534 moves</title>
+<rect x="766.1" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 317 · 9274 moves</title>
+<rect x="776.2" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 319 · 4238 moves</title>
+<rect x="786.3" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 321 · 11258 moves</title>
+<rect x="796.4" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 323 · 2306 moves</title>
+<rect x="806.5" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 325 · 2305315834 moves</title>
+<rect x="816.6" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 327 · 2410 moves</title>
+<rect x="826.7" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 329 · 2462 moves</title>
+<rect x="836.8" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 331 · 6054 moves</title>
+<rect x="846.9" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 333 · 2618 moves</title>
+<rect x="857.0" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 335 · 8776385390 moves</title>
+<rect x="867.1" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 337 · 17078 moves</title>
+<rect x="877.2" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 339 · 1736206834 moves</title>
+<rect x="887.3" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 341 · 9538 moves</title>
+<rect x="897.4" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 343 · 21246 moves</title>
+<rect x="907.5" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 345 · 8642 moves</title>
+<rect x="917.6" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 347 · 1530 moves</title>
+<rect x="927.7" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLRRRL · side 349 · 1538 moves</title>
+<rect x="937.8" y="388" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="404" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="404" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="404" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="433" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRRRRL</text>
+<rect x="245" y="426" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRRRL · side 21 · 54 moves</title>
+<rect x="245.0" y="417" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRRL · side 23 · 62 moves · d = 7</title>
+<rect x="247.88" y="417" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRRL · side 25 · 70 moves · d = 7</title>
+<rect x="250.75" y="417" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRRL · side 27 · 78 moves · d = 7</title>
+<rect x="253.63" y="417" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="426" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<text x="703" y="433" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">7</text>
+<text x="1123" y="433" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="433" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">3</text>
+<text x="36" y="462" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLLLLLLLLL</text>
+<rect x="245" y="455" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLLLLLLLL · side 21 · 74 moves</title>
+<rect x="245.0" y="446" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 23 · 82 moves</title>
+<rect x="247.88" y="446" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 25 · 90 moves · d = 2</title>
+<rect x="250.75" y="446" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 27 · 98 moves · d = 2</title>
+<rect x="253.63" y="446" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 29 · 106 moves · d = 2</title>
+<rect x="256.51" y="446" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 31 · 114 moves · d = 2</title>
+<rect x="259.38" y="446" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 33 · 122 moves · d = 2</title>
+<rect x="262.26" y="446" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRLLLLLLLLL · side 35 · 130 moves · d = 2</title>
+<rect x="265.14" y="446" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="455" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<text x="703" y="462" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">2</text>
+<text x="1123" y="462" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="462" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">6</text>
+<text x="36" y="491" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLRRRRRRRR</text>
+<rect x="245" y="484" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLRRRRRRRR · side 21 · 58 moves</title>
+<rect x="245.0" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 23 · 62 moves</title>
+<rect x="247.88" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 25 · 86 moves</title>
+<rect x="250.75" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 27 · 78 moves</title>
+<rect x="253.63" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 29 · 82 moves</title>
+<rect x="256.51" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 31 · 110 moves</title>
+<rect x="259.38" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 33 · 118 moves</title>
+<rect x="262.26" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 35 · 126 moves</title>
+<rect x="265.14" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 37 · 134 moves</title>
+<rect x="268.01" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 39 · 142 moves</title>
+<rect x="270.89" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 41 · 139262 moves</title>
+<rect x="273.77" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 43 · 495646 moves</title>
+<rect x="276.64" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 45 · 166 moves</title>
+<rect x="279.52" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 47 · 174 moves</title>
+<rect x="282.4" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 49 · 182 moves</title>
+<rect x="285.27" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 51 · 151 moves</title>
+<rect x="288.15" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 53 · 1018886 moves</title>
+<rect x="291.03" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 55 · 182 moves</title>
+<rect x="293.9" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 57 · 194 moves</title>
+<rect x="296.78" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 59 · 621 moves</title>
+<rect x="299.66" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 61 · 270 moves</title>
+<rect x="302.53" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 63 · 174 moves</title>
+<rect x="305.41" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 65 · 202 moves</title>
+<rect x="308.29" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 67 · 182 moves</title>
+<rect x="311.16" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 69 · 190 moves</title>
+<rect x="314.04" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 71 · 198 moves</title>
+<rect x="316.92" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 73 · 242 moves</title>
+<rect x="319.79" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 75 · 214 moves</title>
+<rect x="322.67" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 77 · 222 moves</title>
+<rect x="325.55" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 79 · 262 moves</title>
+<rect x="328.42" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 81 · 238 moves</title>
+<rect x="331.3" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 83 · 290 moves</title>
+<rect x="334.18" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 85 · 274 moves</title>
+<rect x="337.05" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 87 · 262 moves</title>
+<rect x="339.93" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 89 · 270 moves</title>
+<rect x="342.81" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 91 · 326 moves</title>
+<rect x="345.68" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 93 · 286 moves</title>
+<rect x="348.56" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 95 · 294 moves</title>
+<rect x="351.44" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 97 · 306 moves</title>
+<rect x="354.32" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 99 · 310 moves</title>
+<rect x="357.19" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 101 · 318 moves</title>
+<rect x="360.07" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 103 · 326 moves</title>
+<rect x="362.95" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 105 · 446 moves</title>
+<rect x="365.82" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 107 · 510 moves</title>
+<rect x="368.7" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 109 · 518 moves</title>
+<rect x="371.58" y="475" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="484" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLRRRRRRRR · side 111 · 526 moves</title>
+<rect x="756.0" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 113 · 434 moves</title>
+<rect x="766.1" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 115 · 390 moves</title>
+<rect x="776.2" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 117 · 386 moves</title>
+<rect x="786.3" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 119 · 394 moves</title>
+<rect x="796.4" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 121 · 510 moves</title>
+<rect x="806.5" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 123 · 570 moves</title>
+<rect x="816.6" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 125 · 578 moves</title>
+<rect x="826.7" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 127 · 586 moves</title>
+<rect x="836.8" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRRR · side 129 · 498 moves</title>
+<rect x="846.9" y="475" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="491" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="491" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="491" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="520" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRRLRR</text>
+<rect x="245" y="513" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRLRR · side 21 · 62 moves</title>
+<rect x="245.0" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 23 · 70 moves</title>
+<rect x="247.88" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 25 · 78 moves</title>
+<rect x="250.75" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 27 · 70 moves</title>
+<rect x="253.63" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 29 · 78 moves · d = 9</title>
+<rect x="256.51" y="504" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 31 · 94 moves</title>
+<rect x="259.38" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 33 · 102 moves</title>
+<rect x="262.26" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 35 · 98 moves</title>
+<rect x="265.14" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 37 · 98 moves</title>
+<rect x="268.01" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 39 · 118 moves</title>
+<rect x="270.89" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 41 · 110 moves · d = 13</title>
+<rect x="273.77" y="504" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 43 · 134 moves</title>
+<rect x="276.64" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 45 · 130 moves</title>
+<rect x="279.52" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 47 · 138 moves · d = 12</title>
+<rect x="282.4" y="504" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 49 · 146 moves</title>
+<rect x="285.27" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 51 · 142 moves</title>
+<rect x="288.15" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 53 · 154 moves</title>
+<rect x="291.03" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 55 · 162 moves · d = 14</title>
+<rect x="293.9" y="504" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 57 · 170 moves</title>
+<rect x="296.78" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 59 · 166 moves</title>
+<rect x="299.66" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 61 · 178 moves</title>
+<rect x="302.53" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 63 · 186 moves · d = 16</title>
+<rect x="305.41" y="504" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 65 · 194 moves</title>
+<rect x="308.29" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 67 · 202 moves</title>
+<rect x="311.16" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 69 · 214 moves</title>
+<rect x="314.04" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 71 · 222 moves</title>
+<rect x="316.92" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 73 · 218 moves</title>
+<rect x="319.79" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 75 · 226 moves · d = 18</title>
+<rect x="322.67" y="504" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 77 · 218 moves</title>
+<rect x="325.55" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 79 · 226 moves</title>
+<rect x="328.42" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 81 · 242 moves</title>
+<rect x="331.3" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 83 · 250 moves</title>
+<rect x="334.18" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 85 · 242 moves</title>
+<rect x="337.05" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 87 · 250 moves</title>
+<rect x="339.93" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 89 · 278 moves</title>
+<rect x="342.81" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 91 · 254 moves</title>
+<rect x="345.68" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 93 · 262 moves</title>
+<rect x="348.56" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 95 · 278 moves</title>
+<rect x="351.44" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 97 · 274 moves</title>
+<rect x="354.32" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 99 · 282 moves</title>
+<rect x="357.19" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 101 · 310 moves</title>
+<rect x="360.07" y="504" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="513" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRLRR · side 103 · 318 moves</title>
+<rect x="756.0" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 105 · 286 moves</title>
+<rect x="766.1" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 107 · 330 moves</title>
+<rect x="776.2" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 109 · 326 moves</title>
+<rect x="786.3" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 111 · 334 moves</title>
+<rect x="796.4" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 113 · 330 moves</title>
+<rect x="806.5" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 115 · 338 moves · d = 30</title>
+<rect x="816.6" y="504" width="8.6" height="19" fill="#5d53b5" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLRR · side 117 · 334 moves</title>
+<rect x="826.7" y="504" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="520" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">18</text>
+<text x="1123" y="520" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 8</text>
+<text x="1241" y="520" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">1</text>
+<text x="36" y="549" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRRLLL</text>
+<rect x="245" y="542" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRLLL · side 21 · 54 moves</title>
+<rect x="245.0" y="533" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 23 · 62 moves · d = 7</title>
+<rect x="247.88" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 25 · 70 moves · d = 7</title>
+<rect x="250.75" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 27 · 78 moves · d = 7</title>
+<rect x="253.63" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 29 · 78 moves</title>
+<rect x="256.51" y="533" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 31 · 86 moves · d = 9</title>
+<rect x="259.38" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 33 · 94 moves · d = 9</title>
+<rect x="262.26" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 35 · 102 moves · d = 9</title>
+<rect x="265.14" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 37 · 102 moves</title>
+<rect x="268.01" y="533" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 39 · 110 moves · d = 11</title>
+<rect x="270.89" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 41 · 118 moves · d = 11</title>
+<rect x="273.77" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 43 · 126 moves · d = 11</title>
+<rect x="276.64" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 45 · 122 moves</title>
+<rect x="279.52" y="533" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 47 · 130 moves · d = 14</title>
+<rect x="282.4" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 49 · 138 moves · d = 14</title>
+<rect x="285.27" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 51 · 146 moves · d = 14</title>
+<rect x="288.15" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 53 · 154 moves · d = 14</title>
+<rect x="291.03" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLLL · side 55 · 162 moves · d = 14</title>
+<rect x="293.9" y="533" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="542" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<text x="703" y="549" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">14</text>
+<text x="1123" y="549" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="549" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">5</text>
+<text x="36" y="578" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRLLLLLLL</text>
+<rect x="245" y="571" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRLLLLLLL · side 21 · 54 moves · d = 7</title>
+<rect x="245.0" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 23 · 62 moves · d = 7</title>
+<rect x="247.88" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 25 · 70 moves · d = 7</title>
+<rect x="250.75" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 27 · 78 moves · d = 7</title>
+<rect x="253.63" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 29 · 86 moves · d = 7</title>
+<rect x="256.51" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 31 · 94 moves · d = 7</title>
+<rect x="259.38" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 33 · 102 moves · d = 7</title>
+<rect x="262.26" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 35 · 110 moves · d = 7</title>
+<rect x="265.14" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 37 · 118 moves · d = 7</title>
+<rect x="268.01" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 39 · 126 moves · d = 7</title>
+<rect x="270.89" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 41 · 134 moves · d = 7</title>
+<rect x="273.77" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 43 · 142 moves · d = 7</title>
+<rect x="276.64" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 45 · 150 moves · d = 7</title>
+<rect x="279.52" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 47 · 158 moves · d = 7</title>
+<rect x="282.4" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 49 · 166 moves · d = 7</title>
+<rect x="285.27" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 51 · 174 moves · d = 7</title>
+<rect x="288.15" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 53 · 182 moves · d = 7</title>
+<rect x="291.03" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 55 · 190 moves · d = 7</title>
+<rect x="293.9" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 57 · 198 moves · d = 7</title>
+<rect x="296.78" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 59 · 206 moves · d = 7</title>
+<rect x="299.66" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 61 · 214 moves · d = 7</title>
+<rect x="302.53" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 63 · 222 moves · d = 7</title>
+<rect x="305.41" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 65 · 230 moves · d = 7</title>
+<rect x="308.29" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 67 · 238 moves · d = 7</title>
+<rect x="311.16" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 69 · 246 moves · d = 7</title>
+<rect x="314.04" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 71 · 254 moves · d = 7</title>
+<rect x="316.92" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 73 · 262 moves · d = 7</title>
+<rect x="319.79" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 75 · 270 moves · d = 7</title>
+<rect x="322.67" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 77 · 278 moves · d = 7</title>
+<rect x="325.55" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRLLLLLLL · side 79 · 286 moves · d = 7</title>
+<rect x="328.42" y="562" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="571" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<text x="703" y="578" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">7</text>
+<text x="1123" y="578" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="578" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">30</text>
+<text x="36" y="607" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLLRRRRRLR</text>
+<rect x="245" y="600" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLRRRRRLR · side 21 · 66 moves</title>
+<rect x="245.0" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 23 · 74 moves</title>
+<rect x="247.88" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 25 · 82 moves</title>
+<rect x="250.75" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 27 · 90 moves</title>
+<rect x="253.63" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 29 · 98 moves</title>
+<rect x="256.51" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 31 · 106 moves</title>
+<rect x="259.38" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 33 · 146 moves</title>
+<rect x="262.26" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 35 · 122 moves</title>
+<rect x="265.14" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 37 · 130 moves</title>
+<rect x="268.01" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 39 · 14858 moves</title>
+<rect x="270.89" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 41 · 130 moves</title>
+<rect x="273.77" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 43 · 138 moves</title>
+<rect x="276.64" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 45 · 186 moves</title>
+<rect x="279.52" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 47 · 142 moves</title>
+<rect x="282.4" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 49 · 210 moves</title>
+<rect x="285.27" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 51 · 274 moves</title>
+<rect x="288.15" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 53 · 234 moves</title>
+<rect x="291.03" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 55 · 234 moves</title>
+<rect x="293.9" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 57 · 234 moves</title>
+<rect x="296.78" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 59 · 242 moves</title>
+<rect x="299.66" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 61 · 250 moves</title>
+<rect x="302.53" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 63 · 258 moves</title>
+<rect x="305.41" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 65 · 266 moves</title>
+<rect x="308.29" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 67 · 274 moves</title>
+<rect x="311.16" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 69 · 282 moves</title>
+<rect x="314.04" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 71 · 290 moves</title>
+<rect x="316.92" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 73 · 246 moves</title>
+<rect x="319.79" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 75 · 238 moves</title>
+<rect x="322.67" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 77 · 278 moves</title>
+<rect x="325.55" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 79 · 270 moves</title>
+<rect x="328.42" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 81 · 286 moves</title>
+<rect x="331.3" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 83 · 286 moves</title>
+<rect x="334.18" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 85 · 262 moves</title>
+<rect x="337.05" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 87 · 242 moves</title>
+<rect x="339.93" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 89 · 510 moves</title>
+<rect x="342.81" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 91 · 310 moves</title>
+<rect x="345.68" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 93 · 314 moves</title>
+<rect x="348.56" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 95 · 282 moves</title>
+<rect x="351.44" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 97 · 302 moves</title>
+<rect x="354.32" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 99 · 466 moves</title>
+<rect x="357.19" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 101 · 350 moves</title>
+<rect x="360.07" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 103 · 314 moves</title>
+<rect x="362.95" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 105 · 390 moves</title>
+<rect x="365.82" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 107 · 330 moves</title>
+<rect x="368.7" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 109 · 394 moves</title>
+<rect x="371.58" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 111 · 670 moves</title>
+<rect x="374.45" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 113 · 326 moves</title>
+<rect x="377.33" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 115 · 334 moves</title>
+<rect x="380.21" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 117 · 342 moves</title>
+<rect x="383.08" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 119 · 350 moves</title>
+<rect x="385.96" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 121 · 358 moves</title>
+<rect x="388.84" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 123 · 366 moves</title>
+<rect x="391.71" y="591" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="600" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLRRRRRLR · side 125 · 374 moves</title>
+<rect x="756.0" y="591" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 127 · 382 moves</title>
+<rect x="766.1" y="591" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 129 · 390 moves</title>
+<rect x="776.2" y="591" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 131 · 398 moves</title>
+<rect x="786.3" y="591" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLRRRRRLR · side 133 · 406 moves</title>
+<rect x="796.4" y="591" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="607" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="607" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="607" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="636" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLLLLLRLRL</text>
+<rect x="245" y="629" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLLLLRLRL · side 21 · 22 moves</title>
+<rect x="245.0" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 23 · 3486 moves</title>
+<rect x="247.88" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 25 · 22 moves</title>
+<rect x="250.75" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 27 · 8070 moves</title>
+<rect x="253.63" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 29 · 814 moves</title>
+<rect x="256.51" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 31 · 2214 moves</title>
+<rect x="259.38" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 33 · 150 moves</title>
+<rect x="262.26" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 35 · 126 moves</title>
+<rect x="265.14" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 37 · 134 moves</title>
+<rect x="268.01" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 39 · 142 moves</title>
+<rect x="270.89" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 41 · 42746 moves</title>
+<rect x="273.77" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 43 · 52286 moves</title>
+<rect x="276.64" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 45 · 78 moves</title>
+<rect x="279.52" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 47 · 114 moves</title>
+<rect x="282.4" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 49 · 58 moves</title>
+<rect x="285.27" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 51 · 674 moves</title>
+<rect x="288.15" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 53 · 19722 moves</title>
+<rect x="291.03" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 55 · 191926 moves</title>
+<rect x="293.9" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 57 · 226 moves</title>
+<rect x="296.78" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 59 · 234 moves</title>
+<rect x="299.66" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 61 · 242 moves</title>
+<rect x="302.53" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 63 · 250 moves</title>
+<rect x="305.41" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 65 · 258 moves</title>
+<rect x="308.29" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 67 · 266 moves</title>
+<rect x="311.16" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 69 · 274 moves</title>
+<rect x="314.04" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 71 · 282 moves</title>
+<rect x="316.92" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 73 · 1756002 moves</title>
+<rect x="319.79" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 75 · 38 moves</title>
+<rect x="322.67" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 77 · 294 moves</title>
+<rect x="325.55" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 79 · 290 moves</title>
+<rect x="328.42" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 81 · 7298742 moves</title>
+<rect x="331.3" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 83 · 462 moves</title>
+<rect x="334.18" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 85 · 4906886 moves</title>
+<rect x="337.05" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 87 · 702 moves</title>
+<rect x="339.93" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 89 · 14955394 moves</title>
+<rect x="342.81" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 91 · 70 moves</title>
+<rect x="345.68" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 93 · 38 moves</title>
+<rect x="348.56" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 95 · 52168958 moves</title>
+<rect x="351.44" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 97 · 34617782 moves</title>
+<rect x="354.32" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 99 · 15393710 moves</title>
+<rect x="357.19" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 101 · 158 moves</title>
+<rect x="360.07" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 103 · 190 moves</title>
+<rect x="362.95" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 105 · 698 moves</title>
+<rect x="365.82" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 107 · 422 moves</title>
+<rect x="368.7" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 109 · 430 moves</title>
+<rect x="371.58" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 111 · 438 moves</title>
+<rect x="374.45" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 113 · 446 moves</title>
+<rect x="377.33" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 115 · 102 moves</title>
+<rect x="380.21" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 117 · 134 moves</title>
+<rect x="383.08" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 119 · 166 moves</title>
+<rect x="385.96" y="620" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="629" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLLLLLRLRL · side 121 · 198 moves</title>
+<rect x="756.0" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 123 · 230 moves</title>
+<rect x="766.1" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 125 · 567228062 moves</title>
+<rect x="776.2" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 127 · 3179762174 moves</title>
+<rect x="786.3" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 129 · 866871630 moves</title>
+<rect x="796.4" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 131 · 606 moves</title>
+<rect x="806.5" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 133 · 593052486 moves</title>
+<rect x="816.6" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 135 · 318 moves</title>
+<rect x="826.7" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 137 · 488871734 moves</title>
+<rect x="836.8" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 139 · 1678931102 moves</title>
+<rect x="846.9" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 141 · 610 moves</title>
+<rect x="857.0" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 143 · 750 moves</title>
+<rect x="867.1" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 145 · 4788503890 moves</title>
+<rect x="877.2" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 147 · 534 moves</title>
+<rect x="887.3" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 149 · 526 moves</title>
+<rect x="897.4" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 151 · 534 moves</title>
+<rect x="907.5" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 153 · 542 moves</title>
+<rect x="917.6" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 155 · 550 moves</title>
+<rect x="927.7" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLLLLLRLRL · side 157 · 558 moves</title>
+<rect x="937.8" y="620" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="636" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="636" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="636" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="665" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRLRLRRL</text>
+<rect x="245" y="658" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRLRLRRL · side 21 · 74 moves · d = 2</title>
+<rect x="245.0" y="649" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 23 · 62 moves</title>
+<rect x="247.88" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 25 · 70 moves</title>
+<rect x="250.75" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 27 · 82 moves</title>
+<rect x="253.63" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 29 · 94 moves</title>
+<rect x="256.51" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 31 · 110 moves</title>
+<rect x="259.38" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 33 · 102 moves</title>
+<rect x="262.26" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 35 · 110 moves</title>
+<rect x="265.14" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 37 · 110 moves</title>
+<rect x="268.01" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 39 · 114 moves</title>
+<rect x="270.89" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 41 · 122 moves · d = 10</title>
+<rect x="273.77" y="649" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 43 · 130 moves · d = 10</title>
+<rect x="276.64" y="649" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 45 · 118 moves</title>
+<rect x="279.52" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 47 · 126 moves</title>
+<rect x="282.4" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 49 · 146 moves</title>
+<rect x="285.27" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 51 · 146 moves</title>
+<rect x="288.15" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 53 · 158 moves</title>
+<rect x="291.03" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 55 · 146 moves</title>
+<rect x="293.9" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 57 · 174 moves</title>
+<rect x="296.78" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 59 · 162 moves</title>
+<rect x="299.66" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 61 · 170 moves</title>
+<rect x="302.53" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 63 · 178 moves · d = 18</title>
+<rect x="305.41" y="649" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 65 · 202 moves</title>
+<rect x="308.29" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 67 · 386 moves</title>
+<rect x="311.16" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 69 · 202 moves</title>
+<rect x="314.04" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 71 · 218 moves</title>
+<rect x="316.92" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 73 · 226 moves</title>
+<rect x="319.79" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 75 · 362 moves</title>
+<rect x="322.67" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 77 · 238 moves</title>
+<rect x="325.55" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 79 · 230 moves</title>
+<rect x="328.42" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 81 · 246 moves</title>
+<rect x="331.3" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 83 · 254 moves</title>
+<rect x="334.18" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 85 · 262 moves</title>
+<rect x="337.05" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 87 · 270 moves</title>
+<rect x="339.93" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 89 · 258 moves</title>
+<rect x="342.81" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 91 · 282 moves</title>
+<rect x="345.68" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 93 · 290 moves</title>
+<rect x="348.56" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 95 · 274 moves</title>
+<rect x="351.44" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 97 · 298 moves</title>
+<rect x="354.32" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 99 · 310 moves</title>
+<rect x="357.19" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 101 · 318 moves · d = 21</title>
+<rect x="360.07" y="649" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 103 · 374 moves</title>
+<rect x="362.95" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 105 · 406 moves</title>
+<rect x="365.82" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 107 · 314 moves</title>
+<rect x="368.7" y="649" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="658" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRLRLRRL · side 109 · 342 moves</title>
+<rect x="756.0" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 111 · 342 moves</title>
+<rect x="766.1" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 113 · 334 moves</title>
+<rect x="776.2" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 115 · 322 moves</title>
+<rect x="786.3" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 117 · 374 moves</title>
+<rect x="796.4" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 119 · 374 moves</title>
+<rect x="806.5" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRLRLRRL · side 121 · 354 moves</title>
+<rect x="816.6" y="649" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="665" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">21</text>
+<text x="1123" y="665" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 7</text>
+<text x="1241" y="665" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">2</text>
+<rect x="34" y="681" width="1251" height="1" fill="#b4c7c7" rx="0"/>
+<text x="36" y="708" text-anchor="start" font-size="18" font-weight="700" fill="#193645">Separate replication</text>
+<text x="245" y="708" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Through 10 billion</text>
+<text x="703" y="708" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Inset</text>
+<text x="756" y="708" text-anchor="start" font-size="17" font-weight="600" fill="#193645">From 10 to 100 billion</text>
+<text x="1123" y="708" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Hits / tests</text>
+<text x="1241" y="708" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Longest</text>
+<text x="36" y="739" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRRLR</text>
+<rect x="245" y="732" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRLR · side 21 · 58 moves · d = 6</title>
+<rect x="245.0" y="723" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 23 · 66 moves</title>
+<rect x="247.88" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 25 · 74 moves</title>
+<rect x="250.75" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 27 · 74 moves</title>
+<rect x="253.63" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 29 · 82 moves · d = 8</title>
+<rect x="256.51" y="723" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 31 · 90 moves</title>
+<rect x="259.38" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 33 · 98 moves · d = 8</title>
+<rect x="262.26" y="723" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 35 · 98 moves</title>
+<rect x="265.14" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 37 · 106 moves · d = 10</title>
+<rect x="268.01" y="723" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 39 · 114 moves</title>
+<rect x="270.89" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 41 · 122 moves</title>
+<rect x="273.77" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 43 · 114 moves</title>
+<rect x="276.64" y="723" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 45 · 122 moves · d = 14</title>
+<rect x="279.52" y="723" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 47 · 130 moves · d = 14</title>
+<rect x="282.4" y="723" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="732" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRLR · side 49 · 134 moves</title>
+<rect x="756.0" y="723" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 51 · 142 moves · d = 15</title>
+<rect x="766.1" y="723" width="8.6" height="19" fill="#5d53b5" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 53 · 154 moves</title>
+<rect x="776.2" y="723" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRLR · side 55 · 162 moves · d = 14</title>
+<rect x="786.3" y="723" width="8.6" height="19" fill="#006c5e" rx="0"/>
+</g>
+<text x="703" y="739" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">14</text>
+<text x="1123" y="739" text-anchor="middle" font-size="16" font-weight="600" fill="#006c5e">1 / 4</text>
+<text x="1241" y="739" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">2</text>
+<text x="36" y="768" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRLRRRRRRR</text>
+<rect x="245" y="761" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLRRRRRRR · side 21 · 54 moves</title>
+<rect x="245.0" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 23 · 62 moves</title>
+<rect x="247.88" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 25 · 66 moves</title>
+<rect x="250.75" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 27 · 74 moves</title>
+<rect x="253.63" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 29 · 62 moves</title>
+<rect x="256.51" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 31 · 90 moves</title>
+<rect x="259.38" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 33 · 94 moves</title>
+<rect x="262.26" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 35 · 98 moves</title>
+<rect x="265.14" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 37 · 110 moves</title>
+<rect x="268.01" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 39 · 126 moves</title>
+<rect x="270.89" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 41 · 134 moves</title>
+<rect x="273.77" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 43 · 138 moves</title>
+<rect x="276.64" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 45 · 150 moves</title>
+<rect x="279.52" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 47 · 138 moves</title>
+<rect x="282.4" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 49 · 134 moves</title>
+<rect x="285.27" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 51 · 138 moves</title>
+<rect x="288.15" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 53 · 142 moves</title>
+<rect x="291.03" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 55 · 158 moves</title>
+<rect x="293.9" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 57 · 170 moves</title>
+<rect x="296.78" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 59 · 154 moves</title>
+<rect x="299.66" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 61 · 16558 moves</title>
+<rect x="302.53" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 63 · 162 moves</title>
+<rect x="305.41" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 65 · 134754 moves</title>
+<rect x="308.29" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 67 · 178 moves</title>
+<rect x="311.16" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 69 · 358 moves</title>
+<rect x="314.04" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 71 · 54 moves</title>
+<rect x="316.92" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 73 · 362 moves</title>
+<rect x="319.79" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 75 · 74 moves</title>
+<rect x="322.67" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 77 · 149686 moves</title>
+<rect x="325.55" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 79 · 226 moves</title>
+<rect x="328.42" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 81 · 270786 moves</title>
+<rect x="331.3" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 83 · 394 moves</title>
+<rect x="334.18" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 85 · 1589334 moves</title>
+<rect x="337.05" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 87 · 1102766 moves</title>
+<rect x="339.93" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 89 · 418 moves</title>
+<rect x="342.81" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 91 · 426 moves</title>
+<rect x="345.68" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 93 · 434 moves</title>
+<rect x="348.56" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 95 · 442 moves</title>
+<rect x="351.44" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 97 · 450 moves</title>
+<rect x="354.32" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 99 · 314 moves</title>
+<rect x="357.19" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 101 · 322 moves</title>
+<rect x="360.07" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 103 · 474 moves</title>
+<rect x="362.95" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 105 · 482 moves</title>
+<rect x="365.82" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 107 · 490 moves</title>
+<rect x="368.7" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 109 · 354 moves</title>
+<rect x="371.58" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 111 · 506 moves</title>
+<rect x="374.45" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 113 · 370 moves</title>
+<rect x="377.33" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 115 · 522 moves</title>
+<rect x="380.21" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 117 · 530 moves</title>
+<rect x="383.08" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 119 · 538 moves</title>
+<rect x="385.96" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 121 · 394 moves</title>
+<rect x="388.84" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 123 · 554 moves</title>
+<rect x="391.71" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 125 · 418 moves</title>
+<rect x="394.59" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 127 · 426 moves</title>
+<rect x="397.47" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 129 · 578 moves</title>
+<rect x="400.34" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 131 · 438 moves</title>
+<rect x="403.22" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 133 · 450 moves</title>
+<rect x="406.1" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 135 · 470 moves</title>
+<rect x="408.97" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 137 · 466 moves</title>
+<rect x="411.85" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 139 · 474 moves</title>
+<rect x="414.73" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 141 · 482 moves</title>
+<rect x="417.6" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 143 · 490 moves</title>
+<rect x="420.48" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 145 · 498 moves</title>
+<rect x="423.36" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 147 · 506 moves</title>
+<rect x="426.23" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 149 · 658 moves</title>
+<rect x="429.11" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 151 · 666 moves</title>
+<rect x="431.99" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 153 · 1066 moves</title>
+<rect x="434.86" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 155 · 682 moves</title>
+<rect x="437.74" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 157 · 690 moves</title>
+<rect x="440.62" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 159 · 666 moves</title>
+<rect x="443.49" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 161 · 742 moves</title>
+<rect x="446.37" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 163 · 196036738 moves</title>
+<rect x="449.25" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 165 · 394 moves</title>
+<rect x="452.12" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 167 · 1202 moves</title>
+<rect x="455.0" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 169 · 594 moves</title>
+<rect x="457.88" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 171 · 602 moves</title>
+<rect x="460.75" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 173 · 123395422 moves</title>
+<rect x="463.63" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 175 · 1104293950 moves</title>
+<rect x="466.51" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 177 · 1222272538 moves</title>
+<rect x="469.38" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 179 · 774 moves</title>
+<rect x="472.26" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 181 · 685693154 moves</title>
+<rect x="475.14" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 183 · 1306 moves</title>
+<rect x="478.01" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 185 · 209530050 moves</title>
+<rect x="480.89" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 187 · 1278 moves</title>
+<rect x="483.77" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 189 · 714 moves</title>
+<rect x="486.64" y="752" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 191 · open at cut</title>
+<rect x="489.52" y="752" width="2.39" height="19" fill="#a64218" rx="0"/>
+</g>
+<rect x="756" y="761" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRLRRRRRRR · side 193 · 2833293870 moves</title>
+<rect x="756.0" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 195 · 2522163998 moves</title>
+<rect x="766.1" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 197 · 1034 moves</title>
+<rect x="776.2" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 199 · 3048052710 moves</title>
+<rect x="786.3" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 201 · 986 moves</title>
+<rect x="796.4" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 203 · 98 moves</title>
+<rect x="806.5" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 205 · 562 moves</title>
+<rect x="816.6" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 207 · 1006 moves</title>
+<rect x="826.7" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 209 · 3474 moves</title>
+<rect x="836.8" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 211 · 942 moves</title>
+<rect x="846.9" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 213 · 950 moves</title>
+<rect x="857.0" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 215 · 1498 moves</title>
+<rect x="867.1" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 217 · 1430 moves</title>
+<rect x="877.2" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 219 · 15338769986 moves</title>
+<rect x="887.3" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 221 · 6077791510 moves</title>
+<rect x="897.4" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 223 · 14812961679 moves</title>
+<rect x="907.5" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 225 · 866 moves</title>
+<rect x="917.6" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 227 · 794 moves</title>
+<rect x="927.7" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 229 · 58 moves</title>
+<rect x="937.8" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 231 · 7582 moves</title>
+<rect x="947.9" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 233 · 782 moves</title>
+<rect x="958.0" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRLRRRRRRR · side 235 · 790 moves</title>
+<rect x="968.1" y="752" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="768" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">–</text>
+<text x="1123" y="768" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">–</text>
+<text x="1241" y="768" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">0</text>
+<text x="36" y="797" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRLRR</text>
+<rect x="245" y="790" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRLRR · side 21 · 50 moves</title>
+<rect x="245.0" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 23 · 58 moves</title>
+<rect x="247.88" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 25 · 70 moves</title>
+<rect x="250.75" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 27 · 78 moves</title>
+<rect x="253.63" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 29 · 82 moves</title>
+<rect x="256.51" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 31 · 90 moves · d = 8</title>
+<rect x="259.38" y="781" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 33 · 86 moves</title>
+<rect x="262.26" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 35 · 98 moves</title>
+<rect x="265.14" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 37 · 106 moves · d = 10</title>
+<rect x="268.01" y="781" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 39 · 106 moves</title>
+<rect x="270.89" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 41 · 106 moves</title>
+<rect x="273.77" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 43 · 122 moves</title>
+<rect x="276.64" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 45 · 218 moves</title>
+<rect x="279.52" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 47 · 138 moves</title>
+<rect x="282.4" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 49 · 138 moves</title>
+<rect x="285.27" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 51 · 154 moves</title>
+<rect x="288.15" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 53 · 154 moves</title>
+<rect x="291.03" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 55 · 182 moves</title>
+<rect x="293.9" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 57 · 174 moves</title>
+<rect x="296.78" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 59 · 182 moves</title>
+<rect x="299.66" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 61 · 166 moves</title>
+<rect x="302.53" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 63 · 582 moves</title>
+<rect x="305.41" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 65 · 190 moves</title>
+<rect x="308.29" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 67 · 650 moves</title>
+<rect x="311.16" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 69 · 206 moves</title>
+<rect x="314.04" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 71 · 214 moves</title>
+<rect x="316.92" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 73 · 350 moves</title>
+<rect x="319.79" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 75 · 358 moves</title>
+<rect x="322.67" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 77 · 274 moves</title>
+<rect x="325.55" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 79 · 398 moves</title>
+<rect x="328.42" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 81 · 254 moves</title>
+<rect x="331.3" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 83 · 298 moves</title>
+<rect x="334.18" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 85 · 270 moves</title>
+<rect x="337.05" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 87 · 342 moves</title>
+<rect x="339.93" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 89 · 350 moves</title>
+<rect x="342.81" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 91 · 294 moves</title>
+<rect x="345.68" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 93 · 430 moves</title>
+<rect x="348.56" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 95 · 438 moves</title>
+<rect x="351.44" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 97 · 318 moves</title>
+<rect x="354.32" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 99 · 326 moves</title>
+<rect x="357.19" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 101 · 334 moves</title>
+<rect x="360.07" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 103 · 342 moves</title>
+<rect x="362.95" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 105 · 350 moves</title>
+<rect x="365.82" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 107 · 358 moves</title>
+<rect x="368.7" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 109 · 366 moves</title>
+<rect x="371.58" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 111 · 398 moves</title>
+<rect x="374.45" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 113 · 406 moves</title>
+<rect x="377.33" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 115 · 418 moves</title>
+<rect x="380.21" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 117 · 966 moves</title>
+<rect x="383.08" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 119 · 406 moves</title>
+<rect x="385.96" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 121 · 414 moves</title>
+<rect x="388.84" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 123 · 434 moves</title>
+<rect x="391.71" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 125 · 430 moves</title>
+<rect x="394.59" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 127 · 438 moves</title>
+<rect x="397.47" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 129 · 446 moves</title>
+<rect x="400.34" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 131 · 582 moves</title>
+<rect x="403.22" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 133 · 590 moves</title>
+<rect x="406.1" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 135 · 390 moves</title>
+<rect x="408.97" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 137 · 398 moves</title>
+<rect x="411.85" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 139 · 486 moves</title>
+<rect x="414.73" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 141 · 494 moves</title>
+<rect x="417.6" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 143 · 502 moves</title>
+<rect x="420.48" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 145 · 510 moves</title>
+<rect x="423.36" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 147 · 518 moves</title>
+<rect x="426.23" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 149 · 526 moves</title>
+<rect x="429.11" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 151 · 534 moves</title>
+<rect x="431.99" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 153 · 542 moves</title>
+<rect x="434.86" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 155 · 550 moves</title>
+<rect x="437.74" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 157 · 558 moves</title>
+<rect x="440.62" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 159 · 566 moves</title>
+<rect x="443.49" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 161 · 534 moves</title>
+<rect x="446.37" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 163 · 562 moves</title>
+<rect x="449.25" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 165 · 570 moves</title>
+<rect x="452.12" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 167 · 598 moves</title>
+<rect x="455.0" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 169 · 606 moves</title>
+<rect x="457.88" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 171 · 614 moves</title>
+<rect x="460.75" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 173 · 622 moves</title>
+<rect x="463.63" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 175 · 630 moves</title>
+<rect x="466.51" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 177 · 766 moves</title>
+<rect x="469.38" y="781" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<rect x="756" y="790" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRLRR · side 179 · 590 moves</title>
+<rect x="756.0" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 181 · 518 moves</title>
+<rect x="766.1" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 183 · 526 moves</title>
+<rect x="776.2" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 185 · 882 moves</title>
+<rect x="786.3" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 187 · 678 moves</title>
+<rect x="796.4" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 189 · 686 moves</title>
+<rect x="806.5" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 191 · 694 moves</title>
+<rect x="816.6" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 193 · 582 moves</title>
+<rect x="826.7" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 195 · 710 moves</title>
+<rect x="836.8" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 197 · 718 moves</title>
+<rect x="846.9" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 199 · 726 moves</title>
+<rect x="857.0" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 201 · 734 moves</title>
+<rect x="867.1" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 203 · 674 moves</title>
+<rect x="877.2" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 205 · 750 moves</title>
+<rect x="887.3" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 207 · 666 moves</title>
+<rect x="897.4" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRLRR · side 209 · 666 moves</title>
+<rect x="907.5" y="781" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="797" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">10</text>
+<text x="1123" y="797" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 16</text>
+<text x="1241" y="797" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">1</text>
+<text x="36" y="826" text-anchor="start" font-size="17" font-weight="500" fill="#193645" font-family="Menlo,Consolas,monospace">LRRRRRRRRRLR</text>
+<rect x="245" y="819" width="420" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRRLR · side 21 · 58 moves</title>
+<rect x="245.0" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 23 · 66 moves · d = 6</title>
+<rect x="247.88" y="810" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 25 · 70 moves</title>
+<rect x="250.75" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 27 · 78 moves</title>
+<rect x="253.63" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 29 · 90 moves</title>
+<rect x="256.51" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 31 · 98 moves</title>
+<rect x="259.38" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 33 · 94 moves</title>
+<rect x="262.26" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 35 · 102 moves · d = 9</title>
+<rect x="265.14" y="810" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 37 · 110 moves</title>
+<rect x="268.01" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 39 · 106 moves</title>
+<rect x="270.89" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 41 · 118 moves</title>
+<rect x="273.77" y="810" width="2.39" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 43 · 126 moves · d = 11</title>
+<rect x="276.64" y="810" width="2.39" height="19" fill="#006c5e" rx="0"/>
+</g>
+<rect x="756" y="819" width="303" height="1" fill="#e1e7e6" rx="0"/>
+<g><title>LRRRRRRRRRLR · side 45 · 134 moves</title>
+<rect x="756.0" y="810" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<g><title>LRRRRRRRRRLR · side 47 · 142 moves</title>
+<rect x="766.1" y="810" width="8.6" height="19" fill="#c5d0d6" rx="0"/>
+</g>
+<text x="703" y="826" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">11</text>
+<text x="1123" y="826" text-anchor="middle" font-size="16" font-weight="600" fill="#47636c">0 / 2</text>
+<text x="1241" y="826" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">1</text>
+<text x="36" y="863" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">The inset d comes from the final complete match by 10 billion. Each later hit must use exactly that d.</text>
+<text x="36" y="891" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">Longest counts matches in a streak, including singletons. Open waits have no odd arrival and are listed separately.</text>
+</g></svg>

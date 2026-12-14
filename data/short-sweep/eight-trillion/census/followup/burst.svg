@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 637" width="1320" height="637" role="img" aria-labelledby="title desc">
+<title id="title">A regular burst with a measurable end</title><desc id="desc">After a long wait at side 272, the K = 4 walk reached sides 273 through 468 in about 1.4 million moves. The second difference in first arrival times breaks at side 407.</desc>
+<rect width="1320" height="637" fill="#fafaf6"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="47" text-anchor="start" font-size="32" font-weight="700" fill="#193645">A regular burst with a measurable end</text>
+<text x="36" y="79" text-anchor="start" font-size="18" font-weight="400" fill="#47636c">Eleven letters, gap 3, K = 4. The interval begins at move 31,375,401,322. The highlighted portion covers sides 333 through 406.</text>
+<text x="37" y="125" text-anchor="start" font-size="21" font-weight="700" fill="#193645">First arrivals in the burst</text>
+<text x="767" y="125" text-anchor="start" font-size="21" font-weight="700" fill="#193645">Observed four-side differences</text>
+<rect x="210.44" y="159" width="206.81799999999998" height="305" fill="#deeee8" rx="0"/>
+<rect x="91" y="454.0" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="459.0" text-anchor="end" font-size="15" font-weight="400" fill="#193645">273</text>
+<rect x="91" y="414.677" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="419.677" text-anchor="end" font-size="15" font-weight="400" fill="#193645">300</text>
+<rect x="91" y="366.615" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="371.615" text-anchor="end" font-size="15" font-weight="400" fill="#193645">333</text>
+<rect x="91" y="312.728" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="317.728" text-anchor="end" font-size="15" font-weight="400" fill="#193645">370</text>
+<rect x="91" y="260.297" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="265.297" text-anchor="end" font-size="15" font-weight="400" fill="#193645">406</text>
+<rect x="91" y="210.779" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="215.779" text-anchor="end" font-size="15" font-weight="400" fill="#193645">440</text>
+<rect x="91" y="170.0" width="587" height="1" fill="#b4c7c7" rx="0"/>
+<text x="77" y="175.0" text-anchor="end" font-size="15" font-weight="400" fill="#193645">468</text>
+<rect x="91.0" y="159" width="1" height="305" fill="#b4c7c7" rx="0"/>
+<text x="91.0" y="487" text-anchor="middle" font-size="15" font-weight="400" fill="#193645">0.00</text>
+<rect x="237.304" y="159" width="1" height="305" fill="#b4c7c7" rx="0"/>
+<text x="237.304" y="487" text-anchor="middle" font-size="15" font-weight="400" fill="#193645">0.35</text>
+<rect x="383.608" y="159" width="1" height="305" fill="#b4c7c7" rx="0"/>
+<text x="383.608" y="487" text-anchor="middle" font-size="15" font-weight="400" fill="#193645">0.70</text>
+<rect x="529.913" y="159" width="1" height="305" fill="#b4c7c7" rx="0"/>
+<text x="529.913" y="487" text-anchor="middle" font-size="15" font-weight="400" fill="#193645">1.05</text>
+<rect x="676.217" y="159" width="1" height="305" fill="#b4c7c7" rx="0"/>
+<text x="676.217" y="487" text-anchor="middle" font-size="15" font-weight="400" fill="#193645">1.40</text>
+<path d="M91.0 454.0 H91.76 V452.544 H93.764 V451.087 H96.136 V449.631 H97.67 V448.174 H99.236 V446.718 H101.225 V445.262 H103.804 V443.805 H104.996 V442.349 H106.803 V440.892 H107.976 V439.436 H109.5 V437.979 H111.636 V436.523 H113.186 V435.067 H114.695 V433.61 H116.262 V432.154 H117.779 V430.697 H119.363 V429.241 H120.943 V427.785 H122.544 V426.328 H124.397 V424.872 H126.014 V423.415 H127.971 V421.959 H129.605 V420.503 H131.566 V419.046 H133.218 V417.59 H135.207 V416.133 H136.875 V414.677 H138.873 V413.221 H140.558 V411.764 H142.967 V410.308 H144.669 V408.851 H147.1 V407.395 H148.818 V405.938 H151.277 V404.482 H153.012 V403.026 H155.617 V401.569 H157.369 V400.113 H159.877 V398.656 H161.645 V397.2 H164.195 V395.744 H165.98 V394.287 H168.541 V392.831 H170.343 V391.374 H172.94 V389.918 H174.741 V388.462 H177.458 V387.005 H179.277 V385.549 H181.995 V384.092 H183.82 V382.636 H186.604 V381.179 H188.446 V379.723 H191.232 V378.267 H193.097 V376.81 H195.981 V375.354 H197.863 V373.897 H200.766 V372.441 H202.664 V370.985 H205.589 V369.528 H207.487 V368.072 H210.44 V366.615" stroke="#47636c" stroke-width="3.5" fill="none"/>
+<path d="M210.44 366.615 H212.359 V365.159 H215.33 V363.703 H217.266 V362.246 H220.255 V360.79 H222.207 V359.333 H225.235 V357.877 H227.204 V356.421 H230.251 V354.964 H232.236 V353.508 H235.321 V352.051 H237.323 V350.595 H240.427 V349.138 H242.446 V347.682 H245.588 V346.226 H247.623 V344.769 H250.783 V343.313 H252.836 V341.856 H256.034 V340.4 H258.104 V338.944 H261.321 V337.487 H263.407 V336.031 H266.662 V334.574 H268.765 V333.118 H272.038 V331.662 H274.158 V330.205 H277.47 V328.749 H279.606 V327.292 H282.937 V325.836 H285.09 V324.379 H288.459 V322.923 H290.628 V321.467 H294.016 V320.01 H296.202 V318.554 H299.628 V317.097 H301.831 V315.641 H305.275 V314.185 H307.495 V312.728 H310.978 V311.272 H313.214 V309.815 H316.716 V308.359 H318.969 V306.903 H322.508 V305.446 H324.778 V303.99 H328.336 V302.533 H330.623 V301.077 H334.219 V299.621 H336.523 V298.164 H340.138 V296.708 H342.458 V295.251 H346.111 V293.795 H348.448 V292.338 H352.12 V290.882 H354.473 V289.426 H358.183 V287.969 H360.553 V286.513 H364.282 V285.056 H366.669 V283.6 H370.436 V282.144 H372.84 V280.687 H376.625 V279.231 H379.045 V277.774 H382.869 V276.318 H385.306 V274.862 H389.149 V273.405 H391.602 V271.949 H395.483 V270.492 H397.954 V269.036 H401.853 V267.579 H404.34 V266.123 H408.278 V264.667 H410.782 V263.21 H414.738 V261.754 H417.258 V260.297" stroke="#006c5e" stroke-width="3.5" fill="none"/>
+<path d="M417.258 260.297 H421.256 V258.841 H423.794 V257.385 H427.806 V255.928 H430.361 V254.472 H458.216 V253.015 H464.214 V251.559 H468.954 V250.103 H475.059 V248.646 H478.105 V247.19 H481.156 V245.733 H484.979 V244.277 H488.722 V242.821 H492.51 V241.364 H496.303 V239.908 H500.347 V238.451 H504.416 V236.995 H509.965 V235.538 H516.076 V234.082 H518.149 V232.626 H520.285 V231.169 H523.206 V229.713 H525.38 V228.256 H528.126 V226.8 H530.317 V225.344 H533.086 V223.887 H535.294 V222.431 H538.045 V220.974 H540.269 V219.518 H543.065 V218.062 H545.306 V216.605 H548.1 V215.149 H550.358 V213.692 H553.498 V212.236 H555.773 V210.779 H558.925 V209.323 H561.217 V207.867 H564.434 V206.41 H566.742 V204.954 H569.946 V203.497 H572.271 V202.041 H578.163 V200.585 H580.505 V199.128 H583.788 V197.672 H586.147 V196.215 H589.942 V194.759 H592.318 V193.303 H604.971 V191.846 H652.936 V190.39 H654.509 V188.933 H656.16 V187.477 H659.398 V186.021 H660.862 V184.564 H662.27 V183.108 H663.808 V181.651 H665.305 V180.195 H666.906 V178.738 H669.074 V177.282 H670.832 V175.826 H672.542 V174.369 H674.375 V172.913 H676.143 V171.456 H678.0 V170.0" stroke="#47636c" stroke-width="3.5" fill="none"/>
+<circle cx="210.44" cy="366.615" r="4.5" fill="#006c5e"/>
+<circle cx="417.258" cy="260.297" r="4.5" fill="#006c5e"/>
+<circle cx="421.256" cy="258.841" r="4.5" fill="#a64218"/>
+<text x="386" y="520" text-anchor="middle" font-size="16" font-weight="600" fill="#193645">Millions of moves since side 273</text>
+<text x="767" y="183" text-anchor="start" font-size="17" font-weight="600" fill="#47636c">Last side</text>
+<text x="1050" y="183" text-anchor="end" font-size="17" font-weight="600" fill="#47636c">Time</text>
+<text x="1218" y="183" text-anchor="end" font-size="17" font-weight="600" fill="#47636c">Area</text>
+<rect x="767" y="196" width="478" height="1" fill="#b4c7c7" rx="0"/>
+<text x="767" y="225" text-anchor="start" font-size="20" font-weight="600" fill="#47636c">340</text>
+<text x="1050" y="225" text-anchor="end" font-size="20" font-weight="600" fill="#47636c">384</text>
+<text x="1218" y="225" text-anchor="end" font-size="20" font-weight="600" fill="#47636c">36</text>
+<rect x="767" y="242" width="478" height="1" fill="#b4c7c7" rx="0"/>
+<text x="767" y="271" text-anchor="start" font-size="20" font-weight="600" fill="#006c5e">341–406</text>
+<text x="1050" y="271" text-anchor="end" font-size="20" font-weight="600" fill="#006c5e">432</text>
+<text x="1218" y="271" text-anchor="end" font-size="20" font-weight="600" fill="#006c5e">36</text>
+<rect x="767" y="288" width="478" height="1" fill="#b4c7c7" rx="0"/>
+<text x="767" y="317" text-anchor="start" font-size="20" font-weight="600" fill="#a64218">407–410</text>
+<text x="1050" y="317" text-anchor="end" font-size="20" font-weight="600" fill="#a64218">440</text>
+<text x="1218" y="317" text-anchor="end" font-size="20" font-weight="600" fill="#a64218">36</text>
+<rect x="767" y="334" width="478" height="1" fill="#b4c7c7" rx="0"/>
+<text x="767" y="363" text-anchor="start" font-size="20" font-weight="600" fill="#a64218">411</text>
+<text x="1050" y="363" text-anchor="end" font-size="20" font-weight="600" fill="#a64218">57,370</text>
+<text x="1218" y="363" text-anchor="end" font-size="20" font-weight="600" fill="#a64218">−128</text>
+<text x="767" y="424" text-anchor="start" font-size="17" font-weight="600" fill="#193645">Compare three arrivals four sides apart.</text>
+<text x="767" y="454" text-anchor="start" font-size="17" font-weight="400" fill="#47636c">For sides 399, 403 and 407 the last jump</text>
+<text x="767" y="481" text-anchor="start" font-size="17" font-weight="400" fill="#47636c">took eight more moves than expected.</text>
+<text x="36" y="567" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">For the row ending at s, the difference is T(s) − 2T(s−4) + T(s−8), and likewise for visited area at first arrival.</text>
+<text x="36" y="600" text-anchor="start" font-size="16" font-weight="400" fill="#47636c">The area pattern could never continue indefinitely. Its quadratic growth would eventually exceed the available square.</text>
+</g></svg>

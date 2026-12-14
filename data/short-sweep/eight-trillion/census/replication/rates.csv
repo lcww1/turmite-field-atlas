@@ -1,0 +1,10 @@
+group,rules,families,early_odd,early_complete,early_match,early_link,early_streak_rules,early_w_inset,early_open_crossings,early_open_waits,spanning,late_odd,late_complete,late_any_match,late_links,late_any_rules,late_other_d,late_no_d_match,late_open_crossings,late_open_waits,scored_rules,scored_families,scored,hits,mean_pair,mean_rule,mean_family,continuation_rules,continuations
+all,4,3,191,190,11,1,1,3,1,3,1,44,44,2,0,1,1,0,0,4,3,3,22,1,0.04545455,0.08333333,0.08333333,0,0
+early link,1,1,14,14,6,1,1,1,0,1,0,4,4,2,0,1,1,0,0,1,1,1,4,1,0.25000000,0.25000000,0.25000000,0,0
+"matches, no link",2,2,91,91,5,0,0,2,0,2,0,18,18,0,0,0,0,0,0,2,2,2,18,0,0.00000000,0.00000000,0.00000000,0,0
+no early match,1,1,86,85,0,0,0,0,1,0,1,22,22,0,0,0,0,0,0,1,0,0,0,0,,,,0,0
+last streak linked,1,1,14,14,6,1,1,1,0,1,0,4,4,2,0,1,1,0,0,1,1,1,4,1,0.25000000,0.25000000,0.25000000,0,0
+last streak single,2,2,91,91,5,0,0,2,0,2,0,18,18,0,0,0,0,0,0,2,2,2,18,0,0.00000000,0.00000000,0.00000000,0,0
+LLLLLLLLLRLR,1,1,12,12,3,0,0,1,0,1,0,2,2,0,0,0,0,0,0,1,1,1,2,0,0.00000000,0.00000000,0.00000000,0,0
+LLLLLLLLRLR,1,1,14,14,6,1,1,1,0,1,0,4,4,2,0,1,1,0,0,1,1,1,4,1,0.25000000,0.25000000,0.25000000,0,0
+LLLLLLLRLLR,2,1,165,164,2,0,0,1,1,1,1,38,38,0,0,0,0,0,0,2,1,1,16,0,0.00000000,0.00000000,0.00000000,0,0

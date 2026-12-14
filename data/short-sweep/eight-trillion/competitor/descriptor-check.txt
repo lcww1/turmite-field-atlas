@@ -1,0 +1,37 @@
+{
+  "rule": "LLRLRRLRLLLLRRRRRRLLLLRLRRLLRRRRLRR",
+  "period": 197076,
+  "east": -192,
+  "north": 192,
+  "winding": -3269,
+  "visits": {
+    "1": 192,
+    "2": 480,
+    "3": 144,
+    "4": 256,
+    "5": 1497,
+    "6": 864,
+    "7": 3166,
+    "8": 14405,
+    "9": 3045,
+    "10": 1013,
+    "11": 362,
+    "12": 80,
+    "14": 64,
+    "16": 64
+  },
+  "sites": 25632,
+  "edges": 50496,
+  "spatial": 4,
+  "max_read_count": 16,
+  "required_prefix": "LLRLRRLRLLLLRRRR",
+  "compatible_lengths": [
+    16
+  ],
+  "primitive_lengths": [
+    16
+  ],
+  "sha256": "18cb3319a08bdb578f6e97a6771a6dba67adbbf8b7115d7a690d36c12ea7015d"
+}
+highways.csv.gz 1131111 0 0 [] 16ea3c0b32b3d4916eb7a66623e775d57ee093f628b4c497fe4ecbf7d99f9c2b
+highways_hist.csv.gz 3133633 0 0 [] b7fc836d22094c08129f45110fd493b83b0184dec9269f512016d1bf321d4970

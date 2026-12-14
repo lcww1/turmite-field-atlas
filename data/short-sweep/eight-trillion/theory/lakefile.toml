@@ -1,0 +1,12 @@
+name = "FirstRead"
+version = "1.0.0"
+defaultTargets = ["FirstRead","Plateau","PlateauCert","PlateauLaw"]
+[[lean_lib]]
+name = "FirstRead"
+[[lean_lib]]
+name = "Plateau"
+[[lean_lib]]
+name = "PlateauLaw"
+
+[[lean_lib]]
+name = "PlateauCert"

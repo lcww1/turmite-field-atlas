@@ -1,0 +1,31 @@
+{
+  "word": "LLRLRRLRLLLLRRRRRRLLLLRLRRLLRRRRLRR",
+  "number": 29851119796,
+  "path": 23377535,
+  "pose": 23377536,
+  "full": 23377536,
+  "period": 197076,
+  "east": -192,
+  "north": 192,
+  "entrance": [
+    -138,
+    192,
+    0
+  ],
+  "entrance_colour": 9,
+  "area_at_full": 195407,
+  "extrema": [
+    -514,
+    -138,
+    192,
+    542
+  ],
+  "clockwise_winding": -3269,
+  "transverse_min": -36,
+  "transverse_max": 98,
+  "sites_in_first_period": 27928,
+  "translation_classes": 25632,
+  "maximum_visits": 16,
+  "position_ray_checks": 249227,
+  "visit_flag_translation": true
+}

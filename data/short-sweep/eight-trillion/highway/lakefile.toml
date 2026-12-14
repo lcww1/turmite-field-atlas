@@ -1,0 +1,9 @@
+name = "StripHighways"
+version = "1.0.0"
+defaultTargets = ["Family"]
+[[lean_lib]]
+name = "Trajectory"
+[[lean_lib]]
+name = "Band"
+[[lean_lib]]
+name = "Family"

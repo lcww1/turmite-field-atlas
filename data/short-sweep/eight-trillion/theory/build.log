@@ -1,0 +1,7 @@
+ℹ [2/9] Replayed FirstRead
+info: FirstRead.lean:220:0: 'GapThree.gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/9] Built PlateauLaw (601ms)
+info: PlateauLaw.lean:181:0: 'GapThree.Plateau.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PlateauLaw.lean:182:0: 'GapThree.Plateau.plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PlateauLaw.lean:183:0: 'GapThree.Plateau.first_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9 jobs).

@@ -1,0 +1,5 @@
+rule,tim,family,side10,arrivals,complete,matches,links,longest,last_side,last_streak,inset,side100,late_odd,late_complete,open_crossings,open_wait,spanning,late_any,late_links,overall_streak,eligible,hits,rate,continued
+LRRRRRRRRLR,RLLLLLLLLRL,LLLLLLLLRLR,48,14,14,6,1,2,47,2,14,56,4,4,0,1,0,2,0,2,4,1,0.25000000,0
+LRRLRRRRRRR,RLLRLLLLLLL,LLLLLLLRLLR,191,86,85,0,0,0,,,,236,22,22,0,1,1,0,0,0,0,0,,
+LRRRRRRRLRR,RLLLLLLLRLL,LLLLLLLRLLR,178,79,79,2,0,1,37,1,10,210,16,16,0,1,0,0,0,1,16,0,0.00000000,0
+LRRRRRRRRRLR,RLLLLLLLLLRL,LLLLLLLLLRLR,44,12,12,3,0,1,43,1,11,48,2,2,0,1,0,0,0,1,2,0,0.00000000,0

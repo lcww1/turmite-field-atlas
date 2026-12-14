@@ -1,0 +1,37 @@
+20 (425452, 425452) 828 403 (-6, 10, 0) 439464 1
+21 (466732, 490060) 911 403 (-6, 10, 0) 505176 1
+22 (509932, 560908) 998 403 (-6, 10, 0) 577176 1
+23 (555052, 638284) 1089 403 (-6, 10, 0) 655752 1
+24 (602092, 722476) 1184 403 (-6, 10, 0) 741192 1
+25 (651052, 813772) 1283 403 (-6, 10, 0) 833784 1
+start 251 2518
+step0 19 176
+end0 11 390
+step1 18 168
+end1 11 390
+start 251 groups 2518 right turns in single copies 9707 site checks 82 departure sites
+step0 19 groups 176 right turns in single copies 699 site checks 36 departure sites
+end0 11 groups 390 right turns in single copies 1269 site checks 387 departure sites
+step1 18 groups 168 right turns in single copies 667 site checks 36 departure sites
+end1 11 groups 390 right turns in single copies 1269 site checks 387 departure sites
+Affine checks passed over all k >= 20. Raw counts match on 220 exterior departure sites.
+Direct cases 23 including the two boundary controls and additional larger k.
+start 9707 integer quotient tests, clock coefficients [425452, 40320, 0, 960, 0, 0]
+step0 699 integer quotient tests, clock coefficients [23328, 4224, 2112, 192, 192, 48]
+step1 667 integer quotient tests, clock coefficients [25488, 4416, 2208, 192, 192, 48]
+end0 1269 integer quotient tests, clock coefficients [14012, 2160, 0, 96, 0, 0]
+end1 1269 integer quotient tests, clock coefficients [15116, 2256, 0, 96, 0, 0]
+Whole exterior and first y=10 agree in both parity branches.
+Direct first divergence controls 128 plateau exits 117
+n=23 at 1000000000000 visited 1674 by bracketing samples 988999996528 1000499996941
+n=23 at 2000000000000 visited 1858 by bracketing samples 1989499996605 2000999996337
+Primary controls 3969 derived extent states and 995 north arrivals through y=1024.
+Two earlier challenges have eight failures each. Near-center cuts at h=32 have 16
+Certified templates by highest raw read {4: 28, 6: 55} classes {4: 28, 6: 15} matching unordered pairs 545
+Finite image comparisons 351702 reasons {'counts': 460, 'residue': 10484, 'inconsistent': 53, 'slope': 36, 'raw': 128, 'constant': 6, 'speed': 1540, 'match': 545}
+Clockwise representatives ['LRLLLR', 'LRLLLLR', 'LRLLLRR', 'LRLLLLLR', 'LRLLLRRL', 'LRLLLLRR', 'LRLLLRRR', 'LRLLLRRLRLL', 'LRLLLLLLRL', 'LRLLLLLLLRL', 'LRLLLLLLLLRL', 'LRLLLLLLLLLRL', 'LRLLLLLLLLLLRL', 'LRLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLLLLLLLRL', 'LRLLLLLLLLLLLLLLLLLLLLLLLLLLLLRL']
+East representatives ['LLRLLLLLLR', 'LLRLLLLLLLR', 'LLRLLLLLLLLR', 'LLRLLLLLLLLLR', 'LLRLLLLLLLLLLR', 'LLRLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLR', 'LLRLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLR']
+Equal marker gaps alone fail for n=13 and 14 on the east side.
+Reconstructed 48 seed boundaries and 156 stored external state checks.
+Verified primary tables, exploratory catalogue and finite seeds.
+All quick checks passed.

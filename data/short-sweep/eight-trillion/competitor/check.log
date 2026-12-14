@@ -1,0 +1,19 @@
+All 354 Golly/CPU state digests checked.
+166 orders
+LLRLRRLR 59 26 16
+LLRLRRLRL 101 55 16
+LLRLRRLRLL 101 55 16
+LLRLRRLRLLL 112 64 16
+LLRLRRLRLLLL 113 64 16
+LLRLRRLRLLLLRRRR 104 58 16
+LLRLRRLRLLLLRRRRRRLLLLRLRRLLRRRRLRR 105 59 16
+long [{'route': 55, 'source': 'landmark', 'trial': '21-3', 'period': 197076, 'dx': -192, 'dy': 192, 'sites': 25632, 'prefix': 'LLRLRRLRLLLLRRRR', 'order': '466fab17dceec78432cfde5e5aa6e955778c82c499758e679b3df1c8f1096c47', 'seed_16': 1936, 'seed_35': 1936}]
+LLRLRRLR 59 seeds independently replayed
+LLRLRRLRL 101 seeds independently replayed
+LLRLRRLRLL 101 seeds independently replayed
+LLRLRRLRLLL 112 seeds independently replayed
+LLRLRRLRLLLL 113 seeds independently replayed
+LLRLRRLRLLLLRRRR 104 seeds independently replayed
+LLRLRRLRLLLLRRRRRRLLLLRLRRLLRRRRLRR 105 seeds independently replayed
+16 letters, path 6428691 pose 6428692 full 6428692 period 1392 comparisons 6468
+Different cells with departures at full onset 73633 gain per period 204
