@@ -91,7 +91,7 @@ def render():
         start = html.index(f'<section id="{section}">')
         end = html.index("</section>", start)
         panel = " · ".join(f'<a href="{url}">{label}</a>' for url, label in items)
-        html = html[:end] + f'<p class="evidence">{panel}</p>\\n' + html[end:]
+        html = html[:end] + f'<p class="evidence">{panel}</p>\n' + html[end:]
     insert("</body>", """<script>
 (() => {
   const word = new URLSearchParams(location.search).get('rule');
@@ -113,7 +113,7 @@ if __name__ == "__main__":
         raise SystemExit("Use Python with assertions enabled")
     verify()
     digest = sha256((SITE / "evidence.zip").read_bytes()).hexdigest()
-    for filename, content in [("index.html", render()), ("evidence.sha256", digest + "  evidence.zip\\n")]:
+    for filename, content in [("index.html", render()), ("evidence.sha256", digest + "  evidence.zip\n")]:
         target = SITE / filename
         if args.check:
             if target.read_bytes() != content.encode():
