@@ -1,0 +1,5 @@
+side,route,x,y,count,last_departure,before,after
+149,predicted,74,-74,1,55329651820,0,1
+149,predicted,-53,73,1,460487116534,1,2
+151,predicted,75,-75,1,460487117090,0,1
+151,predicted,-54,74,1,460487118816,1,2

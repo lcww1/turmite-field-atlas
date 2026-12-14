@@ -1,0 +1,29 @@
+{
+  "chunks": 90,
+  "completed_pairs": 2,
+  "final": {
+    "clock": 1000000000000,
+    "correct_now": 568,
+    "east": 76,
+    "forecast": 153,
+    "heading": 0,
+    "nonzero": 19415,
+    "north": 75,
+    "required_cells": 569,
+    "side": 152,
+    "since_last_expansion": 539512880620,
+    "south": -76,
+    "still_needed": "[(-55, 75, 1, 2)]",
+    "touched_so_far": 1,
+    "visited": 20064,
+    "west": -55,
+    "writes_so_far": 1,
+    "x": 0,
+    "y": -2
+  },
+  "first_arrivals": 4,
+  "horizon": 1000000000000,
+  "verdicts": {
+    "PASS": 2
+  }
+}

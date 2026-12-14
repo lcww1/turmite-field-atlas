@@ -1,0 +1,119 @@
+// Independent blank-plane walk. Input is just a literal word and an end time.
+// A fresh cell is distinguished from a visited cell whose colour returned to 0.
+#include <array>
+#include <bit>
+#include <chrono>
+#include <cstdint>
+#include <cstdio>
+#include <fstream>
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <stdexcept>
+using namespace std;
+using U = uint64_t;
+constexpr int S=258, C=129, N=S*S;
+constexpr unsigned char fresh=255;
+static unsigned char colour[N];
+static U count_at[N], last_at[N];
+static int xof(int i){return i%S-C;}
+static int yof(int i){return i/S-C;}
+static void require(bool b, const char* msg){if(!b) throw runtime_error(msg);}
+struct Transition {int delta,heading;};
+struct Window {int side; U start,end; string reads;};
+static void put(ofstream& f,U u){f.write(reinterpret_cast<char*>(&u),8);}
+int main(int argc,char** argv){
+    static_assert(endian::native==endian::little);
+    require(argc==3,"use: replay WORD HORIZON");
+    string w=argv[1]; const U horizon=stoull(argv[2]);
+    require(w.size()>=1 && w.size()<=16 && w.find_first_not_of("LR")==string::npos,"invalid word");
+    require(horizon>0 && horizon<=100000000000ULL,"end time");
+    ofstream events("events.csv"), samples("samples.csv"), reads("reads.csv"), state("counts.bin",ios::binary);
+    for(auto f:{&events,&samples,&reads,&state}) f->exceptions(ios::badbit|ios::failbit);
+    for(auto f:{&events,&samples}) *f<<"t,side,x,y,heading,west,east,south,north,visited,offset,bytes\n";
+    reads<<"side,t,reads\n";
+    array<Transition,64> go{};
+    const int delta[4]={S,1,-S,-1};
+    unsigned char next[16]{};
+    for(int i=0;i<int(w.size());++i){
+        next[i]=(i+1)%w.size();
+        for(int h=0;h<4;++h){
+            int d=(h+(w[i]=='R'?1:3))&3;
+            go[h*16+i]={delta[d],d};
+        }
+    }
+    fill_n(colour,N,fresh);
+    int pos=C*S+C,h=0,lo=0,hi=0,bottom=0,top=0,side=1,visited=1;
+    colour[pos]=0;
+    U t=0;
+    vector<Window> active;
+    auto stamp=[&](ofstream& f){
+        // Encode every site of the inclusive visited rectangle, including holes.
+        // Rows south to north. Two u64s per site: departures, last clock + 1.
+        U start=state.tellp(),total=0;
+        int tracked=0;
+        for(int y=bottom;y<=top;++y)for(int x=lo;x<=hi;++x){
+            int j=(y+C)*S+x+C; U k=count_at[j],last=last_at[j];
+            require((k==0)==(last==0) && last<=t,"clock ledger");
+            bool seen=(k>0 || j==pos);
+            require(seen ? colour[j]==k%w.size() : colour[j]==fresh,"field vs count");
+            tracked+=seen; total+=k;
+            put(state,k);put(state,last);
+        }
+        require(total==t && tracked==visited,"mass/visited mismatch");
+        state.flush();
+        f<<t<<','<<side<<','<<xof(pos)<<','<<yof(pos)<<','<<h<<','<<lo<<','<<hi<<','<<bottom<<','<<top<<','<<visited<<','<<start<<','<<U(state.tellp())-start<<endl;
+    };
+    auto finish=[&](){
+        while(!active.empty() && active.front().end==t){
+            const auto &a=active.front(); require(a.reads.size()==t-a.start,"lost reads");
+            reads<<a.side<<','<<a.start<<','<<a.reads<<endl;
+            active.erase(active.begin());
+        }
+    };
+    auto arrive=[&](){
+        require(pos%S>=1 && pos%S<=256 && pos/S>=1 && pos/S<=256,"guard reached: no wrap");
+        int x=xof(pos),y=yof(pos);
+        colour[pos]=0;++visited;
+        lo=min(lo,x); hi=max(hi,x); bottom=min(bottom,y); top=max(top,y);
+        int s=1+max(hi-lo,top-bottom);
+        if(s!=side){
+            require(s==side+1,"missed side");
+            side=s; stamp(events);
+            if((s&1) && s>=21) active.push_back({s,t,min(horizon,t+8*s+64),{}});
+        }
+    };
+    stamp(events);
+    auto start=chrono::steady_clock::now();
+    auto progress=[&](){
+        cout<<t<<' '<<side<<' '<<visited<<' '<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
+    };
+    progress();
+    // A controller grants small successive move budgets. EOF ends the run.
+    U target;
+    while(t<horizon && (cin>>target)){
+        require(t<target && target<=horizon && target-t<=2000000000ULL,"bad grant");
+        while(t<target){
+            if(active.empty()){
+                do{
+                    auto old=colour[pos];
+                    auto m=go[h*16+old];
+                    colour[pos]=next[old];++count_at[pos];last_at[pos]=++t;
+                    h=m.heading;pos+=m.delta;
+                }while(t<target && colour[pos]!=fresh);
+            }else{
+                auto old=colour[pos];
+                for(auto &a:active)a.reads.push_back(char('0'+old));
+                auto m=go[h*16+old];
+                colour[pos]=next[old];++count_at[pos];last_at[pos]=++t;
+                h=m.heading;pos+=m.delta;
+            }
+            if(colour[pos]==fresh)arrive();
+            finish();
+        }
+        if(t==horizon || t==1048576 || t==10000000 || t==100000000 || t==1000000000 || t==10000000000ULL)stamp(samples);
+        progress();
+    }
+    require(t==horizon && active.empty(),"incomplete run");
+}

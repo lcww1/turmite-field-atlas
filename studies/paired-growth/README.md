@@ -10,6 +10,8 @@ Tim McNamara [highlighted the jump and plateau of `RLLLLRRRR`](https://github.co
 
 [Try two small cases](code/small.py) · [Inspect all 143 rules](data/rules.csv) · [Read the Lean proof](lean/PairedGrowth.lean) · [Reproduce the measurements](METHODS.md)
 
+**Follow-up · 14 December 2026.** The [115-phase study](../short-sweep/eight-trillion/#census) tested whether the inset persists across later crossings. Only two of 51 primary forecasts succeeded. The study separates long waits from changes in the crossing itself.
+
 ## What happens between two measurements?
 
 Let `T(s)` be the first completed move on which the longer side of the rectangle enclosing all visited cells reaches `s`. Count both endpoints of each axis, including the current head. Start at the origin on a blank grid facing north. Tables name rules as Tim writes them. In the atlas we swap every L and R, reflecting east and west, so his `RLLLLRRRR` is our `LRRRRLLLL`. Coordinates below use the atlas convention unless stated otherwise.
@@ -87,6 +89,10 @@ The five streaks continued through **48 of 48** new pairs. The two short cases a
 The best candidate for independent replay is **`RLLLLRRRRR`**, one R longer than the original. Its inset changed early, then held at 10 for **58 consecutive pairs**, from 33→34 through 147→148. For Tim’s R-first walk, with east and north positive, the final check is a northward landing at `(−53,73)` on move **55,329,651,274**, followed by a southward landing at `(74,−74)` on move **55,329,651,820**. The gap is **546**. Of 545 departure cells, only two should receive a write during the preceding wait, on moves 55,329,650,418 and 55,329,651,272.
 
 An independent run could log the first arrivals and the two departures, then compare with the [recorded windows](data/later-windows.csv). A useful joint next experiment would fix the five insets before extending any runs, then log the first failed condition separately for the return pose, the boundary colours and the waiting writes. A failure could explain why one regime gives way to another.
+
+### Independent replay · 14 December 2026
+
+A separate Ryzen run reproduced the joint check above from blank. By one trillion moves, `RLLLLRRRRR` had completed two more crossings in 554 and 562 moves. Both retained inset 10 and exactly two waiting writes, bringing the streak to **60**. Side 152 was still open. [Read the ten-letter follow-up](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/trillion-r10/) · [Inspect all 75 completed waits](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/trillion-r10/waits.html)
 
 **Contributions.** Tim McNamara (timClicks) published the [census and slow-growth classification](https://github.com/timClicks/turmite-autoresearch/tree/9f933d66bcbdf405a81095a7c95a655773cf95b4/experiments/active/2026-11-survivor-slow-growers) and drew attention to the original rule. Liam Welsh (lcww1) prepared this draft, the crossing analysis, Lean results and comparative runs. The proposed collaboration is open for Tim’s review.
 
