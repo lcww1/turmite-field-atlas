@@ -102,6 +102,12 @@ def render():
   }
 })();
 </script></body>""")
+    insert("The other 69 phases remain available as a separate check.",
+           'The <a href="../replication/">separate test of the other 69</a> subsequently found a highway and reversed the forecast ranking.')
+    start = html.index('<p><strong>The depth experiment met its replication threshold.')
+    end = html.index('</p>', start) + 4
+    insert(html[start:end], '<p><strong>The original 22 met the threshold for running the replication.</strong> The other 69 came from 21 of those cycles. On the 67 compact finishers, pooling beat the fixed exponent by 0.0682 percentage points. <a href="../replication/#forecast">Compare the two results</a> or <a href="../replication/#exit">inspect the 1,580-move highway</a>.</p>')
+    insert('<section id="forecast">', '<section id="forecast"><p class="evidence"><a href="../replication/">New results from the other 69 phases</a> · <a href="../replication/#growth">The gap-four test</a></p>')
     return html
 
 

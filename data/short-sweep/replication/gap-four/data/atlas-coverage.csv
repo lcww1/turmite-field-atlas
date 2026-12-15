@@ -1,0 +1,30 @@
+rule,length,status,proof_basis,period,dx,dy,volunteer_number,volunteer_id,mc_certificate_line,replay_ref,mc_report_line,historical_report_line,equivalent_report,exclusion,roster_line,field_endpoint,primary_phase2,primary_status,primary_phase3,historical_depth,frontier_depth,mc_sweep,mc_1b,mc_long,mc_recheck,wide_windows
+LLLRLLLLLLLLLR,14,finite,,,,,8200,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLLLLLLLLRLLLR,14,finite,,,,,8704,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLRLLLRL,14,finite,,,,,12031,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLLLLLLLLLRL,14,excluded,LLRLLLLLLLLLRL,,,,12283,0,,,,,,east square,33,100000,1000000000,completed,,0,,,,,,0
+LLLLLLLRLLLRLL,14,finite,,,,,14207,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LRLLLLLLLLLRLL,14,excluded,LRLLLLLLLLLRLL,,,,14333,0,,,,,,clockwise square,753,100000,100000000,completed,,0,,,,,,0
+LLLLLLRLLLRLLL,14,finite,,,,,15295,0,,,,,,,,100000,100000000,completed,,0,,,,,,0
+LRRRRRRRRRLRRR,14,finite,,,,,15358,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRLLLRLLLL,14,finite,,,,,15839,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRLLLRLLLLL,14,finite,,,,,16111,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLLRLLLRLLLLLL,14,atlas,LLLRLLLRLLLLLL,52,-2,-2,16247,44,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLLLRLLLLLLL,14,finite,,,,,16315,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLLRLLLLLLLL,14,excluded,LRLLLRLLLLLLLL,,,,16349,0,,,,,,clockwise square,2471,100000,100000000,completed,,0,,,,,,0
+LRRRLRRRRRRRRR,14,finite,,,,,16366,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRLLLLLLLLLLR,15,finite,,,,,16392,0,,,,,,,,100000,1000000000,completed,,0,,,,,,0
+LLLLLLLLLLRLLLR,15,finite,,,,,17408,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLLLLRLLLRL,15,finite,,,,,24063,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLRLLLLLLLLLLRL,15,excluded,LLRLLLLLLLLLLRL,,,,24571,0,,,,,,east square,26,100000,100000000,completed,,0,,,,,,0
+LLLLLLLLRLLLRLL,15,finite,,,,,28415,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLLLLLLLLLRLL,15,excluded,LRLLLLLLLLLLRLL,,,,28669,0,,,,,,clockwise square,737,100000,1000000000,completed,,0,,,,,,0
+LLLLLLLRLLLRLLL,15,finite,,,,,30591,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LRRRRRRRRRRLRRR,15,finite,,,,,30718,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLLRLLLRLLLL,15,finite,,,,,31679,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLLRLLLRLLLLL,15,finite,,,,,32223,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLLRLLLRLLLLLL,15,finite,,,,,32495,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LLLRLLLRLLLLLLL,15,atlas,LLLRLLLRLLLLLLL,52,-2,-2,32631,44,,,,,,,,100000,10000000,candidate_pending,,0,,,,,,0
+LLRLLLRLLLLLLLL,15,finite,,,,,32699,0,,,,,,,,100000,10000000,completed,,0,,,,,,0
+LRLLLRLLLLLLLLL,15,excluded,LRLLLRLLLLLLLLL,,,,32733,0,,,,,,clockwise square,2472,100000,10000000,completed,100000000,0,,,,,,0
+LRRRLRRRRRRRRRR,15,finite,,,,,32750,0,,,,,,,,100000,10000000,completed,,0,,,,,,0

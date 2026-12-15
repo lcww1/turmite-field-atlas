@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 50th short highway · Turmite Field Atlas</title>
+<meta name="description" content="A 1,580-move highway after 3.624 trillion moves. Compare frozen growth forecasts for all 69 held-back phases and see three square constructions.">
+<link rel="stylesheet" href="../../../atlas.css"><link rel="stylesheet" href="../../300t/chapter.css">
+<style>
+.chapter-head h1,.measure h2{text-wrap:balance}.chapter-head nav{display:flex;gap:.55rem 1.35rem;flex-wrap:wrap;margin-top:1.4rem}.chapter-head nav a{color:var(--mint)}
+section p,section li{max-width:77ch;margin:.85rem 0;line-height:1.65}section a{color:var(--leaf);text-underline-offset:.15em}
+section h3{font:normal 1.7rem/1.18 var(--serif);margin:1.75rem 0 .6rem}figure{margin:1.7rem 0}
+section .links{font-size:.95rem;border-left:3px solid var(--leaf);padding:.45rem 1rem;background:#e5ece3;max-width:100%}
+.frame{overflow:auto;margin:1.5rem 0;max-height:30rem}table{width:100%;border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{text-align:right;padding:.6em .85em;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+thead th{background:var(--dark);color:var(--paper);position:sticky;top:0;z-index:2}tbody tr:nth-child(2n){background:#e9ebe1}
+tbody tr:target{background:#f4dbad;scroll-margin-top:5em}tbody tr:hover{background:#dde9dd}
+#ledger tbody th{font-family:ui-monospace,monospace;position:sticky;left:0;background:var(--paper)}#ledger td:nth-child(2){text-align:left}
+#filter{font:inherit;max-width:100%;background:white;color:var(--ink);border:1px solid var(--leaf);padding:.42rem .62rem}
+#total{margin-left:.6em}#study code{font-size:.95em;overflow-wrap:anywhere}p a{overflow-wrap:anywhere}
+.kicker{letter-spacing:.055em}.measure .metric{font:normal clamp(1.8rem,3.1vw,2.4rem)/1.15 var(--serif);margin:.5rem 0;color:var(--leaf)}
+@media(max-width:560px){header .bar{flex-wrap:wrap;gap:.5rem;padding-block:1rem}header nav{flex-wrap:wrap}.chapter-head h1{font-size:2.8rem}#filter{width:10rem}}
+</style></head><body>
+<a class="skip" href="#study">Skip to the study</a>
+<header><div class="wrap bar"><a class="wordmark" href="../../../">Turmite Field Atlas</a>
+<nav aria-label="Atlas"><a href="../">Short sweep</a><a href="${atlas}sweep.html">Highways</a><a href="$base">Data</a></nav></div></header>
+<main id="study">
+<div class="chapter-head"><div class="measure"><p class="kicker">Short sweep &nbsp; / &nbsp; 15 December 2026</p>
+<h1>The 50th short highway</h1>
+<p class="lede">At two trillion moves, <code>LRRLRLLR</code> still filled a compact patch. At 3.624 trillion, it began repeating a path that carries it eight cells east and eight south every 1,580 moves.</p>
+<nav aria-label="Study"><a href="#exit">See the turn</a><a href="#forecast">Compare forecasts</a><a href="#ledger">Look up a walk</a><a href="#growth">Three squares</a><a href="#proof">Read the proofs</a></nav></div></div>
+<div class="measure">
+<section id="exit"><h2>One exit in 69 walks</h2>
+<p>We followed the 69 compact phases held back from the <a href="../eight-trillion/#forecast">first eight-trillion experiment</a>. They belong to 21 of the same cycles of turn letters. Sixty-seven stayed compact at both new checkpoints, one hit the site limit and one became a highway. That brings the blank-start count to <a href="${atlas}short-proof-index.html">50 of 236 short words</a>.</p>
+<figure><a href="$files/reserve/analysis/exit.png"><img src="$files/reserve/analysis/exit.png" alt="The path escapes the southeastern corner of a compact footprint, then two repeated 1,580-step blocks trace the highway."></a>
+<figcaption>The first translating position is at move <strong>3,623,949,267,462</strong>. Incoming heading and read colour join the translation one move later. Detection came 3,556,602 moves after the path began repeating. Each period adds 196 new sites.</figcaption></figure>
+<p>A separate run from blank matched all 91 recorded checks and the full grids at two trillion, 3.6 trillion and detection. A finite comparison of all future reads proves that the translation continues. Lean checks the implication from the recorded local field. The long approach from blank is computational evidence.</p>
+<p>At eight trillion the exact continuation gives <strong>543,475,248,449</strong> visited sites. A compact forecast with exponent ⅔ gave about 1.06 billion. None of the 1,162 scheduled checks flagged a change, including the last sample before this exit. The warning rule missed the only transition it could have predicted.</p>
+<p class="links"><a href="${atlas}sweep.html#LRRLRLLR">Highway record</a> · <a href="$files/exit/cycle.csv">One full period</a> · <a href="$base/exit">Entry and area proof</a> · <a href="$lean/exit">Lean assumptions</a></p></section>
+<section id="forecast"><h2>Which area forecast travelled best?</h2>
+<p>The fixed exponent ⅔ won on the original 22 walks. On the 67 held-back compact walks, pooling earlier growth rates from other cycles gave smaller errors. The result persisted when we omitted any one cycle. This compares different phases of related rules. It leaves prediction on new families open.</p>
+<div class="frame" tabindex="0" role="region" aria-label="Mean absolute percentage errors by model">
+<table><thead><tr><th>Horizon · sample</th><th>Walks</th><th>Fixed ⅔</th><th>Pooled</th><th>Own slope</th><th>Earlier decade</th></tr></thead><tbody>$scores</tbody></table></div>
+<p>Each entry is a mean absolute percentage error, averaged within each cycle and then across the 21 cycles. The forecasts were fixed at two trillion moves. “All known” includes the highway, whose area is exact. The main comparison uses only compact survivors. T means one trillion moves.</p>
+<figure><a href="$files/reserve/analysis/models.png"><img loading="lazy" src="$files/reserve/analysis/models.png" alt="Paired error differences on 21 cycles. Pooling wins by 0.0331 percentage points at four trillion and 0.0682 at eight trillion."></a>
+<figcaption>A negative value favours pooling. At eight trillion pooling won in 13 cycles and lost in eight. The mean absolute distance of individual doubling slopes from ⅔ still fell from 0.00598 to 0.00483 to 0.00373. Forecast ranking over these horizons cannot settle a limiting exponent.</figcaption></figure>
+<h3>How much did the choice of phase matter?</h3>
+<p>In 18 of the 21 cycles the winner depends on the phase. After seeing the reversal we counted all 2,407,897,497,600 ways to choose one of the 88 compact phases per shared cycle, including the earlier representatives. Of these selections, <strong>29.95% favour ⅔</strong> and 17.26% clear the original 0.03-point margin. The calculation describes these observed walks. It gives no probability for an unseen cycle.</p>
+<p class="links"><a href="$base/reserve">Design and results</a> · <a href="$files/reserve/analysis/tables/omissions.csv">All deletions</a> · <a href="$files/reserve/analysis/explore/panel_count.csv">Exact counts</a> · <a href="$base/reserve/analysis/src/panels.py">Counting algorithm</a></p></section>
+<section id="ledger"><h2>The 69 held-back phases</h2>
+<p>Area counts distinct positions including the origin and the current head. The last columns give signed forecast errors at eight trillion. A positive error means the forecast was too high. Follow any word to its Highway Atlas evidence.</p>
+<div id="controls" hidden><label for="filter">Find a word </label><input id="filter" type="search" placeholder="e.g. LRRLRLLR" spellcheck="false" autocomplete="off"><output id="total" for="filter"></output></div>
+<div class="frame" tabindex="0" role="region" aria-label="Reserved walks and area errors"><table><thead><tr><th>Word</th><th>Result</th><th>Area at 2T</th><th>Area at 4T</th><th>Area at 8T</th><th>Fixed ⅔</th><th>Pooled</th></tr></thead><tbody>$rows</tbody></table></div>
+<p id="limit"><code>LRLRLRRL</code> reached the two-billion-site limit at 7,967,981,613,824 moves. We preserved that stop. A separate continuation reached 2,005,039,921 sites at eight trillion. Including it changes the pooled and fixed errors to 0.3186% and 0.3886% respectively. The other 22 walks in the original study have their <a href="../eight-trillion/#depth-lab">own results</a>.</p>
+<p class="links"><a href="$files/reserve/freeze/predictions.csv">Original forecasts</a> · <a href="$files/reserve/analysis/tables/stops.csv">Physical stops</a> · <a href="$files/reserve/analysis/tables/endpoint.csv">All measured and derived areas</a> · <a href="$files/reserve/analysis/guard/sensitivity.csv">Separate continuation</a></p></section>
+<section id="growth"><h2>Three squares and a failed prediction</h2>
+<p>In a separate test, the two right turns of a cyclic word were four positions apart. A rule fitted to the earlier survey predicted growth at length 14 and slow expansion at 15. It got <strong>10 of 21</strong> new forecasts right. Eight other phases were controls. Of five growing starts, three build squares and two grew in bursts.</p>
+<figure><a href="$files/gap-four/gap-four.svg"><img loading="lazy" src="$files/gap-four/gap-four.png" alt="Gap-four forecasts by starting colour, growth over the measured decade and the failed fixed offsets."></a><figcaption>Eight of ten forecasts at length 14 failed, as did three of eleven at length 15. In a separate test of internal crossing offsets, none of 239 completed crossings matched the full prediction.</figcaption></figure>
+<p>For <code>LLLRLLLLLLLLLR</code> and <code>LLLRLLLLLLLLLLR</code>, Lean proves from blank that visited area divided by time tends to ⅛ and that the fraction of the box visited tends to one. Their crossing times differ. The third word, <code>LRRRLRRRRRRRRRR</code>, needs a separate written induction allowing backtracking.</p>
+<h3>New ground inside an old box</h3>
+<p>After 3,673,687,151,271 moves without discovering a site, a different walk at length 23 finally reached site 1,859 at move 5,422,266,453,993. Four left turns took it round a unit square. On its next visit the first cell sent it right, west onto (−21, −2). The entire move was inside the old box. A measurement of the longest side alone would have missed the discovery.</p>
+<p class="links"><a href="$base/gap-four/report.md">Forecast test</a> · <a href="$base/gap-four/SQUARE.md">Three inductions</a> · <a href="$lean/squares">Two Lean proofs</a> · <a href="$base/gap-four/CENTRE.md">The final five steps and a finite waiting bound</a></p></section>
+<section id="proof"><h2>What a starting colour can change</h2>
+<p>From blank, <code>LLRLRRL</code> follows one highway of period 296. Preparing finitely many cells gives exponentially many possible turn orders at two infinite series of periods. <a href="${atlas}sweep.html#multiplicity">Explore the construction</a> or <a href="$lean/seeded">read its Lean proof</a>. A prepared start supplies no estimate of how often a route is reached from blank.</p>
+<p class="links"><a href="$base">Reproduce the measurements</a> · <a href="$lean">Proof guide</a> · <a href="../#lookup">All 236 words</a> · <a href="../eight-trillion/">Original 22</a></p></section>
+</div></main>
+<script>
+const input=document.getElementById('filter'), entries=[...document.querySelectorAll('#ledger tbody tr')];
+function apply(){
+ const w=input.value.trim().toUpperCase();
+ entries.forEach(r=>r.hidden=!r.id.includes(w));
+ document.getElementById('total').textContent=entries.filter(r=>!r.hidden).length+' of 69';
+}
+function selectRow(){
+ const w=location.hash.slice(1);
+ if(entries.some(r=>r.id===w)){
+   input.value=''; apply(); document.getElementById(w).scrollIntoView({block:'center'});
+ }
+}
+document.getElementById('controls').hidden=false;
+input.addEventListener('input',apply);
+window.addEventListener('hashchange',selectRow);
+apply();selectRow();
+</script></body></html>

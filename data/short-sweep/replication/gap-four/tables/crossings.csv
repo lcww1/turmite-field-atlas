@@ -1,0 +1,5 @@
+rule,d,side10,side100,post_cut,closed,straddling,open_crossings,timing_any,joint_any,joint_other,links,continued,fixed_duration,fixed_ordered,fixed_raw,fixed_pose,fixed_within_box,fixed_field,fixed_writes,fixed_arrival,fixed_hit,fixed_timing_only
+LRRRLRRRRRRRRR,28,384,750,183,183,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LRRRRRRRRRLRRR,83,342,428,43,43,0,0,43,9,9,0,0,1,1,0,1,1,0,0,1,0,1
+LRRRLRRRRRRRRRR,,35340,111802,38231,38231,0,0,38231,0,,0,,,,,,,,,,,
+LRRRRRRRRRRLRRR,37,142,168,13,13,0,0,13,3,3,0,0,1,1,0,1,1,0,0,1,0,1

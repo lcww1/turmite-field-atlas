@@ -1,0 +1,130 @@
+{
+  "snapshot": "13592433df3f1826b88122579bf0bfdd78a60628",
+  "source_files": {
+    "data/coverage/rules.csv": "7788a4342393f34bd0597586b423789ba8a42b3fc1e76aca4e260de23cebcb52",
+    "data/coverage/evidence/assignments.csv": "70a35c78d1728b55fb6248d7dff6ac79f791859f66b4c35723b8f7ea1b54e458",
+    "data/coverage/evidence/descriptors.csv": "791532dbd5b286ff5f1ba9437784aae139a8a3f7678eba0555d53bbc2e4d0c7c",
+    "data/coverage/evidence/mcnamara.csv": "e7a53aeadbab0b6289dc3e8f231e9c573fd97340453f5b9686eb1c0c4b346b0d"
+  },
+  "prior_record": {
+    "rule": "LRRLRLLR",
+    "length": "8",
+    "status": "finite",
+    "proof_basis": "",
+    "period": "",
+    "dx": "",
+    "dy": "",
+    "volunteer_number": "150",
+    "volunteer_id": "0",
+    "mc_certificate_line": "",
+    "replay_ref": "",
+    "mc_report_line": "",
+    "historical_report_line": "",
+    "equivalent_report": "",
+    "exclusion": "",
+    "roster_line": "",
+    "field_endpoint": "100000",
+    "primary_phase2": "100000000",
+    "primary_status": "completed",
+    "primary_phase3": "",
+    "historical_depth": "1000000000",
+    "frontier_depth": "",
+    "mc_sweep": "100000000",
+    "mc_1b": "1000000000",
+    "mc_long": "100000000000",
+    "mc_recheck": "",
+    "wide_windows": "0"
+  },
+  "other_rows_period_1580": [
+    {
+      "rule": "LLLLRRRRRLLLL",
+      "length": "13",
+      "status": "atlas",
+      "proof_basis": "LLLLRRRRRLLLL",
+      "period": "1580",
+      "dx": "-6",
+      "dy": "6",
+      "volunteer_number": "7695",
+      "volunteer_id": "526",
+      "mc_certificate_line": "",
+      "replay_ref": "thirteen/certificates.csv:298",
+      "mc_report_line": "",
+      "historical_report_line": "",
+      "equivalent_report": "",
+      "exclusion": "",
+      "roster_line": "",
+      "field_endpoint": "100000",
+      "primary_phase2": "10000000",
+      "primary_status": "candidate_pending",
+      "primary_phase3": "",
+      "historical_depth": "0",
+      "frontier_depth": "",
+      "mc_sweep": "",
+      "mc_1b": "",
+      "mc_long": "",
+      "mc_recheck": "",
+      "wide_windows": "0"
+    }
+  ],
+  "assignment": {
+    "number": "150",
+    "june_2023": "0",
+    "september_2026": "0",
+    "november_2026": "0"
+  },
+  "descriptors_period_1580": [
+    {
+      "id": "526",
+      "period": "1580",
+      "major": "6",
+      "minor": "6",
+      "winding": "92"
+    }
+  ],
+  "mcnamara_records": [
+    {
+      "rule": "LRRLRLLR",
+      "record": "long_sweep",
+      "clock": "10000000000",
+      "stop": "budget",
+      "period": "",
+      "dx": "",
+      "dy": "",
+      "source": "experiments/archive/2026-10-highways-unresolved-rules-1e10-1e11/results/h1e10/chunk_30.csv",
+      "source_line": "11"
+    },
+    {
+      "rule": "LRRLRLLR",
+      "record": "long_sweep",
+      "clock": "100000000000",
+      "stop": "budget",
+      "period": "",
+      "dx": "",
+      "dy": "",
+      "source": "experiments/archive/2026-10-highways-unresolved-rules-1e10-1e11/results/h1e11/chunk_28.csv",
+      "source_line": "2"
+    },
+    {
+      "rule": "LRRLRLLR",
+      "record": "run1e9",
+      "clock": "1000000000",
+      "stop": "budget",
+      "period": "",
+      "dx": "",
+      "dy": "",
+      "source": "research-outputs/data-papers/rule-census/rule_census.csv",
+      "source_line": "144"
+    },
+    {
+      "rule": "LRRLRLLR",
+      "record": "sweep",
+      "clock": "100000000",
+      "stop": "budget",
+      "period": "",
+      "dx": "",
+      "dy": "",
+      "source": "research-outputs/data-papers/rule-census/rule_census.csv",
+      "source_line": "144"
+    }
+  ]
+}

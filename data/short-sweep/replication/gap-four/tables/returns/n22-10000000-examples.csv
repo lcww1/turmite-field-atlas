@@ -1,0 +1,6 @@
+diagnostic,i,j,t_start,t_end,case,nonlocal_branches,q0,q1,q2,q3,extra0,extra1,extra2,extra3,gain0,gain1,gain2,gain3
+clean,0,19,109997932,109998068,clean,0,18,0,11,4,0,0,0,0,22,22,22,22
+first_miss,38,57,109998216,109998424,corrected,0,18,0,11,4,0,0,3,0,22,22,25,22
+corrected,38,57,109998216,109998424,corrected,0,18,0,11,4,0,0,3,0,22,22,25,22
+change,356,375,110000928,110001140,change,1,0,1,12,18,0,0,3,0,20,21,24,23
+initial_phase,375,394,110001140,110001236,initial_phase,1,-2,0,14,19,0,0,0,0,19,18,21,20

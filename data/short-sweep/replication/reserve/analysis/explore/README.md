@@ -1,0 +1,7 @@
+# Does one phase predict its relatives?
+
+Exploratory supplement. The simulations had started when this question was added. The programme and ratio table were fixed locally before any 4T or 8T outcome, after 2.2T progress reports were visible. The full primary panel of 22 earlier trajectories was known. The original four-model comparison is unchanged.
+
+For every reserve word and horizon, multiply its 2T area by the observed growth factor from 2T to that horizon in one of the earlier walks. The table stores these predictions as exact integer ratios. The 21 choices are the earlier representatives of the 21 shared cycles. A word has one match and 20 other candidates. Compare the absolute percentage error of the match with the mean absolute percentage error over those 20 mismatches. A positive difference (other minus same) favours the match. Also compare it with the fixed exponent (same minus fixed, positive favours fixed). This is a transfer test using another walk's already measured outcome at the target horizon. It does not forecast a new horizon.
+
+Use the matched compact survivors, mean within cycle and then across cycles, and give the range after dropping each **target** cycle. The bank of 21 earlier sources stays fixed. Use all 20 mismatches regardless of word length. This comparison cannot isolate cycle effects from correlated properties like word length. Run `python3 analysis/src/transfer.py --check` after the main score tables have been verified.

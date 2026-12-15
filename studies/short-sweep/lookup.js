@@ -15,11 +15,12 @@ async function table(name, expected) {
 }
 
 async function init() {
-  const [words, highways, results, exits, doubles, deeper] = await Promise.all([
+  const [words, highways, results, exits, doubles, deeper, held] = await Promise.all([
     table('rules', 236), table('highways', 45),
     table('trillion/late/comparison', 95), table('trillion/late/highways', 3),
     table('two-trillion/forecast/analysis/tables/endpoint', 92),
-    table('eight-trillion/depth/analysis/tables/endpoint', 66)
+    table('eight-trillion/depth/analysis/tables/endpoint', 66),
+    table('replication/reserve/analysis/tables/endpoint', 206)
   ]);
   const follow = new Map(results.map(r => [r.rule, r]));
   const late = new Map(exits.map(r => [r.rule, r.period]));
@@ -34,6 +35,19 @@ async function init() {
   if (toEight.size !== 22 || [...toEight.values()].some(m =>
     !['2', '4', '8'].every(t => Number.isFinite(m.get(t))))) throw new Error('8T endpoints');
   late.set('LLRRRLRR', '1940');
+  const reserve = new Set();
+  for (const row of held) {
+    if (extended.get(row.rule)?.regime !== 'compact') throw new Error('Unknown reserve phase');
+    reserve.add(row.rule);
+    if (row.rule === 'LRRLRLLR' || row.rule === 'LRLRLRRL') continue;
+    if (!toEight.has(row.rule)) toEight.set(row.rule, new Map());
+    toEight.get(row.rule).set(row.horizon, Number(row.beta));
+  }
+  if (reserve.size !== 69 || toEight.size !== 89 || [...toEight.values()].some(m =>
+    !['2','4','8'].every(t => Number.isFinite(m.get(t))))) throw new Error('Incomplete replication');
+  if (!held.some(r => r.rule === 'LRRLRLLR' && r.horizon === '8' && r.regime === 'highway') ||
+      held.some(r => r.rule === 'LRLRLRRL' && r.horizon === '8')) throw new Error('Replication stops');
+  late.set('LRRLRLLR','1580');
   const periods = new Map(highways.map(row => [row.rule, row.period]));
   const byId = id => document.getElementById(id);
   const word = byId('word'), orbit = byId('orbit'), scope = byId('scope');
@@ -52,6 +66,7 @@ async function init() {
       if (filter === 'cohort') return follow.has(row.rule);
       if (filter === 'finish') return follow.get(row.rule)?.status === 'complete';
       if (filter === 'finish2') return extended.get(row.rule)?.regime === 'compact';
+      if (filter === 'held') return reserve.has(row.rule);
       if (filter === 'finish8') return toEight.has(row.rule);
       if (filter === 'proof') return ['LRRRRLLR', 'LRRRLR'].includes(row.rule);
       if (filter === 'changes') return row.baseline !== row.display;
@@ -75,7 +90,12 @@ async function init() {
       const cell = tr.insertCell(3);
       const newer = follow.get(row.rule);
       const last = extended.get(row.rule);
-      if (row.rule === 'LRRRLR' || last?.regime === 'highway') {
+      if (row.rule === 'LRRLRLLR' || row.rule === 'LRLRLRRL') {
+        const result = document.createElement('a');
+        result.href = row.rule === 'LRRLRLLR' ? 'replication/#exit' : 'replication/#limit';
+        result.textContent = row.rule === 'LRRLRLLR' ? 'Highway · p 1580' : 'Site limit · 7.968T';
+        cell.append(result);
+      } else if (row.rule === 'LRRRLR' || last?.regime === 'highway') {
         const link = document.createElement('a');
         link.href = last ? 'two-trillion/#depth' : 'two-trillion/#square';
         link.textContent = last ? 'Highway · p ' + late.get(row.rule) : 'Square proof';
@@ -95,7 +115,7 @@ async function init() {
           const horizons = toEight.get(row.rule);
           if (horizons) {
             const lab = document.createElement('a');
-            lab.href = 'eight-trillion/?rule=' + row.rule + '#depth-lab';
+            lab.href = reserve.has(row.rule) ? 'replication/#' + row.rule : 'eight-trillion/?rule=' + row.rule + '#depth-lab';
             lab.append('4T β ' + horizons.get('4').toFixed(5), document.createElement('br'),
                        '8T β ' + horizons.get('8').toFixed(5));
             cell.append(document.createElement('br'), lab);

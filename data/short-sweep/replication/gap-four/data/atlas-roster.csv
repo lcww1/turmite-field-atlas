@@ -1,0 +1,7 @@
+rule,family,source,source_line,receipt_or_batch
+LLRLLLLLLLLLLRL,east square,east-complete/certified-rules.csv,7,543303171e110120a3c15727e3f5c68f43e903cae1e32f31afcae642e7e2eac7
+LLRLLLLLLLLLRL,east square,east-complete/certified-rules.csv,14,8ec0b61c24df141dbed9a925625af0a25886fd26cf516d8ef4b788db8901adbd
+LRLLLLLLLLLLRLL,clockwise square,phase-hunt/atlas-status-all.csv,28,"earlier 1,257"
+LRLLLLLLLLLRLL,clockwise square,phase-hunt/atlas-status-all.csv,43,"earlier 1,257"
+LRLLLRLLLLLLLL,clockwise square,phase-hunt/atlas-status-all.csv,2059,"earlier 1,257"
+LRLLLRLLLLLLLLL,clockwise square,phase-hunt/atlas-status-all.csv,2060,"earlier 1,257"
