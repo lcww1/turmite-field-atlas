@@ -1,0 +1,9 @@
+# Prospective test after deriving the two clocks
+
+The three length-18 examples are known inputs. The primary sample consists of all 16 literal 19-letter words whose first 16 decisions are LLRLRRLLLRLLLRRL or LLRLRRLLLRLLLLLL. The secondary sample is the other 48 19-letter words beginning LLRLRRLLLRLLL, including the earlier 14-letter constraint from period 908. The word list is generated lexicographically. Record all outcomes from the blank field at the origin facing north.
+
+The primary question is whether a verified blank route uses either of the two new terminal blocks, even at another period. The secondary question is whether the larger return family derived from 908 appears, particularly through a connection other than vertex 77. An absence would be a useful result. The constructions give no positive lower bound for entry from blank. Report both literal matches and the number of distinct orders up to a forward cyclic cut. Keep non-diagonal highways among proved cases and keep finite and guarded stops separate. Never rotate a rule to force an order match.
+
+Apply the earlier length-18 protocol without adjusting to these outcomes. Run to four billion moves or an earlier forward certificate, with the same 900-million-site and coordinate guard. Test through periods 65,536 on the scheduled screens and look for longer candidates up to 2,097,152 at an unresolved stop. Abort on a wide candidate pending independent adjudication. Require the independent scalar forward certificate with first-departure flags for every positive case. For each match require exact cyclic turns and old read colours and independently replay a north-facing seed through three periods. Classify with the nine-letter graph and the appropriate extended graph before any later model changes.
+
+The date and SHA-256 record are local sequencing evidence.

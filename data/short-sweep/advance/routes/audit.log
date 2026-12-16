@@ -1,0 +1,18 @@
+Verified protocol.sha256
+Verified next.sha256
+Both frozen CSV scores match
+RowBank 154157 characters
+First 3041 characters
+FirstCounts 172640 characters
+Second 3433 characters
+SecondCounts 166306 characters
+Third 3292 characters
+ThirdCounts 129140 characters
+Joined 29526 characters
+JoinedCounts 170716 characters
+Layouts 60878 characters
+Forty 61702 characters
+Bridge 100828 characters
+Earlier 31289 characters
+Checked both frozen comparisons, all witness seeds, ranks, finite counts and weighted bounds.
+All 133 scalar certificates are byte-identical after 659,957,056 steps to the screen clocks.

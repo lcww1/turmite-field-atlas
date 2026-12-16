@@ -1,0 +1,9 @@
+Totals {'complete': 604818, 'returns': 6871, 'positive O': 6793, 'units': 499262, 'square light': 2, 'square all': 0, 'linear all': 0, 'linear light': 0, 'retreat': 7, 'over twelve': 0}
+Closing 179999134930 last opening area 8077183
+square light 163891204 2881837 56.87039343307758 7472366
+square all 163891204 4416741 37.10681790034779 7472366
+linear all 819328 4416741 0.18550510432918751 7472366
+linear light 819328 2881837 0.28430754411162046 7472366
+retreat 4 1 4.0 7591618
+No retreat 7472366 quota 225 attained {'area': 7472366, 'radius': 2, 'clips': 565, 'light': 0, 'requests_above': 12802, 'pool_above': 2881837}
+No retreat 8063730 quota 289 attained {'area': 8063730, 'radius': 2, 'clips': 168, 'light': 0, 'requests_above': 12515, 'pool_above': 3620777}

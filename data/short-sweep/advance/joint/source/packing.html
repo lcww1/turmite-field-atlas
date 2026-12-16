@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Light sites and outward overflow · LLRR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#163242;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1200px;margin:auto;padding:0 3.3% 24px}nav,.pair{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}nav{padding:19px 0 15px;border-bottom:1px solid #cad5d7}nav b,.cap{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#006b5b;font-weight:700}h1{font:600 clamp(31px,4vw,45px)/1.15 Georgia,serif;letter-spacing:-.02em;margin:24px 0 10px}p{margin:7px 0 14px;color:#3a5664}a{color:#00695e;text-underline-offset:3px}
+.intro{max-width:93ch}.layout{display:grid;grid-template-columns:minmax(266px,31%) 1fr;gap:16px;margin-top:22px}section{border:1px solid #cbd8d9;background:white;border-radius:10px;padding:21px;min-width:0}label{font-size:15px;font-weight:600}input[type=range],select{width:100%;accent-color:#006b5b}select,button{font:inherit;font-size:14px;padding:9px 11px;border:1px solid #a4bdc0;color:inherit;border-radius:5px;background:#fff}button{cursor:pointer}button:hover{background:#e6f2ef}select{margin:6px 0 8px}input[type=range]{margin:8px 0 12px}output,.num{font-variant-numeric:tabular-nums;font-weight:650}output{color:#07695c}h2{font-size:20px;line-height:1.25;margin:0 0 6px}#status{font:600 25px Georgia,serif}#status.yes{color:#00695e}#status.no{color:#aa3810}.example{background:#f3f7f6;padding:13px;border-left:3px solid #00695e;margin-top:17px;font-size:14px}.example p{margin:0 0 7px}.example p:last-child{margin:0}#facts{font-size:14px;margin:3px 0 17px}.legend{font-size:13px;display:flex;gap:18px;flex-wrap:wrap;margin:12px 0 2px}.legend i{width:19px;height:3px;display:inline-block;vertical-align:middle;margin-right:6px}#chart{display:block;width:100%;margin:0 auto;touch-action:pan-y}#detail{font-size:14px;color:#314f5c;padding:11px 14px;border-radius:5px;background:#f1f6f6}small{font-size:13px;color:#496471}#lead{font-size:15px;min-height:44px;margin:5px 0 0}footer{margin:17px 0;font-size:14px;color:#405d68;max-width:106ch}footer p{margin-bottom:8px}
+@media(max-width:785px){.layout{grid-template-columns:1fr}.layout section{padding:14px}.intro{font-size:15px}.example{margin-top:12px}main{padding:0 4%}h1{font-size:32px}nav{font-size:14px}.legend{gap:10px}input[type=range]{margin-bottom:8px}#lead{min-height:0}}
+</style>
+<main><nav><b>Turmite research &nbsp; / &nbsp; LLRR</b><a href="PARENTS.md">Overflow study</a></nav>
+<h1>Can every overflow find enough light sites?</h1>
+<p class="intro">Each outward overflow needs a separate set of sites with at most 32 departures in the same gap. Start with 64 sites per landing. Allowing a retreat of 1 means a site may be one step nearer the gate than the landing it serves.</p>
+<div class="layout">
+<section>
+<label for="case">Opening area</label><select id="case"></select>
+<p id="facts"></p>
+<div class="pair"><label for="q">Sites per overflow</label><output for="q" id="qv"></output></div><input type="range" min="1" max="320" value="64" id="q">
+<div class="pair"><label for="d">Allowed retreat</label><output for="d" id="dv"></output></div><input type="range" min="0" max="12" value="0" id="d">
+<div class="pair"><button id="reset">64 at zero</button><button id="fit">Least retreat for 64</button></div>
+<div class="example"><p class="cap">Square estimate</p><p id="square"></p><p id="contrast"></p></div>
+</section>
+<section>
+<div id="status" aria-live="polite"></div><p id="lead"></p>
+<div class="legend"><span><i style="background:#007364"></i>Available sites</span><span><i style="background:#b54117"></i>Required sites</span></div>
+<canvas id="chart" role="img" aria-label="Cumulative available and required sites by minimum radius. The vertical scale is logarithmic."></canvas>
+<div class="pair"><label for="r">Minimum landing radius</label><button id="zoom">Zoom to tightest</button><button id="tight">Tightest ratio</button></div>
+<input id="r" type="range" value="0" min="0" max="1"><div id="detail"></div></section></div>
+<footer><p><b>How to read this.</b> A placement exists exactly when the green count reaches the orange count at every radius. Counts include the radius itself. The vertical scale is logarithmic. Sort landings and sites by decreasing distance from (0, −1) and assign the farthest sites first. A site can be used only once. Its visit time within the gap is unrestricted.</p>
+<p>The list covers both failures of the square estimate and all 13 other gaps needing retreat for quota 64 among 1,397,332 complete gaps around 130–180 billion moves. The square estimate uses the whole light population and is independent of the controls.</p>
+<a href="output/exceptions.csv">15 summary rows</a> &nbsp; · &nbsp; <a href="README.md">The two counterexamples</a> &nbsp; · &nbsp; <a href="../README.md">Four-strand report</a></footer></main>
+<script>
+const data=__BINS__;
+const el=s=>document.getElementById(s),fmt=n=>n.toLocaleString('en-GB'),q=el('q'),d=el('d'),r=el('r'),pick=el('case'),cv=el('chart');
+let a,tight=0,n=0,zoom=false,lo=0,hi=0;
+for(let [i,b] of data.entries()){
+ const o=new Option(fmt(b.area)+(b.retreat64?'  ·  retreat '+b.retreat64:'  ·  square fails'),i);
+ pick.add(o)
+}
+const have=i=>a.s[Math.max(0,i-Number(d.value))],need=i=>a.o[i]*Number(q.value);
+function show(){
+ lo=zoom?Math.max(0,Math.min(tight-22,n-44)):0;hi=zoom?Math.min(n,lo+44):n;
+ r.min=lo;r.max=hi;el("zoom").textContent=zoom?"All radii":"Zoom to tightest";
+ let i=Number(r.value),x=have(i),y=need(i);
+ el("detail").textContent='Radius '+fmt(i)+' and above  ·  '+fmt(a.o[i])+' landings × '+q.value+' = '+fmt(y)+' required. '+fmt(x)+' sites at radius '+fmt(Math.max(0,i-d.value))+' or above. '+fmt(Math.abs(x-y))+(x>=y?' spare.':' short.');
+ const w=cv.clientWidth,h=w<420?215:260,px=Math.min(window.devicePixelRatio||1,2);
+ cv.width=w*px;cv.height=h*px;cv.style.height=h+'px';let ctx=cv.getContext("2d");ctx.scale(px,px);
+ const left=51,right=w-14,top=19,bot=h-33;
+ const height=Math.ceil(Math.log10(Math.max(need(lo),have(lo),10)));
+ const X=j=>left+(right-left)*(j-lo)/(hi-lo),Y=v=>bot-(bot-top)*Math.log10(Math.max(1,v))/height;
+ function line(x1,y1,x2,y2,col,width=1){ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=col;ctx.lineWidth=width;ctx.stroke()}
+ ctx.font='12px -apple-system,Arial,sans-serif';ctx.fillStyle='#48616e';ctx.textAlign='right';
+ for(let b=0;b<=height;b++){
+ let v=10**b,p=Y(v);line(left,p,right,p,'#dce5e7');ctx.fillText(v>=1e6?v/1e6+'M':v>=1000?v/1000+'k':v,left-6,p+4)}
+ let marks=w>410?5:3;
+ for(let k=0;k<=marks;k++){let j=lo+Math.round(k*(hi-lo)/marks);ctx.textAlign=k==marks?'right':k?'center':'left';ctx.fillText(fmt(j),X(j),bot+20)}
+ for(let [f,col] of [[have,'#007364'],[need,'#b54117']]){
+ ctx.beginPath();for(let j=lo;j<=hi;j++){let z=f(j);if(!z)break;ctx.lineTo(X(j),Y(z))}ctx.strokeStyle=col;ctx.lineWidth=2;ctx.stroke()}
+ line(X(i),top,X(i),bot,'#183642',1);for(let [v,col] of [[x,'#007364'],[y,'#b54117']]){if(!v)continue;ctx.beginPath();ctx.arc(X(i),Y(v),4,0,2*Math.PI);ctx.fillStyle=col;ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=1;ctx.stroke()}
+}
+function update(){
+ el('qv').value=q.value;el('dv').value=d.value;tight=0;
+ for(let i=1;i<=n;i++)if(have(i)*a.o[tight]<have(tight)*a.o[i])tight=i;
+ let max=Math.floor(have(tight)/a.o[tight]),ok=max>=Number(q.value);
+ const status=el('status');status.textContent=ok?'All radii pass':'A radius falls short';status.className=ok?'yes':'no';
+ el('lead').textContent='The largest feasible quota with this retreat is '+fmt(max)+'. At radius '+fmt(tight)+', '+fmt(a.o[tight])+' landings can draw on '+fmt(have(tight))+' sites.';
+ r.min=0;r.max=n;r.value=tight;show()
+}
+function loadCase(){
+ zoom=false;a=data[Number(pick.value)];n=a.o.length-1;while(!a.o[n])n--;r.max=n;
+ el('facts').textContent=fmt(a.O)+' overflows and '+fmt(a.sites32)+' light sites. The least retreat for 64 is '+a.retreat64+'.';
+ const left=a.O*a.O,right=40*a.sites32;
+ el('square').textContent='O² = '+fmt(left)+'. The budget is '+fmt(right)+'.';
+ el('contrast').textContent=left>right?'The square estimate fails here. The 64-site assignment works without retreat.':'The square estimate passes here. Yet 64 sites per landing require some retreat.';
+ q.value=64;d.value=0;update();
+}
+pick.onchange=loadCase;el("reset").onclick=loadCase;el("fit").onclick=()=>{q.value=64;d.value=a.retreat64;update()};el("tight").onclick=()=>{r.value=tight;show()};q.oninput=d.oninput=update;r.oninput=show;window.addEventListener('resize',show);
+el("zoom").onclick=()=>{zoom=!zoom;update()};cv.onclick=(e)=>{let w=cv.clientWidth;r.value=lo+Math.round((hi-lo)*(e.offsetX-51)/(w-65));show()};loadCase();
+</script></html>

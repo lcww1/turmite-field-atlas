@@ -1,0 +1,5 @@
+# Transfer of the terminal bound
+
+This follows the gap cuts and the proof of the line-budget lemma. The first 22,000 or so old rows have already been inspected, including the closest case. The new ordinary W and B measurements are running and have reached about 150 billion. They do not record prefix data. No terminal data have yet been computed beyond 130 billion.
+
+For the held-out full gaps after 130 billion through 180 billion (including the left straddler), recompute the interval up to the last north-facing origin return, then append the final piece. For every positive V test the direct inequality with V replaced by V₀ + E and the joint inequality with that replacement and H replaced by H₀ + E_H + C. The latter uses the exact number of promotions surviving opposition on still-active earlier records. Check first against all light sites and separately against max(W,B). Compare against the old prefix alone. Use the same two tests on all historical positive gaps as a retrospective screen. Record failures even if the actual gain passes. The old transition gap crossing 120 billion is separate.

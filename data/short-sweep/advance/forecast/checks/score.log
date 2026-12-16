@@ -1,0 +1,14 @@
+test windows Counter({'control': 75368, 'event': 128, 'short': 18, 'unknown': 10}) phases 5136 Counter({'compact': 4866, 'highway': 146, 'other': 73, 'square': 37, 'censor': 14})
+certified by cap with onset at or before baseline 0
+window-time known=75496 unknown=10 positive=128 difference=-3.34e-07 lower=-5.62e-07 upper=-1.28e-07
+window-constant known=75496 unknown=10 positive=128 difference=-1.638e-06 lower=-2.344e-06 upper=-9.9e-07
+window-unbuffered known=75514 unknown=10 positive=146 difference=-4.43e-07 lower=-6.84e-07 upper=-2.23e-07
+first known=5131 unknown=5 positive=472 difference=-0.029533789 lower=-0.035579551 upper=-0.024015793
+pair known=5128 unknown=8 positive=223 difference=-0.006292744 lower=-0.008989372 upper=-0.003661929
+{'j': 0, 'kind': 'event', 'count': 128, 'cycles': 117, 'alarm': 11, 'flag': 44, 'alarm_rate': 0.07692307692307693, 'flag_rate': 0.33760683760683763}
+{'j': 0, 'kind': 'control', 'count': 75368, 'cycles': 488, 'alarm': 3120, 'flag': 8179, 'alarm_rate': 0.047592268023610364, 'flag_rate': 0.10411905444663158}
+{'j': 0, 'kind': 'short', 'count': 18, 'cycles': 17, 'alarm': 2, 'flag': 6, 'alarm_rate': 0.08823529411764705, 'flag_rate': 0.3235294117647059}
+{'j': 0, 'kind': 'unknown', 'count': 10, 'cycles': 10, 'alarm': 10, 'flag': 9, 'alarm_rate': 1.0, 'flag_rate': 0.9}
+{'j': 0, 'kind': 'already', 'count': 0, 'cycles': 0, 'alarm': 0, 'flag': 0, 'alarm_rate': '', 'flag_rate': ''}
+grade counts Counter({(0, 0, 0): 4659, (1, 0, 1): 178, (1, 1, 0): 153, (1, 1, 1): 70, (1, 0, 0): 64, (1, -1, 0): 7, (-1, 0, 0): 4, (-1, -1, 0): 1})
+Area {'survivors': 4791, 'cycles': 487, 'fixed': 2.2172760979559887, 'pooled': 2.1065166537344506, 'own': 4.008716876619865}

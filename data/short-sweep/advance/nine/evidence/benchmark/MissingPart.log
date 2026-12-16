@@ -1,0 +1,8 @@
+MissingPart.lean:6:0: error: (kernel) application type mismatch
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.join localPiece0 localPiece1
+argument has type
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.Block 7 983040 localPiece1._entry localPiece1._end
+but function has type
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.Block 7 983040 localPiece0._end localPiece1._end →
+    TurmiteLean.Highways.SingleRight.KernelMachine.Quick.Block 7 (983040 + 983040) localPiece0._entry localPiece1._end
+

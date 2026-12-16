@@ -1,0 +1,9 @@
+LLRLRRLLLRLLLLLLLRR 43 exact physical poses
+LLRLRRLLLRLLLLLLRLL 43 exact physical poses
+LLRLRRLLLRLLLLLLRRL 43 exact physical poses
+LLRLRRLLLRLLLLRLRLL 43 exact physical poses
+LLRLRRLLLRLLLLRRLLL 42 exact physical poses
+All 214 scheduled and guard poses agree
+Entries through 19923 agree. Prospective checks 10077 passed
+Last entry {'column': 30000, 'clock': 8954511951, 'start_y': -29959, 'visited': 899252808, 'heading': 1}
+Clock widths surviving 100 second differences [] 0

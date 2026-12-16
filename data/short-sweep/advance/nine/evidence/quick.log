@@ -1,0 +1,9 @@
+Verified 1767 inherited sources
+Verified 115 build sources
+Installed or matched 677 Lean sources
+✔ [66/66] Built TurmiteLean.Highways.SingleRight.NineIndex (1.6s)
+Build completed successfully (66 jobs).
+replaying TurmiteLean.Highways.SingleRight.Grouping
+replaying TurmiteLean.Highways.SingleRight.FirstEvents
+replaying TurmiteLean.Highways.SingleRight.NineIndex
+Build completed successfully (35 jobs).

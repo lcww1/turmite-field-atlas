@@ -1,0 +1,11 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+7472366 radii 2505 quota 225
+8063730 radii 2581 quota 289
+Radii 61f22327a6ab3d3029f8013bb317b2e6c62968d5277d1f82e57a2ae805c4e1e9
+'Radii.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ replaying Radii
+ Quotas 9ad62330ab5e145d9a8d5ca0d3a398bb11f4ef2a5d723f369137cfbe16fa24cd
+'Quotas.bound7472366' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quotas.bound8063730' depends on axioms: [propext, Classical.choice, Quot.sound]
+ replaying Quotas
+ 

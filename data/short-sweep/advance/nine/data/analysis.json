@@ -1,0 +1,112 @@
+{
+  "benchmark": {
+    "flat": {
+      "bytes": 74294376,
+      "cpu_s": 21.9511,
+      "elapsed_s": 29.5825,
+      "peak_bytes": 1278033920
+    },
+    "load": {
+      "bytes": 4928,
+      "cpu_s": 1.3239,
+      "elapsed_s": 1.6844,
+      "peak_bytes": 906690560
+    },
+    "named": {
+      "bytes": 31832,
+      "cpu_s": 1.3538,
+      "elapsed_s": 1.4911,
+      "peak_bytes": 1050836992
+    },
+    "two": {
+      "bytes": 48320,
+      "cpu_s": 6.4795,
+      "elapsed_s": 7.2338,
+      "peak_bytes": 928841728
+    }
+  },
+  "low_rights": 8638096128,
+  "modules": {
+    "components": {
+      "build_cpu": 10397.7151,
+      "build_peak_bytes": 1388462080,
+      "build_wall": 12310.6924,
+      "bytes": 3534183832,
+      "cpu_s": 19617.1441,
+      "modules": 86,
+      "replay_cpu": 9219.429,
+      "replay_peak_bytes": 1166770176,
+      "replay_wall": 11102.5907
+    },
+    "final_join": {
+      "build_cpu": 0.3982,
+      "build_peak_bytes": 1043415040,
+      "build_wall": 0.446,
+      "bytes": 28872,
+      "cpu_s": 1.1095,
+      "modules": 1,
+      "replay_cpu": 0.7113,
+      "replay_peak_bytes": 923271168,
+      "replay_wall": 0.7215
+    },
+    "groups": {
+      "build_cpu": 3.9274,
+      "build_peak_bytes": 910082048,
+      "build_wall": 4.5526,
+      "bytes": 111856,
+      "cpu_s": 11.3981,
+      "modules": 11,
+      "replay_cpu": 7.4707,
+      "replay_peak_bytes": 799260672,
+      "replay_wall": 7.589
+    },
+    "highway": {
+      "build_cpu": 10403.9906,
+      "build_peak_bytes": 1388462080,
+      "build_wall": 12317.7739,
+      "bytes": 3534742640,
+      "cpu_s": 19634.1978,
+      "modules": 100,
+      "replay_cpu": 9230.2072,
+      "replay_peak_bytes": 1166770176,
+      "replay_wall": 11113.6539
+    },
+    "new_total": {
+      "build_cpu": 10470.0813,
+      "build_peak_bytes": 9000058880,
+      "build_wall": 12460.8168,
+      "bytes": 3561241672,
+      "cpu_s": 19760.5199,
+      "modules": 115,
+      "replay_cpu": 9290.4386,
+      "replay_peak_bytes": 8687599616,
+      "replay_wall": 11220.0094
+    },
+    "onset_extra": {
+      "build_cpu": 58.196,
+      "build_peak_bytes": 1882324992,
+      "build_wall": 104.602,
+      "bytes": 26118648,
+      "cpu_s": 114.7569,
+      "modules": 13,
+      "replay_cpu": 56.5609,
+      "replay_peak_bytes": 1761296384,
+      "replay_wall": 102.4381
+    },
+    "worklists": {
+      "build_cpu": 7.8947,
+      "build_peak_bytes": 9000058880,
+      "build_wall": 38.4409,
+      "bytes": 380384,
+      "cpu_s": 11.5652,
+      "modules": 2,
+      "replay_cpu": 3.6705,
+      "replay_peak_bytes": 8687599616,
+      "replay_wall": 3.9174
+    }
+  },
+  "parent_bytes": 105062448112,
+  "proposal_bytes": 231546972,
+  "scaled_core_hours": 563.133,
+  "segment_cpu_s_per_million": 234.6904
+}

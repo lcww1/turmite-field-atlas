@@ -1,0 +1,11 @@
+WrongOffset.lean:3:0: error: (kernel) application type mismatch
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.blank srNamed9p0
+argument has type
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.Block 7 983040 srNamed9p0._entry srNamed9p0._end
+but function has type
+  TurmiteLean.Highways.SingleRight.KernelMachine.Quick.Block 7 983040
+      (TurmiteLean.Highways.SingleRight.KernelMachine.start 663) srNamed9p0._end →
+    TurmiteLean.Highways.SingleRight.KernelMachine.iterate 7 983040
+        (TurmiteLean.Highways.SingleRight.KernelMachine.start 663) =
+      srNamed9p0._end
+

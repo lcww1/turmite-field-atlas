@@ -1,0 +1,2 @@
+The initial undamped Newton solver did not converge on a training target. Before any test follow-up, the optimiser was changed to step halving on the same penalised loss, retaining the same tolerance, features, weights and targets.
+Wed Dec 16 19:20:00 UTC 2026

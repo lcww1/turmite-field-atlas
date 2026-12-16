@@ -1,0 +1,32 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+build GWalk
+build GPorts
+build GRows
+build GPeriod
+build GCyclic
+build GOrders
+build GSigns
+build GData
+build GProof
+'SweepLong.four_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepLong.seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepLong.twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel GWalk
+replaying GWalk
+kernel GPorts
+replaying GPorts
+kernel GRows
+replaying GRows
+kernel GPeriod
+replaying GPeriod
+kernel GCyclic
+replaying GCyclic
+kernel GOrders
+replaying GOrders
+kernel GSigns
+replaying GSigns
+kernel GData
+replaying GData
+kernel GProof
+replaying GProof
+all 9 builds and replays passed

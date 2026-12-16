@@ -1,0 +1,279 @@
+TurmiteLean.Highways.SingleRight.Blank.Checked9.recorded : Checked9.reading.Recorded
+'TurmiteLean.Highways.SingleRight.Blank.Checked9.recorded' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.Checked9.least :
+  TurmiteLean.Highways.SingleRight.Highway
+    (fun i => TurmiteLean.Highways.orbit (TurmiteLean.Highways.SingleRight.word 7) (756315030 + i)) 452 (-2, 2)
+'TurmiteLean.Highways.SingleRight.Blank.Checked9.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.Checked9.first :
+  TurmiteLean.Highways.SingleRight.FirstEvents (TurmiteLean.Highways.orbit (TurmiteLean.Highways.SingleRight.word 7))
+    452 (-2, 2) { position := 756289068, heading := 756289069, symbol := 756289256 }
+'TurmiteLean.Highways.SingleRight.Blank.Checked9.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.Checked9.earliest_highway :
+  TurmiteLean.Highways.SingleRight.Highway
+    (fun i => TurmiteLean.Highways.orbit (TurmiteLean.Highways.SingleRight.word 7) (756289256 + i)) 452 (-2, 2)
+'TurmiteLean.Highways.SingleRight.Blank.Checked9.earliest_highway' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.full_spec :
+  AfterNine.outstanding =
+    have y :=
+      have y :=
+        have y :=
+          have y :=
+            have y :=
+              have y :=
+                have y := [685, 686, 687, 688, 689];
+                681 :: 682 :: 683 :: 684 :: y;
+              have y := 676 :: 677 :: 678 :: 679 :: 680 :: y;
+              672 :: 673 :: 674 :: 675 :: y;
+            have y :=
+              have y := 667 :: 668 :: 669 :: 670 :: 671 :: y;
+              663 :: 664 :: 665 :: 666 :: y;
+            have y := 658 :: 659 :: 660 :: 661 :: 662 :: y;
+            654 :: 655 :: 656 :: 657 :: y;
+          have y :=
+            have y :=
+              have y := 649 :: 650 :: 651 :: 652 :: 653 :: y;
+              645 :: 646 :: 647 :: 648 :: y;
+            have y := 640 :: 641 :: 642 :: 643 :: 644 :: y;
+            636 :: 637 :: 638 :: 639 :: y;
+          have y :=
+            have y := 631 :: 632 :: 633 :: 634 :: 635 :: y;
+            627 :: 628 :: 629 :: 630 :: y;
+          have y := 622 :: 623 :: 624 :: 625 :: 626 :: y;
+          618 :: 619 :: 620 :: 621 :: y;
+        have y :=
+          have y :=
+            have y :=
+              have y := 613 :: 614 :: 615 :: 616 :: 617 :: y;
+              609 :: 610 :: 611 :: 612 :: y;
+            have y := 604 :: 605 :: 606 :: 607 :: 608 :: y;
+            600 :: 601 :: 602 :: 603 :: y;
+          have y :=
+            have y := 595 :: 596 :: 597 :: 598 :: 599 :: y;
+            591 :: 592 :: 593 :: 594 :: y;
+          have y := 586 :: 587 :: 588 :: 589 :: 590 :: y;
+          582 :: 583 :: 584 :: 585 :: y;
+        have y :=
+          have y :=
+            have y := 570 :: 571 :: 572 :: 573 :: 581 :: y;
+            566 :: 567 :: 568 :: 569 :: y;
+          have y := 556 :: 557 :: 563 :: 564 :: 565 :: y;
+          552 :: 553 :: 554 :: 555 :: y;
+        have y :=
+          have y := 547 :: 548 :: 549 :: 550 :: 551 :: y;
+          543 :: 544 :: 545 :: 546 :: y;
+        have y := 539 :: 540 :: 541 :: 542 :: y;
+        532 :: 536 :: 537 :: 538 :: y;
+      have y :=
+        have y :=
+          have y :=
+            have y :=
+              have y := 527 :: 528 :: 529 :: 530 :: 531 :: y;
+              523 :: 524 :: 525 :: 526 :: y;
+            have y := 518 :: 519 :: 520 :: 521 :: 522 :: y;
+            514 :: 515 :: 516 :: 517 :: y;
+          have y :=
+            have y := 509 :: 510 :: 511 :: 512 :: 513 :: y;
+            503 :: 504 :: 505 :: 506 :: y;
+          have y := 498 :: 499 :: 500 :: 501 :: 502 :: y;
+          489 :: 490 :: 491 :: 497 :: y;
+        have y :=
+          have y :=
+            have y := 484 :: 485 :: 486 :: 487 :: 488 :: y;
+            480 :: 481 :: 482 :: 483 :: y;
+          have y := 475 :: 476 :: 477 :: 478 :: 479 :: y;
+          471 :: 472 :: 473 :: 474 :: y;
+        have y :=
+          have y := 466 :: 467 :: 468 :: 469 :: 470 :: y;
+          462 :: 463 :: 464 :: 465 :: y;
+        have y := 457 :: 458 :: 459 :: 460 :: 461 :: y;
+        453 :: 454 :: 455 :: 456 :: y;
+      have y :=
+        have y :=
+          have y :=
+            have y := 448 :: 449 :: 450 :: 451 :: 452 :: y;
+            444 :: 445 :: 446 :: 447 :: y;
+          have y := 439 :: 440 :: 441 :: 442 :: 443 :: y;
+          435 :: 436 :: 437 :: 438 :: y;
+        have y :=
+          have y := 430 :: 431 :: 432 :: 433 :: 434 :: y;
+          426 :: 427 :: 428 :: 429 :: y;
+        have y := 421 :: 422 :: 423 :: 424 :: 425 :: y;
+        417 :: 418 :: 419 :: 420 :: y;
+      have y :=
+        have y :=
+          have y := 412 :: 413 :: 414 :: 415 :: 416 :: y;
+          408 :: 409 :: 410 :: 411 :: y;
+        have y := 403 :: 404 :: 405 :: 406 :: 407 :: y;
+        399 :: 400 :: 401 :: 402 :: y;
+      have y :=
+        have y := 394 :: 395 :: 396 :: 397 :: 398 :: y;
+        390 :: 391 :: 392 :: 393 :: y;
+      have y := 386 :: 387 :: 388 :: 389 :: y;
+      382 :: 383 :: 384 :: 385 :: y;
+    have y :=
+      have y :=
+        have y :=
+          have y :=
+            have y :=
+              have y := 377 :: 378 :: 379 :: 380 :: 381 :: y;
+              373 :: 374 :: 375 :: 376 :: y;
+            have y := 368 :: 369 :: 370 :: 371 :: 372 :: y;
+            364 :: 365 :: 366 :: 367 :: y;
+          have y :=
+            have y := 359 :: 360 :: 361 :: 362 :: 363 :: y;
+            355 :: 356 :: 357 :: 358 :: y;
+          have y := 350 :: 351 :: 352 :: 353 :: 354 :: y;
+          346 :: 347 :: 348 :: 349 :: y;
+        have y :=
+          have y :=
+            have y := 341 :: 342 :: 343 :: 344 :: 345 :: y;
+            337 :: 338 :: 339 :: 340 :: y;
+          have y := 332 :: 333 :: 334 :: 335 :: 336 :: y;
+          328 :: 329 :: 330 :: 331 :: y;
+        have y :=
+          have y := 323 :: 324 :: 325 :: 326 :: 327 :: y;
+          319 :: 320 :: 321 :: 322 :: y;
+        have y := 314 :: 315 :: 316 :: 317 :: 318 :: y;
+        309 :: 310 :: 312 :: 313 :: y;
+      have y :=
+        have y :=
+          have y :=
+            have y := 304 :: 305 :: 306 :: 307 :: 308 :: y;
+            300 :: 301 :: 302 :: 303 :: y;
+          have y := 295 :: 296 :: 297 :: 298 :: 299 :: y;
+          288 :: 289 :: 291 :: 292 :: y;
+        have y :=
+          have y := 281 :: 282 :: 284 :: 286 :: 287 :: y;
+          277 :: 278 :: 279 :: 280 :: y;
+        have y := 247 :: 249 :: 273 :: 274 :: 276 :: y;
+        243 :: 244 :: 245 :: 246 :: y;
+      have y :=
+        have y :=
+          have y := 237 :: 238 :: 239 :: 240 :: 241 :: y;
+          233 :: 234 :: 235 :: 236 :: y;
+        have y := 228 :: 229 :: 230 :: 231 :: 232 :: y;
+        223 :: 224 :: 226 :: 227 :: y;
+      have y :=
+        have y := 217 :: 218 :: 219 :: 220 :: 221 :: y;
+        213 :: 214 :: 215 :: 216 :: y;
+      have y := 209 :: 210 :: 211 :: 212 :: y;
+      203 :: 205 :: 206 :: 207 :: y;
+    have y :=
+      have y :=
+        have y :=
+          have y :=
+            have y := 198 :: 199 :: 200 :: 201 :: 202 :: y;
+            193 :: 194 :: 195 :: 197 :: y;
+          have y := 186 :: 187 :: 188 :: 189 :: 192 :: y;
+          180 :: 182 :: 183 :: 184 :: y;
+        have y :=
+          have y := 173 :: 174 :: 176 :: 178 :: 179 :: y;
+          169 :: 170 :: 171 :: 172 :: y;
+        have y := 163 :: 165 :: 166 :: 167 :: 168 :: y;
+        159 :: 160 :: 161 :: 162 :: y;
+      have y :=
+        have y :=
+          have y := 153 :: 154 :: 155 :: 156 :: 157 :: y;
+          147 :: 148 :: 149 :: 152 :: y;
+        have y := 141 :: 142 :: 144 :: 145 :: 146 :: y;
+        134 :: 136 :: 139 :: 140 :: y;
+      have y :=
+        have y := 127 :: 128 :: 130 :: 132 :: 133 :: y;
+        123 :: 124 :: 125 :: 126 :: y;
+      have y := 119 :: 120 :: 121 :: 122 :: y;
+      112 :: 113 :: 114 :: 115 :: y;
+    have y :=
+      have y :=
+        have y :=
+          have y := 105 :: 106 :: 109 :: 110 :: 111 :: y;
+          100 :: 101 :: 102 :: 104 :: y;
+        have y := 94 :: 95 :: 96 :: 97 :: 99 :: y;
+        90 :: 91 :: 92 :: 93 :: y;
+      have y :=
+        have y := 85 :: 86 :: 87 :: 88 :: 89 :: y;
+        81 :: 82 :: 83 :: 84 :: y;
+      have y := 75 :: 77 :: 78 :: 79 :: 80 :: y;
+      70 :: 72 :: 73 :: 74 :: y;
+    have y :=
+      have y :=
+        have y := 61 :: 66 :: 67 :: 68 :: 69 :: y;
+        55 :: 57 :: 58 :: 59 :: y;
+      have y := 43 :: 48 :: 51 :: 52 :: 54 :: y;
+      38 :: 39 :: 40 :: 42 :: y;
+    have y :=
+      have y := 26 :: 28 :: 31 :: 34 :: 37 :: y;
+      22 :: 23 :: 24 :: 25 :: y;
+    have y := 17 :: 18 :: 19 :: 20 :: y;
+    7 :: 8 :: 10 :: 16 :: y
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.full_spec' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.count : AfterNine.outstanding.length = 571
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.count' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.below65 : AfterNine.low.length = 31
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.below65' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.low_spec :
+  AfterNine.low =
+    [7, 8, 10, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 28, 31, 34, 37, 38, 39, 40, 42, 43, 48, 51, 52, 54, 55, 57, 58,
+      59, 61]
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.low_spec' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.low_ledger :
+  List.map (fun r => (r.n, r.time, r.period))
+      (List.filter (fun r => AfterNine.low.contains r.n) TurmiteLean.Highways.SingleRight.Compression.Ledger.readings) =
+    [(7, 2380794573, 340), (8, 5731784895, 396), (10, 2129878806, 508), (16, 10187983649, 844), (17, 3202399334, 900),
+      (18, 4885153598, 956), (19, 8675432074, 1012), (20, 3328326738, 1068), (22, 10345824651, 1180),
+      (23, 21742131269, 1236), (24, 2722648391, 1292), (25, 9982437956, 1348), (26, 3907239662, 1404),
+      (28, 5518444570, 1516), (31, 4465046678, 1684), (34, 12824621965, 1852), (37, 20387597771, 2020),
+      (38, 3687285588, 2076), (39, 6222103544, 2132), (40, 10598705691, 2188), (42, 4651970941, 2300),
+      (43, 5525001557, 2356), (48, 4904601013, 2636), (51, 7049711375, 2804), (52, 7738725493, 2860),
+      (54, 9352001986, 2972), (55, 5462533722, 3028), (57, 22307485370, 3140), (58, 12568135436, 3196),
+      (59, 12799989021, 3252), (61, 5529747998, 3364)]
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.low_ledger' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.finite_iff :
+  (∀ (n : Nat),
+      7 ≤ n →
+        TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2)
+          (TurmiteLean.Highways.SingleRight.Compression.predicted n)) ↔
+    ∀ (n : Nat),
+      n ∈ AfterNine.outstanding → TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2) (56 * n - 52)
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.first_iff :
+  (¬StandardPath 65 ∧ ∀ (n : Nat), 7 ≤ n → n < 65 → StandardPath n) ↔ ∀ (n : Nat), n ∈ AfterNine.low → StandardPath n
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.least_first_iff :
+  (¬StandardPath 65 ∧
+      ∀ (n : Nat), 7 ≤ n → n < 65 → TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2) (56 * n - 52)) ↔
+    ∀ (n : Nat), n ∈ AfterNine.low → TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2) (56 * n - 52)
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.least_first_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.failure_location (n : Nat) (lo : 7 ≤ n)
+  (fail :
+    ¬TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2)
+        (TurmiteLean.Highways.SingleRight.Compression.predicted n)) :
+  n ∈ AfterNine.outstanding
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.failure_location' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.verified (n : Nat) (lo : 7 ≤ n) (done : ¬n ∈ AfterNine.outstanding) :
+  TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2)
+    (TurmiteLean.Highways.SingleRight.Compression.predicted n)
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.classification (observed : AfterNine.observations) (n : Nat)
+  (lo : 7 ≤ n) :
+  TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2)
+    (TurmiteLean.Highways.SingleRight.Compression.predicted n)
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.iff_exception (observed : AfterNine.observations) (n : Nat)
+  (lo : 7 ≤ n) : ¬StandardPath n ↔ n = 65 ∨ n = 143 ∨ n = 283
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.iff_exception' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TurmiteLean.Highways.SingleRight.Blank.AfterNine.least_first (observed : AfterNine.lowObservations) :
+  ¬StandardPath 65 ∧
+    ∀ (n : Nat), 7 ≤ n → n < 65 → TurmiteLean.Highways.SingleRight.Compression.HasPeriod (n - 2) (56 * n - 52)
+'TurmiteLean.Highways.SingleRight.Blank.AfterNine.least_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

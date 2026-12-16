@@ -1,0 +1,152 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+build DWalk
+build DPorts
+build DRows
+build DPeriod
+build DCyclic
+build DOrders
+build DSigns
+build DScheme
+build DCounters
+build DChoiceData
+build DChecks
+build DDistinguish
+build DEnc
+build DRealize
+build DDetourData
+build DRoute
+build DSteps
+build DAll
+'Diagonal.Choice.Detour.more_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.four_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Support
+build DNetwork
+build DTally
+'Diagonal.Choice.Detour.Network.count_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+build DCert
+build RowBank
+build First
+'Diagonal.Choice.Detour.Network.First.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Second
+'Diagonal.Choice.Detour.Network.Second.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Third
+'Diagonal.Choice.Detour.Network.Third.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+build FirstCounts
+'Diagonal.Choice.Detour.Network.First.count360' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.First.count424' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.First.count552' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.First.count808' depends on axioms: [propext, Classical.choice, Quot.sound]
+build SecondCounts
+'Diagonal.Choice.Detour.Network.Second.count424' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Second.count552' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Second.count808' depends on axioms: [propext, Classical.choice, Quot.sound]
+build ThirdCounts
+'Diagonal.Choice.Detour.Network.Third.count368' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Third.count480' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Third.count460' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Third.count908' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Joined
+'Diagonal.Choice.Detour.Network.Joined.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+build JoinedCounts
+'Diagonal.Choice.Detour.Network.Joined.count852' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Joined.count908' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Joined.count932' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Power
+build Layouts
+build Cofinite
+'Diagonal.every_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.twelve_every_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.highway_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Parity
+'Diagonal.must_be_four' depends on axioms: [propext, Quot.sound]
+'Diagonal.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.twelve_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Forty
+'Diagonal.Choice.Detour.Network.Forty.two_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Forty.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Bridge
+'Diagonal.Choice.Detour.Network.Gate588.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Gate588.exampleSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Gate808.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.Choice.Detour.Network.Gate808.exampleSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+build Earlier
+'Diagonal.through868' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.earlier_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.sixteen_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel DWalk
+replaying DWalk
+kernel DPorts
+replaying DPorts
+kernel DRows
+replaying DRows
+kernel DPeriod
+replaying DPeriod
+kernel DCyclic
+replaying DCyclic
+kernel DOrders
+replaying DOrders
+kernel DSigns
+replaying DSigns
+kernel DScheme
+replaying DScheme
+kernel DCounters
+replaying DCounters
+kernel DChoiceData
+replaying DChoiceData
+kernel DChecks
+replaying DChecks
+kernel DDistinguish
+replaying DDistinguish
+kernel DEnc
+replaying DEnc
+kernel DRealize
+replaying DRealize
+kernel DDetourData
+replaying DDetourData
+kernel DRoute
+replaying DRoute
+kernel DSteps
+replaying DSteps
+kernel DAll
+replaying DAll
+kernel Support
+replaying Support
+kernel DNetwork
+replaying DNetwork
+kernel DTally
+replaying DTally
+kernel DCert
+replaying DCert
+kernel RowBank
+replaying RowBank
+kernel First
+replaying First
+kernel Second
+replaying Second
+kernel Third
+replaying Third
+kernel FirstCounts
+replaying FirstCounts
+kernel SecondCounts
+replaying SecondCounts
+kernel ThirdCounts
+replaying ThirdCounts
+kernel Joined
+replaying Joined
+kernel JoinedCounts
+replaying JoinedCounts
+kernel Power
+replaying Power
+kernel Layouts
+replaying Layouts
+kernel Cofinite
+replaying Cofinite
+kernel Parity
+replaying Parity
+kernel Forty
+replaying Forty
+kernel Bridge
+replaying Bridge
+kernel Earlier
+replaying Earlier
+all 38 builds and replays passed

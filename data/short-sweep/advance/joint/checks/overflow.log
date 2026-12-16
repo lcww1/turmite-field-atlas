@@ -1,0 +1,26 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Overflow 20442069964b0836ac421d0d1775ccb4868c8bab2af05942d3de5e9a1a033c47
+'Overflow.paired' does not depend on any axioms
+'Overflow.failure' does not depend on any axioms
+ replaying Overflow
+ first u 5645 total lines, 227 positive, 5100 sum
+first v 5645 total lines, 198 positive, 2807 sum
+first heavy 5645 total lines, 179 positive, 2260 sum
+first below 5645 total lines, 243 positive, 4253 sum
+first boundary 5645 total lines, 250 positive, 12160 sum
+first peak 5645 total lines, 261 positive, 12599 sum
+first adj 5645 total lines, 271 positive, 13086 sum
+first clips 5645 total lines, 264 positive, 12802 sum
+second u 6167 total lines, 219 positive, 5259 sum
+second v 6167 total lines, 191 positive, 2649 sum
+second heavy 6167 total lines, 169 positive, 2014 sum
+second below 6167 total lines, 229 positive, 4030 sum
+second boundary 6167 total lines, 237 positive, 11938 sum
+second peak 6167 total lines, 246 positive, 12297 sum
+second adj 6167 total lines, 250 positive, 12672 sum
+second clips 6167 total lines, 247 positive, 12515 sum
+LineSums e32935d8483499f864ac8f02dd7650fd4b92b8e47cc2c54bc3030875275aa35a
+'LineSums.firstTotals' does not depend on any axioms
+'LineSums.secondTotals' does not depend on any axioms
+ replaying LineSums
+ 

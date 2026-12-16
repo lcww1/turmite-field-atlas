@@ -1,0 +1,297 @@
+2026-12-16T18:48:43Z start Grouping
+2026-12-16T18:48:43Z built Grouping {'elapsed_s': 0.5009, 'cpu_s': 0.44, 'peak_rss_bytes': 890142720}
+2026-12-16T18:48:44Z checked Grouping {'elapsed_s': 0.743, 'cpu_s': 0.7274, 'peak_rss_bytes': 755613696}
+2026-12-16T18:48:44Z start Finite9.Part000
+2026-12-16T18:48:44Z start Finite9.Part085
+2026-12-16T18:48:44Z start Finite9.Part084
+2026-12-16T18:48:44Z start Finite9.Part042
+2026-12-16T18:48:44Z start Finite9.Part001
+2026-12-16T18:48:44Z start Finite9.Part083
+2026-12-16T18:48:49Z built Finite9.Part085 {'elapsed_s': 4.8178, 'cpu_s': 4.3204, 'peak_rss_bytes': 1107083264}
+2026-12-16T18:48:53Z checked Finite9.Part085 {'elapsed_s': 3.8588, 'cpu_s': 3.5634, 'peak_rss_bytes': 1042202624}
+2026-12-16T18:48:53Z start Finite9.Part082
+2026-12-16T18:50:50Z built Finite9.Part000 {'elapsed_s': 125.6123, 'cpu_s': 97.8109, 'peak_rss_bytes': 1241808896}
+2026-12-16T18:50:54Z built Finite9.Part001 {'elapsed_s': 129.5416, 'cpu_s': 100.5298, 'peak_rss_bytes': 1217642496}
+2026-12-16T18:51:30Z built Finite9.Part042 {'elapsed_s': 166.2008, 'cpu_s': 125.2543, 'peak_rss_bytes': 1334722560}
+2026-12-16T18:51:44Z built Finite9.Part084 {'elapsed_s': 179.9144, 'cpu_s': 134.7669, 'peak_rss_bytes': 1388462080}
+2026-12-16T18:51:49Z built Finite9.Part083 {'elapsed_s': 184.748, 'cpu_s': 137.8889, 'peak_rss_bytes': 1363918848}
+2026-12-16T18:51:57Z built Finite9.Part082 {'elapsed_s': 184.4911, 'cpu_s': 135.8864, 'peak_rss_bytes': 1385349120}
+2026-12-16T18:53:18Z checked Finite9.Part000 {'elapsed_s': 147.9927, 'cpu_s': 89.9087, 'peak_rss_bytes': 1085456384}
+2026-12-16T18:53:18Z start Finite9.Part081
+2026-12-16T18:53:26Z checked Finite9.Part001 {'elapsed_s': 152.077, 'cpu_s': 92.2521, 'peak_rss_bytes': 1109803008}
+2026-12-16T18:53:26Z start Finite9.Part080
+2026-12-16T18:54:43Z checked Finite9.Part042 {'elapsed_s': 193.0507, 'cpu_s': 108.1357, 'peak_rss_bytes': 1138769920}
+2026-12-16T18:54:43Z start Finite9.Part079
+2026-12-16T18:55:18Z checked Finite9.Part084 {'elapsed_s': 213.6071, 'cpu_s': 116.8466, 'peak_rss_bytes': 1149845504}
+2026-12-16T18:55:18Z start Finite9.Part078
+2026-12-16T18:55:28Z checked Finite9.Part083 {'elapsed_s': 219.4595, 'cpu_s': 119.4221, 'peak_rss_bytes': 1143144448}
+2026-12-16T18:55:28Z start Finite9.Part077
+2026-12-16T18:55:39Z checked Finite9.Part082 {'elapsed_s': 221.4881, 'cpu_s': 119.4147, 'peak_rss_bytes': 1152614400}
+2026-12-16T18:55:39Z start Finite9.Part076
+2026-12-16T18:57:23Z built Finite9.Part081 {'elapsed_s': 245.861, 'cpu_s': 134.3, 'peak_rss_bytes': 1379205120}
+2026-12-16T18:57:32Z built Finite9.Part080 {'elapsed_s': 246.2233, 'cpu_s': 134.0103, 'peak_rss_bytes': 1371865088}
+2026-12-16T18:58:57Z built Finite9.Part079 {'elapsed_s': 254.1531, 'cpu_s': 135.698, 'peak_rss_bytes': 1370587136}
+2026-12-16T18:59:28Z built Finite9.Part078 {'elapsed_s': 250.0198, 'cpu_s': 133.6136, 'peak_rss_bytes': 1352843264}
+2026-12-16T18:59:36Z built Finite9.Part077 {'elapsed_s': 247.8697, 'cpu_s': 132.2672, 'peak_rss_bytes': 1348648960}
+2026-12-16T18:59:49Z built Finite9.Part076 {'elapsed_s': 249.9091, 'cpu_s': 133.0748, 'peak_rss_bytes': 1361756160}
+2026-12-16T19:01:03Z checked Finite9.Part081 {'elapsed_s': 219.6948, 'cpu_s': 115.7963, 'peak_rss_bytes': 1159675904}
+2026-12-16T19:01:03Z start Finite9.Part075
+2026-12-16T19:01:08Z checked Finite9.Part080 {'elapsed_s': 215.7429, 'cpu_s': 113.9892, 'peak_rss_bytes': 1151041536}
+2026-12-16T19:01:08Z start Finite9.Part074
+2026-12-16T19:02:37Z checked Finite9.Part079 {'elapsed_s': 219.6333, 'cpu_s': 117.381, 'peak_rss_bytes': 1159315456}
+2026-12-16T19:02:37Z start Finite9.Part073
+2026-12-16T19:02:59Z checked Finite9.Part078 {'elapsed_s': 211.6246, 'cpu_s': 115.605, 'peak_rss_bytes': 1155596288}
+2026-12-16T19:02:59Z start Finite9.Part072
+2026-12-16T19:03:05Z checked Finite9.Part077 {'elapsed_s': 209.0029, 'cpu_s': 116.2964, 'peak_rss_bytes': 1150926848}
+2026-12-16T19:03:05Z start Finite9.Part071
+2026-12-16T19:03:08Z checked Finite9.Part076 {'elapsed_s': 199.4468, 'cpu_s': 112.0067, 'peak_rss_bytes': 1146224640}
+2026-12-16T19:03:08Z start Finite9.Part070
+2026-12-16T19:04:19Z built Finite9.Part075 {'elapsed_s': 195.3367, 'cpu_s': 129.6225, 'peak_rss_bytes': 1366196224}
+2026-12-16T19:04:24Z built Finite9.Part074 {'elapsed_s': 196.5467, 'cpu_s': 131.9782, 'peak_rss_bytes': 1364967424}
+2026-12-16T19:05:09Z built Finite9.Part073 {'elapsed_s': 151.9002, 'cpu_s': 129.3485, 'peak_rss_bytes': 1380417536}
+2026-12-16T19:05:25Z built Finite9.Part072 {'elapsed_s': 145.9219, 'cpu_s': 129.6534, 'peak_rss_bytes': 1363968000}
+2026-12-16T19:05:28Z built Finite9.Part071 {'elapsed_s': 143.1231, 'cpu_s': 127.2367, 'peak_rss_bytes': 1352564736}
+2026-12-16T19:05:37Z built Finite9.Part070 {'elapsed_s': 148.647, 'cpu_s': 131.8536, 'peak_rss_bytes': 1376436224}
+2026-12-16T19:06:28Z checked Finite9.Part075 {'elapsed_s': 129.8862, 'cpu_s': 114.1697, 'peak_rss_bytes': 1151991808}
+2026-12-16T19:06:28Z start Finite9.Part069
+2026-12-16T19:06:38Z checked Finite9.Part074 {'elapsed_s': 133.8236, 'cpu_s': 117.127, 'peak_rss_bytes': 1155497984}
+2026-12-16T19:06:38Z start Finite9.Part068
+2026-12-16T19:07:22Z checked Finite9.Part073 {'elapsed_s': 133.4308, 'cpu_s': 112.3746, 'peak_rss_bytes': 1151107072}
+2026-12-16T19:07:22Z start Finite9.Part067
+2026-12-16T19:07:41Z checked Finite9.Part071 {'elapsed_s': 132.6993, 'cpu_s': 111.707, 'peak_rss_bytes': 1147371520}
+2026-12-16T19:07:41Z start Finite9.Part066
+2026-12-16T19:07:43Z checked Finite9.Part072 {'elapsed_s': 137.3449, 'cpu_s': 115.9054, 'peak_rss_bytes': 1151008768}
+2026-12-16T19:07:43Z start Finite9.Part065
+2026-12-16T19:07:54Z checked Finite9.Part070 {'elapsed_s': 137.0656, 'cpu_s': 116.8259, 'peak_rss_bytes': 1160380416}
+2026-12-16T19:07:54Z start Finite9.Part064
+2026-12-16T19:08:51Z built Finite9.Part069 {'elapsed_s': 142.5635, 'cpu_s': 130.3199, 'peak_rss_bytes': 1367572480}
+2026-12-16T19:09:01Z built Finite9.Part068 {'elapsed_s': 142.8383, 'cpu_s': 131.4548, 'peak_rss_bytes': 1378467840}
+2026-12-16T19:09:44Z built Finite9.Part067 {'elapsed_s': 141.825, 'cpu_s': 132.4894, 'peak_rss_bytes': 1363492864}
+2026-12-16T19:10:03Z built Finite9.Part066 {'elapsed_s': 141.8135, 'cpu_s': 132.2522, 'peak_rss_bytes': 1353908224}
+2026-12-16T19:10:06Z built Finite9.Part065 {'elapsed_s': 143.9707, 'cpu_s': 134.0881, 'peak_rss_bytes': 1357725696}
+2026-12-16T19:10:20Z built Finite9.Part064 {'elapsed_s': 145.7561, 'cpu_s': 134.9893, 'peak_rss_bytes': 1365901312}
+2026-12-16T19:11:04Z checked Finite9.Part069 {'elapsed_s': 132.8808, 'cpu_s': 119.0815, 'peak_rss_bytes': 1136017408}
+2026-12-16T19:11:04Z start Finite9.Part063
+2026-12-16T19:11:17Z checked Finite9.Part068 {'elapsed_s': 136.5603, 'cpu_s': 121.817, 'peak_rss_bytes': 1137967104}
+2026-12-16T19:11:17Z start Finite9.Part062
+2026-12-16T19:12:04Z checked Finite9.Part067 {'elapsed_s': 139.224, 'cpu_s': 121.5666, 'peak_rss_bytes': 1129725952}
+2026-12-16T19:12:04Z start Finite9.Part061
+2026-12-16T19:12:26Z checked Finite9.Part066 {'elapsed_s': 143.6595, 'cpu_s': 122.5238, 'peak_rss_bytes': 1108590592}
+2026-12-16T19:12:26Z start Finite9.Part060
+2026-12-16T19:12:32Z checked Finite9.Part065 {'elapsed_s': 145.4802, 'cpu_s': 123.4293, 'peak_rss_bytes': 1126137856}
+2026-12-16T19:12:32Z start Finite9.Part059
+2026-12-16T19:12:47Z checked Finite9.Part064 {'elapsed_s': 147.7051, 'cpu_s': 124.3583, 'peak_rss_bytes': 1094303744}
+2026-12-16T19:12:47Z start Finite9.Part058
+2026-12-16T19:13:59Z built Finite9.Part063 {'elapsed_s': 175.1144, 'cpu_s': 140.036, 'peak_rss_bytes': 1280606208}
+2026-12-16T19:14:12Z built Finite9.Part062 {'elapsed_s': 174.9792, 'cpu_s': 138.7238, 'peak_rss_bytes': 1269514240}
+2026-12-16T19:14:58Z built Finite9.Part061 {'elapsed_s': 174.3803, 'cpu_s': 136.2683, 'peak_rss_bytes': 1289502720}
+2026-12-16T19:15:18Z built Finite9.Part060 {'elapsed_s': 171.9163, 'cpu_s': 135.4114, 'peak_rss_bytes': 1302200320}
+2026-12-16T19:15:25Z built Finite9.Part059 {'elapsed_s': 172.8173, 'cpu_s': 136.7458, 'peak_rss_bytes': 1319059456}
+2026-12-16T19:15:40Z built Finite9.Part058 {'elapsed_s': 172.635, 'cpu_s': 137.2912, 'peak_rss_bytes': 1300037632}
+2026-12-16T19:16:21Z checked Finite9.Part063 {'elapsed_s': 142.122, 'cpu_s': 119.7659, 'peak_rss_bytes': 1147076608}
+2026-12-16T19:16:21Z start Finite9.Part057
+2026-12-16T19:16:32Z checked Finite9.Part062 {'elapsed_s': 139.3638, 'cpu_s': 120.0, 'peak_rss_bytes': 1138933760}
+2026-12-16T19:16:32Z start Finite9.Part056
+2026-12-16T19:17:04Z checked Finite9.Part061 {'elapsed_s': 126.1337, 'cpu_s': 115.8298, 'peak_rss_bytes': 1150009344}
+2026-12-16T19:17:04Z start Finite9.Part055
+2026-12-16T19:17:25Z checked Finite9.Part060 {'elapsed_s': 126.6356, 'cpu_s': 119.0226, 'peak_rss_bytes': 1147518976}
+2026-12-16T19:17:25Z start Finite9.Part054
+2026-12-16T19:17:30Z checked Finite9.Part059 {'elapsed_s': 124.825, 'cpu_s': 118.0871, 'peak_rss_bytes': 1155383296}
+2026-12-16T19:17:30Z start Finite9.Part053
+2026-12-16T19:17:40Z checked Finite9.Part058 {'elapsed_s': 120.1811, 'cpu_s': 115.5933, 'peak_rss_bytes': 1158103040}
+2026-12-16T19:17:40Z start Finite9.Part052
+2026-12-16T19:18:31Z built Finite9.Part057 {'elapsed_s': 130.0026, 'cpu_s': 129.068, 'peak_rss_bytes': 1367785472}
+2026-12-16T19:18:45Z built Finite9.Part056 {'elapsed_s': 133.011, 'cpu_s': 131.9617, 'peak_rss_bytes': 1364934656}
+2026-12-16T19:19:19Z built Finite9.Part055 {'elapsed_s': 134.9175, 'cpu_s': 131.0632, 'peak_rss_bytes': 1354022912}
+2026-12-16T19:19:41Z built Finite9.Part054 {'elapsed_s': 135.7498, 'cpu_s': 130.2041, 'peak_rss_bytes': 1361199104}
+2026-12-16T19:19:48Z built Finite9.Part053 {'elapsed_s': 138.8168, 'cpu_s': 132.6315, 'peak_rss_bytes': 1267630080}
+2026-12-16T19:20:00Z built Finite9.Part052 {'elapsed_s': 139.7262, 'cpu_s': 133.1636, 'peak_rss_bytes': 1264238592}
+2026-12-16T19:20:47Z checked Finite9.Part057 {'elapsed_s': 136.0845, 'cpu_s': 118.8605, 'peak_rss_bytes': 1154269184}
+2026-12-16T19:20:47Z start Finite9.Part051
+2026-12-16T19:21:07Z checked Finite9.Part056 {'elapsed_s': 142.4247, 'cpu_s': 119.936, 'peak_rss_bytes': 1121861632}
+2026-12-16T19:21:07Z start Finite9.Part050
+2026-12-16T19:21:48Z checked Finite9.Part055 {'elapsed_s': 148.5797, 'cpu_s': 118.3326, 'peak_rss_bytes': 1121288192}
+2026-12-16T19:21:48Z start Finite9.Part049
+2026-12-16T19:22:16Z checked Finite9.Part054 {'elapsed_s': 155.2763, 'cpu_s': 119.6231, 'peak_rss_bytes': 1086013440}
+2026-12-16T19:22:16Z start Finite9.Part048
+2026-12-16T19:22:26Z checked Finite9.Part053 {'elapsed_s': 157.1741, 'cpu_s': 119.6479, 'peak_rss_bytes': 1092222976}
+2026-12-16T19:22:26Z start Finite9.Part047
+2026-12-16T19:22:40Z checked Finite9.Part052 {'elapsed_s': 160.1745, 'cpu_s': 118.6762, 'peak_rss_bytes': 1115979776}
+2026-12-16T19:22:40Z start Finite9.Part046
+2026-12-16T19:23:46Z built Finite9.Part051 {'elapsed_s': 178.7703, 'cpu_s': 129.9211, 'peak_rss_bytes': 1330544640}
+2026-12-16T19:24:07Z built Finite9.Part050 {'elapsed_s': 179.9477, 'cpu_s': 131.6644, 'peak_rss_bytes': 1343242240}
+2026-12-16T19:24:46Z built Finite9.Part049 {'elapsed_s': 177.8261, 'cpu_s': 131.5619, 'peak_rss_bytes': 1357152256}
+2026-12-16T19:25:12Z built Finite9.Part048 {'elapsed_s': 175.8707, 'cpu_s': 130.651, 'peak_rss_bytes': 1358413824}
+2026-12-16T19:25:21Z built Finite9.Part047 {'elapsed_s': 174.8614, 'cpu_s': 130.2173, 'peak_rss_bytes': 1355677696}
+2026-12-16T19:25:33Z built Finite9.Part046 {'elapsed_s': 172.5175, 'cpu_s': 129.2507, 'peak_rss_bytes': 1353318400}
+2026-12-16T19:26:11Z checked Finite9.Part051 {'elapsed_s': 144.7925, 'cpu_s': 113.2281, 'peak_rss_bytes': 1143160832}
+2026-12-16T19:26:11Z start Finite9.Part045
+2026-12-16T19:26:33Z checked Finite9.Part050 {'elapsed_s': 145.8237, 'cpu_s': 116.4561, 'peak_rss_bytes': 1137410048}
+2026-12-16T19:26:33Z start Finite9.Part044
+2026-12-16T19:27:03Z checked Finite9.Part049 {'elapsed_s': 137.8636, 'cpu_s': 114.9563, 'peak_rss_bytes': 1140899840}
+2026-12-16T19:27:03Z start Finite9.Part043
+2026-12-16T19:27:24Z checked Finite9.Part048 {'elapsed_s': 131.743, 'cpu_s': 113.4327, 'peak_rss_bytes': 1151516672}
+2026-12-16T19:27:24Z start Finite9.Part041
+2026-12-16T19:27:31Z checked Finite9.Part047 {'elapsed_s': 130.2726, 'cpu_s': 113.1981, 'peak_rss_bytes': 1152286720}
+2026-12-16T19:27:31Z start Finite9.Part040
+2026-12-16T19:27:41Z checked Finite9.Part046 {'elapsed_s': 128.4613, 'cpu_s': 112.9522, 'peak_rss_bytes': 1154220032}
+2026-12-16T19:27:41Z start Finite9.Part039
+2026-12-16T19:28:33Z built Finite9.Part045 {'elapsed_s': 142.0338, 'cpu_s': 126.5675, 'peak_rss_bytes': 1340801024}
+2026-12-16T19:28:54Z built Finite9.Part044 {'elapsed_s': 140.9991, 'cpu_s': 126.7739, 'peak_rss_bytes': 1348714496}
+2026-12-16T19:29:24Z built Finite9.Part043 {'elapsed_s': 140.2925, 'cpu_s': 126.1813, 'peak_rss_bytes': 1347420160}
+2026-12-16T19:29:41Z built Finite9.Part041 {'elapsed_s': 137.4828, 'cpu_s': 124.7169, 'peak_rss_bytes': 1353154560}
+2026-12-16T19:29:46Z built Finite9.Part040 {'elapsed_s': 134.689, 'cpu_s': 122.5009, 'peak_rss_bytes': 1347469312}
+2026-12-16T19:29:57Z built Finite9.Part039 {'elapsed_s': 135.5054, 'cpu_s': 123.9128, 'peak_rss_bytes': 1349042176}
+2026-12-16T19:30:34Z checked Finite9.Part045 {'elapsed_s': 120.7638, 'cpu_s': 112.6687, 'peak_rss_bytes': 1137180672}
+2026-12-16T19:30:34Z start Finite9.Part038
+2026-12-16T19:30:56Z checked Finite9.Part044 {'elapsed_s': 122.1124, 'cpu_s': 112.1464, 'peak_rss_bytes': 1139392512}
+2026-12-16T19:30:56Z start Finite9.Part037
+2026-12-16T19:31:28Z checked Finite9.Part043 {'elapsed_s': 124.4146, 'cpu_s': 113.5599, 'peak_rss_bytes': 1136001024}
+2026-12-16T19:31:28Z start Finite9.Part036
+2026-12-16T19:31:46Z checked Finite9.Part040 {'elapsed_s': 120.3608, 'cpu_s': 108.8821, 'peak_rss_bytes': 1136984064}
+2026-12-16T19:31:46Z start Finite9.Part035
+2026-12-16T19:31:46Z checked Finite9.Part041 {'elapsed_s': 124.5584, 'cpu_s': 113.0417, 'peak_rss_bytes': 1124941824}
+2026-12-16T19:31:46Z start Finite9.Part034
+2026-12-16T19:32:00Z checked Finite9.Part039 {'elapsed_s': 123.2011, 'cpu_s': 112.4684, 'peak_rss_bytes': 1134460928}
+2026-12-16T19:32:00Z start Finite9.Part033
+2026-12-16T19:32:50Z built Finite9.Part038 {'elapsed_s': 135.7078, 'cpu_s': 126.1933, 'peak_rss_bytes': 1338572800}
+2026-12-16T19:33:06Z built Finite9.Part037 {'elapsed_s': 129.6193, 'cpu_s': 123.6103, 'peak_rss_bytes': 1355333632}
+2026-12-16T19:33:34Z built Finite9.Part036 {'elapsed_s': 125.8861, 'cpu_s': 122.8714, 'peak_rss_bytes': 1357905920}
+2026-12-16T19:33:52Z built Finite9.Part035 {'elapsed_s': 126.2349, 'cpu_s': 123.4631, 'peak_rss_bytes': 1345421312}
+2026-12-16T19:33:54Z built Finite9.Part034 {'elapsed_s': 127.5659, 'cpu_s': 124.6141, 'peak_rss_bytes': 1358626816}
+2026-12-16T19:34:08Z built Finite9.Part033 {'elapsed_s': 128.3009, 'cpu_s': 124.345, 'peak_rss_bytes': 1349107712}
+2026-12-16T19:34:52Z checked Finite9.Part038 {'elapsed_s': 122.3331, 'cpu_s': 113.8199, 'peak_rss_bytes': 1136443392}
+2026-12-16T19:34:52Z start Finite9.Part032
+2026-12-16T19:35:10Z checked Finite9.Part037 {'elapsed_s': 123.6725, 'cpu_s': 113.1631, 'peak_rss_bytes': 1134739456}
+2026-12-16T19:35:10Z start Finite9.Part031
+2026-12-16T19:35:41Z checked Finite9.Part036 {'elapsed_s': 126.64, 'cpu_s': 113.3961, 'peak_rss_bytes': 1140998144}
+2026-12-16T19:35:41Z start Finite9.Part030
+2026-12-16T19:35:59Z checked Finite9.Part035 {'elapsed_s': 127.2802, 'cpu_s': 113.3813, 'peak_rss_bytes': 1166770176}
+2026-12-16T19:35:59Z start Finite9.Part029
+2026-12-16T19:36:02Z checked Finite9.Part034 {'elapsed_s': 128.5804, 'cpu_s': 114.2412, 'peak_rss_bytes': 1129267200}
+2026-12-16T19:36:02Z start Finite9.Part028
+2026-12-16T19:36:14Z checked Finite9.Part033 {'elapsed_s': 125.7828, 'cpu_s': 111.4957, 'peak_rss_bytes': 1128906752}
+2026-12-16T19:36:14Z start Finite9.Part027
+2026-12-16T19:37:07Z built Finite9.Part032 {'elapsed_s': 135.4236, 'cpu_s': 125.8656, 'peak_rss_bytes': 1330757632}
+2026-12-16T19:37:24Z built Finite9.Part031 {'elapsed_s': 134.2337, 'cpu_s': 126.3382, 'peak_rss_bytes': 1355202560}
+2026-12-16T19:37:52Z built Finite9.Part030 {'elapsed_s': 130.9766, 'cpu_s': 125.7499, 'peak_rss_bytes': 1345224704}
+2026-12-16T19:38:08Z built Finite9.Part029 {'elapsed_s': 128.3792, 'cpu_s': 125.1432, 'peak_rss_bytes': 1347518464}
+2026-12-16T19:38:09Z built Finite9.Part028 {'elapsed_s': 126.7138, 'cpu_s': 123.8585, 'peak_rss_bytes': 1337524224}
+2026-12-16T19:38:21Z built Finite9.Part027 {'elapsed_s': 126.7448, 'cpu_s': 124.7141, 'peak_rss_bytes': 1354661888}
+2026-12-16T19:38:59Z checked Finite9.Part032 {'elapsed_s': 111.2742, 'cpu_s': 110.3229, 'peak_rss_bytes': 1129152512}
+2026-12-16T19:38:59Z start Finite9.Part026
+2026-12-16T19:39:15Z checked Finite9.Part031 {'elapsed_s': 111.0768, 'cpu_s': 110.135, 'peak_rss_bytes': 1140260864}
+2026-12-16T19:39:15Z start Finite9.Part025
+2026-12-16T19:39:42Z checked Finite9.Part030 {'elapsed_s': 109.988, 'cpu_s': 108.9001, 'peak_rss_bytes': 1134870528}
+2026-12-16T19:39:42Z start Finite9.Part024
+2026-12-16T19:39:56Z checked Finite9.Part028 {'elapsed_s': 107.149, 'cpu_s': 105.9438, 'peak_rss_bytes': 1138147328}
+2026-12-16T19:39:56Z start Finite9.Part023
+2026-12-16T19:39:58Z checked Finite9.Part029 {'elapsed_s': 110.1645, 'cpu_s': 108.916, 'peak_rss_bytes': 1131626496}
+2026-12-16T19:39:58Z start Finite9.Part022
+2026-12-16T19:40:10Z checked Finite9.Part027 {'elapsed_s': 108.9047, 'cpu_s': 107.6687, 'peak_rss_bytes': 1125335040}
+2026-12-16T19:40:10Z start Finite9.Part021
+2026-12-16T19:40:58Z built Finite9.Part026 {'elapsed_s': 119.1323, 'cpu_s': 117.3838, 'peak_rss_bytes': 1348009984}
+2026-12-16T19:41:13Z built Finite9.Part025 {'elapsed_s': 118.2107, 'cpu_s': 116.5066, 'peak_rss_bytes': 1345159168}
+2026-12-16T19:41:41Z built Finite9.Part024 {'elapsed_s': 119.1266, 'cpu_s': 116.5851, 'peak_rss_bytes': 1315897344}
+2026-12-16T19:41:54Z built Finite9.Part023 {'elapsed_s': 117.8009, 'cpu_s': 115.0688, 'peak_rss_bytes': 1328005120}
+2026-12-16T19:41:54Z built Finite9.Part022 {'elapsed_s': 116.0811, 'cpu_s': 113.4552, 'peak_rss_bytes': 1335869440}
+2026-12-16T19:42:05Z built Finite9.Part021 {'elapsed_s': 115.7509, 'cpu_s': 112.9833, 'peak_rss_bytes': 1324154880}
+2026-12-16T19:42:43Z checked Finite9.Part026 {'elapsed_s': 105.1326, 'cpu_s': 102.9129, 'peak_rss_bytes': 1116307456}
+2026-12-16T19:42:43Z start Finite9.Part020
+2026-12-16T19:42:58Z checked Finite9.Part025 {'elapsed_s': 104.4372, 'cpu_s': 102.2293, 'peak_rss_bytes': 1151959040}
+2026-12-16T19:42:58Z start Finite9.Part019
+2026-12-16T19:43:24Z checked Finite9.Part024 {'elapsed_s': 102.9578, 'cpu_s': 101.7144, 'peak_rss_bytes': 1124302848}
+2026-12-16T19:43:24Z start Finite9.Part018
+2026-12-16T19:43:36Z checked Finite9.Part022 {'elapsed_s': 101.8719, 'cpu_s': 100.2797, 'peak_rss_bytes': 1121452032}
+2026-12-16T19:43:36Z start Finite9.Part017
+2026-12-16T19:43:36Z checked Finite9.Part023 {'elapsed_s': 102.1664, 'cpu_s': 100.5267, 'peak_rss_bytes': 1120796672}
+2026-12-16T19:43:36Z start Finite9.Part016
+2026-12-16T19:43:47Z checked Finite9.Part021 {'elapsed_s': 101.6229, 'cpu_s': 99.8004, 'peak_rss_bytes': 1128628224}
+2026-12-16T19:43:47Z start Finite9.Part015
+2026-12-16T19:44:37Z built Finite9.Part020 {'elapsed_s': 113.6049, 'cpu_s': 110.5279, 'peak_rss_bytes': 1312063488}
+2026-12-16T19:44:50Z built Finite9.Part019 {'elapsed_s': 112.0879, 'cpu_s': 109.025, 'peak_rss_bytes': 1333100544}
+2026-12-16T19:45:16Z built Finite9.Part018 {'elapsed_s': 112.6554, 'cpu_s': 109.8254, 'peak_rss_bytes': 1323401216}
+2026-12-16T19:45:27Z built Finite9.Part017 {'elapsed_s': 110.9072, 'cpu_s': 108.7915, 'peak_rss_bytes': 1328119808}
+2026-12-16T19:45:28Z built Finite9.Part016 {'elapsed_s': 111.7497, 'cpu_s': 109.6089, 'peak_rss_bytes': 1340882944}
+2026-12-16T19:45:37Z built Finite9.Part015 {'elapsed_s': 109.5806, 'cpu_s': 107.5453, 'peak_rss_bytes': 1329512448}
+2026-12-16T19:46:15Z checked Finite9.Part020 {'elapsed_s': 98.2746, 'cpu_s': 97.7871, 'peak_rss_bytes': 1120190464}
+2026-12-16T19:46:15Z start Finite9.Part014
+2026-12-16T19:46:27Z checked Finite9.Part019 {'elapsed_s': 97.443, 'cpu_s': 96.904, 'peak_rss_bytes': 1146535936}
+2026-12-16T19:46:27Z start Finite9.Part013
+2026-12-16T19:46:54Z checked Finite9.Part018 {'elapsed_s': 97.6114, 'cpu_s': 96.7356, 'peak_rss_bytes': 1143078912}
+2026-12-16T19:46:54Z start Finite9.Part012
+2026-12-16T19:47:05Z checked Finite9.Part017 {'elapsed_s': 98.2601, 'cpu_s': 97.0343, 'peak_rss_bytes': 1144324096}
+2026-12-16T19:47:05Z start Finite9.Part011
+2026-12-16T19:47:06Z checked Finite9.Part016 {'elapsed_s': 98.4946, 'cpu_s': 97.2378, 'peak_rss_bytes': 1147912192}
+2026-12-16T19:47:06Z start Finite9.Part010
+2026-12-16T19:47:14Z checked Finite9.Part015 {'elapsed_s': 97.4037, 'cpu_s': 96.0545, 'peak_rss_bytes': 1143947264}
+2026-12-16T19:47:14Z start Finite9.Part009
+2026-12-16T19:48:07Z built Finite9.Part014 {'elapsed_s': 111.7365, 'cpu_s': 107.8096, 'peak_rss_bytes': 1322844160}
+2026-12-16T19:48:19Z built Finite9.Part013 {'elapsed_s': 111.6187, 'cpu_s': 107.2464, 'peak_rss_bytes': 1341964288}
+2026-12-16T19:48:45Z built Finite9.Part012 {'elapsed_s': 110.5348, 'cpu_s': 105.7056, 'peak_rss_bytes': 1357479936}
+2026-12-16T19:48:55Z built Finite9.Part011 {'elapsed_s': 109.6919, 'cpu_s': 105.0549, 'peak_rss_bytes': 1324269568}
+2026-12-16T19:48:56Z built Finite9.Part010 {'elapsed_s': 109.3003, 'cpu_s': 104.6161, 'peak_rss_bytes': 1314930688}
+2026-12-16T19:49:04Z built Finite9.Part009 {'elapsed_s': 109.9093, 'cpu_s': 105.0526, 'peak_rss_bytes': 1302855680}
+2026-12-16T19:49:47Z checked Finite9.Part014 {'elapsed_s': 100.5352, 'cpu_s': 97.3223, 'peak_rss_bytes': 1138098176}
+2026-12-16T19:49:47Z start Finite9.Part008
+2026-12-16T19:49:58Z checked Finite9.Part013 {'elapsed_s': 98.6115, 'cpu_s': 96.0335, 'peak_rss_bytes': 1131773952}
+2026-12-16T19:49:58Z start Finite9.Part007
+2026-12-16T19:50:22Z checked Finite9.Part012 {'elapsed_s': 97.7214, 'cpu_s': 94.9371, 'peak_rss_bytes': 1138196480}
+2026-12-16T19:50:22Z start Finite9.Part006
+2026-12-16T19:50:32Z checked Finite9.Part010 {'elapsed_s': 96.3932, 'cpu_s': 93.6458, 'peak_rss_bytes': 1112571904}
+2026-12-16T19:50:32Z start Finite9.Part005
+2026-12-16T19:50:32Z checked Finite9.Part011 {'elapsed_s': 97.0935, 'cpu_s': 94.2706, 'peak_rss_bytes': 1129201664}
+2026-12-16T19:50:32Z start Finite9.Part004
+2026-12-16T19:50:40Z checked Finite9.Part009 {'elapsed_s': 95.964, 'cpu_s': 93.3019, 'peak_rss_bytes': 1112768512}
+2026-12-16T19:50:40Z start Finite9.Part003
+2026-12-16T19:51:29Z built Finite9.Part008 {'elapsed_s': 101.8143, 'cpu_s': 100.2248, 'peak_rss_bytes': 1297694720}
+2026-12-16T19:51:38Z built Finite9.Part007 {'elapsed_s': 100.4067, 'cpu_s': 98.9984, 'peak_rss_bytes': 1269727232}
+2026-12-16T19:51:59Z built Finite9.Part006 {'elapsed_s': 97.0319, 'cpu_s': 96.6625, 'peak_rss_bytes': 1247854592}
+2026-12-16T19:52:06Z built Finite9.Part004 {'elapsed_s': 94.008, 'cpu_s': 93.7863, 'peak_rss_bytes': 1234698240}
+2026-12-16T19:52:07Z built Finite9.Part005 {'elapsed_s': 94.5819, 'cpu_s': 94.3695, 'peak_rss_bytes': 1247576064}
+2026-12-16T19:52:13Z built Finite9.Part003 {'elapsed_s': 93.451, 'cpu_s': 93.3009, 'peak_rss_bytes': 1246593024}
+2026-12-16T19:52:57Z checked Finite9.Part008 {'elapsed_s': 88.4921, 'cpu_s': 88.4096, 'peak_rss_bytes': 1129562112}
+2026-12-16T19:52:57Z start Finite9.Part002
+2026-12-16T19:53:06Z checked Finite9.Part007 {'elapsed_s': 87.9889, 'cpu_s': 87.9123, 'peak_rss_bytes': 1127235584}
+2026-12-16T19:53:26Z checked Finite9.Part006 {'elapsed_s': 86.7967, 'cpu_s': 86.7216, 'peak_rss_bytes': 1113669632}
+2026-12-16T19:53:31Z checked Finite9.Part004 {'elapsed_s': 84.8859, 'cpu_s': 84.8067, 'peak_rss_bytes': 1126170624}
+2026-12-16T19:53:32Z checked Finite9.Part005 {'elapsed_s': 85.4737, 'cpu_s': 85.389, 'peak_rss_bytes': 1118830592}
+2026-12-16T19:53:37Z checked Finite9.Part003 {'elapsed_s': 83.5143, 'cpu_s': 83.4389, 'peak_rss_bytes': 1107197952}
+2026-12-16T19:54:17Z built Finite9.Part002 {'elapsed_s': 79.6649, 'cpu_s': 79.6176, 'peak_rss_bytes': 1204764672}
+2026-12-16T19:55:28Z checked Finite9.Part002 {'elapsed_s': 70.8156, 'cpu_s': 70.7695, 'peak_rss_bytes': 1098481664}
+2026-12-16T19:55:28Z start Finite9.Group00
+2026-12-16T19:55:28Z built Finite9.Group00 {'elapsed_s': 0.4086, 'cpu_s': 0.3748, 'peak_rss_bytes': 887832576}
+2026-12-16T19:55:29Z checked Finite9.Group00 {'elapsed_s': 0.6951, 'cpu_s': 0.6845, 'peak_rss_bytes': 776404992}
+2026-12-16T19:55:29Z start Finite9.Group01
+2026-12-16T19:55:29Z built Finite9.Group01 {'elapsed_s': 0.3673, 'cpu_s': 0.3514, 'peak_rss_bytes': 894468096}
+2026-12-16T19:55:30Z checked Finite9.Group01 {'elapsed_s': 0.6876, 'cpu_s': 0.6779, 'peak_rss_bytes': 783237120}
+2026-12-16T19:55:30Z start Finite9.Group02
+2026-12-16T19:55:31Z built Finite9.Group02 {'elapsed_s': 0.3634, 'cpu_s': 0.3497, 'peak_rss_bytes': 899039232}
+2026-12-16T19:55:31Z checked Finite9.Group02 {'elapsed_s': 0.6892, 'cpu_s': 0.6787, 'peak_rss_bytes': 787120128}
+2026-12-16T19:55:31Z start Finite9.Group03
+2026-12-16T19:55:32Z built Finite9.Group03 {'elapsed_s': 0.3598, 'cpu_s': 0.3449, 'peak_rss_bytes': 900907008}
+2026-12-16T19:55:32Z checked Finite9.Group03 {'elapsed_s': 0.6886, 'cpu_s': 0.6791, 'peak_rss_bytes': 789266432}
+2026-12-16T19:55:32Z start Finite9.Group04
+2026-12-16T19:55:33Z built Finite9.Group04 {'elapsed_s': 0.3658, 'cpu_s': 0.3607, 'peak_rss_bytes': 902774784}
+2026-12-16T19:55:33Z checked Finite9.Group04 {'elapsed_s': 0.7011, 'cpu_s': 0.6865, 'peak_rss_bytes': 790937600}
+2026-12-16T19:55:33Z start Finite9.Group05
+2026-12-16T19:55:34Z built Finite9.Group05 {'elapsed_s': 0.383, 'cpu_s': 0.3546, 'peak_rss_bytes': 904724480}
+2026-12-16T19:55:34Z checked Finite9.Group05 {'elapsed_s': 0.698, 'cpu_s': 0.6892, 'peak_rss_bytes': 793346048}
+2026-12-16T19:55:34Z start Finite9.Group06
+2026-12-16T19:55:35Z built Finite9.Group06 {'elapsed_s': 0.4421, 'cpu_s': 0.3615, 'peak_rss_bytes': 906575872}
+2026-12-16T19:55:36Z checked Finite9.Group06 {'elapsed_s': 0.6838, 'cpu_s': 0.6743, 'peak_rss_bytes': 794869760}
+2026-12-16T19:55:36Z start Finite9.Group07
+2026-12-16T19:55:36Z built Finite9.Group07 {'elapsed_s': 0.5075, 'cpu_s': 0.3628, 'peak_rss_bytes': 907476992}
+2026-12-16T19:55:37Z checked Finite9.Group07 {'elapsed_s': 0.6798, 'cpu_s': 0.6703, 'peak_rss_bytes': 795901952}
+2026-12-16T19:55:37Z start Finite9.Group08
+2026-12-16T19:55:37Z built Finite9.Group08 {'elapsed_s': 0.5205, 'cpu_s': 0.37, 'peak_rss_bytes': 909606912}
+2026-12-16T19:55:38Z checked Finite9.Group08 {'elapsed_s': 0.6867, 'cpu_s': 0.6753, 'peak_rss_bytes': 798294016}
+2026-12-16T19:55:38Z start Finite9.Group09
+2026-12-16T19:55:38Z built Finite9.Group09 {'elapsed_s': 0.4718, 'cpu_s': 0.3561, 'peak_rss_bytes': 910082048}
+2026-12-16T19:55:39Z checked Finite9.Group09 {'elapsed_s': 0.6943, 'cpu_s': 0.6804, 'peak_rss_bytes': 799260672}
+2026-12-16T19:55:39Z start Finite9.Group10
+2026-12-16T19:55:40Z built Finite9.Group10 {'elapsed_s': 0.3628, 'cpu_s': 0.3409, 'peak_rss_bytes': 899432448}
+2026-12-16T19:55:40Z checked Finite9.Group10 {'elapsed_s': 0.6848, 'cpu_s': 0.6745, 'peak_rss_bytes': 787857408}
+2026-12-16T19:55:40Z start Checked9
+2026-12-16T19:55:41Z built Checked9 {'elapsed_s': 0.446, 'cpu_s': 0.3982, 'peak_rss_bytes': 1043415040}
+2026-12-16T19:55:41Z checked Checked9 {'elapsed_s': 0.7215, 'cpu_s': 0.7113, 'peak_rss_bytes': 923271168}

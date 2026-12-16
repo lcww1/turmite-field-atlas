@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sixteen highway orders · Turmite research</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f7f3;color:#153243;font:16px/1.5 system-ui,sans-serif;margin:0}main{max-width:1160px;margin:auto;padding:28px 28px 42px}header,section,.pair,nav,.controls{display:flex;align-items:center;gap:12px}nav,header,.pair{justify-content:space-between}header{margin:20px 0}nav{border-bottom:1px solid #cdd8d3;padding-bottom:15px;font-size:14px}a{color:#075d58;text-underline-offset:4px}button,select{background:white;border:1px solid #aabcb8;color:#153243;padding:8px 14px;font:inherit;border-radius:5px;cursor:pointer}button:hover{background:#ebf2f1}button:disabled{opacity:.45}select{max-width:100%;font:15px/1.5 ui-monospace,monospace}h1{font:normal clamp(30px,4vw,46px)/1.12 Georgia,serif;margin:0 0 9px}h2{font:600 clamp(16px,2.5vw,23px)/1.3 ui-monospace,monospace;margin:0;overflow-wrap:anywhere}p{margin:0;color:#46616b}.kicker{letter-spacing:.105em;font-size:12px;font-weight:650;color:#08675f;text-transform:uppercase}.chart{min-width:0;background:#fff;border:1px solid #d2deda;border-radius:8px;padding:20px}canvas{display:block;width:100%;height:330px;margin:10px auto;background:#f9fbfa}section{align-items:stretch;margin:18px 0 14px}.study{width:68%}aside{flex:1;min-width:260px}.pair,nav{flex-wrap:wrap}.legend,footer{font-size:14px;color:#4c636d}.legend{display:flex;flex-wrap:wrap;gap:14px}.legend span:before{content:' ';background:var(--c);display:inline-block;width:13px;height:10px;margin-right:6px}dl{display:grid;grid-template-columns:auto auto;gap:11px 8px;margin:14px 0 22px;font-size:15px}dd{font-weight:650;margin:0;text-align:right;font-variant-numeric:tabular-nums}dt{color:#496573}aside p{font-size:15px;margin:12px 0 17px}aside a{font-size:15px}.controls{margin:14px 0 10px;flex-wrap:wrap}input{flex:1;accent-color:#0d6d64;min-width:125px;width:100%}.status{margin-top:12px;border-top:1px solid #dfebe7;padding-top:12px;font-variant-numeric:tabular-nums;font-size:15px}#current{display:inline-block;min-width:38px;text-align:right}.bar{background:#eaf3ef;padding:11px 14px;margin:0 0 15px;font-size:15px;color:#18433f;border-left:3px solid #077064}footer{padding:6px 0 0}label{display:block;margin:0 0 5px;font-size:14px}@media(max-width:895px){main{padding:18px}header,section{display:block}header>div+div,aside{margin-top:16px}.study{width:100%}canvas{height:275px}.chart{padding:14px}.controls{gap:7px}input{order:3;min-width:100%}aside{min-width:0}dl{font-size:14px}select{font-size:13px}nav{font-size:13px}}
+</style>
+<main>
+<nav><span class="kicker">Turmite research &nbsp; / &nbsp; Highway orders</span><a href="README.md">Four-strand report</a></nav>
+<header><div><h1>Sixteen routes from a painted grid</h1><p>Each route reproduces the turns and colours of an observed blank-start highway.</p></div>
+<div><label for="case">Choose a least period and rule</label><select id="case"></select></div></header>
+<p class="bar">The original construction missed these orders. Each reconstruction came after observing its route. This display starts at the prepared seed and skips the earlier blank transient.</p>
+<section>
+<div class="chart study">
+<div class="pair"><h2 id="word"></h2><strong id="length"></strong></div>
+<canvas id="plot" aria-label="Grid with painted cells and the selected highway path, north at the top"></canvas>
+<div class="legend"><span style="--c:#8dbbb3">Painted cells</span><span style="--c:#c9d8dc">Whole route</span><span style="--c:#084e83">Completed moves</span><span style="--c:#bc3d11">Head</span></div>
+<div class="controls"><button id="zero">Reset</button><button id="back" aria-label="One step back">−</button><button id="next" aria-label="One step forward">+</button><input type="range" id="step" min="0" value="0" aria-label="Move along one period"><button id="end">End</button></div>
+<div class="pair status"><span>Move <b id="current"></b> of <b id="period"></b></span><span id="now"></span></div>
+</div>
+<aside class="chart"><span class="kicker">How the routes agree</span>
+<dl><dt>Blank path onset</dt><dd id="onset"></dd><dt>Blank drift</dt><dd id="drift"></dd><dt>Prepared drift</dt><dd id="sd"></dd><dt>Cyclic cut</dt><dd id="cut"></dd><dt>Initial painted sites</dt><dd id="sites"></dd></dl>
+<p>The seed starts at (0, 0) facing north. The drift can rotate with the frame. The chronological order stays fixed.</p>
+<p>The cyclic cut gives the starting offset within the recorded blank period. Read colours start at zero. Each visit advances the colour, turns left or right, and moves one step.</p>
+<a id="proof">Blank certificate</a> &nbsp;·&nbsp; <a id="seed">Seed data</a></aside>
+</section>
+<footer>Use the slider or arrow keys to inspect individual moves. Shading shows current nonzero colours. A cell that returns to colour zero can still have been visited. &nbsp; <a href="routes/README.md">Construction and proofs</a> &nbsp;·&nbsp; <a href="growth/README.md">Expanding paths</a></footer>
+</main>
+<script>
+const items=__DATA__, $=id=>document.getElementById(id),num=v=>Number(v).toLocaleString('en-GB'),readout=(id,v)=>$(id).textContent=v;
+for(let [i,z] of items.entries())$('case').add(new Option(z.period+'  ·  '+z.word,i));
+let obj,route,box;
+const loc=(x,y)=>x+','+y;
+function choose(ix){
+ obj=items[ix]; $('case').value=String(ix);route=[[0,0,0]];
+ let [x,y,d]=route[0], grid=new Map(obj.cells.map(([a,b,c])=>[loc(a,b),c]));
+ for(let c of obj.reads){
+   if((grid.get(loc(x,y))||0)!==c)throw new Error('Bad read');
+   grid.set(loc(x,y),(c+1)%obj.word.length);
+   d=(d+(obj.word[c]==='R'?1:3))%4;x+=[0,1,0,-1][d];y+=[1,0,-1,0][d];route.push([x,y,d])
+ }
+ if(x!==obj.drift[0]||y!==obj.drift[1]||d!==0)throw new Error('Bad drift');
+ let all=[...obj.cells,...route],xs=all.map(a=>a[0]),ys=all.map(a=>a[1]);
+ box=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
+ readout('word',obj.word);readout('length',obj.word.length+' letters');readout('period',num(obj.period));readout('onset',num(obj.onset));readout('drift','('+obj.dx+', '+obj.dy+')');readout('sd','('+obj.drift.join(', ')+')');readout('cut',num(obj.cut));readout('sites',num(obj.cells.length));
+ $('proof').href=obj.proof;$('seed').href='routes/seeds/'+obj.word+'.json';$('step').max=obj.period;
+ move(Math.floor(obj.period*.68))
+}
+function move(n){$('step').value=n;paint()}
+function paint(){
+ const n=+$('step').value,canvas=$('plot'),g=canvas.getContext('2d'),D=Math.min(window.devicePixelRatio||1,3),w=canvas.clientWidth,h=canvas.clientHeight;
+ canvas.width=w*D;canvas.height=h*D;g.scale(D,D);
+ let [a,b,c,d]=box,scale=Math.min((w-24)/(c-a+2),(h-24)/(d-b+2));
+ const X=x=>w/2+scale*(x-(a+c)/2),Y=y=>h/2-scale*(y-(d+b)/2);
+ let grid=new Map(obj.cells.map(([x,y,v])=>[loc(x,y),[x,y,v]]));
+ for(let i=0;i<n;i++){let [x,y]=route[i];grid.set(loc(x,y),[x,y,(obj.reads[i]+1)%obj.word.length])}
+ for(let [x,y,v]of grid.values())if(v){g.fillStyle='rgba(16,122,102,'+(.24+.5*v/obj.word.length)+')';g.fillRect(X(x)-scale*.47,Y(y)-scale*.47,scale*.94,scale*.94)}
+ function draw(end,color){g.beginPath();g.moveTo(X(0),Y(0));for(let i=1;i<=end;i++){let [x,y]=route[i];g.lineTo(X(x),Y(y))}g.strokeStyle=color;g.lineWidth=Math.max(1,Math.min(2,scale*.17));g.stroke()}
+ draw(obj.period,'#afc5cd');draw(n,'#084e83');
+ let [x,y,k]=route[n],r=Math.max(4,Math.min(7,scale*.45));
+ g.save();g.translate(X(x),Y(y));g.rotate(Math.PI*k/2);g.beginPath();g.moveTo(0,-1.35*r);g.lineTo(r,r);g.lineTo(-r,r);g.closePath();g.fillStyle='#bc3d11';g.strokeStyle='white';g.lineWidth=1.5;g.stroke();g.fill();g.restore();
+ readout('current',num(n));readout('now','('+x+', '+y+') · '+['North','East','South','West'][k]+' · '+(n===obj.period?'Period complete':'Read '+obj.reads[n]+' → '+obj.word[obj.reads[n]]));
+ $('back').disabled=n===0;$('next').disabled=n===obj.period
+}
+$('case').onchange=()=>choose(+$('case').value);$('step').oninput=paint;$('back').onclick=()=>move(+$('step').value-1);$('next').onclick=()=>move(+$('step').value+1);$('end').onclick=()=>move(obj.period);$('zero').onclick=()=>move(0);window.onresize=paint;choose(0)
+</script></html>

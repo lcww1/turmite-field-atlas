@@ -1,0 +1,31 @@
+plans/start.utc: OK
+plans/protocol.md: OK
+plans/panels.csv: OK
+plans/previous.csv: OK
+source/draw.py: OK
+source/trial.cpp: OK
+source/depth.cpp: OK
+source/grid.hpp: OK
+source/parallel.hpp: OK
+source/run.py: OK
+source/observations.py: OK
+source/frontier64.cpp: OK
+source/outline.py: OK
+source/certificate.cpp: OK
+train 1901 36119 matched early samples 54 full certificates Counter({'compact': 1781, 'highway': 54, 'other': 48, 'square': 10, 'censor': 8})
+fitted [('time', 27861, 45), ('augmented', 27861, 45), ('first', 1898, 189), ('pair', 1896, 88)] cutoff 0.002473958967330669 slope 0.6730356624350543
+train 27876 forecast records
+train windows Counter({'control': 27816, 'event': 45, 'short': 9, 'unknown': 6}) phases 1901 Counter({'compact': 1781, 'highway': 54, 'other': 48, 'square': 10, 'censor': 8})
+certified by cap with onset at or before baseline 0
+window-time known=27861 unknown=6 positive=45 difference=-5.43e-07 lower=-9.68e-07 upper=-1.9e-07
+window-constant known=27861 unknown=6 positive=45 difference=-2.188e-06 lower=-3.242e-06 upper=-1.266e-06
+window-unbuffered known=27870 unknown=6 positive=54 difference=-5.31e-07 lower=-9.62e-07 upper=-1.66e-07
+first known=1898 unknown=3 positive=189 difference=-0.041838081 lower=-0.055402791 upper=-0.02987886
+pair known=1896 unknown=5 positive=88 difference=-0.015190768 lower=-0.02740822 upper=-0.006512496
+{'j': 0, 'kind': 'event', 'count': 45, 'cycles': 42, 'alarm': 2, 'flag': 22, 'alarm_rate': 0.047619047619047616, 'flag_rate': 0.46428571428571425}
+{'j': 0, 'kind': 'control', 'count': 27816, 'cycles': 185, 'alarm': 1401, 'flag': 2883, 'alarm_rate': 0.06457242884753649, 'flag_rate': 0.09934830875167285}
+{'j': 0, 'kind': 'short', 'count': 9, 'cycles': 9, 'alarm': 1, 'flag': 4, 'alarm_rate': 0.1111111111111111, 'flag_rate': 0.4444444444444444}
+{'j': 0, 'kind': 'unknown', 'count': 6, 'cycles': 6, 'alarm': 6, 'flag': 5, 'alarm_rate': 1.0, 'flag_rate': 0.8333333333333333}
+{'j': 0, 'kind': 'already', 'count': 0, 'cycles': 0, 'alarm': 0, 'flag': 0, 'alarm_rate': '', 'flag_rate': ''}
+grade counts Counter({(0, 0, 0): 1709, (1, 0, 1): 77, (1, 1, 0): 61, (1, 1, 1): 27, (1, 0, 0): 21, (1, -1, 0): 3, (-1, -1, 0): 2, (-1, 0, 0): 1})
+Area {'survivors': 1758, 'cycles': 184, 'fixed': 2.130149763903702, 'pooled': 2.0382806486336205, 'own': 3.9032967036986745}

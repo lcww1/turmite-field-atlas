@@ -1,0 +1,32 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+build FWalk
+build FPorts
+build FRows
+build FPeriod
+build FCyclic
+build FOrders
+build FSigns
+build FData
+build FProof
+'SweepFour.four_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepFour.sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepFour.nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+kernel FWalk
+replaying FWalk
+kernel FPorts
+replaying FPorts
+kernel FRows
+replaying FRows
+kernel FPeriod
+replaying FPeriod
+kernel FCyclic
+replaying FCyclic
+kernel FOrders
+replaying FOrders
+kernel FSigns
+replaying FSigns
+kernel FData
+replaying FData
+kernel FProof
+replaying FProof
+all 9 builds and replays passed

@@ -1,0 +1,8 @@
+Seven cut comparisons agree. Records with positive gain 481
+End-piece clocks 21626 weak crossover 9346841183, joint crossover 9346841333
+Restarted seed 190600 184621
+25 independent Golly/CPU receipt rows
+{'area': 7472366, 'start': 157152880612, 'end': 157373261512, 'sites': 4416741, 's32': 2881837, 'returns': 592648, 'U': 5100, 'V': 2807, 'A': 7907, 'B': 4253, 'L': 12160, 'peak': 12599, 'J1': 13086, 'E': 1129, 'O': 12802, 'heavy': 2260, 'events': 4860}
+Failed ['joint light and heavy', 'heavy alone', 'older', 'recent', 'at threshold', 'from below', 'boundary', 'age budget', 'record budget', 'overflow square']
+{'area': 8063730, 'start': 179162615625, 'end': 179423882782, 'sites': 5418567, 's32': 3620777, 'returns': 703732, 'U': 5259, 'V': 2649, 'A': 7908, 'B': 4030, 'L': 11938, 'peak': 12297, 'J1': 12672, 'E': 952, 'O': 12515, 'heavy': 2014, 'events': 4413}
+Failed ['joint light and heavy', 'heavy alone', 'recent', 'at threshold', 'from below', 'boundary', 'age budget', 'record budget', 'overflow square']

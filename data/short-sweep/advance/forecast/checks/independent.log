@@ -1,0 +1,12 @@
+Both locks intact. Distinct old and new cycles 1088
+baseline verified receipt digests 1442
+train verified receipt digests 54
+train 1901 phases 27876 windows. All feature, onset, prediction, grade, Brier and area checks passed.
+Extra diagnostic. Match the landmark mix of control windows to observed events, using counts.
+alarm sensitivity 0.044444444444444446 time-matched control rate 0.0689363615660321
+flag sensitivity 0.4888888888888889 time-matched control rate 0.451211221896542
+test verified receipt digests 146
+test 5136 phases 75524 windows. All feature, onset, prediction, grade, Brier and area checks passed.
+Extra diagnostic. Match the landmark mix of control windows to observed events, using counts.
+alarm sensitivity 0.0859375 time-matched control rate 0.05121007611176265
+flag sensitivity 0.34375 time-matched control rate 0.29822385085601866

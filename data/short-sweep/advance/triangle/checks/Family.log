@@ -1,0 +1,13 @@
+'StripMotion.Triangle.Prepared.finiteGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.joinClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.noPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.areaExists' depends on axioms: [propext, Quot.sound]
+'StripMotion.Triangle.Prepared.threeTwentieths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.sideLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.rectangleAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.boxExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.halfFill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripMotion.Triangle.Prepared.solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Family

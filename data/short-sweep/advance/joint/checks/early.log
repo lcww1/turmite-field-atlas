@@ -1,0 +1,7 @@
+Two complete replays 129999622124 179999134930 1397332 10151 final area 8077183
+Earlier positives including 120B join 55436
+historical 55436 whole fails 128 spatial failures [] joint total fails 0 direct total fails 0 peak direct (0.9946467291643879, 1434966)
+new 10151 whole fails 29 spatial failures [7472366, 8063730] joint total fails 2 direct total fails 1 peak direct (1.2427756386575015, 7472366)
+all 65587 whole fails 157 spatial failures [7472366, 8063730] joint total fails 2 direct total fails 1 peak direct (1.2427756386575015, 7472366)
+Fallbacks 155 strong exceptions []
+Missing edges 0 least doubled span/J (2.4615384615384617, 4924008)

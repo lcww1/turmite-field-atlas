@@ -1,0 +1,5 @@
+# Blank LLRR verification beyond 130 billion
+
+The interval starts at the discovery departure immediately before the gap straddling 130 billion, known from the earlier replay. Include this gap and every following complete gap closing by 180 billion moves. Exclude the last incomplete interval. Also recover the one missing gap across 120 billion separately. Keep the original 120–130 table unchanged. Audit from blank with two independently coded engines, separately counting the complete gaps. Use original line tolerance, rotor conventions, lap splits, light threshold 32, and omitted row. Preserve all counterexamples.
+
+First test the narrower area estimate J ≤ max(W,B), where J is ceil(35(3L²+4H²)/132). If W is inadequate, check L=0, H≤10 and B≥4J as separate stronger claims. Check also 5V² ≤ 11s₃₂. Seek a spatial explanation of the fallback. For the heavy component of the origin, test projections onto horizontal and vertical axes, exposed light neighbours of outermost sites, and any boundary points with no departures in the gap. These are exploratory refinements. No inference from passing a finite interval to all later clocks.

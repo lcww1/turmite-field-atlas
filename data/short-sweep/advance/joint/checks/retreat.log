@@ -1,0 +1,84 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Radii 61f22327a6ab3d3029f8013bb317b2e6c62968d5277d1f82e57a2ae805c4e1e9
+'Radii.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Radii
+
+Retreat6725062 f6f21910ba50debaad8e271f4bc94f2b95b10f69dfc87bcaf916093f1f6494c2
+'Retreat6725062.test2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat6725062.test3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat6725062
+
+Retreat6769060 7f3df3eb5dcc6711ccdfd3e2189671f208ca3ed7b3530c3f4e69d6681ecdb537
+'Retreat6769060.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat6769060.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat6769060
+
+Retreat7158284 cfe2027b34aed4bfdfbd5355105a81a1d5cc7156718b9e5e250b37222a6b1e64
+'Retreat7158284.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7158284.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7158284
+
+Retreat7283970 2612841efe62055f104dba3e4908f40e74bab0a631325204b17be95112933a32
+'Retreat7283970.test6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7283970.test7' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7283970
+
+Retreat7283974 ee27c7d15dfdc22da5705cc870931b18b1c60cdf528c63eae38f23fd1fb767d6
+'Retreat7283974.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7283974.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7283974
+
+Retreat7368780 159a7a55a8605a9d7a6cb80e590021f10bded88b22784f0c458aaaa1a5b4ecff
+'Retreat7368780.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7368780.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7368780
+
+Retreat7500330 e3db481f8d9715cebda1bfd08f61abde2602c5b315507d335176df7ba1e04f4a
+'Retreat7500330.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7500330.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7500330
+
+Retreat7591618 4a37f94b1b7f7ff99ab4f460c5d65579962f6fd3326518cb23b8991c0a712071
+'Retreat7591618.test3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7591618.test4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7591618
+
+Retreat7703748 3e271a27840ca34d9902e1ce083f5b4d1138412be333861667cc13e1a201a3a5
+'Retreat7703748.test2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7703748.test3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7703748
+
+Retreat7819332 b96334214d0553882f9300c7cda437dcc4d8d931cbc1a5859cd16fb6cfc721d9
+'Retreat7819332.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7819332.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7819332
+
+Retreat7896944 b0b8da006d7f5229d7fee84199c5bb26de88efb21385010123784e50d5b08e9d
+'Retreat7896944.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7896944.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7896944
+
+Retreat7937120 4c82f5a1d4ff185b85d311a16534a88def67cf012d12a62c48a640ebbe886212
+'Retreat7937120.test0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat7937120.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat7937120
+
+Retreat8011308 90daf85886a5b5c5395ec1484b7285555a3e892f95919528b8cbb1fcdd4dcc77
+'Retreat8011308.test1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retreat8011308.test2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Retreat8011308
+
