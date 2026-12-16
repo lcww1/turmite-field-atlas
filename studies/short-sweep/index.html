@@ -18,12 +18,17 @@
 </div></header>
 <main id="study">
   <div class="chapter-head"><div class="measure">
-    <p class="kicker">Field study · Words of length 1–8 · Updated 15 December 2026</p>
+    <p class="kicker">Field study · Words of length 1–8 · Updated 16 December 2026</p>
     <h1>What changed after<br> a billion moves?</h1>
     <p class="lede">At a billion moves, the ant following <code>LLRLRL</code> had explored almost two million cells in a compact patch. Just 76 million moves later, it entered a repeating path that takes it two cells west and two north every 220 moves.</p>
-    <nav aria-label="Study"><a href="trillion/">One trillion →</a><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
+    <nav aria-label="Study"><a href="#advance">New comparisons ↓</a><a href="trillion/">One trillion →</a><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
   </div></div>
   <div class="measure">
+    <aside class="follow-up" aria-labelledby="new-sweep-link">
+      <div><h2 id="new-sweep-link">One rule can grow a triangle or follow a highway</h2>
+      <p>Starting colours decide which path the seven-letter rule <code>LLRLRRL</code> takes. A new proof explains the triangular path. The count for the original sweep remains 50 highways among 236 words.</p></div>
+      <a class="button dark" href="#advance">See the new results <span aria-hidden="true">↓</span></a>
+    </aside>
     <aside class="follow-up" aria-labelledby="new-results">
       <div><h2 id="new-results">The 50th highway began after 3.624 trillion moves</h2>
       <p>Of 91 compact walks at two trillion moves, the first 22 stayed compact through both doublings. The other 69 produced one highway of period 1,580, one site-limit stop and 67 compact finishes. <a href="eight-trillion/#depth-lab">Compare their boundaries</a> or <a href="eight-trillion/#forecast">check the forecasts</a>. The <a href="replication/#forecast">forecast ranking reversed</a> on the held-back phases.</p>
@@ -36,6 +41,19 @@
       <p><a href="two-trillion/#entry">Highway entry</a> · <a href="two-trillion/#families">Starting colours</a> · <a href="two-trillion/#square">Expanding squares</a> · <a href="#lookup">Look up a word</a></p></div>
       <a class="button dark" href="two-trillion/">Explore two trillion moves <span aria-hidden="true">→</span></a>
     </aside>
+    <section id="advance">
+      <p class="kicker">Following the sweep · 16 December 2026</p>
+      <h2>How much does the starting field decide?</h2>
+      <p>On a blank grid, <code>LLRLRRL</code> repeats after 296 moves once it enters a highway. With one specific pattern of painted cells, it grows in a triangle forever. The nine-letter rule <code>LLRLRRLLL</code> grows such a triangle from blank. Its explored fraction of the bounding box tends to one half.</p>
+      <figure><a href="../../data/short-sweep/advance/triangle/triangle.png"><img src="../../data/short-sweep/advance/triangle/triangle.png" alt="Two stages of the triangular region and the order in which its north, south and east sides advance." loading="lazy"></a>
+      <figcaption>The walker adds six columns per block. Each block takes 480 moves longer than the previous one. The limiting rate is three new cells for every twenty moves. <a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance/triangle">Read the proof</a>.</figcaption></figure>
+      <h3>What changed when the runs went deeper?</h3>
+      <p>At length 18, the walker waited 325,618,487,397 moves between discoveries, then found 13 new sites in 83 moves. At length 23, a different walker remained at 2,084 sites through eight trillion moves. <a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/arrivals">See the arrivals and predictions</a>.</p>
+      <p>For <code>LLRR</code>, two gaps contradict the proposed square bound on outward overflow. Both have enough lightly visited sites to meet the underlying quota. <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-results.html#llrr">Inspect the two gaps</a> or <a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/joint">check the counts</a>.</p>
+      <h3>Can we predict a change?</h3>
+      <p>On 5,136 held-out compact starts, the model reduced the error for two consecutive losses of compact grade by 13.4% against training prevalence. For advance highway warnings, the reduction against elapsed time was just 0.016%. <a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance/forecast">Inspect the forecasts and controls</a>.</p>
+      <p><a href="https://lcww1.github.io/turmite-highway-atlas/sweep-results.html">Explore the results in the Highway Atlas</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/4cd95bac23cceff39930fbfdaf13c739da95187b/data/short-sweep/advance">Data and methods</a> · <a href="https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance">Lean proofs</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-advance-20261216">Offline study and checksum</a></p>
+    </section>
     <section id="highways">
       <h2>Seven paths that keep repeating</h2>
       <p>The original survey found 38 highways. The survey through 100 billion moves brought the count to <strong>45</strong>. All seven additions came from the 106 compact words selected for a closer look. Their paths began repeating between one and ten billion moves. The other 99 had no highway detection in that survey. Of those, 98 reached 100 billion and one hit a cell limit. The detector could miss periods longer than 4,096 moves.</p>
