@@ -2,6 +2,10 @@
 
 [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Search by word or cycle](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Download the summary](rules.csv)
 
+**[Predicting crossings and choosing a highway · 17 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#decisions)**. A 19-letter walk matched 17,710 exact time predictions, then exposed the limits of the forecast. In a separate panel of 304 blank starts, 265 reached highways and 37 have verified expanding schedules. The two remaining starts are open. These longer words are outside the 236-word survey.
+
+[Explore the clock](https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#timing) · [Compare 265 switches](https://lcww1.github.io/turmite-highway-atlas/sweep-switches.html) · [Evidence and reproduction](decisions/) · [Lean proofs](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions) · [Download and checksums](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-decisions-20261217)
+
 **[Two nine-letter walks and a long wait · 16 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#advance)**. One rule fills an expanding triangle and another enters a highway of least period 452. The extension includes two counterexamples to a bound on LLRR, 13 discoveries after a long pause, and a forecast test on 704 fresh cycles. The new longer-word studies have separate populations. The original short sweep still has 50 highways in 236 starts.
 
 [Illustrated results](https://lcww1.github.io/turmite-highway-atlas/sweep-results.html) · [Complete study](advance/) · [32 prefix cases](prefix/) · [Formal proofs](https://github.com/lcww1/turmite-lean/tree/c4ed13bae311e7c92715c306a3c8eda235ba4492/studies/short-sweep/advance) · [Download and checksum](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-advance-20261216)
