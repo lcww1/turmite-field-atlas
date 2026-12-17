@@ -1,0 +1,8 @@
+suffix 241199 9 -39 13 2
+candidate 2338350 20 2 0
+candidate 4435502 20 2 0
+candidate 8629806 20 2 0
+candidate 17018414 20 2 0
+candidate 33795630 20 2 0
+candidate 67350062 20 2 0
+end 67350062

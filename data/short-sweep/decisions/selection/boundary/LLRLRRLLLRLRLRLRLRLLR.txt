@@ -1,0 +1,8 @@
+suffix 444314 9 65 10 3
+candidate 2541465 2 1 1
+candidate 4638617 6 -1 3
+candidate 8832921 4 0 2
+candidate 17221529 10 -1 3
+candidate 33998745 6 -1 3
+candidate 67553177 20 0 2
+end 67553177

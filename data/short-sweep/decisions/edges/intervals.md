@@ -1,0 +1,3 @@
+# Second prospective test
+
+The first-arrival scans through five billion moves suggest that exactly one inter-edge time per circuit accounts for the irregular clock. Fix the next 26,000 ordered edge predictions per word before following either farther. Replay independently through seven billion moves or radius 27,700. Compare every new extreme in order against its absolute forecast of area, position and heading. Compare each issued duration against the physical interval between those consecutive extremes. Withhold the west-to-east duration of the first word and the north-to-west duration of the second. The duration predictions use no later arrival time and no predicted start time. No claims on unfinished intervals or records beyond the stop.

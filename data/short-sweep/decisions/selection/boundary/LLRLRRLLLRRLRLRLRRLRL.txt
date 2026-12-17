@@ -1,0 +1,5 @@
+suffix 95989 10 22 28 0
+candidate 8484596 168 -2 2
+candidate 9556992 168 -2 2
+guard 9556992
+end 9556992

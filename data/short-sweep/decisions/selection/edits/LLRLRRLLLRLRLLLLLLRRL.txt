@@ -1,0 +1,4 @@
+suffix 20055 11 -19 9 0
+candidate 282198 4 0 -2
+candidate 1068630 16 0 -4
+end 1068630

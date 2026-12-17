@@ -1,0 +1,9 @@
+Overlapping 116105 intervals agree in every common field.
+End 138000 189374153779 19040498808 -137959 1 max lag,lower lag (32731, 90516) (11, 137999) errors {}
+new 21895 {'d16': 17481, 'd20': 2022, 'median': 18337, 'linear': 18760, 'inherited': 1, 'pair': 19503, 'R': 19503, 'reach': 19505, 'gain': 21895, 'eligible': 1}
+prewindow 18662 {'d16': 16732, 'd20': 1930, 'median': 17570, 'linear': 17977, 'inherited': 1, 'pair': 18662, 'R': 18662, 'reach': 18662, 'gain': 18662, 'eligible': 1}
+window 2949 {'d16': 749, 'd20': 92, 'median': 767, 'linear': 783, 'inherited': 0, 'pair': 841, 'R': 841, 'reach': 843, 'gain': 2949, 'eligible': 0}
+beyond 284 {'d16': 0, 'd20': 0, 'median': 0, 'linear': 0, 'inherited': 0, 'pair': 0, 'R': 0, 'reach': 0, 'gain': 284, 'eligible': 0}
+before_break 19503 {'d16': 17481, 'd20': 2022, 'median': 18337, 'linear': 18760, 'inherited': 1, 'pair': 19503, 'R': 19503, 'reach': 19503, 'gain': 19503, 'eligible': 1}
+from_break 2392 {'d16': 0, 'd20': 0, 'median': 0, 'linear': 0, 'inherited': 0, 'pair': 0, 'R': 0, 'reach': 2, 'gain': 2392, 'eligible': 0}
+Break {'registered': [134767, 137715], 'narrow': [135110, 136110], 'first': 135608, 'censored': 0, 'j': 37214, 'primary': True, 'extra': True, 'first_R': 135608, 'first_reach': 135608, 'timing_R': True, 'timing_reach': True, 'classifier': True}

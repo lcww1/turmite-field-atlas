@@ -1,0 +1,9 @@
+trace PASS 1740
+bgolly c63c713f83ad3a605ac09d1ae826f448fb6460ae584f568c05b89438db3551b9
+CPUBridge 6a1c141e4f6831f61341f8eecfcdb6413e2ca9339bd63d65798da3b63f630677
+TurmiteBridge_LLRR.rule da112cb6bf566e2daac2555e5e33ff72449dd85b264f6d4aa3e484bf0958f3d4
+bridge.py 70103084b4e97f924ac3c6d4ef493f5ce0e7e7d6d4a4d5cfc2eff81a581bd486
+validate.py 1ff2f6af47b25ad6f4494b32a659ccadd31cd7df300c57fea025a4e194cc55cc
+area 64 old interval 312 1111 span 8 X V Y H 59 102 1 124
+area 94 old interval 1165 1739 span 10 X V Y H 40 72 0 84
+Every decoded endpoint compared with the production Swift engine. History derived from each head sequence, including the starting cell.

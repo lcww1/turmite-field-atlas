@@ -1,0 +1,16 @@
+Crossings 42377 66953 offset 17711, spacing 24576
+First upper durations 374162 423254 difference 49092 residual vs 2D -60
+Longest common prefix 302933 and suffix 57664 net overlap -13565
+Upper old-colour differences {4: 1, 5: 24565, 6: -11, 7: 24567, 8: -10, 9: -8, 10: -8, 11: -4}
+Lead, lower and second upper reconstructed exactly. All five insertions match False
+First unequal old reads 5 4 both right-turn
+Crossings 66953 116105 offset 17711, spacing 49152
+First upper durations 423254 521558 difference 98304 residual vs 2D 0
+Longest common prefix 365274 and suffix 110500 net overlap 52520
+Upper old-colour differences {5: 49152, 7: 49152}
+Lead, lower and second upper reconstructed exactly. All five insertions match True
+Position relative to (x,x) at insertion (-10691, -59931, 2) words inserted 24576
+Full physical output length 2147370 and digest a76b6057b99a06fa050dc3762e0bf63a9c066a8f85611b0d64600a3b4733e99b
+Scale 14 loop 0605080705050708050506060505080805050509060609070a0a0a080b0b0b090606070a0707080b080809090606080a070709080a0a0a0906060905 rights 19 sites 24
+Exact edit confirmed. Remove 60 moves, replace 5 by 4 then 7 by 5, insert 12288 or 36864 copies of [5,7,7,5].
+All upper histories reconstructed, including the site collision in the shortest crossing.

@@ -1,0 +1,6 @@
+parity 0 template lengths 190 749 extra downward, upward and downward loops ['08050508', '06090906', '04070704']
+parity 1 template lengths 194 783 extra downward, upward and downward loops ['05080805', '09060609', '07040407']
+Exact fixed reads checked through column 399 1048780
+The 12-column reduction applies beyond the finite panel, as in METHOD.md.
+420 complete recorded interiors matched, last 59999 observed long second trips [(186, 442), (282, 842), (474, 1626), (24666, 98490)]
+Two lower visits and exact durations, intervals by parity {0: 33930, 1: 33930}

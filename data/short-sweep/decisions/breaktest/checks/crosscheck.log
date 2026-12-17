@@ -1,0 +1,13 @@
+Integer scores and row join match. Inherited predictions inside the pair before the break 1
+New elapsed moves 54759398410 hits {'d16': 17481, 'd20': 2022, 'inherited': 1, 'linear': 18760, 'median': 18337, 'reach': 19505, 'R': 19503, 'gain': 21895, 'pair': 19503, 'eligible': 1}
+k 5 first paired miss 36 core square 36 adjusted 36 omit 8,10 36 transfers [(35, 'A', 1)] other 0
+k 6 first paired miss 70 core square 70 adjusted 70 omit 8,10 70 transfers [(69, 'A', 1)] other 0
+k 7 first paired miss 142 core square 142 adjusted 142 omit 8,10 142 transfers [] other 0
+k 8 first paired miss 283 core square 283 adjusted 283 omit 8,10 283 transfers [(282, 'A', 2)] other 0
+k 9 first paired miss 593 core square 593 adjusted 593 omit 8,10 593 transfers [(592, 'A', 1)] other 0
+k 10 first paired miss 1104 core square 1104 adjusted 1104 omit 8,10 1104 transfers [(1103, 'A', 1)] other 0
+k 11 first paired miss 2359 core square 2359 adjusted 2359 omit 8,10 2359 transfers [(2358, 'A', 1)] other 0
+k 12 first paired miss 4426 core square 4426 adjusted 4426 omit 8,10 4426 transfers [(4425, 'A', 1)] other 0
+k 13 first paired miss 9304 core square 9304 adjusted 9304 omit 8,10 9304 transfers [] other 0
+k 14 first paired miss 17711 core square 17711 adjusted 17711 omit 8,10 17711 transfers [] other 0
+k 15 first paired miss 37214 core square 37214 adjusted 37214 omit 8,10 37214 transfers [(37213, 'A', 1)] other 0

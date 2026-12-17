@@ -1,0 +1,19 @@
+tape bytes 4112777218, reach cap 46976, lower reach cap 128
+     1697.23 real      1374.90 user         2.12 sys
+          4118183936  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              251547  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              230481  involuntary context switches
+      23299507237915  instructions retired
+       5805977668710  cycles elapsed
+          4119596248  peak memory footprint

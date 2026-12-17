@@ -1,0 +1,6 @@
+suffix 1886567 9 31 -79 0
+candidate 1894758 168 2 -2
+candidate 1952102 168 2 -2
+candidate 2148710 168 2 -2
+candidate 2935142 168 2 -2
+end 2935142

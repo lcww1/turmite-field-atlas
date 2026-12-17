@@ -1,0 +1,6 @@
+suffix 715043 9 -69 53 2
+candidate 723234 168 -2 -2
+candidate 780578 168 -2 -2
+candidate 977186 168 -2 -2
+candidate 1763618 168 -2 -2
+end 1763618

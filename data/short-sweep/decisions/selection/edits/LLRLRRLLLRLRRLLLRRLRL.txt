@@ -1,0 +1,5 @@
+suffix 2018135 12 -77 -85 2
+candidate 2083670 264 2 -2
+candidate 2280278 264 2 -2
+candidate 3066710 264 2 -2
+end 3066710

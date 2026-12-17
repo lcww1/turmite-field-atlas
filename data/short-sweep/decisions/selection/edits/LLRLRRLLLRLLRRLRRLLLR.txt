@@ -1,0 +1,6 @@
+suffix 3885232 12 72 -91 1
+candidate 3893423 232 2 -2
+candidate 3950767 232 2 -2
+candidate 4147375 232 2 -2
+candidate 4933807 232 2 -2
+end 4933807

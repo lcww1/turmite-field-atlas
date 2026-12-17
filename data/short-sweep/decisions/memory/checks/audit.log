@@ -1,0 +1,103 @@
+def TurmiteLean.Highways.Memory.Mixed : Word → Prop :=
+fun w => Rotor.left ∈ w.turns ∧ Rotor.right ∈ w.turns
+def TurmiteLean.Highways.Memory.Valid : Word → State → Prop :=
+fun w s => ∀ (c : Cell), s.symbols c < w.turns.length
+def TurmiteLean.Highways.Memory.Painted : State → Prop :=
+fun s => ∃ cs, ∀ (c : Cell), ¬c ∈ cs → s.symbols c = 0
+def TurmiteLean.Highways.Memory.LongRead : Word → State → Nat → Nat → Prop :=
+fun w s D t => old w s t ≠ 0 ∧ ∀ (j : Nat), j < t → t ≤ j + D → pos w s j ≠ pos w s t
+def TurmiteLean.Highways.Memory.BoundedMemory : Word → State → Prop :=
+fun w s => ∃ D N, ShortAfter w s D N
+def TurmiteLean.Highways.Memory.Translates : Word → State → Nat → Nat → Cell → Prop :=
+fun w s N p v => ∀ (t : Nat), N ≤ t → pos w s (t + p) = shift v (pos w s t)
+def TurmiteLean.Highways.Memory.Highway : Word → State → Prop :=
+fun w s => ∃ N p v, 0 < p ∧ v ≠ (0, 0) ∧ Translates w s N p v
+def TurmiteLean.Highways.Memory.Repeats : Word → State → Nat → Nat → Cell → Prop :=
+fun w s A p v =>
+  ∀ (t : Nat), A ≤ t → pos w s (t + p) = shift v (pos w s t) ∧ dir w s (t + p) = dir w s t ∧ old w s (t + p) = old w s t
+def TurmiteLean.Highways.Memory.Remote : Word → State → Nat → Nat → List Cell → Prop :=
+fun w s D N cs =>
+  ∃ a b,
+    N ≤ a ∧
+      a + D < b ∧
+        ¬pos w s b ∈ cs ∧
+          pos w s a = pos w s b ∧
+            old w s b ≠ 0 ∧
+              (old w s a + 1) % w.turns.length = old w s b ∧ ∀ (j : Nat), a < j → j < b → pos w s j ≠ pos w s b
+def TurmiteLean.Highways.Memory.horizon : Nat → Cell → Nat :=
+fun p v => (p + distance v) / (2 * distance v) * (p - distance v)
+def TurmiteLean.Highways.Memory.Keys.Before : {p : Nat} → (Fin p → Cell) → Cell → Fin p → Fin p → Nat → Prop :=
+fun {p} z v i j d =>
+  0 < d ∧ ∃ k, (z j).fst = (z i).fst + k * v.fst ∧ (z j).snd = (z i).snd + k * v.snd ∧ ↑↑i + k * ↑p = ↑↑j + ↑d
+def TurmiteLean.Highways.Memory.Keys.Needed : {p : Nat} → (Fin p → Cell) → Cell → Nat → Nat → Prop :=
+fun {p} z v n d =>
+  ∃ i j, Keys.rank z v i % n ≠ 0 ∧ Keys.Before z v i j d ∧ ∀ (k : Fin p) (e : Nat), Keys.Before z v i k e → d ≤ e
+def TurmiteLean.Highways.Memory.Keys.threshold : {p : Nat} → (Fin p → Cell) → Cell → Nat → Nat :=
+fun {p} z v n => (0 :: List.map (Keys.required z v n) (List.finRange p)).max ⋯
+TurmiteLean.Highways.Memory.escapes {w : Word} {s : State} (hw : Mixed w) (hv : Valid w s) (a : Nat) (cs : List Cell) :
+  ∃ t, a ≤ t ∧ ¬pos w s t ∈ cs
+'TurmiteLean.Highways.Memory.escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.nonzero_shift {w : Word} {s : State} (hw : Mixed w) (hv : Valid w s) {N p : Nat} {v : Cell}
+  (hp : 0 < p) (ht : Translates w s N p v) : v ≠ (0, 0)
+'TurmiteLean.Highways.Memory.nonzero_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.repeat_of_windows {w : Word} {s : State} {D N a b : Nat} (h : ShortAfter w s D N)
+  (ha : N ≤ a + D) (hab : a < b) (hd : dir w s b = dir w s a)
+  (hr : ∀ (i : Nat), i < D → old w s (b + i) = old w s (a + i)) : ∃ v, Repeats w s a (b - a) v
+'TurmiteLean.Highways.Memory.repeat_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.short_implies_repeat {w : Word} {s : State} {D N : Nat} (hw : Mixed w) (hv : Valid w s)
+  (h : ShortAfter w s D N) : ∃ A p v, 0 < p ∧ v ≠ (0, 0) ∧ A + p ≤ N - D + 4 * w.turns.length ^ D ∧ Repeats w s A p v
+'TurmiteLean.Highways.Memory.short_implies_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.return_lag {w : Word} {s : State} {N p : Nat} {v : Cell} (h : Translates w s N p v)
+  (hp : 0 < p) (hv : v ≠ (0, 0)) {a b : Nat} (ha : N ≤ a) (hab : a ≤ b) (eq : pos w s b = pos w s a) :
+  b ≤ a + horizon p v
+'TurmiteLean.Highways.Memory.return_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.short_of_translation {w : Word} {s : State} {N p : Nat} {v : Cell} (paint : Painted s)
+  (h : Translates w s N p v) (hp : 0 < p) (hv : v ≠ (0, 0)) : ∃ A, N ≤ A ∧ ShortAfter w s (horizon p v) A
+'TurmiteLean.Highways.Memory.short_of_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.highway_iff_memory {w : Word} {s : State} (hw : Mixed w) (hv : Valid w s)
+  (paint : Painted s) : Highway w s ↔ BoundedMemory w s
+'TurmiteLean.Highways.Memory.highway_iff_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.highway_iff_full_repeat {w : Word} {s : State} (hw : Mixed w) (hv : Valid w s)
+  (paint : Painted s) : Highway w s ↔ ∃ a p v, 0 < p ∧ v ≠ (0, 0) ∧ Repeats w s a p v
+'TurmiteLean.Highways.Memory.highway_iff_full_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.translatedTail_iff (w : Word) (s : State) : TranslatedTail (pos w s) ↔ Highway w s
+'TurmiteLean.Highways.Memory.translatedTail_iff' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.Memory.blank_iff {w : Word} (hw : Mixed w) :
+  (TranslatedTail fun t => (orbit w t).cell) ↔
+    ∃ D N, ∀ (t : Nat), N ≤ t → (orbit w t).read ≠ 0 → ∃ j, j < t ∧ t ≤ j + D ∧ (orbit w j).cell = (orbit w t).cell
+'TurmiteLean.Highways.Memory.blank_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.one_window_iff {w : Word} {s : State} {p A : Nat} {v : Cell} (h : Repeats w s A p v)
+  (hp : 0 < p) (D : Nat) : (∃ N, ShortAfter w s D N) ↔ ∀ (j : Fin p), ¬LongRead w s D (A + D + ↑j)
+'TurmiteLean.Highways.Memory.one_window_iff' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.Memory.highway_of_short_away {w : Word} {s : State} {D N : Nat} {cs : List Cell} (hw : Mixed w)
+  (hv : Valid w s) (h : ShortAway w s D N cs) : Highway w s
+'TurmiteLean.Highways.Memory.highway_of_short_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.remote_feedback {w : Word} {s : State} (hw : Mixed w) (hv : Valid w s) (paint : Painted s)
+  (nh : ¬Highway w s) (D N : Nat) (cs : List Cell) : Remote w s D N cs
+'TurmiteLean.Highways.Memory.remote_feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.nonhighway_iff_remote {w : Word} {s : State} (hw : Mixed w) (hv : Valid w s)
+  (paint : Painted s) : ¬Highway w s ↔ ∀ (D N : Nat) (cs : List Cell), Remote w s D N cs
+'TurmiteLean.Highways.Memory.nonhighway_iff_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.llrr_recurrent : Recurrent llrr blank (0, 0)
+'TurmiteLean.Highways.Memory.llrr_recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.llrr_remote (D N : Nat) (cs : List Cell) : Remote llrr blank D N cs
+'TurmiteLean.Highways.Memory.llrr_remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.Period18.exact_window (suffix : List Rotor) (D : Nat) :
+  (∃ N, ShortAfter (LLRLLR.rule suffix) blank D N) ↔ 16 ≤ D
+'TurmiteLean.Highways.Memory.Period18.exact_window' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.Memory.Keys.key_iff {p : Nat} {v : Cell} {z : Fin p → Cell} (hv : v ≠ (0, 0)) (i j : Fin p)
+  (d : Nat) (q r : Int) (c : Cell) (hi : z i = (c.fst + q * v.fst, c.snd + q * v.snd))
+  (hj : z j = (c.fst + r * v.fst, c.snd + r * v.snd)) : Keys.Before z v i j d ↔ 0 < d ∧ ↑↑i - q * ↑p = ↑↑j - r * ↑p + ↑d
+'TurmiteLean.Highways.Memory.Keys.key_iff' depends on axioms: [propext, Quot.sound]
+TurmiteLean.Highways.Memory.Keys.eventually_rank {w : Word} {s : State} {A p : Nat} {v : Cell} (paint : Painted s)
+  (h : Translates w s A p v) (hp : 0 < p) (hv : v ≠ (0, 0)) :
+  ∃ B, ∀ (t : Nat), B ≤ t → old w s (A + t) = Keys.rank (Keys.slots w s A p) v (Keys.phase hp t) % w.turns.length
+'TurmiteLean.Highways.Memory.Keys.eventually_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.Keys.exact_lag {w : Word} {s : State} {A p : Nat} {v : Cell} (paint : Painted s)
+  (h : Translates w s A p v) (hp : 0 < p) (hv : v ≠ (0, 0)) (D : Nat) :
+  (∃ N, ShortAfter w s D N) ↔ ∀ (d : Nat), Keys.Needed (Keys.slots w s A p) v w.turns.length d → d ≤ D
+'TurmiteLean.Highways.Memory.Keys.exact_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+TurmiteLean.Highways.Memory.Keys.threshold_correct {p : Nat} {v : Cell} {w : Word} {s : State} {A : Nat}
+  (paint : Painted s) (h : Translates w s A p v) (hp : 0 < p) (hv : v ≠ (0, 0)) (D : Nat) :
+  (∃ N, ShortAfter w s D N) ↔ Keys.threshold (Keys.slots w s A p) v w.turns.length ≤ D
+'TurmiteLean.Highways.Memory.Keys.threshold_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

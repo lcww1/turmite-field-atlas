@@ -1,0 +1,13 @@
+old {'complete': 1397332, 'with_returns': 15646, 'with_overflow': 15471, 'outward_units': 1134554, 'needing_retreat': 13, 'n>m': 1257, 'n>2m+1': 549, 'negative_T': 4, 'negative_Z': 0} through 8077183 179999134930
+new {'complete': 1703184, 'with_returns': 18918, 'with_overflow': 18662, 'outward_units': 1363798, 'needing_retreat': 6, 'n>m': 1416, 'n>2m+1': 624, 'negative_T': 1, 'negative_Z': 0} through 9780367 249918631095
+Next gap 9780368 opens 249918631096 observed old departures 81368904
+longest gap (261267157, 8063730)
+Smallest T + 2Z by interval
+old (4704, 7207726)
+new (6642, 8128898)
+Physical witness {'area': 64, 'opening': 312, 'closing': 1111, 'returns': 64, 'span': 8, 'X': 59, 'V': 102, 'Y': 1, 'row_net': 26, 'variation': 243, 'load': 162, 'rho': 3, 'rho_end': 8} sharpened charge 124
+Physical witness {'area': 94, 'opening': 1165, 'closing': 1739, 'returns': 44, 'span': 10, 'X': 40, 'V': 72, 'Y': 0, 'row_net': 16, 'variation': 164, 'load': 112, 'rho': 6, 'rho_end': 10} sharpened charge 84
+Final complete area, fee sum, fee/M², fee/(2M²) 9780367 7703488963102 0.08053360892741177 0.04026680446370588
+From blank through 250 billion 9780367 complete. 12223 long, 2673 long in audit
+Violations {'old': {'light square': 2}, 'new': {}, 'all long gaps': {}, 'whole blank': {'X+V+Y': 2, 'sharpened': 1}, 'first 100M': {'X+V+Y': 2, 'sharpened': 1}, 'long M at least 100000': {}, 'later than 100M': {}, 'long M at least 1000000': {}, 'long M at least 6679852': {}, 'long M at least 8077184': {}, 'complete bands from 128': {}}
+Complete registered and exploratory summary checks passed

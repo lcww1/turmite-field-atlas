@@ -1,0 +1,6 @@
+suffix 24109 10 14 14 0
+candidate 8412716 2 1 -1
+candidate 16801324 2 -1 1
+candidate 26881955 324 2 2
+guard 26881955
+end 26881955

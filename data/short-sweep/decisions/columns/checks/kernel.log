@@ -1,0 +1,93 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'StripGeometry.Plan.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeometry.Plan.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeometry.Plan.unique_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StripGeometry
+'StripGeometry.Plan.compose2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeometry.Plan.injective2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StretchGeometry
+replaying Motion
+replaying Volume
+'VisitReduction.blank_from_rectangle' depends on axioms: [propext, Quot.sound]
+'VisitReduction.side_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VisitReduction.from_complete_ledgers' depends on axioms: [propext, Quot.sound]
+replaying VisitReduction
+'VisitReduction.no_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VisitReduction.physical_no_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlockClock
+'Gate.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.noHighway' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GateBridge
+'Gate.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.firstExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.bottomExcludesHighway' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiniteExit
+'Gate.pulse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Signals
+'Gate.Shift.slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Shift.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Shift.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Descent
+'Gate.Reset.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Dyadic
+'Gate.Tiles.checked' depends on axioms: [propext, Quot.sound]
+'Gate.Tiles.play' depends on axioms: [propext, Quot.sound]
+replaying Tiles
+'Gate.Tiles.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Tiles.cannotFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Tiles.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Tiles.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Stack
+'Gate.Count.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Count.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Count.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Count.cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Amount
+'Gate.Split.drop' depends on axioms: [propext, Quot.sound]
+'Gate.Split.lower' depends on axioms: [propext, Quot.sound]
+replaying TwoPass
+'Control.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Control.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Control.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Control
+replaying TurmiteLean.Matching
+replaying TurmiteLean.AlternatingGraph
+replaying TurmiteLean.OrbitCorrespondence
+replaying TurmiteLean.FiniteCycles
+replaying TurmiteLean.FiniteCardinality
+replaying TurmiteLean.Lattice
+replaying TurmiteLean.BoundingBox
+replaying TurmiteLean.TruchetTiles
+replaying TurmiteLean.TilingConnectivity
+replaying TurmiteLean.ExchangedCells
+replaying TurmiteLean.SegmentExtraction
+replaying TurmiteLean.GeometricSkeleton
+replaying TurmiteLean.SegmentGeometry
+replaying TurmiteLean.ReconstructionConnectivity
+replaying TurmiteLean.ReconstructionBijection
+replaying TurmiteLean.ExchangedArcGeometry
+replaying TurmiteLean.GeometricSupport
+replaying TurmiteLean.BoundingBoxReconstruction
+replaying TurmiteLean.UnaffectedComponents
+replaying TurmiteLean.SequentialRepairing
+replaying TurmiteLean.ComponentCardinality
+replaying TurmiteLean.TruchetOrientation
+replaying TurmiteLean.Parity.Symbols
+replaying TurmiteLean.Parity.Certificate
+replaying TurmiteLean.Parity.Lap
+replaying TurmiteLean.Parity.Walker
+replaying TurmiteLean.Highways.WordWalker
+replaying TurmiteLean.Highways.Memory.Common
+replaying TurmiteLean.Highways.Memory.NoTrap
+replaying TurmiteLean.Highways.Memory.Repeat
+replaying TurmiteLean.Highways.Memory.Bound
+replaying TurmiteLean.Highways.PrefixCertificate
+replaying TurmiteLean.Highways.Recurrence
+replaying TurmiteLean.Highways.Memory.Criterion
+replaying TurmiteLean.Highways.Memory.Remote
+'Gate.North.orbitFrame' depends on axioms: [propext, Quot.sound]
+'Gate.North.longAt' depends on axioms: [propext, Quot.sound]
+'Gate.North.remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.North.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying North

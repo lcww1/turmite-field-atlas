@@ -1,0 +1,7 @@
+# Exploratory terminal-count comparison
+
+After deriving the terminal-count inequality and inspecting the existing outward census, I ran a blank pilot through 100 million steps. The pilot found X+V+Y>m at areas 64 and 94 only. Replacing V by the larger of the two vertical counts on this row paid for 94 but left 64 exceptional. The pilot also encountered an index alignment error in an optional end-state export. I corrected the guarded edge alignment and reran the pilot before starting the full test.
+
+Replay from blank through 250 billion moves. Count every completed gap, retain the larger-than-m subset for direct comparison with the primary design. A separate theorem bounds terminal charges for n≤m. Measure original, sharpened and width-weighted caps, preserve all exceptions, and compare the checkpoints to independent walkers including the terminal nonzero and visited field. This test is exploratory. The compiler and proof development followed the original protocol lock, several partial outputs were already available, and older tables constrain these measurements.
+
+X counts east exits on x = 0. V counts vertical departures on y = −1. Y sums the outward excess of raw departures over inward on each remaining line at the end of the gap, taking only positive differences. On column zero west is outward and east is inward. The weighted criterion multiplies 2X+V+|rowNet|+2Y by the larger of the number of occupied columns or rows at opening and allows 2m². The table uses the same first-departure and old-only gap clocks as the original protocol.

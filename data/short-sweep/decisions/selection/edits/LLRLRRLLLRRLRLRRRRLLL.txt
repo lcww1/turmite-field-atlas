@@ -1,0 +1,6 @@
+suffix 560043 12 -37 21 2
+candidate 568234 168 -2 -2
+candidate 625578 168 -2 -2
+candidate 822186 168 -2 -2
+candidate 1608618 168 -2 -2
+end 1608618

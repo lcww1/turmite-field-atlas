@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>The last suffix turn · 265 highways</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f1;color:#132c30;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1080px;padding:32px 24px;margin:auto}
+a{color:#086761}h1,h2,p{margin:0 0 .75rem}h1{font:500 clamp(33px,4vw,56px)/1.12 Georgia;letter-spacing:-.03em}
+.lead{max-width:73ch;font-size:17px}
+.rubric{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#215e58}
+nav,.charts,.picker,.row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+nav{justify-content:space-between;border-bottom:1px solid #c8d2cf;margin-bottom:24px;padding-bottom:13px}
+nav a{font-size:14px}
+#facts{padding:.9rem 0;display:flex;gap:1.4rem;flex-wrap:wrap}
+#facts span{font-size:15px}#facts b{font:500 30px/1.1 Georgia;display:block}
+.picker{padding:16px 0;border-top:1px solid #bacbc8;margin-top:10px;align-items:end}
+label{font-size:13px;color:#395055;max-width:100%}
+select,button{display:block;padding:9px 10px;border:1px solid #91a9a6;background:#fff;font-size:15px;color:inherit;border-radius:5px;margin-top:5px;max-width:100%}
+select#item{font:15px ui-monospace,Menlo,monospace;max-width:100%}button{background:#184945;color:#fff;cursor:pointer}
+#status{font-weight:650}#explain{max-width:90ch}
+.charts{align-items:stretch;gap:18px;margin:18px 0}
+article{background:white;flex:1 1 340px;padding:18px 20px;min-width:0;border-top:4px solid var(--ink)}
+article h2{font-size:15px;color:var(--ink)}article b{font-weight:600}
+code{font:500 clamp(14px,2vw,21px) ui-monospace,monospace;letter-spacing:.035em}
+mark{background:#ffe3b4;color:#512200;border-bottom:2px solid #964a08}svg{margin:14px auto;display:block;width:100%;background:#fafbf9}
+.details{font-size:15px;color:#425954;margin:5px 0}
+details{margin:22px 0 0;padding-top:14px;border-top:1px solid #bacbc8}
+summary{cursor:pointer;font-size:16px;font-weight:650;margin-bottom:.6rem}
+@media(max-width:600px){main{padding:18px 14px}article{padding:14px}.picker{gap:.6rem}#facts{gap:.7rem;justify-content:space-between}#facts span{font-size:13px}.lead{font-size:16px}}
+</style></head>
+<body><main>
+<nav><span class=rubric>Short-rule sweep · 21 colours</span><a href="README.md">Study and evidence ↗</a></nav>
+<h1>What can one last turn change?</h1>
+<p class=lead>Each of these 265 walks reaches a highway from a blank grid. The repeating route leaves some of the rule unused. What if we reverse the last turn that reads one of those unused colours?</p>
+<div id=facts></div>
+<p class=details>Totals include extended follow-up. The first test alone found 60 changed orders, 161 unchanged orders and 44 unresolved outcomes.</p>
+<section class=picker>
+<label>Edited outcome<select id=filter><option value=all>All starts</option><option value=changed>Changed order</option><option value=tie>Changed order, same period</option><option value=same>Same order</option><option value=different>Same order, changed drift</option><option value=expanding>Expanding</option><option value=open>Open</option></select></label>
+<label>Original rule<select id=item></select></label>
+<div class=row><button type=button id=back aria-label="Previous rule">←</button><button type=button id=next aria-label="Next rule">→</button><span id=pos></span></div>
+</section>
+<p id=status aria-live=polite></p><p id=explain></p>
+<section class=charts><article id=old style="--ink:#006b63"></article><article id=newpath style="--ink:#a44c20"></article></section>
+<p class=details>Each highway drawing shows four periods at its own scale, north up and east right. Dark ink marks the first period at the certificate clock. The start ring and dot are one drift apart. The slider inspects the outgoing moves within that period.</p>
+<label>Fraction of the first period <input type=range min=0 max=1000 step=1 value=0 id=phase style="vertical-align:middle;width:min(100%,430px)"></label>
+<details><summary>How the switch was tested</summary>
+<p>Count colours from zero. K is the largest number of departures in a translation class of the certified route. The old colours in the repeating tail are below K for all these examples. After the final earlier read at K or higher, changing any of the letters at those indices leaves every subsequent move intact. At that final read, reversing just its letter forces a different next move. We keep the new rule permanently and preserve the existing board and pose.</p>
+<p>The edited examples are interventions. Only the left-hand walks are unmodified blank starts. Every highway has a scalar certificate. Five edited walks have <a href="../forks/README.md">verified expansion schedules</a>. Orders are compared by turns up to a cyclic shift. Two equal orders can face different directions. An undecided edit may still produce a highway later.</p>
+<p><a href="analysis/edited-outcomes.csv">Download all comparisons</a> · <a href="plans/edits.md">First test design</a> · <a href="analysis/starts.csv">Original starts</a></p>
+</details></main>
+<script>
+const A=DATA_HERE;
+const el=id=>document.getElementById(id), fmt=i=>i.toLocaleString("en-GB"), esc=n=>n>0?"+"+n:n
+const changed=A.filter(a=>a[1]=='changed').length,same=A.filter(a=>a[1]=='same').length,expanding=A.filter(a=>a[1]=="expanding").length,openCount=A.length-same-changed-expanding
+if(!openCount)el("filter").querySelector('[value=open]').remove()
+el("facts").innerHTML=[[changed,"Changed order"],[same,"Same order"],[expanding,"Expanding"],[openCount,"Open"]].map(x=>'<span><b>'+x[0]+'</b>'+x[1]+'</span>').join("")
+const select=el("item")
+function list(){
+ const f=el("filter").value
+ const opts=A.map((a,i)=>[a,i]).filter(([a])=>f=="all"||a[1]==f||(f=="tie"&&a[1]=="changed"&&a[8][1].length==a[9][1].length)||(f=="different"&&a[1]=="same"&&(a[8][2]!=a[9][2]||a[8][3]!=a[9][3])))
+ select.innerHTML=opts.map(([a,i])=>'<option value="'+i+'">'+a[0]+'</option>').join("")
+ show()
+}
+function show(){
+ const a=A[Number(select.value)]
+ const [w,kind,c,t,on,e,end,k,one,two,stage,x,y,extra]=a
+ el("pos").textContent=(select.selectedIndex+1)+" / "+select.options.length
+ el("status").textContent=(kind=="changed"?"Different order":kind=="same"?"Same order":kind=="expanding"?"Expanding walk":"Open")+" · "+(stage=="edits"?"first test":"extended follow-up")
+ el("explain").textContent="After "+fmt(t-1)+" moves the walker reads colour "+c+" at ("+x+", "+y+"). We switch "+w[c]+" to "+e[c]+". After "+fmt(t)+" moves the original path never again reads a colour at or above "+k+". Its first translating position occurs at move "+fmt(on)+"."
+ function draw(id,title,text,trace){
+  const target=el(id)
+  let content="<h2>"+title+"</h2><code>"+text.slice(0,c)+"<mark>"+text[c]+"</mark>"+text.slice(c+1)+"</code>"
+  if(!trace){
+   const tr=extra.triangles,xy=tr?tr.flat():extra.samples
+   const extent=Math.max(1,...xy.flat().map(Math.abs)),u=125/extent
+   const xy0=([x,y])=>[230+u*x,150-u*y]
+   let svg='<svg role="img" viewBox="0 0 460 300" aria-label="'+(tr?'Expansion sectors':'Sampled head positions')+'"><path d="M80 150H380M230 0V300" stroke="#a1afad"/>'
+   if(tr)for(const [p,q] of tr)svg+='<path d="M230 150L'+xy0(p)+'L'+xy0(q)+'Z" fill="#da825b" fill-opacity=".42" stroke="#a44c20" stroke-width="1"/>'
+   else for(const [i,p] of xy.entries()){
+     const [X,Y]=xy0(p)
+     svg+='<circle cx="'+X+'" cy="'+Y+'" r="4" fill="#a44c20" fill-opacity="'+(.25+.75*(i+1)/xy.length)+'"/>'
+   }
+   target.innerHTML=content+svg+'<circle cx="230" cy="150" r="4" fill="#142f33"/></svg>'+(tr?'<b>Limiting discovery rate '+extra.rate+'</b><p>Scaled expansion sectors from the verified schedule. The dot marks the origin. Distances are divided by block count.</p>':'<b>'+fmt(extra.area)+' sites through move '+fmt(end)+'</b><p>Positions every 100 million moves and at the stop. Later samples are darker. No infinite outcome established.</p>')
+   return
+  }
+  let [h,s,dx,dy]=trace,p=s.length,pts=[[0,0]],u=0,v=0
+  for(let turn of s.repeat(4)){
+   h=(h+(turn=="R"?1:3))%4
+   u+=[0,1,0,-1][h];v+=[-1,0,1,0][h];pts.push([u,v])
+  }
+  const px=pts.map(r=>r[0]),py=pts.map(r=>r[1])
+  const left=Math.min(...px),top=Math.min(...py),r=Math.max(...px),b=Math.max(...py)
+  const unit=Math.min(424/(r-left),266/(b-top)),ox=230-unit*(r+left)/2,oy=149-unit*(b+top)/2
+  const pt=i=>[ox+unit*pts[i][0],oy+unit*pts[i][1]]
+  const path=(i,j,ink,width)=>'<path d="M'+pts.slice(i,j+1).map((_,a)=>pt(i+a).join(',')).join('L')+'" fill="none" stroke="'+ink+'" stroke-linecap="round" stroke-linejoin="round" stroke-width="'+width+'"/>'
+  const dot=(i,rad,tone,edge)=>'<circle cx="'+pt(i)[0]+'" cy="'+pt(i)[1]+'" r="'+rad+'" fill="'+tone+'" stroke-width="2" stroke="'+edge+'"/>'
+  const f=Math.floor(el("phase").value*p/1000)
+  content+='<svg viewBox="0 0 460 298" role="img" aria-label="'+title+', four periods of '+p+' moves">'+path(p,p*4,'#b9cacf',1.8)+path(0,p,'var(--ink)',2.3)+dot(0,5,'white','var(--ink)')+dot(p,4,'var(--ink)','var(--ink)')+(f?dot(f,5.5,'#efac30','#362a0c'):"")+'</svg>'
+  target.innerHTML=content+'<b>Period '+fmt(p)+' · drift ('+esc(dx)+', '+esc(dy)+')</b><div class=details>Step '+fmt(f)+' of '+fmt(p)+(f==p?' · period ends':' · next turn '+s[f])+'</div>'
+ }
+ draw("old","Original from blank",w,one);draw("newpath","Switched on the existing board",e,two)
+}
+el('filter').onchange=list;select.onchange=show;el('phase').oninput=show
+function step(i){select.selectedIndex=(select.selectedIndex+i+select.options.length)%select.options.length;show()}
+el('back').onclick=()=>step(-1);el('next').onclick=()=>step(1)
+list()
+</script></body></html>

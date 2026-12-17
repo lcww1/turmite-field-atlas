@@ -1,0 +1,488 @@
+{
+  "general": {
+    "endpoint": {
+      "x": 138000,
+      "clock": 189374153779,
+      "area": 19040498808,
+      "y": -137959,
+      "heading": 1
+    },
+    "tests": 137860,
+    "new": 21895,
+    "fields": [
+      "geometry",
+      "area",
+      "upper",
+      "lower",
+      "entry_gate",
+      "exit_gate",
+      "old_middle",
+      "labels",
+      "reach_of_pocket",
+      "two_trips",
+      "poses",
+      "lower1",
+      "lower2",
+      "upper2"
+    ],
+    "errors": {},
+    "sample_failures": [],
+    "maxreach": [
+      32731,
+      90516
+    ],
+    "maxlag": [
+      11,
+      137999
+    ],
+    "min_diagonals": [
+      85,
+      6
+    ],
+    "ratio_low": [
+      8.001473846841902,
+      98396
+    ],
+    "ratio_high": [
+      13.668337695754403,
+      11281
+    ],
+    "least_slack": [
+      290,
+      140
+    ],
+    "slacks_at_most_290": [
+      [
+        140,
+        290
+      ],
+      [
+        188,
+        290
+      ],
+      [
+        284,
+        290
+      ],
+      [
+        476,
+        290
+      ],
+      [
+        860,
+        290
+      ],
+      [
+        1628,
+        290
+      ],
+      [
+        3164,
+        290
+      ],
+      [
+        6236,
+        290
+      ],
+      [
+        12380,
+        290
+      ],
+      [
+        24668,
+        290
+      ],
+      [
+        49244,
+        290
+      ],
+      [
+        98396,
+        290
+      ]
+    ],
+    "second_upper": [
+      [
+        186,
+        442,
+        424
+      ],
+      [
+        282,
+        842,
+        824
+      ],
+      [
+        474,
+        1626,
+        1608
+      ],
+      [
+        858,
+        3178,
+        3160
+      ],
+      [
+        1626,
+        6266,
+        6248
+      ],
+      [
+        3162,
+        12426,
+        12408
+      ],
+      [
+        6234,
+        24730,
+        24712
+      ],
+      [
+        12378,
+        49322,
+        49304
+      ],
+      [
+        24666,
+        98490,
+        98472
+      ],
+      [
+        49242,
+        196810,
+        196792
+      ],
+      [
+        98394,
+        393434,
+        393416
+      ]
+    ],
+    "colour18": [
+      [
+        93958,
+        1
+      ]
+    ],
+    "old0": []
+  },
+  "segments": {
+    "new": {
+      "n": 21895,
+      "hits": {
+        "d16": 17481,
+        "d20": 2022,
+        "median": 18337,
+        "linear": 18760,
+        "inherited": 1,
+        "pair": 19503,
+        "R": 19503,
+        "reach": 19505,
+        "gain": 21895,
+        "eligible": 1
+      },
+      "first_miss": {
+        "d20": 116105,
+        "inherited": 116105,
+        "eligible": 116105,
+        "d16": 116111,
+        "median": 116386,
+        "linear": 117605,
+        "pair": 135608,
+        "R": 135608,
+        "reach": 135608
+      },
+      "total_time": 54759398410,
+      "predicted_time": {
+        "inherited": 65652898146,
+        "median": 54459329250,
+        "linear": 54741068514,
+        "d16": 54178573026,
+        "d20": 58483305186
+      },
+      "confusion": {
+        "d16 short -> long": 2022,
+        "d16 short -> neither": 2392,
+        "d16 short -> short": 17481,
+        "d20 long -> long": 2022,
+        "d20 long -> neither": 2392,
+        "d20 long -> short": 17481,
+        "inherited other -> long": 2022,
+        "inherited other -> neither": 2392,
+        "inherited other -> short": 17480,
+        "inherited short -> short": 1,
+        "linear long -> long": 1822,
+        "linear long -> neither": 496,
+        "linear long -> short": 543,
+        "linear short -> long": 200,
+        "linear short -> neither": 1896,
+        "linear short -> short": 16938,
+        "median long -> long": 1096,
+        "median long -> neither": 92,
+        "median long -> short": 240,
+        "median short -> long": 926,
+        "median short -> neither": 2300,
+        "median short -> short": 17241
+      }
+    },
+    "prewindow": {
+      "n": 18662,
+      "hits": {
+        "d16": 16732,
+        "d20": 1930,
+        "median": 17570,
+        "linear": 17977,
+        "inherited": 1,
+        "pair": 18662,
+        "R": 18662,
+        "reach": 18662,
+        "gain": 18662,
+        "eligible": 1
+      },
+      "first_miss": {
+        "d20": 116105,
+        "inherited": 116105,
+        "eligible": 116105,
+        "d16": 116111,
+        "median": 116386,
+        "linear": 117605
+      },
+      "total_time": 45590981624,
+      "predicted_time": {
+        "inherited": 54127664024,
+        "median": 45469477880,
+        "linear": 45654486008,
+        "d16": 45211528184,
+        "d20": 48880626680
+      },
+      "confusion": {
+        "d16 short -> long": 1930,
+        "d16 short -> short": 16732,
+        "d20 long -> long": 1930,
+        "d20 long -> short": 16732,
+        "inherited other -> long": 1930,
+        "inherited other -> short": 16731,
+        "inherited short -> short": 1,
+        "linear long -> long": 1749,
+        "linear long -> short": 504,
+        "linear short -> long": 181,
+        "linear short -> short": 16228,
+        "median long -> long": 1075,
+        "median long -> short": 237,
+        "median short -> long": 855,
+        "median short -> short": 16495
+      }
+    },
+    "window": {
+      "n": 2949,
+      "hits": {
+        "d16": 749,
+        "d20": 92,
+        "median": 767,
+        "linear": 783,
+        "inherited": 0,
+        "pair": 841,
+        "R": 841,
+        "reach": 843,
+        "gain": 2949,
+        "eligible": 0
+      },
+      "first_miss": {
+        "d20": 134767,
+        "inherited": 134767,
+        "eligible": 134767,
+        "d16": 134771,
+        "median": 134771,
+        "linear": 134771,
+        "pair": 135608,
+        "R": 135608,
+        "reach": 135608
+      },
+      "total_time": 8347509210,
+      "predicted_time": {
+        "inherited": 10488088090,
+        "median": 8184399066,
+        "linear": 8271103194,
+        "d16": 8163558618,
+        "d20": 8743355610
+      },
+      "confusion": {
+        "d16 short -> long": 92,
+        "d16 short -> neither": 2108,
+        "d16 short -> short": 749,
+        "d20 long -> long": 92,
+        "d20 long -> neither": 2108,
+        "d20 long -> short": 749,
+        "inherited other -> long": 92,
+        "inherited other -> neither": 2108,
+        "inherited other -> short": 749,
+        "linear long -> long": 73,
+        "linear long -> neither": 435,
+        "linear long -> short": 39,
+        "linear short -> long": 19,
+        "linear short -> neither": 1673,
+        "linear short -> short": 710,
+        "median long -> long": 21,
+        "median long -> neither": 82,
+        "median long -> short": 3,
+        "median short -> long": 71,
+        "median short -> neither": 2026,
+        "median short -> short": 746
+      }
+    },
+    "beyond": {
+      "n": 284,
+      "hits": {
+        "d16": 0,
+        "d20": 0,
+        "median": 0,
+        "linear": 0,
+        "inherited": 0,
+        "pair": 0,
+        "R": 0,
+        "reach": 0,
+        "gain": 284,
+        "eligible": 0
+      },
+      "first_miss": {
+        "d16": 137716,
+        "d20": 137716,
+        "median": 137716,
+        "linear": 137716,
+        "inherited": 137716,
+        "pair": 137716,
+        "R": 137716,
+        "reach": 137716,
+        "eligible": 137716
+      },
+      "total_time": 820907576,
+      "predicted_time": {
+        "inherited": 1037146032,
+        "median": 805452304,
+        "linear": 815479312,
+        "d16": 803486224,
+        "d20": 859322896
+      },
+      "confusion": {
+        "d16 short -> neither": 284,
+        "d20 long -> neither": 284,
+        "inherited other -> neither": 284,
+        "linear long -> neither": 61,
+        "linear short -> neither": 223,
+        "median long -> neither": 10,
+        "median short -> neither": 274
+      }
+    },
+    "before_break": {
+      "n": 19503,
+      "hits": {
+        "d16": 17481,
+        "d20": 2022,
+        "median": 18337,
+        "linear": 18760,
+        "inherited": 1,
+        "pair": 19503,
+        "R": 19503,
+        "reach": 19503,
+        "gain": 19503,
+        "eligible": 1
+      },
+      "first_miss": {
+        "d20": 116105,
+        "inherited": 116105,
+        "eligible": 116105,
+        "d16": 116111,
+        "median": 116386,
+        "linear": 117605
+      },
+      "total_time": 47938722854,
+      "predicted_time": {
+        "inherited": 57135856814,
+        "median": 47803849766,
+        "linear": 48006159398,
+        "d16": 47541181478,
+        "d20": 51375627302
+      },
+      "confusion": {
+        "d16 short -> long": 2022,
+        "d16 short -> short": 17481,
+        "d20 long -> long": 2022,
+        "d20 long -> short": 17481,
+        "inherited other -> long": 2022,
+        "inherited other -> short": 17480,
+        "inherited short -> short": 1,
+        "linear long -> long": 1822,
+        "linear long -> short": 543,
+        "linear short -> long": 200,
+        "linear short -> short": 16938,
+        "median long -> long": 1096,
+        "median long -> short": 240,
+        "median short -> long": 926,
+        "median short -> short": 17241
+      }
+    },
+    "from_break": {
+      "n": 2392,
+      "hits": {
+        "d16": 0,
+        "d20": 0,
+        "median": 0,
+        "linear": 0,
+        "inherited": 0,
+        "pair": 0,
+        "R": 0,
+        "reach": 2,
+        "gain": 2392,
+        "eligible": 0
+      },
+      "first_miss": {
+        "d16": 135608,
+        "d20": 135608,
+        "median": 135608,
+        "linear": 135608,
+        "inherited": 135608,
+        "pair": 135608,
+        "R": 135608,
+        "reach": 135608,
+        "eligible": 135608
+      },
+      "total_time": 6820675556,
+      "predicted_time": {
+        "inherited": 8517041332,
+        "median": 6655479484,
+        "linear": 6734909116,
+        "d16": 6637391548,
+        "d20": 7107677884
+      },
+      "confusion": {
+        "d16 short -> neither": 2392,
+        "d20 long -> neither": 2392,
+        "inherited other -> neither": 2392,
+        "linear long -> neither": 496,
+        "linear short -> neither": 1896,
+        "median long -> neither": 92,
+        "median short -> neither": 2300
+      }
+    }
+  },
+  "break_test": {
+    "registered": [
+      134767,
+      137715
+    ],
+    "narrow": [
+      135110,
+      136110
+    ],
+    "first": 135608,
+    "censored": 0,
+    "j": 37214,
+    "primary": true,
+    "extra": true,
+    "first_R": 135608,
+    "first_reach": 135608,
+    "timing_R": true,
+    "timing_reach": true,
+    "classifier": true
+  }
+}

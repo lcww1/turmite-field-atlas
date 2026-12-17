@@ -1,0 +1,6 @@
+suffix 48581 10 30 -36 2
+candidate 56772 260 2 -2
+candidate 114116 260 2 -2
+candidate 310724 260 2 -2
+candidate 1097156 260 2 -2
+end 1097156

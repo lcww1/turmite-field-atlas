@@ -1,0 +1,6 @@
+suffix 6955 13 -7 1 0
+candidate 15146 168 -2 -2
+candidate 72490 168 -2 -2
+candidate 269098 168 -2 -2
+candidate 1055530 168 -2 -2
+end 1055530

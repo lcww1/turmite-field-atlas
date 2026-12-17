@@ -1,0 +1,6 @@
+suffix 597602 10 51 38 1
+candidate 605793 168 2 2
+candidate 663137 168 2 2
+candidate 859745 168 2 2
+candidate 1646177 168 2 2
+end 1646177

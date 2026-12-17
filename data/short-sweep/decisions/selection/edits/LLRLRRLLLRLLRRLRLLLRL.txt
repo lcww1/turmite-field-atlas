@@ -1,0 +1,6 @@
+suffix 4292083 10 -75 -107 0
+candidate 4300274 196 -2 -2
+candidate 4357618 196 -2 -2
+candidate 4554226 196 -2 -2
+candidate 5340658 196 -2 -2
+end 5340658

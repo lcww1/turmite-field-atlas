@@ -1,0 +1,6 @@
+suffix 8804839 9 -55 163 0
+candidate 8813030 296 -2 2
+candidate 8870374 296 -2 2
+candidate 9066982 296 -2 2
+candidate 9853414 296 -2 2
+end 9853414

@@ -1,0 +1,6 @@
+suffix 152253 10 -16 40 0
+candidate 160444 260 -2 2
+candidate 217788 260 -2 2
+candidate 414396 260 -2 2
+candidate 1200828 260 -2 2
+end 1200828

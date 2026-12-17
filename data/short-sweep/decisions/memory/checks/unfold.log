@@ -1,0 +1,10 @@
+Lean threshold, unfolded lags and horizon checks agree for 130 archived rows and six constructed rows.
+Distinct archived orders 44 minimum 300 median 1280.0 maximum 9356
+k0-p0-r0-i0-n7 1124
+k0-p0-r0-i0-n8 1124
+k4-p0-r0-i0-n7 7752
+k4-p0-r0-i0-n8 7752
+k16-p0-r0-i0-n7 64512
+k16-p0-r0-i0-n8 64512
+All 44 thresholds agree with the earlier order table.
+All six thresholds agree with the recorded family values.

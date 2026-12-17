@@ -1,0 +1,11 @@
+Verified visit bounds, sharpness controls and eight prepared starts
+Verified reverse searches and reduced starts
+Verified the supplement, sector integrals and paired starts
+All numerical tables, seeds and comparison logs reproduced
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Build completed successfully (29 jobs).
+Axiom receipts checked for 7 declarations
+Rechecked 29 modules.
+Lean audit reproduced
+The shared-grid test was added to replay.sh after this run and reproduced separately against the same clean output files.
+Shared-grid test reproduced on clean outputs

@@ -1,0 +1,8 @@
+LLRLRRLLLRLLLLLLLLLRL frame 1 period 4 matched overlap 3799 extra 901 last (-4700, 223521428, 22203562)
+first position mismatch None first cumulative area mismatch None
+moves per extra site 9.10253807106599 11.789544235924932
+widths with no clock second-difference failures in final 100 tests through 2100 []
+LLRLRRLLLRLLLLRRLLLRR frame 0 period 182 matched overlap 2683 extra 717 last (-3485, 238732491, 23471144)
+first position mismatch None first cumulative area mismatch None
+moves per extra site 9.411374407582938 18.373073567897645
+widths with no clock second-difference failures in final 100 tests through 1450 []

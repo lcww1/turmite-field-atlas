@@ -1,0 +1,8 @@
+suffix 20055 11 -19 9 0
+candidate 2117206 4 0 2
+candidate 4214358 4 0 2
+candidate 8408662 4 0 2
+candidate 16797270 4 -2 0
+candidate 33574486 4 0 2
+candidate 67128918 4 0 2
+end 67128918

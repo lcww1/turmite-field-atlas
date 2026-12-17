@@ -1,0 +1,6 @@
+suffix 55431 9 55 15 2
+candidate 63622 456 2 -2
+candidate 120966 456 2 -2
+candidate 317574 456 2 -2
+candidate 1104006 456 2 -2
+end 1104006

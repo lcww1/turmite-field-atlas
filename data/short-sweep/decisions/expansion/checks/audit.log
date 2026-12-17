@@ -1,0 +1,29 @@
+TurmiteLean.Highways.Transfer.blank_iff {w : TurmiteLean.Highways.Word} {K : Nat}
+  (bound : Bounded w TurmiteLean.Highways.blank K) (hit : Attained w TurmiteLean.Highways.blank K)
+  (u : TurmiteLean.Highways.Word) :
+  (∀ (t : Nat), (TurmiteLean.Highways.orbit w t).cell = (TurmiteLean.Highways.orbit u t).cell) ↔ Agrees w u K
+TurmiteLean.Highways.Transfer.prepared_iff {w : TurmiteLean.Highways.Word} {s : TurmiteLean.Highways.State} {K : Nat}
+  (hv : TurmiteLean.Highways.Memory.Valid w s) (paint : TurmiteLean.Highways.Memory.Painted s) (bound : Bounded w s K)
+  (far : Far w s K) (u : TurmiteLean.Highways.Word) : Realized w s u ↔ Agrees w u K
+TurmiteLean.Highways.Transfer.all_suffixes {w : TurmiteLean.Highways.Word} {K : Nat}
+  (bound : Bounded w TurmiteLean.Highways.blank K) (hk : 0 < K) (suffix : List TurmiteLean.Rotor) (t : Nat) :
+  (TurmiteLean.Highways.orbit w t).cell = (TurmiteLean.Highways.orbit (appendAny w K hk suffix) t).cell
+TurmiteLean.Highways.Transfer.first_failure {w u : TurmiteLean.Highways.Word} {K T : Nat} (ha : Agrees w u K)
+  (hne : select w K ≠ select u K)
+  (prior :
+    ∀ (t : Nat),
+      t < T → tally w TurmiteLean.Highways.blank (TurmiteLean.Highways.Memory.pos w TurmiteLean.Highways.blank t) t < K)
+  (hits : tally w TurmiteLean.Highways.blank (TurmiteLean.Highways.Memory.pos w TurmiteLean.Highways.blank T) T = K) :
+  (∀ (t : Nat),
+      t ≤ T →
+        TurmiteLean.Highways.Memory.pos w TurmiteLean.Highways.blank t =
+          TurmiteLean.Highways.Memory.pos u TurmiteLean.Highways.blank t) ∧
+    TurmiteLean.Highways.Memory.pos w TurmiteLean.Highways.blank (T + 1) ≠
+      TurmiteLean.Highways.Memory.pos u TurmiteLean.Highways.blank (T + 1)
+'TurmiteLean.Highways.Transfer.material' depends on axioms: [propext]
+'TurmiteLean.Highways.Transfer.projected_same' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.Transfer.forced' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.Transfer.blank_iff' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.Transfer.prepared_iff' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.Transfer.all_suffixes' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.Transfer.first_failure' depends on axioms: [propext, Quot.sound]

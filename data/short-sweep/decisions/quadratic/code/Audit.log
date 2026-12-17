@@ -1,0 +1,9 @@
+'Lag.lower' depends on axioms: [propext, Quot.sound]
+'Lag.upper' depends on axioms: [propext, Quot.sound]
+'Lag.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lag.fourth' depends on axioms: [propext, Quot.sound]
+'Lag.same_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lag.separated' depends on axioms: [propext, Quot.sound]
+'Lag.bounded' depends on axioms: [propext, Quot.sound]
+'Lag.allRows_checked' does not depend on any axioms
+'Lag.firstRows_checked' does not depend on any axioms

@@ -1,0 +1,20 @@
+Break {'registered': [134767, 137715], 'narrow': [135110, 136110], 'first': 135608, 'censored': 0, 'j': 37214, 'primary': True, 'extra': True, 'first_R': 135608, 'first_reach': 135608, 'timing_R': True, 'timing_reach': True, 'classifier': True}
+k 15 first paired miss 37214 core square 37214 adjusted 37214 omit 8,10 37214 transfers [(37213, 'A', 1)] other 0
+Matches checks/crosscheck.log
+Matches checks/inventory.log
+Matches checks/join.log
+Matches checks/score.log
+Matches checks/tiles.log
+Matches output/boundary.csv
+Matches output/breaks.csv
+Matches output/capture.bin.gz
+Matches output/inventory.csv.gz
+Matches output/inventory.json
+Matches output/predictions.csv.gz
+Matches output/results.json
+Matches output/scores.csv.gz
+Matches output/sequence.txt
+Matches output/tiles.csv
+Matches output/walk.csv.gz
+Matches output/weights.json
+Physical evidence, controls, registrations and derived tables match.

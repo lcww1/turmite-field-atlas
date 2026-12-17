@@ -1,0 +1,16 @@
+'TurmiteLean.Highways.SingleRight.Blank.Checked61.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Checked38.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Checked55.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Checked48.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.Checked42.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.After61x38x55x48x42.size' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.After61x38x55x48x42.low_spec' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.After61x38x55x48x42.finite_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.After61x38x55x48x42.first_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Highways.SingleRight.Blank.After61x38x55x48x42.least_first_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

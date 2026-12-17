@@ -1,0 +1,12 @@
+k,first,prior_last,equalAB,closest,d16_error,R_error,reach_error,step,clock_error,leaves_at_or_before,form
+5,36,A,True,B,4,2,0,35,4,True,True
+6,70,A,True,B,4,2,2,69,4,True,True
+7,142,A,True,B,-8,-2,0,142,-8,True,True
+8,283,A,True,B,384,194,12,282,514,True,True
+9,593,A,True,B,1104,556,60,592,1392,True,True
+10,1104,A,True,B,1464,662,5,1103,1608,True,True
+11,2359,A,True,B,4,2,2,2358,4,True,True
+12,4426,A,True,B,5292,2578,36,4425,6038,True,True
+13,9304,A,True,B,-8,-2,0,9304,-8,True,True
+14,17711,H,True,B,-60,-18,0,17711,-48,True,True
+15,37214,A,True,B,34188,16778,2814,37213,38926,True,True

@@ -1,0 +1,19 @@
+All 68,000 intervals match. Gate intervals 67860 interior minima u−v,u+v [85, 6]
+Max reach 16247 ring guard 16256
+Only nonzero extras, each 12·2^k + 16k − 40: [(186, 424), (282, 824), (474, 1608), (858, 3160), (1626, 6248), (3162, 12408), (6234, 24712), (12378, 49304), (24666, 98472), (49242, 196792)]
+5 exceptional profiles [1, 2, 9, 35] repeats 0 0 mismatches 0 0
+6 exceptional profiles [1, 2, 9, 69] repeats 0 0 mismatches 0 0
+7 exceptional profiles [1, 2, 9] repeats 0 0 mismatches 0 0
+8 exceptional profiles [1, 2, 9, 282] repeats 0 0 mismatches 0 0
+9 exceptional profiles [1, 2, 9, 592] repeats 0 0 mismatches 0 0
+10 exceptional profiles [1, 2, 9, 1103] repeats 0 0 mismatches 0 0
+11 exceptional profiles [1, 2, 9, 2358] repeats 0 0 mismatches 0 0
+12 exceptional profiles [1, 2, 9, 4425] repeats 0 0 mismatches 0 0
+13 exceptional profiles [1, 2, 9] repeats 0 0 mismatches 0 0
+14 exceptional profiles [1, 2, 9] repeats 0 0 mismatches 0 0
+Detailed profile exceptions [(1, '20222121121000000000', [(5, 2), (6, -2), (9, -2), (11, 2)]), (2, '20222111112100000000', [(6, 2), (10, -2), (11, -3), (12, 2), (13, 1)]), (9, '20222111132210000000', [(11, -2), (12, -2), (13, 2), (14, 2)])]
+First break (x, d−dref−16D, rights−ref−6D, reach−ref) [(222, 4, 2, 0), (352, 4, 2, 2), (616, -8, -2, 0), (1141, 384, 194, 12), (2219, 1104, 556, 60), (4266, 1464, 662, 5), (8593, 4, 2, 2), (16804, 5292, 2578, 36), (33970, -8, -2, 0), (66953, -60, -18, 0)]
+Exact Fibonacci coincidences [(14, 17711, 22)]
+j(k)−4·j(k−2) [-2, 3, 25, -28, -13, 10, -132, 7]
+j(k)−j(k−1)−j(k−2) [36, 71, 168, 228, 662, 963, 2519, 3981]
+Next forecast 17710 intervals, first x 98395 last x 116104

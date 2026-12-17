@@ -1,0 +1,21 @@
+All physical intervals by old-colour sums, gain, turns, poses, gates and whole-area polynomial agree.
+Minimum slack ties [140, 188, 284, 476, 860, 1628, 3164, 6236, 12380, 24668, 49244, 98396]
+Only delays beyond the first lower crossing [(186, 424), (282, 824), (474, 1608), (858, 3160), (1626, 6248), (3162, 12408), (6234, 24712), (12378, 49304), (24666, 98472), (49242, 196792), (98394, 393416)]
+Earlier direct and ring walks each agree on 68,000 intervals.
+Profile exception 98395 j 1 label B duration 1574466 R 590395 reach 43
+Observed changes [98304, 0, 98304, 98304, 98304, 49154, 98302, 49152, 49152, 98302, 49152, 2, 0, 0, 0, 0, 0, 0, 0, 0]
+Observed minus predicted by old colour [(4, 2), (5, -2), (7, -49152), (8, 49150), (10, 2)]
+Profile exception 98396 j 2 label C duration 1574402 R 590383 reach 43
+Observed changes [98304, 0, 98304, 98304, 98304, 49152, 49154, 49152, 49152, 49152, 98302, 49149, 2, 1, 0, 0, 0, 0, 0, 0]
+Observed minus predicted by old colour [(5, 2), (9, -2), (10, 49149), (11, -49150), (12, 1)]
+Profile exception 98403 j 9 label H duration 1968030 R 590533 reach 43
+Observed changes [98304, 0, 98304, 98304, 98304, 49152, 49152, 49152, 49152, 147456, 98304, 98302, 49150, 2, 2, 0, 0, 0, 0, 0]
+Observed minus predicted by old colour [(10, -2), (11, -2), (12, 2), (13, 2)]
+All 17,710 locked rows verified {'smaller': 15879, 'B': 7024, 'C': 1831, 'A': 7024, 'larger': 1831, 'H': 1831}
+Moves in forecast range 33398922216 extra beyond always choosing short 359989248
+Exact uncorrected profiles 17707 with three retrospective corrections 17710
+All reset and adjacent tests for k=5..15 agree.
+Affine test ending at 29999 widths 1 through 14880 passed 0 longest exact run backwards and one width (1, 14118)
+Affine test ending at 59999 widths 1 through 29880 passed 0 longest exact run backwards and one width (1, 3619)
+Affine test ending at 67999 widths 1 through 33880 passed 0 longest exact run backwards and one width (0, 33880)
+Affine test ending at 116104 widths 1 through 57932 passed 0 longest exact run backwards and one width (1, 44852)

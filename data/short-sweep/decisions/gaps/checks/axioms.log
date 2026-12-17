@@ -1,0 +1,44 @@
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.load_le_steps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.variation_by_load' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.duration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.terminal_bound' depends on axioms: [propext,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.terminal_by_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.central_and_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.Example.witness64' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.Example.witness94' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.span_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.compact_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.amortised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.quadratic_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.band_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

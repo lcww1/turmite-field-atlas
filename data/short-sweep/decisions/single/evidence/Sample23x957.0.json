@@ -1,0 +1,20 @@
+{
+  "name": "Sample23x957",
+  "trial": 0,
+  "build": {
+    "wall": 248.6168,
+    "cpu": 247.9501,
+    "rss": 1609416704
+  },
+  "replay": {
+    "wall": 186.741,
+    "cpu": 186.5606,
+    "rss": 1296138240
+  },
+  "bytes": 114334216,
+  "sha256": "9850ab35b4457b8a42cd3b28231bc836255175dc02360bb0bdeb7ec909f61cfb",
+  "mode": "regular",
+  "n": 23,
+  "before": 940769280,
+  "rights": 983040
+}

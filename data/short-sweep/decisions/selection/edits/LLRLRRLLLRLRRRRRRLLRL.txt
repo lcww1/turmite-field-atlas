@@ -1,0 +1,6 @@
+suffix 4808 10 -6 -11 3
+candidate 12999 196 -2 -2
+candidate 70343 196 -2 -2
+candidate 266951 196 -2 -2
+candidate 1053383 196 -2 -2
+end 1053383

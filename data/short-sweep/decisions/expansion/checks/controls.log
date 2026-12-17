@@ -1,0 +1,2 @@
+37 physical controls. All kept variants agree through the control interval. Flipping decision M changes the next position at the predicted clock for each.
+Smallest case {'word': 'LLRLRRLLLLRRLLLRLLLLR', 'M': 35, 'critical_clock': 2728, 'read_x': 0, 'read_y': 0, 'heading': 0, 'next_x': -1, 'next_y': 0, 'other_x': 1, 'other_y': 0, 'required_prefix': 'LLRLRRLLLLRRLLLRLLLLRLLRLRRLLLLRRLL', 'kept': 'LLRLRRLLLLRRLLLRLLLLRLLRLRRLLLLRRLLR', 'flipped': 'LLRLRRLLLLRRLLLRLLLLRLLRLRRLLLLRRLRR'}

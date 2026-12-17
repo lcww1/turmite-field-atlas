@@ -1,0 +1,44 @@
+20 control block starts 49 last {'column': 3935, 'clock': 172689365, 'start_y': -3940, 'visited': 17894127, 'heading': 1}
+last {'column': 60000, 'clock': 35832480211, 'start_y': -59959, 'visited': 3598487808, 'heading': 1}
+held-out 30000 intervals
+  latitude 0 []
+  heading 0 []
+  gain 0 []
+  area 0 []
+  lower 0 []
+  upper 0 []
+  ratio {'x': 49244, 'steps': 787970, 'gain': 98460, 'ratio': 8.002945358521227}
+  ratio {'x': 42505, 'steps': 1160886, 'gain': 84989, 'ratio': 13.6592500205909}
+secondary 57000 intervals
+  north 0 []
+  south 0 []
+  peak 0 []
+  low 0 []
+  front 0 []
+  front_steps 0 []
+  deepest 0 []
+  fresh_low 0 []
+  fresh_peak 0 []
+  last 0 []
+  other 0 []
+interior 59487 intervals
+  lead 0 []
+  bottom 0 []
+  inside 0 []
+  contacts 0 []
+  triple 0 []
+  new 0 []
+six-phase 57000 intervals
+  top 0 []
+  bottom 0 []
+  gate_in 0 []
+  gate_out 0 []
+  right 0 []
+  north 0 []
+  south 0 []
+  new 0 []
+top_margin 1 [(0, 59860)]
+base_margin 1 [(0, 59860)]
+side_margin 1 [(0, 59860)]
+max_label 3 [(15, 45275), (16, 14572), (17, 13)]
+triple_offset 6 [(84, 9977), (138, 9977), (88, 9977), (122, 9977), (72, 9976), (82, 9976)]

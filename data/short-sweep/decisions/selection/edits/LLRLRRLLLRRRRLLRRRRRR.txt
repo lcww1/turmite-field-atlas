@@ -1,0 +1,5 @@
+suffix 87718 9 23 -26 1
+candidate 153253 196 2 -2
+candidate 349861 196 2 -2
+candidate 1136293 196 2 -2
+end 1136293

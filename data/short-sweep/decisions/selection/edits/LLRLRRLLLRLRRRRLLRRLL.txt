@@ -1,0 +1,6 @@
+suffix 13069132 10 -178 -43 1
+candidate 13077323 168 -2 2
+candidate 13134667 168 -2 2
+candidate 13331275 168 -2 2
+candidate 14117707 168 -2 2
+end 14117707

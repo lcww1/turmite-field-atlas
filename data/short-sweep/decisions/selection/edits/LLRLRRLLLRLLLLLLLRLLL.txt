@@ -1,0 +1,5 @@
+suffix 8812435 10 -215 43 0
+candidate 8877970 388 -2 -2
+candidate 9074578 388 -2 -2
+candidate 9861010 388 -2 -2
+end 9861010

@@ -1,0 +1,192 @@
+{
+  "control": {
+    "first": {
+      "column": 191,
+      "clock": 608405,
+      "start_y": -196,
+      "visited": 40239,
+      "heading": 1
+    },
+    "last": {
+      "column": 3935,
+      "clock": 172689365,
+      "start_y": -3940,
+      "visited": 17894127,
+      "heading": 1
+    },
+    "records": 49
+  },
+  "endpoint": {
+    "column": 60000,
+    "clock": 35832480211,
+    "start_y": -59959,
+    "visited": 3598487808,
+    "heading": 1
+  },
+  "primary": {
+    "latitude": {
+      "failures": 0,
+      "first": null
+    },
+    "heading": {
+      "failures": 0,
+      "first": null
+    },
+    "gain": {
+      "failures": 0,
+      "first": null
+    },
+    "area": {
+      "failures": 0,
+      "first": null
+    },
+    "lower": {
+      "failures": 0,
+      "first": null
+    },
+    "upper": {
+      "failures": 0,
+      "first": null
+    }
+  },
+  "min": {
+    "x": 49244,
+    "steps": 787970,
+    "gain": 98460,
+    "ratio": 8.002945358521227
+  },
+  "max": {
+    "x": 42505,
+    "steps": 1160886,
+    "gain": 84989,
+    "ratio": 13.6592500205909
+  },
+  "edge": {
+    "north": {
+      "failures": 0,
+      "first": null
+    },
+    "south": {
+      "failures": 0,
+      "first": null
+    },
+    "peak": {
+      "failures": 0,
+      "first": null
+    },
+    "low": {
+      "failures": 0,
+      "first": null
+    },
+    "front": {
+      "failures": 0,
+      "first": null
+    },
+    "front_steps": {
+      "failures": 0,
+      "first": null
+    },
+    "deepest": {
+      "failures": 0,
+      "first": null
+    },
+    "fresh_low": {
+      "failures": 0,
+      "first": null
+    },
+    "fresh_peak": {
+      "failures": 0,
+      "first": null
+    },
+    "last": {
+      "failures": 0,
+      "first": null
+    },
+    "other": {
+      "failures": 0,
+      "first": null
+    }
+  },
+  "middle": {
+    "lead": {
+      "failures": 0,
+      "first": null
+    },
+    "bottom": {
+      "failures": 0,
+      "first": null
+    },
+    "inside": {
+      "failures": 0,
+      "first": null
+    },
+    "contacts": {
+      "failures": 0,
+      "first": null
+    },
+    "triple": {
+      "failures": 0,
+      "first": null
+    },
+    "new": {
+      "failures": 0,
+      "first": null
+    }
+  },
+  "gates": {
+    "top": {
+      "failures": 0,
+      "first": null
+    },
+    "bottom": {
+      "failures": 0,
+      "first": null
+    },
+    "gate_in": {
+      "failures": 0,
+      "first": null
+    },
+    "gate_out": {
+      "failures": 0,
+      "first": null
+    },
+    "right": {
+      "failures": 0,
+      "first": null
+    },
+    "north": {
+      "failures": 0,
+      "first": null
+    },
+    "south": {
+      "failures": 0,
+      "first": null
+    },
+    "new": {
+      "failures": 0,
+      "first": null
+    }
+  },
+  "top_margin": {
+    "0": 59860
+  },
+  "base_margin": {
+    "0": 59860
+  },
+  "side_margin": {
+    "0": 59860
+  },
+  "max_label": {
+    "15": 45275,
+    "16": 14572,
+    "17": 13
+  },
+  "triple_offset": {
+    "84": 9977,
+    "138": 9977,
+    "88": 9977,
+    "122": 9977,
+    "72": 9976,
+    "82": 9976
+  }
+}

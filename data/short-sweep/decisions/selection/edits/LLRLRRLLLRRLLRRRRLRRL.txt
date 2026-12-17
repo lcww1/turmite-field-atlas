@@ -1,0 +1,6 @@
+suffix 6315 10 7 5 0
+candidate 14506 232 2 2
+candidate 71850 232 2 2
+candidate 268458 232 2 2
+candidate 1054890 232 2 2
+end 1054890

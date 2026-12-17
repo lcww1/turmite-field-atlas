@@ -1,0 +1,28 @@
+140 begin 582 zero 150 relative support -2 0 41 190
+140 climb 16 zero 4 relative support -2 0 189 194
+140 top 635 zero 61 relative support -43 0 -92 -69
+140 bottom 181 zero 41 relative support -11 0 8 41
+141 begin 610 zero 152 relative support -2 0 41 192
+141 climb 16 zero 4 relative support -2 0 191 196
+141 top 739 zero 65 relative support -43 0 -92 -69
+141 bottom 181 zero 44 relative support -11 0 8 41
+142 begin 582 zero 150 relative support -2 0 41 190
+142 climb 16 zero 4 relative support -2 0 189 194
+142 top 639 zero 61 relative support -43 0 -92 -69
+142 bottom 181 zero 41 relative support -11 0 8 41
+143 begin 610 zero 152 relative support -2 0 41 192
+143 climb 16 zero 4 relative support -2 0 191 196
+143 top 723 zero 65 relative support -43 0 -92 -69
+143 bottom 181 zero 44 relative support -11 0 8 41
+144 begin 582 zero 150 relative support -2 0 41 190
+144 climb 16 zero 4 relative support -2 0 189 194
+144 top 623 zero 61 relative support -43 0 -92 -69
+144 bottom 181 zero 41 relative support -11 0 8 41
+145 begin 610 zero 152 relative support -2 0 41 192
+145 climb 16 zero 4 relative support -2 0 191 196
+145 top 683 zero 65 relative support -43 0 -92 -69
+145 bottom 181 zero 44 relative support -11 0 8 41
+Blank prefix 1789227 arriving area 33838 position 140 -99 1
+Protected wedge cover on the finite panel, core 28..256 filled by 299.
+Verified exterior departures 333268 columns 140..299
+Every query above 299 reduces by 6 columns, per the accompanying proof.

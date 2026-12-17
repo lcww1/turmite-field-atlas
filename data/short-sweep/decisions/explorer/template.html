@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Predicting a turmite’s future · Four studies</title>
+<style>
+*{box-sizing:border-box}
+:root{--ground:#f6f5f1;--paper:#fff;--ink:#102f33;--dark:#506669;--rule:#b9ccc8;--green:#00675c;--rust:#a44115}
+body{margin:0;font:17px/1.56 system-ui,sans-serif;color:var(--ink);background:var(--ground)}
+main{max-width:1060px;margin:auto;padding:28px 30px 60px}
+h1,h2,h3,p,figure{margin:0 0 16px}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.08;max-width:830px;margin:29px 0 21px}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.13}h3{font-size:19px;line-height:1.3}
+a{color:var(--green);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}
+.eyebrow{color:var(--green);font-size:12px;letter-spacing:.12em;font-weight:730;text-transform:uppercase}
+header>p{max-width:76ch;font-size:19px}nav,.top,.group{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap}
+nav,.top{font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:15px}
+.top{justify-content:space-between}
+nav{margin:20px 0 0;padding:16px 0;border-top:1px solid var(--rule)}
+section{padding:32px 0 24px;border-bottom:1px solid var(--rule)}
+section>p{max-width:79ch}
+.label{font-size:13px;color:var(--green);letter-spacing:.06em;font-weight:700;text-transform:uppercase;display:block;margin-bottom:9px}
+figure{padding:20px 26px;background:var(--paper);border-top:4px solid var(--green)}
+.group{align-items:flex-start}
+.group>div{flex:1 1 320px;min-width:0}
+figure img{height:auto;width:100%;display:block}
+.muted,figcaption,footer{color:var(--dark);font-size:15px}
+footer{margin-top:24px}
+.card{margin:14px 0 0;padding:16px 0}
+code{font-size:.92em;overflow-wrap:anywhere}
+.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-bottom:12px}
+button,input{font:inherit;color:var(--ink)}
+button{cursor:pointer;border-radius:3px;padding:6px 11px;background:#e1f1ed;border:1px solid #afcbc5;font-size:14px;font-weight:600}
+button[aria-pressed=true]{background:var(--green);color:white}button:hover{background:#cce3de}
+#step{width:100%;accent-color:var(--green);margin:0;cursor:pointer}
+#move{font-variant-numeric:tabular-nums;font-weight:680;font-size:19px}
+#overview{width:100%;height:118px;display:block;cursor:crosshair}
+.extent{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:13px}
+.facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px;font-variant-numeric:tabular-nums}
+.facts b{display:block;font:500 clamp(27px,3.5vw,39px)/1.2 Georgia;margin-top:3px}
+.facts span{font-size:14px;color:var(--dark)}
+.facts p{margin:0}
+.formula{font-variant-numeric:tabular-nums;font-size:16px}
+#choice{font-size:15px;font-weight:650}
+.ok{color:var(--green)}
+.links{font-size:15px;display:flex;flex-wrap:wrap;gap:10px 20px}
+ol{padding-left:1.3em}li{margin-bottom:7px}
+table{font-variant-numeric:tabular-nums;font-size:15px;border-collapse:collapse;width:100%;background:#fff}
+th,td{text-align:right;padding:10px;border-bottom:1px solid var(--rule)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--green)}
+@media(max-width:650px){
+main{padding:17px 15px}header>p{font-size:17px}figure{padding:14px 13px}
+section{padding:25px 0 20px}.group{gap:4px}.card{padding:8px 0}
+#move{width:100%}.facts{display:flex;flex-wrap:wrap;gap:8px 21px}.facts span{font-size:13px}
+.facts b{font-size:24px}table{font-size:13px}th,td{padding:8px 5px}
+nav{gap:9px 20px}h1{margin-top:20px}.top{gap:7px}
+}
+</style></head>
+<body><main>
+<header>
+<div class=top><span class=eyebrow>Turmite research · Short-rule sweep</span><a href="README.md">Study guide and reproducibility</a></div>
+<h1>How much of a turmite’s future can we predict?</h1>
+<p>A turmite turns according to the colour under its head, advances that colour and moves one square. Even a short list of turns can produce a long wait, a repeating highway or a growing region with an irregular clock.</p>
+<nav><a href="#timing">01 &nbsp;Crossing times</a><a href="#memory">02 &nbsp;Memory and choice</a><a href="#discovery">03 &nbsp;Discovery gaps</a><a href="#single">04 &nbsp;Single-right proofs</a></nav>
+</header>
+<section id=timing>
+<span class=label>01 &nbsp;·&nbsp; A test on unseen columns</span>
+<h2>17,710 exact predictions</h2>
+<p>For the 19-letter word <code>LLRLRRLLLRLLLLLLLLL</code>, the time to cross to a new column can change abruptly. Yet two much earlier crossings predicted the duration of every interval in the test. The predictions were fixed before the simulation reached this range.</p>
+<figure>
+<h3>Explore the crossing times</h3>
+<div class=buttons><button type=button id=first aria-pressed=true>First test</button><button type=button id=later aria-pressed=false>Next 21,895 crossings</button><button type=button id=break>Go to first failure of both choices</button></div>
+<p class=muted id=explanation></p>
+<div style="display:flex;gap:8px;align-items:stretch"><div style="display:flex;flex-direction:column;justify-content:space-between;padding:2px 0;font-size:12px;color:#506669;text-align:right"><span id=ceiling></span><span>Moves</span><span id=base></span></div><div style="min-width:0;flex:1"><canvas id=overview width=1800 height=236 role=img aria-label="All measured crossing durations in the test, compared with two possible increments"></canvas>
+<div class=extent><span id=xstart>98,395</span><span>Column x</span><span id=xend>116,104</span></div>
+<input id=step aria-label="First column in interval" type=range min=0 max=17709 step=1 value=8></div></div>
+<div class=buttons><span id=move></span><button id=prev type=button>← Previous</button><button id=next type=button>Next →</button><button id=jump type=button>Next larger jump</button></div>
+<div class=facts aria-live=polite>
+<p><span>Single forecast</span><b id=forecast></b></p><p><span>Observed moves</span><b id=actual></b></p><p class=ok><span>Absolute error</span><b id=error></b></p>
+</div>
+<div class="card formula"><div id=calculation></div><div id=choice></div></div>
+<figcaption>Let d(x) be the moves between first arrivals at columns x and x + 1 in the half-turn frame. The single forecast is 3d(x − 49,152) − 2d(x − 73,728). The two other choices add 786,432 or 983,040 moves to the nearer reference. All reference crossings were known before the corresponding test. The graph uses a common vertical scale from the minimum to maximum observed duration, in moves.</figcaption>
+</figure>
+<h3>Where does the forecast fail?</h3>
+<p>In the next 21,895 crossings the same formula got just one duration right. The broader rule allowed two choices. It held for another 19,503 crossings before both options missed at column <strong>135,608</strong>, inside the predicted window. Neither option worked again through the end of this test.</p>
+<p>At column 138,000, after 189,374,153,779 moves, the geometric and area checks still held. Three finer colour profiles had missed even during the first test. The tile calculations explain part of the extra delay. A proof that every future scale supplies the necessary pattern remains open.</p>
+<div class=links><a href="columns/README.md">Mechanism and proof conditions</a><a href="columns/next.md">Forecast protocol</a><a href="columns/output/scores15.csv.gz">Per-column test</a><a href="breaktest/README.md">Testing the break</a><a href="edges/README.md">Two 21-letter clocks</a></div>
+</section>
+<section id=memory>
+<span class=label>02 &nbsp;·&nbsp; A theorem and a prediction test</span>
+<h2>A finite memory characterises a highway</h2>
+<p>For a cyclic word containing both turns and a finite painted start, a highway occurs exactly when some fixed window eventually contains a previous departure from the current site for every nonzero read. This equivalence is proved in Lean.</p>
+<div class=group><div class=card><h3>How far back?</h3><p>The least lookback D can be quadratic in the least period P. On a constructed family with prepared paint, D/P² tends to 3/256. The single-right family has a linear law instead.</p><div class=links><a href="memory/README.md">Lean proof</a><a href="expansion/LAG.md">Read ages in expanding walks</a><a href="quadratic/README.md">Quadratic examples</a><a href="support/README.md">Single-right law</a></div></div>
+<div class=card><h3>Which route?</h3><p>The construction recognises 259 of 265 highways. At 4,096 moves, the local predictor made 75 first-choice hits among 262 eligible cases. Training frequency alone made 76.</p><div class=links><a href="selection/README.md">Forecast study</a><a href="expansion/README.md">Prepared expanding walks</a></div></div></div>
+<figure><h3>One turn can change the long-run behaviour</h3>
+<p>Switch one letter on the last departure that consults an unused part of the eventual highway rule. Keep the existing board. Of 265 such switches, 164 preserve the order, 95 change it, five give expanding walks and one remains open.</p>
+<div class=links><a href="selection/choice.html"><strong>Compare the 265 pairs →</strong></a><a href="forks/README.md">Evidence for the five expansions</a></div></figure>
+<p>One 49-cell starting pattern generates an expansion at 3/20 new sites per move for all 304 words. The unedited panel starts blank. Of those, 265 have highway certificates and 37 have expanding schedules. The remaining two satisfy the tested edge forecasts through seven billion moves. Their infinite behaviour is open.</p>
+<div class=links><a href="guards/README.md">Classification of the follow-up cases</a><a href="edges/timings.csv">Exact interval scores</a></div>
+</section>
+<section id=discovery>
+<span class=label>03 &nbsp;·&nbsp; LLRR from blank</span>
+<h2>How long can a discovery take?</h2>
+<p>The audit covered 9,780,367 complete gaps through 250 billion moves. All 2,673 long gaps in the original and extended audit windows met the remaining proof conditions. The last gap was still open.</p>
+<figure><a href="gaps/charges.png"><img src="gaps/charges.png" loading=lazy alt="Long-gap charges and their comparison with the proposed quadratic ceiling"></a>
+<figcaption>Open the figure for full detail. A Lean result reduces a quadratic discovery-time bound to an inequality on cumulative directional traffic. Finite tests support the inequality. Its general proof remains open.</figcaption></figure>
+<div class=links><a href="gaps/README.md">Audit and counterexamples</a><a href="gaps/Terminal.md">Proof reduction</a><a href="gaps/data/costs.csv">Long-gap measurements</a></div>
+</section>
+<section id=single>
+<span class=label>04 &nbsp;·&nbsp; One right turn per rule</span>
+<h2>Where the finite proofs stand</h2>
+<p>A second physical replay checked all 31 remaining low lengths from blank. All five lengths below passed full Lean proof and independent kernel replay. The combined theorem leaves 26 cases below length 65 and 566 overall.</p>
+<table><thead><tr><th>Length</th><th>Entrance move</th><th>Least period</th><th>Drift</th></tr></thead><tbody>
+<tr><td>61</td><td>5,529,747,998</td><td>3,364</td><td>−2, +2</td></tr>
+<tr><td>38</td><td>3,687,285,588</td><td>2,076</td><td>+2, −2</td></tr>
+<tr><td>55</td><td>5,462,533,722</td><td>3,028</td><td>−2, +2</td></tr>
+<tr><td>48</td><td>4,904,601,013</td><td>2,636</td><td>+2, +2</td></tr>
+<tr><td>42</td><td>4,651,970,941</td><td>2,300</td><td>+2, +2</td></tr>
+</tbody></table>
+<p class="card muted">The entrance clock is the verified phase in the ledger. Positional translation can begin earlier. The proof ledger gives a breakdown of the verified modules and their costs.</p>
+<div class=links><a href="single/README.md">Proof status and benchmark</a><a href="single/evidence/checked.csv">Kernel checks</a><a href="single/evidence/literal.csv">All 31 replays</a></div>
+</section>
+<footer>Research package · <a href="README.md">Guide</a> · <a href="SHA256SUMS">SHA-256 manifest</a> · All charts and controls work offline. The supporting notes use Markdown.</footer>
+</main>
+<script>
+const sets=DATA_ARRAY
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-GB')
+const c=$('overview'),ctx=c.getContext('2d'),s=$('step'),bg=document.createElement('canvas')
+let A,hi,lo,high,offset
+const xof=i=>Math.round(2+1795*i/(A.length-1)),yof=z=>Math.round(17+200*(high-z)/(high-lo))
+function loadPanel(k,pos){
+ A=sets[k]
+ offset=k?116105:98395
+ $('first').setAttribute('aria-pressed',String(!k))
+ $('later').setAttribute('aria-pressed',String(!!k))
+ $('xstart').textContent=fmt(offset)
+ $('xend').textContent=fmt(offset+A.length-1)
+ $('explanation').textContent=k?'Blue marks fall outside both choices. Green and orange still show the shorter and longer choice. The single forecast is scored separately, with just one hit at column 116,586.':'Each mark shows an observed duration. Green marks take the shorter option and orange marks the longer option. The single forecast selected the right one every time, including 1,831 longer jumps.'
+ s.max=A.length-1;s.value=pos
+ lo=Math.min(...A.map(r=>r[2]));high=Math.max(...A.map(r=>r[2]))
+ $('ceiling').textContent=fmt(high);$('base').textContent=fmt(lo)
+ bg.width=c.width;bg.height=c.height
+ const g=bg.getContext('2d')
+ hi=[]
+ for(let j=0;j<3;j++){
+   g.fillStyle=['#086a61','#b34a1a','#4352b3'][j]
+   for(let i=0;i<A.length;i++){
+     let [a,b,z]=A[i]
+     const v=z-a===16*49152?0:z-a===20*49152?1:2
+     if(v===j){g.fillRect(xof(i),yof(z),2,3);if(v===1)hi.push(i)}
+   }
+ }
+ show()
+}
+function show(){
+ const i=+s.value,x=i+offset,[a,b,z]=A[i],expect=3*a-2*b,err=Math.abs(z-expect)
+ $('move').textContent='Column '+fmt(x)
+ $('forecast').textContent=fmt(expect)
+ $('actual').textContent=fmt(z)
+ $('error').textContent=fmt(err)
+ $('error').style.color=err?'#a44115':'#00675c'
+ $('calculation').textContent='3 × '+fmt(a)+' − 2 × '+fmt(b)+' = '+fmt(expect)+' moves'
+ const choice=z-a===16*49152?0:z-a===20*49152?1:2
+ $('choice').textContent='Two choices · '+fmt(a+786432)+' or '+fmt(a+983040)+' · '+['shorter matches','longer matches','both miss'][choice]
+ $('choice').style.color=['#00675c','#a44115','#4352b3'][choice]
+ s.setAttribute('aria-valuetext',fmt(x))
+ $('prev').disabled=i===0;$('next').disabled=i===A.length-1
+ ctx.clearRect(0,0,c.width,c.height);ctx.drawImage(bg,0,0)
+ const pixel=1800/Math.max(c.clientWidth,1)
+ ctx.fillStyle='#102f33';ctx.fillRect(xof(i)-pixel,0,2*pixel,236)
+ ctx.beginPath();ctx.ellipse(xof(i),yof(z),5*pixel,10,0,0,Math.PI*2);ctx.fill()
+ ctx.strokeStyle='white';ctx.lineWidth=4;ctx.stroke()
+}
+s.oninput=show
+$('prev').onclick=()=>{s.value=+s.value-1;show()}
+$('next').onclick=()=>{s.value=+s.value+1;show()}
+$('jump').onclick=()=>{s.value=hi.find(i=>i>+s.value)??hi[0];show()}
+c.onclick=e=>{s.value=Math.round((e.clientX-c.getBoundingClientRect().left)*(A.length-1)/c.clientWidth);show()}
+$('first').onclick=()=>loadPanel(0,8)
+$('later').onclick=()=>loadPanel(1,0)
+$('break').onclick=()=>loadPanel(1,19503)
+window.addEventListener('resize',show)
+loadPanel(0,8)
+</script></body></html>

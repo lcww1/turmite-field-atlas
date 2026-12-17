@@ -1,0 +1,13 @@
+k 5 F 36 R 36 reach 45 profiles {'B': 14, 'C': 4, 'A': 14, 'H': 3} exceptions [1, 2, 9, 35] first bit fail [(35, (2, 48, 0, 46, 288))] time identity fail 36
+k 6 F 70 R 70 reach 70 profiles {'B': 28, 'C': 7, 'A': 28, 'H': 6} exceptions [1, 2, 9, 69] first bit fail [(69, (2, 96, 0, 94, 1152))] time identity fail 70
+k 7 F 142 R 142 reach 143 profiles {'B': 56, 'C': 15, 'A': 56, 'H': 14} exceptions [1, 2, 9] first bit fail [(142, (-189, -2, 0, 189, 5376))] time identity fail 142
+k 8 F 283 R 283 reach 283 profiles {'B': 112, 'C': 29, 'A': 112, 'H': 29} exceptions [1, 2, 9, 282] first bit fail [(282, (4, 384, 384, 766, 21888))] time identity fail 283
+k 9 F 593 R 593 reach 593 profiles {'B': 234, 'C': 62, 'A': 234, 'H': 62} exceptions [1, 2, 9, 592] first bit fail [(592, (2, 768, 768, 1534, 94464))] time identity fail 593
+k 10 F 1104 R 1104 reach 1104 profiles {'B': 438, 'C': 114, 'A': 438, 'H': 113} exceptions [1, 2, 9, 1103] first bit fail [(1103, (2, 1536, 0, 1534, 347136))] time identity fail 1104
+k 11 F 2359 R 2359 reach 2359 profiles {'B': 931, 'C': 248, 'A': 931, 'H': 248} exceptions [1, 2, 9, 2358] first bit fail [(2358, (2, 3072, 3072, 6142, 1520640))] time identity fail 2359
+k 12 F 4426 R 4426 reach 4426 profiles {'B': 1755, 'C': 458, 'A': 1755, 'H': 457} exceptions [1, 2, 9, 4425] first bit fail [(4425, (2, 6144, 0, 6142, 5615616))] time identity fail 4426
+k 13 F 9304 R 9304 reach 9305 profiles {'B': 3686, 'C': 966, 'A': 3686, 'H': 965} exceptions [1, 2, 9] first bit fail [(9304, (-12285, -2, 0, 12285, 23715840))] time identity fail 9304
+k 14 F 17711 R 17711 reach 17712 profiles {'B': 7024, 'C': 1831, 'A': 7024, 'H': 1831} exceptions [1, 2, 9] first bit fail [(17711, (-24564, -2, 24574, 49146, 89972732))] time identity fail 17711
+k 15 F 37214 R 37214 reach 37214 profiles {'B': 14753, 'C': 3854, 'A': 14753, 'H': 3853} exceptions [1, 2, 9, 37213] first bit fail [(37213, (2, 49152, 0, 49150, 378765312))] time identity fail 37214
+Scale 15 exact exclusions, repeated AB,CH 4 0 0
+Prior sequence mismatches 0 identity first fail 37214

@@ -1,0 +1,11 @@
+height 2 reads ['08050508', '06090906', '04070704'] times [4, 4, 4]
+height 4 reads ['0805050606050508', '0609070a0a0a080b0b0b090606070a0707080b0808090906', '0407090a0c090704'] times [8, 24, 8]
+height 8 reads ['0604040606040505070a090a0c090b0506050508', '0609070b0a0a080c0b0b0906040404070704'] times [20, 18]
+Checks of generated read sequences, unique initial tape entries and ports passed for k=5..15.
+Full trace 186 3430
+Full trace 282 5366
+Full trace 474 9222
+Full trace 24666 493158
+Full traces checked 4 bytes 511176
+ring 20-count profiles 10 matches [186, 282, 474, 858, 1626, 3162, 6234, 12378, 24666, 49242] failures []
+packed 20-count profiles 11 matches [186, 282, 474, 858, 1626, 3162, 6234, 12378, 24666, 49242, 98394] failures []

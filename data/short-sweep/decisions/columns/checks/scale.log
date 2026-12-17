@@ -1,0 +1,26 @@
+All 60,000 earlier intervals match, including rights, reach, clocks and area.
+60000 66000
+hits {'point': 5601, 'low': 5378, 'high': 622, 'pair': 6000, 'rights': 6000, 'reach': 6000, 'location': 6000, 'gain': 6000, 'envelope': 6000, 'gate': 6000, 'old_only': 6000}
+first missed {'point': 60000, 'low': 60000, 'high': 60001}
+predicted, observed {'LH': 284, 'LL': 5263, 'HH': 338, 'HL': 115}
+66000 68000
+hits {'point': 889, 'low': 860, 'high': 94, 'pair': 954, 'rights': 953, 'reach': 964, 'location': 2000, 'gain': 2000, 'envelope': 2000, 'gate': 2000, 'old_only': 2000}
+first missed {'high': 66000, 'low': 66005, 'point': 66011, 'pair': 66953, 'rights': 66953, 'reach': 66954}
+predicted, observed {'LL': 847, 'HH': 42, 'LH': 52, 'HL': 13, 'LX': 997, 'HX': 49}
+Last record {'x': 67999, 'duration': 1368474, 'gain': 135977, 'rights': 523161, 'reach': 11325, 't': 45912843391, 'area': 4622283808, 'y': -67959, 'h': 1, 'gate_start': 1, 'gate_end': 1, 'last_part': 181, 'new_middle': 0, 'first4_offset': 960343, 'first4_x': -5, 'crossings4': 2, 'below4': 408125}
+scale 5 j 36 rights 36 reach 45 low 32 high 3
+scale 6 j 70 rights 70 reach 70 low 63 high 6
+scale 7 j 142 rights 142 reach 143 low 127 high 14
+scale 8 j 283 rights 283 reach 283 low 253 high 29
+scale 9 j 593 rights 593 reach 593 low 530 high 62
+scale 10 j 1104 rights 1104 reach 1104 low 990 high 113
+scale 11 j 2359 rights 2359 reach 2359 low 2110 high 248
+scale 12 j 4426 rights 4426 reach 4426 low 3968 high 457
+scale 13 j 9304 rights 9304 reach 9305 low 8338 high 965
+scale 14 j 17711 rights 17711 reach 17712 low 15879 high 1831
+break {'j': 17711, 'x': 66953, 'prediction_passed': True}
+min slack 290 [140, 188, 284, 476, 860, 1628, 3164, 6236, 12380, 24668, 49244]
+T(66,000) 43162041007 A(66,000) 4354334808
+Y=-4 first crossings, extension Counter({-6: 4000, -5: 4000})
+Extra delay beyond d−first4=6x+117 or 6x+137
+10 [(186, 424), (282, 824), (474, 1608), (858, 3160), (1626, 6248), (3162, 12408), (6234, 24712), (12378, 49304), (24666, 98472), (49242, 196792)]

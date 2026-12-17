@@ -1,0 +1,4 @@
+suffix 27566 11 1 -18 1
+candidate 289709 232 2 -2
+candidate 1076141 232 2 -2
+end 1076141

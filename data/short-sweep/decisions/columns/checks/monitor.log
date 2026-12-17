@@ -1,0 +1,19 @@
+59860 intervals from column 140, t=35832480211 area=3598487808
+     1014.03 real       273.65 user        56.59 sys
+           924991488  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            10979616  page reclaims
+                   6  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 164  voluntary context switches
+             2671263  involuntary context switches
+       2784112789965  instructions retired
+       1411649469108  cycles elapsed
+          4653930400  peak memory footprint
