@@ -1,5 +1,7 @@
 # Research data
 
+[Original short-sweep stops and links to the current literal classifications](short-sweep/current-evidence.md) · [Formal proof scope](proof-check-scope.json)
+
 All clocks count physical moves. A literal L/R word indexes turns from symbol zero. The ant increments the stored symbol modulo the word length, then moves one lattice cell in its new heading.
 
 | File or directory | Contents |
