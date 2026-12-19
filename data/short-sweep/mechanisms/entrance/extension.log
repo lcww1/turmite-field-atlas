@@ -1,0 +1,7 @@
+filter.py c53ffd64c83ed6e8c7a9d693f7dca5614934304be2094ab5a73f61dae44adfc3
+tally.py e4ffb6b97bf1ab611cc539d508eb53e246cd02acd513ac11a7613584df61ae38
+prescribed.csv 94e749c11e153660b2d6c1ecfbd81d8297d09744408a884c35be00616f7c7964
+real.csv 864e315f4bef396a074552db33600760e24cf41765bdde4fb523b75fed5e4944
+visits.csv 280 ['n', 'order', 'rule', 'phase', 'a', 'b', 'c', 'visits', 'departures', 'same_inlets', 'same_exits', 'same_pairs', 'same_order', 'proposed', 'observed', 'clocks']
+extras_visits.csv 2 ['n', 'order', 'rule', 'phase', 'a', 'b', 'c', 'visits', 'departures', 'same_inlets', 'same_exits', 'same_pairs', 'same_order', 'proposed', 'observed', 'clocks']
+282 Counter({(10, 10, 1): 281, (12, 10, 1): 1})

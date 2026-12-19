@@ -1,0 +1,5 @@
+# Scope fixed before the neighbourhood screen
+
+Keep all 57 forced letters at reference ten. For each of the 17 central witnesses longer than 88, truncate to 88 and take all primitive completions within Hamming distance three of this truncation. Test entries strictly before 120,000 physical moves. Withhold all seven recently completed length-88 controls when generating candidates.
+
+At nine include the two changed-F records in anomalies.csv and the high-K record in east9.csv. Keep the first 51 letters fixed. Test all radius-three changes after this prefix in the two 82-letter records. In the longer high-K example test all changes of radius at most two beyond the prefix and radius three in the last 31 letters. Again use the exclusive 120,000 deadline. Prepend no paint. Record V supply, high K, F and G separately. Deduplicate words before scoring. Require the scanner to recover the control words in separate replay and the physical orbit to meet every protected ray count. Treat bounded negatives as such. This is an exploratory search on published outcomes.

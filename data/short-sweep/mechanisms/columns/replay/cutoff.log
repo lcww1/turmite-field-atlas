@@ -1,0 +1,6 @@
+Start 10 k 10 first failing call (zero-based), x, y, heading, steps 11 -7 -1 0 8
+Start 10 k 11 first failing call (zero-based), x, y, heading, steps 12 -7 -1 0 4
+Start 10 k 12 first failing call (zero-based), x, y, heading, steps 11 -6 -4 2 7
+Start 11 k 9 first failing call (zero-based), x, y, heading, steps 10 -7 -1 0 8
+Start 11 k 10 first failing call (zero-based), x, y, heading, steps 11 -7 -1 0 4
+Start 11 k 11 first failing call (zero-based), x, y, heading, steps 10 -6 -4 2 7

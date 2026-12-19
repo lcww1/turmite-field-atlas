@@ -1,0 +1,6 @@
+starts/16-bounded.json 51 painted, 1344 moves, final pose 16 -16 0 max recorded lookback 300
+starts/16-sqrt.json 1825 painted, 70752 moves, final pose 12 12 0 max recorded lookback 59364
+starts/16-linear.json 49 painted, 159057 moves, final pose -153 146 3 max recorded lookback 89824
+starts/18-bounded.json 51 painted, 1344 moves, final pose 16 -16 0 max recorded lookback 300
+starts/18-sqrt.json 8801 painted, 1700928 moves, final pose 48 48 0 max recorded lookback 430924
+starts/18-linear.json 49 painted, 159057 moves, final pose -153 146 3 max recorded lookback 89824

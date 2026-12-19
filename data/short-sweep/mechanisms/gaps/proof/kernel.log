@@ -1,0 +1,12 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+a24d7deb01efc0a64ffc1614b08318794b4bca8d1e9eeb24db2c0a38afd288ad  TerminalLoad.lean
+replaying TerminalLoad
+d179fa22536d47a71f67207b1bba9277405c067783dd8528ba68e36dff5861c2  GapClock.lean
+replaying GapClock
+da606a590290665c4fddfd2c81805fc55a7b47f558b884d96b3029f88625ed55  BandClock.lean
+replaying BandClock
+0cea8dc10357b49660cfb1943cdfb8252d9c33417f57075a2ca24ac9074b49b5  Traffic.lean
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.traffic_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying Traffic

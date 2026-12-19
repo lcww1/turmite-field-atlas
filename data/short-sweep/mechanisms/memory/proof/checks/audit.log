@@ -1,0 +1,16 @@
+'TurmiteLean.Highways.Memory.Square.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.long_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.no_highway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.absolute_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.valid16' does not depend on any axioms
+'TurmiteLean.Highways.Memory.Square.valid18' does not depend on any axioms
+'TurmiteLean.Highways.Memory.Square.result16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.result18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.live_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.unique_live' depends on axioms: [propext, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.finite_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.full_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.right_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.live_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Memory.Square.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+phase 0 reachable 15416 productive 71 calls 33 moves 52 destinations 0 0 68 1080
+phase 1 reachable 15404 productive 69 calls 32 moves 51 destinations 0 0 58 860
+phase 2 reachable 97559 productive 30 calls 12 moves 30 destinations 55 0 0 0
+phase 3 reachable 71559 productive 26 calls 14 moves 31 destinations 0 13 0 0

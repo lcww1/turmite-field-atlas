@@ -1,0 +1,40 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'StripGeometry.Plan.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeometry.Plan.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeometry.Plan.unique_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StripGeometry
+'StripGeometry.Plan.compose2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StripGeometry.Plan.injective2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StretchGeometry
+replaying Motion
+replaying Volume
+'VisitReduction.blank_from_rectangle' depends on axioms: [propext, Quot.sound]
+'VisitReduction.side_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VisitReduction.from_complete_ledgers' depends on axioms: [propext, Quot.sound]
+replaying VisitReduction
+'VisitReduction.no_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VisitReduction.physical_no_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlockClock
+'Gate.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.noHighway' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GateBridge
+'Gate.Ports.sharpEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Ports.sharpAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Ports
+'Gate.Ports.checked' depends on axioms: [propext, Quot.sound]
+'Gate.Ports.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Ports.preserve' depends on axioms: [propext, Quot.sound]
+'Gate.Ports.nextPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Validity
+'Gate.Ports.checkedRepair' depends on axioms: [propext]
+'Gate.Ports.repairPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Repair
+'Gate.Conflict.saved' depends on axioms: [propext, Quot.sound]
+'Gate.Conflict.splitTurn' depends on axioms: [propext, Quot.sound]
+'Gate.Conflict.observed' depends on axioms: [propext, Quot.sound]
+replaying Conflict
+'Gate.Ports.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Ports.inheritBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Ports.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.Ports.noHighwayOfContacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Consequence

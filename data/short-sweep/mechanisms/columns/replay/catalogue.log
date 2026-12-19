@@ -1,0 +1,5 @@
+E reachable 15416 productive 71 productive DAG yes words 1148 max calls 33 max internal moves 52 largest single trip explored 20 destinations {'O': 68, 'O+': 1080}
+E+ reachable 15404 productive 69 productive DAG yes words 918 max calls 32 max internal moves 51 largest single trip explored 20 destinations {'O': 58, 'O+': 860}
+O reachable 97559 productive 30 productive DAG yes words 55 max calls 12 max internal moves 30 largest single trip explored 22 destinations {'E': 55}
+O+ reachable 71559 productive 26 productive DAG yes words 13 max calls 14 max internal moves 31 largest single trip explored 22 destinations {'E+': 13}
+Accepted start-word pairs 2134 including all 40 Lean scripts and two repairs

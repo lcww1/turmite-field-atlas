@@ -1,0 +1,6 @@
+LLRLRRLLLRLLLLRR 1825 painted, positive diagonal empty including origin, 35808 base departures, 14 envelopes, markers [(0, 0, 0), (4, 0, 1), (5776, 144, 2)]
+LLRLRRLLLRLRRRRRRR 8801 painted, positive diagonal empty including origin, 859680 base departures, 24 envelopes, markers [(0, 0, 0), (4, 0, 1), (34984, 768, 2)]
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Build completed successfully (51 jobs).
+Axioms checked for 16 results
+Replayed 59 modules

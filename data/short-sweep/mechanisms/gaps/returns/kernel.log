@@ -1,0 +1,18 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+68f9662892c0397ff6f3f627ce4922d3f30f85926f6109900278416724a8b03e  Returns.lean
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.gate_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.return_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.return_clock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.reserve_traffic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TurmiteLean.Parity.PairedDepartureBudget.CutSurplus.LapRanges.Origin.Distance.rolling_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying Returns
