@@ -16,6 +16,7 @@ check("entrance/verify.py")
 check("ages/certify.py")
 check("ages/quiet.py")
 check("graph/replay.py","--small")
+check("graph/physical.py")
 check("graph/quiet.py","--small")
 for entry in (root/"diagonal/SHA256SUMS").read_text().splitlines():
     digest,path = entry.split()

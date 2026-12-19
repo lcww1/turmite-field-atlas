@@ -72,8 +72,9 @@ This bound applies to the mathematical search. Resource guards in a program rema
 | 1 | 18 | 1 | 1 | 0 | 0 | 0 |
 | 2 | 2,187 | 2 | 1 | 0 | 1 | 0 |
 | 3 | 2,125,764 | 4 | 4 | 0 | 0 | 0 |
+| 4 | 17,433,922,005 | 8 | 5 | 2 | 1 | 0 |
 
-A drifting cycle is only a candidate. At radius two, state 1168 appears to drift by (1,−1) in 18 moves. It drops the nonzero site (2,1) at clock 12 and queries that site at clock 18. The candidate fails. In contrast the LLR control passes at radius two with period 18, and LLLR passes at radius three with period 52.
+A drifting cycle is only a candidate. At radius two, state 1168 appears to drift by (1,−1) in 18 moves. It drops the nonzero site (2,1) at clock 12 and queries that site at clock 18. The candidate fails. At radius four, state 1164370052 appears to drift by (−2,2) over 116 moves but drops (2,0) at clock 45 and queries it at clock 64. In contrast the LLR control passes at radius two with period 18, and LLLR passes at radius three with period 52.
 
 [orbit.cpp](orbit.cpp) marks each graph vertex once. On a path of previously unmarked states the first repeat either joins a completed path or identifies one new cycle. It replays each cycle from its least index. A guard overrun invalidates the computation. [cycles.csv](cycles.csv) has fields word, r, states, cycles, cyclic states, turning cycles, zero-drift cycles, blocked drifting cycles, passing cycles, maximum shifts per cycle, maximum moves per cycle and maximum nonzero drops per cycle.
 
@@ -83,4 +84,18 @@ A drifting cycle is only a candidate. At radius two, state 1168 appears to drift
     python3 -B replay.py --small
     python3 -B replay.py --full
 
-The first command checks the recorded candidates. The second rebuilds all graphs through radius three. The third rebuilds all the graphs recorded in the table.
+The first command checks the recorded candidates. The second rebuilds all graphs through radius three. The third includes the radius-four LRL computation of 17,433,922,005 states, needing over 2 GB of memory. The graph enumerations are external computations without a Lean kernel proof.
+
+## Why the apparent 116-move translation fails
+
+[Replay the two paths](physical.py) with `python3 -B physical.py`. Start with state 1164370052, the head at (2,4) facing north and the rest of the plane blank outside the decoded square. This is a finite test seed. No claim of blank reachability is made.
+
+At clock 45 the head reaches (−3,2), five cells west of the coloured site (2,0). The radius-four model forgets that site's colour 1. At clock 64 the head is there facing south. The physical ant reads 1 and turns right. The model reads 0 and turns left.
+
+| Clock | Physical ant | Moving-square model |
+|---:|---|---|
+| 64 | (2,0), south | (2,0), south |
+| 65 | (1,0), west | (3,0), east |
+| 116 | (2,2), south | (0,6), north |
+
+The full physical tape and head agreed with Golly 5.0 RuleLoader and pinned TurmiteCore at twelve clocks including 45, 64, 65 and 116. The independent endpoint checks concern the actual seed. The step-by-step replay checks the first difference. This comparison also illustrates the need for the future-query test even on a cycle with nonzero drift.
