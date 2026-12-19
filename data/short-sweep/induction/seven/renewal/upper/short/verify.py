@@ -85,7 +85,7 @@ def checks(jobs, full):
         with ThreadPoolExecutor(max_workers=jobs) as pool:
             list(pool.map(test, tasks))
         print(f"Checked {len(records)} deadline receipts and ran {len(tasks)} searches")
-    for name in ("blocks", "charges", "geometry"):
+    for name in ("blocks", "charges", "geometry", "beyond"):
         command = [sys.executable, "-B", HERE / name / "verify.py"]
         if full:
             command.append("--full")

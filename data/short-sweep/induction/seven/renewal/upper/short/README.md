@@ -8,7 +8,7 @@ Let D be the number of columns advanced in P moves. Let L₁,…,L₇ count usef
 
 | Scope | Conclusion | Evidence |
 |---|---|---|
-| All stocks | Each consecutive pair of gaps consumes a write lasting at most three entrances | [Offset test](geometry/) |
+| All stocks | Each consecutive pair of gaps consumes a write lasting **one or two entrances**. In particular L₁ + 2L₂ ≥ D | [Offset-five test](beyond/) |
 | All stocks | L₁ ≤ 2U − 9D − 3T, where T counts entrances at stock 16 | [Two-gap block](blocks/) |
 | All stocks | 2L₁ + L₂ ≤ 3U − 12D and 3L₁ + 2L₂ + L₃ ≤ 4U − 13D | [Three and four gaps](blocks/) |
 | All stocks | L₂ ≤ 24D and 12U + 398D ≤ 11P, giving U ≤ 42D at P = 82D | [Packing and return cost](charges/) |
@@ -69,4 +69,4 @@ In the [prepared example](../limits/witness/) the last arrivals within the safe 
     python3 -B verify.py --jobs 2
     python3 -B verify.py --full --jobs 4
 
-The first command verifies the arithmetic, finite example, receipts and small controls. Full mode reruns the independent C++17 searches, including the subdirectories. Allow substantial CPU time and at least 12 GiB of free memory for the cost calculation. [Lean implications](https://github.com/lcww1/turmite-lean/blob/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/ShortLife.lean) cover the block identity, deadline marker, offset and rate arguments. [Axiom report](https://github.com/lcww1/turmite-lean/blob/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/shortlife-axioms.txt). The finite C++ searches and identification of the periodic counts are external to Lean.
+The first command verifies the arithmetic, finite example, receipts and small controls. Full mode reruns the independent C++17 searches, including the subdirectories. Allow substantial CPU time and at least 12 GiB of free memory for the cost calculation. [Lean implications](https://github.com/lcww1/turmite-lean/blob/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/ShortLife.lean) cover the block identity, deadline marker, offset and rate arguments. [Axiom report](https://github.com/lcww1/turmite-lean/blob/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/shortlife-axioms.txt). The finite C++ searches and identification of the periodic counts are external to Lean.

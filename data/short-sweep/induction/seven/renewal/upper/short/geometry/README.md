@@ -1,5 +1,7 @@
 # Deep reads in a single gap
 
+The [subsequent offset-five search](../beyond/) removes the three-entrance option for the required read. The offset-four calculation below also covers additional reads and bounds the overlap of longer writes.
+
 **Every gap reaching offset six must use old paint at offset four or farther east during that gap.** Such a write can have crossed at most **three** last entrances. At least one occurs in every two consecutive gaps. Of the six possible ways to supply these reads, five require use within one or two entrances. The only three-entrance case needs a write at offset seven, exactly three gaps earlier.
 
 Assume the [radius-seven setting](../../../) for LRL, with finite initial paint and all sufficiently late nonzero returns staying within seven in maximum norm. Take the principal drift axis east and use sufficiently late gaps. For an exact power of LRL, count nonzero colours after projection modulo three. This is a necessary condition for a hypothetical translating tail. Its existence remains open.

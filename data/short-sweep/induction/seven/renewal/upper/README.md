@@ -17,7 +17,7 @@ In a periodic tail the cuts and first-return histories translate by D columns af
 
     13(U−L) ≥ 14D,       46(U−L) ≥ 7U.
 
-[Lean's lifetime proof](https://github.com/lcww1/turmite-lean/blob/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/Lifetime.lean) verifies the common interval, the intervening vertical pair, the bound on distinct read clocks and the final arithmetic. The numerical premise about deep reuse and the period summation are separate.
+[Lean's lifetime proof](https://github.com/lcww1/turmite-lean/blob/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/Lifetime.lean) verifies the common interval, the intervening vertical pair, the bound on distinct read clocks and the final arithmetic. The numerical premise about deep reuse and the period summation are separate.
 
 ## What remains possible?
 
@@ -29,8 +29,8 @@ In a periodic tail the cuts and first-return histories translate by D columns af
 
 With the new stock floor, the [36-site estimate](../pressure/#at-most-36-untouched-sites-after-a-gap-reaching-offset-six) also shortens the varying-stock window from 379 to **366 gaps**. If supplies are always at most seven, one of the first two gaps leaves stock at most 43. Each subsequent prefix selected by the [13-gap test](../) loses at least one. A further 28 such blocks bring stock below 16, and 2 + 28·13 = 366.
 
-To close the obstruction one must bound the combined output including **short-lived writes**. The [new deadline checks](short/) force a write lasting at most three entrances in every two gaps. At constant stock 16 they raise the [earlier estimate](limits/#how-many-supplies-must-be-used-within-two-gaps) for writes lasting one or two entrances from 34D/13 to **59D/13**. If also 13U = 92D then at least 31D/13 last exactly two. The remaining question is whether these fast replacements can come from compatible successive excursions while maintaining every required earlier colour.
+To close the obstruction one must bound the combined output including **short-lived writes**. The [new deadline checks](short/) force a write lasting one or two entrances in every pair of gaps. At constant stock 16 they raise the [earlier estimate](limits/#how-many-supplies-must-be-used-within-two-gaps) for writes lasting one or two entrances from 34D/13 to **59D/13**. If also 13U = 92D then at least 31D/13 last exactly two. The remaining question is whether these fast replacements can come from compatible successive excursions while maintaining every required earlier colour.
 
 ## Check the results
 
-Run `python3 -B verify.py` for the complete receipt checks and selected small replays. Use `python3 -B verify.py --full --jobs 4` to rerun the component searches, the strip tests, the paired searches and both full stock trees. The full computation is expensive. Each subdirectory documents separate checks. The [formal checks](https://github.com/lcww1/turmite-lean/tree/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/) do not import the external programs as oracles.
+Run `python3 -B verify.py` for the complete receipt checks and selected small replays. Use `python3 -B verify.py --full --jobs 4` to rerun the component searches, the strip tests, the paired searches and both full stock trees. The full computation is expensive. Each subdirectory documents separate checks. The [formal checks](https://github.com/lcww1/turmite-lean/tree/c04afa13fc5f8e907878cbaa4b2f49c402aeba80/studies/radius-induction/) do not import the external programs as oracles.
