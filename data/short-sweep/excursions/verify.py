@@ -40,6 +40,10 @@ def table():
         stages=[z for z in diag if z[0]==w]
         assert stages[-1][-1]=="0" and all(int(z[-1])>0 for z in stages[:-1])
         assert [int(z[2]) for z in stages]==list(range(1,len(stages)+1))
+        if w == "LRL":
+            new=rows("../induction/lines/lines.csv")[-1]
+            assert new[:2] == ["5","0"] and k==16
+            r=[w,new[0],*new[2:]]
         emit([w,int(a[1])+4,int(a[5])+1,int(r[1])+1,int(r[5])+1,k,4*k+2,6,2+2*int(stages[-1][1])])
     return out.getvalue()
 

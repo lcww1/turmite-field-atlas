@@ -20,3 +20,7 @@
 .marks button:hover, .marks button[aria-pressed=true] {background:var(--leaf);color:white}
 #position {font-size:.9rem;font-variant-numeric:tabular-nums;min-height:2.6em}
 @media(max-width:720px){.panel{display:flex;flex-direction:column}.controls,.plate-frame{width:100%}.controls{display:contents}.controls label[for=rule]{order:-3}.controls select{order:-2;margin:0}.controls h2{order:-1}.panel p,.panel .key{margin:0}.plate-frame{max-width:24rem}}
+
+#window {background:#e5ecdf;border-left:3px solid var(--leaf);padding:.8rem 1rem;font-size:.93rem;width:100%;box-sizing:border-box}
+#window p {margin:.2rem 0}
+#rate {font:normal 1.8rem/1.15 var(--serif);margin-top:2rem}

@@ -4,6 +4,8 @@ The middle columns reproduce the original [physical stops](rules.csv). Follow a 
 
 For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.
 
+[Induction on LRL return radius](induction/) forces large returns in every window of 280 moves.
+
 [First returns](excursions/) give age and width bounds that hold at arbitrarily late times.
 
 [Short powers and onset bounds](short-powers/) extend the four deep hunts and compare five slow phases.

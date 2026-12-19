@@ -1,0 +1,12 @@
+Equal boundary summaries, chains 12 inequalities 20
+Base cut counts 1 3 3 6 4 9 7 10 12
+Appended cut counts 12 12 12 12
+Base chain lengths 1 7 1 1 1 15 1 43 25 1 1 1
+Extended chain lengths 1 7 1 1 1 15 1 107 57 1 1 1
+Rows 9 initial painted sites 17 replayed moves 392
+Rows 13 initial painted sites 31 replayed moves 776
+Within excursion 7, nonzero age 28 top displacement 5 -3
+Rows 17 initial painted sites 45 replayed moves 1160
+Within excursion 7, nonzero age 92 top displacement 5 -7
+Rows 41 initial painted sites 129 replayed moves 3464
+Within excursion 7, nonzero age 476 top displacement 5 -31

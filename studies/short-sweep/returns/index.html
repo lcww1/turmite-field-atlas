@@ -36,6 +36,11 @@
 <input type="range" id="time">
 <div class="marks"><button id="depart">Departure</button><button id="peak">Peak</button><button id="finish">Return</button></div>
 <p id="position"></p>
+<div id="window" hidden>
+<strong>Last 280 moves</strong>
+<p id="sample"></p>
+<a href="#rate">Why at least one?</a>
+</div>
 </div>
 </div>
 <p class="detail">Each example maximises the radius among first returns with a nonzero read before move 16,384. Only the trip is drawn. North is up. The dashed square is centred on the departure cell. Its radius measures the larger of the horizontal and vertical distances.</p>
@@ -46,7 +51,10 @@
 <h2>What keeps happening?</h2>
 <p>All nine walks leave a 7 × 7 square around a cell and return to read a nonzero colour there, infinitely often at distinct cells. The age bound below also holds infinitely often, possibly on different trips. These conclusions hold on any finite starting pattern.</p>
 <p id="bound"></p>
-<p>To prove unbounded ages, it would suffice to force trips beyond every radius. <a href="https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions">Lean proves this criterion</a>. The fixed bounds use separate exhaustive computer searches. Whether one fixed cell is visited forever remains open for these nine blank starts.</p>
+<h3 id="rate">How often does LRL have to come back?</h3>
+<p>Every 280 consecutive moves from blank include a nonzero read after a trip of radius at least five. Every 105,850 include one of radius at least six. The earlier departure can predate the window. Select LRL and move the slider to count the radius-five examples in the preceding 280 moves of the full walk.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/induction">Check the time bounds</a> · <a href="https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction">Lean proof through radius four</a></p>
+<p>To prove unbounded ages, it would suffice to force trips beyond every radius. <a href="https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions">Lean proves this criterion</a>. The two time bounds use separate exhaustive computer searches. Whether one fixed cell is visited forever remains open for these nine blank starts.</p>
 <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/excursions">Proofs and verification code</a> · <a id="register" href="https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds">Check a candidate period</a></p>
 </section>
 </div>

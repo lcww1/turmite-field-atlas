@@ -6,7 +6,7 @@ For any of the nine words below, start a single ant on any finite colouring of a
 
 | Word | K | Max moves | Max depth | Max absolute lateral offset | Blank bound C | S = 4K + 2 |
 |---|---:|---:|---:|---:|---:|---:|
-| [LRL](data/LRL.csv) | 14 | 25,082 | 56 | 64 | 953 | 58 |
+| [LRL](data/LRL.csv) | 16 | 63,486 | 92 | 82 | 1,557 | 66 |
 | [LRR](data/LRR.csv) | 14 | 2,186 | 19 | 27 | 477 | 58 |
 | [LRLL](data/LRLL.csv) | 14 | 1,622 | 17 | 26 | 437 | 58 |
 | [LRRR](data/LRRR.csv) | 14 | 1,126 | 14 | 27 | 429 | 58 |
@@ -49,7 +49,7 @@ Every simulated path, even with budget unspent, must return. A step or coordinat
 
 ## Verification and limitations
 
-Run with Python 3 and a 64-bit C++17 compiler. The first command checks 447 explicit attaining histories, four examples of growing entry count, both controls and the agreement of the archived receipts. The second additionally recomputes both exhaustive searches, sequentially. Allow about 16 GB of free memory for the largest first-pass search.
+Run with Python 3 and a 64-bit C++17 compiler. The first command checks 453 explicit attaining histories, four examples of growing entry count, both controls and the agreement of the archived receipts. The second additionally recomputes both exhaustive searches, sequentially. Allow about 24 GB of free memory for the largest first-pass search.
 
 ```sh
 python3 -B verify.py

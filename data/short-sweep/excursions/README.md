@@ -6,17 +6,19 @@ All nine rules below and every exact positive power force **infinitely many firs
 
 There is also an infinite sequence of nonzero reads at distinct cells whose ages meet the lower bounds below. Age counts moves since the immediately previous departure from the cell. The two sequences need not coincide. Neither result yet forces arbitrarily large ages on these nine blank walks.
 
-| Rule | Age at least | Columns per age witness | Columns per radius ≥4 witness | Forced returns K | Period factor S | Diagonal span at least |
+| Rule | Age at least | Columns per age witness | Radius / columns per witness | Forced returns K | Period factor S | Diagonal span at least |
 |---|---:|---:|---:|---:|---:|---:|
-| LRL | 48 | 8 | 7 | 14 | 58 | 12 |
-| LRR | 44 | 11 | 7 | 14 | 58 | 10 |
-| LRLL | 44 | 7 | 6 | 14 | 58 | 10 |
-| LRRR | 40 | 8 | 7 | 14 | 58 | 10 |
-| LLLRR | 36 | 6 | 6 | 26 | 106 | 10 |
-| LLRRL | 36 | 6 | 6 | 21 | 86 | 10 |
-| LLRRR | 36 | 7 | 7 | 18 | 74 | 10 |
-| LRRLL | 36 | 9 | 6 | 14 | 58 | 10 |
-| LRRRL | 36 | 8 | 6 | 14 | 58 | 10 |
+| LRL | 48 | 8 | 6 / 14 | 16 | 66 | 12 |
+| LRR | 44 | 11 | 4 / 7 | 14 | 58 | 10 |
+| LRLL | 44 | 7 | 4 / 6 | 14 | 58 | 10 |
+| LRRR | 40 | 8 | 4 / 7 | 14 | 58 | 10 |
+| LLLRR | 36 | 6 | 4 / 6 | 26 | 106 | 10 |
+| LLRRL | 36 | 6 | 4 / 6 | 21 | 86 | 10 |
+| LLRRR | 36 | 7 | 4 / 7 | 18 | 74 | 10 |
+| LRRLL | 36 | 9 | 4 / 6 | 14 | 58 | 10 |
+| LRRRL | 36 | 8 | 4 / 6 | 14 | 58 | 10 |
+
+For LRL the [last-entry search](../induction/) raises the radius from four in seven columns to six in fourteen columns. The two results both hold. It also gives a guarantee for every 105,850 consecutive blank-walk reads.
 
 ## What the numbers mean
 
@@ -27,7 +29,7 @@ There is also an infinite sequence of nonzero reads at distinct cells whose ages
 
 ## Where an unbounded proof could enter
 
-The Lean criterion allows the return site to vary. To rule out a highway it suffices to force a first return with unbounded radius somewhere in arbitrarily late parts of the walk. One concrete target is to show that for **each** radius r the half-plane search in [radius](radius/) must stop or return before some depth W(r). This would give unbounded ages even outside any finite exceptional region. The proof currently reaches r = 3, forcing exits from the radius-three square. Search exhaustion at a larger r would be inconclusive. Even a counterexample to that stronger half-plane statement might depend on re-entries unreachable from blank.
+The Lean criterion allows the return site to vary. To rule out a highway it suffices to force a first return with unbounded radius somewhere in arbitrarily late parts of the walk. One concrete target is to show that for **each** radius r the half-plane search in [radius](radius/) must stop or return before some depth W(r). This would give unbounded ages even outside any finite exceptional region. For LRL the last-entry calculation reaches r = 5, forcing exits from the radius-five square. Search exhaustion at a larger r would be inconclusive. Even a counterexample to that stronger half-plane statement might depend on re-entries unreachable from blank.
 
 The table uses mathematical arguments and external finite searches. The [Lean development](https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions) proves the general equivalences and a quantitative test for diverging turn histories. It does not check these exhaustive state spaces.
 
@@ -40,4 +42,4 @@ python3 -B verify.py
 python3 -B verify.py --full
 ```
 
-The first command checks agreement of archived searches and the derived table, tests controls, reruns the axis test and replays short blank examples. The second recomputes the supporting exhaustive searches sequentially, the CPU local comparison and longer blank examples. Allow about 16 GB of free memory. The separate [trip commands](trips/) reproduce the long observations, and the [local study](local/) gives the optional Vulkan check. These measurements are independent of the infinite claims.
+The first command checks agreement of archived searches and the derived table, tests controls, reruns the axis test and replays short blank examples. The second recomputes the supporting exhaustive searches sequentially, the CPU local comparison and longer blank examples. Allow about 24 GB of free memory. The separate [trip commands](trips/) reproduce the long observations, and the [local study](local/) gives the optional Vulkan check. Use the separate [induction checks](../induction/) for the new LRL thresholds. These measurements are independent of the infinite claims.

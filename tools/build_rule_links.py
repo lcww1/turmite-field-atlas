@@ -19,6 +19,7 @@ def index():
              "Follow a literal rule to see its current Highway Atlas classification. "
              "The link preserves the starting phase. A compact finish leaves later behaviour open.", "",
              "For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.", "",
+             "[Induction on LRL return radius](induction/) forces large returns in every window of 280 moves.", "",
              "[First returns](excursions/) give age and width bounds that hold at arbitrarily late times.", "",
              "[Short powers and onset bounds](short-powers/) extend the four deep hunts and compare five slow phases.", "",
              "[Five subsequent exclusions](exclusions/) include a late column sweeper and four expanding walks.", "",

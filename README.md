@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+[Induction on LRL return radius](data/short-sweep/induction/) proves that every 280 moves from blank include a nonzero read after a trip of radius at least five. The all-radius step remains open.
+
 [How far before the next visit?](data/short-sweep/excursions/) Nine short rules force infinitely many returns after leaving a 7 × 7 square. [Inspect the path](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) at departure, peak and return.
 
 [How late could a short highway begin?](data/short-sweep/short-powers/) Four compact walks now have exact period tests at trillion-move checkpoints. Lean checks a smaller bound from blank on those four roots, their literal powers and five slow phases. All remain open.

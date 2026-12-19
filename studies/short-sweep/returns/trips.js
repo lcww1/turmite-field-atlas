@@ -16,7 +16,7 @@
     };
     const [trips,bounds] = await Promise.all([rows("trips/trips"),rows("bounds")]);
     for (const b of bounds) rule.add(new Option(b.rule,b.rule));
-    let path, record;
+    let path, record, cumulative;
     const jumps = {depart:"departure",peak:"peak",finish:"return"};
     function show() {
         const r=record, t=Number(timer.value);
@@ -54,6 +54,11 @@
         ctx.strokeStyle="#142b32";ctx.lineWidth=mark*.34;ctx.stroke();
         element("clock").textContent=fmt(t);
         element("position").textContent="Head at ("+x+", "+y+") · "+fmt(t-r.departure)+" moves since departure";
+        if (record.rule==="LRL") {
+            const first=t-280, count=cumulative[t]-cumulative[first];
+            element("sample").textContent=fmt(count)+" qualifying reads from move "+fmt(first)+" through "+fmt(t-1)+
+                ". Each followed a trip of radius at least five.";
+        }
         for (const [id,key] of Object.entries(jumps)) element(id).setAttribute("aria-pressed",String(r[key]===t));
     }
     function loadWord() {
@@ -62,10 +67,26 @@
         const r=record=trips.find(row=>row.rule===w && row.lo===0);
         path=[];
         let x=0,y=0,d=0,previous;
-        const board=new Map();
+        const board=new Map(), last=new Map();
+        element("window").hidden=w!=="LRL";
+        cumulative=[0];
         for(let i=0;i<=r.return;i++) {
             const key=x+","+y, c=board.get(key)||0;
             path.push([x,y]);
+            if (w==="LRL") {
+                let qualifies=0;
+                if (c!==0) {
+                    for(let j=i-1;j>last.get(key);j--) {
+                        if (Math.max(Math.abs(path[j][0]-x),Math.abs(path[j][1]-y))>=5) {
+                            qualifies=1;
+                            break;
+                        }
+                    }
+                }
+                last.set(key,i);
+                cumulative.push(cumulative[i]+qualifies);
+                if (i>=279 && cumulative[i+1]===cumulative[i-279]) throw Error("Quiet-window mismatch");
+            }
             if(i===r.return && (x!==r.x || y!==r.y || c!==r.colour || previous!==r.departure))
                 throw Error("Return mismatch");
             if(x===r.x && y===r.y) previous=i;

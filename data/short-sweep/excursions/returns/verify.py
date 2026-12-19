@@ -12,7 +12,7 @@ COUNTS = {"LRL": ([2,0,0,0],5), "LRR": ([0,0,2,-2,0],6),
 
 
 LIMITS = {w:14 for w in COUNTS}
-LIMITS.update(LLLRR=26, LLRRL=21, LLRRR=18, LRRLL=14, LRRRL=14)
+LIMITS.update(LRL=16, LLLRR=26, LLRRL=21, LLRRR=18, LRRLL=14, LRRRL=14)
 
 
 def move(w, tape, p, d):
