@@ -1,0 +1,12 @@
+main { padding: clamp(2rem, 5vw, 4.5rem) 0; overflow-wrap: anywhere; }
+h1 { font: normal clamp(2.2rem, 4.6vw, 4.4rem)/1.06 var(--serif); letter-spacing: -.035em; }
+.intro { margin: 1rem 0 1.8rem; font-size: clamp(1rem, 1.7vw, 1.25rem); }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+figcaption a, summary { color: var(--leaf); font-weight: 600; }
+h2 { margin: 1.6rem 0 .5rem; font: normal 1.65rem var(--serif); }
+main p { max-width: 75ch; }
+.words { display: flex; flex-wrap: wrap; gap: .3rem 1rem; max-width: none; }
+.source { margin: 1rem 0 1.6rem; color: var(--leaf); }
+summary { cursor: pointer; }
+.transcript { margin: 1rem 0; max-width: 78ch; white-space: pre-wrap; }

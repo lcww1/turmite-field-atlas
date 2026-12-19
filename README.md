@@ -22,7 +22,7 @@ Does a compact walk stay compact? At 100 billion moves the eight-letter rule `LR
 | What does a return to the origin look like? | [A mirrored LLRR lap](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) | [First-read clocks](data/llrr-mirrored-lap/) |
 | How does growth resume? | [300 trillion moves](https://lcww1.github.io/turmite-field-atlas/studies/300t/) | [Physical footprints and discovery bursts](data/300t/) |
 
-[All studies and the 36-plate guide](STUDIES.md) · [Data dictionary and reproduction commands](data/README.md)
+[All studies and the 36-plate guide](STUDIES.md) · [Read plate 18 on the 32,768-rule map](https://lcww1.github.io/turmite-field-atlas/plates/18-rule-space.html) · [Data dictionary and reproduction commands](data/README.md)
 
 ## Check a comparison
 
@@ -39,6 +39,14 @@ The first check covers the survey records and physical comparisons at C and P. T
 
 This repository holds observations, dated cohorts and experiment files. An endpoint describes a particular run. The [Highway Atlas](https://github.com/lcww1/turmite-highway-atlas) maintains the current ledger of blank-start highways, exclusions and open cases. [TurmiteLean](https://github.com/lcww1/turmite-lean) indexes formal results and their precise assumptions. The [late-escape theorem](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit) takes the measured entrance as a hypothesis.
 
+## Maintaining the site
+
+Run `python3 tools/build_plates.py` after editing `data/plate-catalogue.json`. Each plate has an HTML reading page alongside the original PNG. Keep both links on its gallery card.
+
+After adding or removing public pages, run `python3 tools/build_sitemap.py` to refresh the [XML sitemap](https://lcww1.github.io/turmite-field-atlas/sitemap.xml). It follows HTML links from the home page and omits query strings and fragments. Use `--check` to verify generated files without writing them.
+
 ## Licence and reuse
+
+[How to cite the atlas](CITATION.cff)
 
 Liam Welsh’s original code and Lean proofs use the [MIT licence](LICENSE). His original research text, figures and datasets use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). [Scope, attribution and third-party material](REUSE.md)

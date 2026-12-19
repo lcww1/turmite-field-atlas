@@ -4,3 +4,9 @@
 .run-films h3 { font: normal 1.65rem/1.2 var(--serif); }
 .run-films p { max-width: 66ch; margin: .6rem 0 1rem; }
 .run-films p a { color: var(--leaf); }
+
+.plate { display: flex; flex-direction: column; }
+.plate .card-caption { border: 0; }
+.plate > a:first-child { flex: 1; border-bottom: 1px solid var(--line); }
+.plate .plate-note { width: fit-content; padding: .45rem 0; font-size: .88rem; color: var(--leaf); }
+.plate .plate-note:hover, .plate .plate-note:focus-visible { text-decoration: underline; }

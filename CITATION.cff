@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+title: "Turmite Field Atlas"
+message: >-
+  Cite the atlas and the revision you used. Include the literal rule, starting
+  phase and evidence source where relevant. See REUSE.md for attribution and
+  third-party material.
+authors:
+  - family-names: Welsh
+    given-names: Liam
+abstract: >-
+  Illustrated studies of generalised Langton's ants, with measured trajectories, replays and experimental data.
+url: "https://lcww1.github.io/turmite-field-atlas/"
+repository-code: "https://github.com/lcww1/turmite-field-atlas"
+keywords:
+  - turmites
+  - Langton's ant
+  - cellular automata

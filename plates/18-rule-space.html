@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A map of 32,768 possible walks · Plate 18 · Turmite Field Atlas</title>
+<meta name="description" content="Each pixel is one sixteen-letter rule beginning with L, after exactly 100,000 steps. Its colour gives the number of distinct cells the ant has visited.">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/plates/18-rule-space.html">
+<link rel="stylesheet" href="../atlas.css"><link rel="stylesheet" href="reading.css">
+</head>
+<body><a class="skip" href="#main">Skip to plate</a>
+<header><div class="wrap bar"><a class="wordmark" href="../index.html">Turmite Field Atlas</a>
+<nav aria-label="Plates"><a rel="prev" href="17-joint-return-tests.html">← Plate 17</a> <a href="../index.html#plates">All plates</a> <a rel="next" href="19-nested-walks.html">Plate 19 →</a></nav></div></header>
+<main class="wrap" id="main">
+<p class="eyebrow">Plate 18 · RULE SPACE · BLANK-START SURVEY</p>
+<h1>A map of 32,768 possible walks</h1>
+<p class="intro">Each pixel is one sixteen-letter rule beginning with L, after exactly 100,000 steps. Its colour gives the number of distinct cells the ant has visited.</p>
+<figure><a href="18-rule-space.png"><img src="18-rule-space.png" width="2880" height="1980" alt="Plate 18 · A map of 32,768 possible walks"></a>
+<figcaption><a href="18-rule-space.png">Full-size plate (PNG)</a> <a href="../images/18-rule-space.png">Image panel (PNG)</a> <a href="../data/blank-start-100000.csv">Survey data (CSV)</a></figcaption></figure>
+
+<h2>Reading the image panel</h2>
+<p>Every L-first 16-letter word at 100,000 steps. Alternating bits following the first letter form column and row. Colour encodes visited count.</p>
+<p class="source">Source 18   ·   The 100,000-step survey of literal words and the LLRLLR prefix certificate. Axes encode rule letters.</p>
+<details><summary>Full plate text</summary><div class="transcript">TURMITE FIELD ATLAS
+RULE SPACE · BLANK-START SURVEY
+PLATE  18 / 36
+A map of 32,768 possible walks
+Each pixel is one sixteen-letter rule beginning with L, after exactly 100,000 steps. Its colour gives the number of distinct cells the ant has
+visited.
+ONE PIXEL PER LITERAL RULE
+LLRLLR
+27,780 cells in every walk
+1,024 suffixes · 1 footprint size
+LLRLLL
+368 to 24,001 cells
+1,024 suffixes · 861 footprint sizes
+TWO NEIGHBOURING PREFIXES
+4
+400
+1,500
+3,000
+4,500
+8,500
+22,000
+48,488
+The unbroken square has a dynamical explanation.
+The certified highway opening LLRLLR never reads a letter beyond its sixth. Every continuation follows the same trace. Changing that sixth letter to
+L produces the neighbouring mottled square.
+Alternate letters after the first L give the column and row. Read L as 0 and R as 1, with the earliest letters as the highest bits.
+See five walks on Plate 23  ›
+Source 18   ·   The 100,000-step survey of literal words and the LLRLLR prefix certificate. Axes encode rule letters.
+RULE SPACE   /   100,000 STEPS</div></details>
+</main>
+<footer><div class="wrap bar"><a href="../index.html#plates">Turmite Field Atlas · Gallery</a>
+<a href="../data/plate-catalogue.json">Captions and source fingerprints (JSON)</a></div></footer>
+</body></html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A single visit leaves a parity mark · Plate 15 · Turmite Field Atlas</title>
+<meta name="description" content="During the upper half of an LLRR tour, look at the cells read just before vertical moves. A read increments the stored symbol, flipping its low bit. A second read flips it back.">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/plates/15-parity-windows.html">
+<link rel="stylesheet" href="../atlas.css"><link rel="stylesheet" href="reading.css">
+</head>
+<body><a class="skip" href="#main">Skip to plate</a>
+<header><div class="wrap bar"><a class="wordmark" href="../index.html">Turmite Field Atlas</a>
+<nav aria-label="Plates"><a rel="prev" href="14-first-failed-triple.html">← Plate 14</a> <a href="../index.html#plates">All plates</a> <a rel="next" href="16-labelled-ports.html">Plate 16 →</a></nav></div></header>
+<main class="wrap" id="main">
+<p class="eyebrow">Plate 15 · LEAN · READING TWO BOARDS</p>
+<h1>A single visit leaves a parity mark</h1>
+<p class="intro">During the upper half of an LLRR tour, look at the cells read just before vertical moves. A read increments the stored symbol, flipping its low bit. A second read flips it back.</p>
+<figure><a href="15-parity-windows.png"><img src="15-parity-windows.png" width="2880" height="1980" alt="Plate 15 · A single visit leaves a parity mark"></a>
+<figcaption><a href="15-parity-windows.png">Full-size plate (PNG)</a> <a href="../images/15-parity-windows.png">Image panel (PNG)</a></figcaption></figure>
+<h2>Literal rules</h2><p class="words"><code>LLRR</code></p>
+<h2>Reading the image panel</h2>
+<p>Vertical-probe count at each sampled site of LLRR in the half-open physical interval [26,512, 26,608). Amber denotes one probe and teal with a dot denotes two.</p>
+<p class="source">Source 15   ·   WindowParity.unique_iff_changed. The 96 physical moves in the displayed interval were checked against the archived head trace.</p>
+<details><summary>Full plate text</summary><div class="transcript">TURMITE FIELD ATLAS
+LEAN · READING TWO BOARDS
+PLATE  15 / 36
+A single visit leaves a parity mark
+During the upper half of an LLRR tour, look at the cells read just before vertical moves. A read increments the stored symbol, flipping its low
+bit. A second read flips it back.
+OPENING LOW BIT
+step 26,512
+even  ·  0 or 2
+odd  ·  1 or 3
+CLOSING LOW BIT
+step 26,608
+even  ·  0 or 2
+odd  ·  1 or 3
+READS IN THE WINDOW
+48 vertical probes
+once  ·  18 cells
+twice  ·  15 cells
+18 cells flip once. 15 cells flip twice.
+Faint lines trace the head. Coloured cells mark the probes at vertical-move indices 16 through 63 of the 428-step tour from plate 12. Each such cell is
+read at most twice. Its parity differs between the two boards exactly when it was probed once. This criterion is proved for every living probe in the
+specified upper-half windows.
+The same criterion enters the finite tests at return 34,359,738,368. Their recurrence at arbitrarily late returns remains an open question.
+Source 15   ·   WindowParity.unique_iff_changed. The 96 physical moves in the displayed interval were checked against the archived head trace.
+BLANK START   /   NORTH UP</div></details>
+</main>
+<footer><div class="wrap bar"><a href="../index.html#plates">Turmite Field Atlas · Gallery</a>
+<a href="../data/plate-catalogue.json">Captions and source fingerprints (JSON)</a></div></footer>
+</body></html>
