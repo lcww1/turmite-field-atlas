@@ -9,7 +9,8 @@
 #include <vector>
 using namespace std;
 using U=uint64_t;
-void check(bool b){if(!b)throw runtime_error("invalid replay");}
+void requireReplay(bool b,int line){if(!b)throw runtime_error("invalid replay at line "+to_string(line));}
+#define check(test) requireReplay((test),__LINE__)
 struct Gap{
     U a=0,b=0; int x=0,y=0,c=0;
     void record(U l,U h,int i,int j,int ink){
@@ -48,6 +49,23 @@ size_t slot(int x,int y){
     check(x>=-32768&&x<32768&&y>=-32768&&y<32768);
     return U(x+32768)*65536+(y+32768);
 }
+// Short replays need only a few tiles and should run even under a small
+// address-space limit. For the large hunts prefer the original flat index.
+struct Board {
+    U* flat;
+    vector<U*> tiles;
+    explicit Board(U n):flat(n>(1ULL<<30)?(U*)calloc(U(1)<<32,sizeof(U)):nullptr),
+                        tiles(flat?0:(1<<20),nullptr) {}
+    U& operator[](U i) {
+        if(flat)return flat[i];
+        U x=i>>16,y=i&65535;
+        U*& tile=tiles[(x>>6)*1024+(y>>6)];
+        if(!tile)tile=new U[4096]();
+        return tile[(x&63)*64+(y&63)];
+    }
+    void clear(){free(flat);flat=nullptr;for(auto tile:tiles)delete[] tile;tiles.clear();}
+    ~Board(){clear();}
+};
 int main(int argc,char**argv){
     // word moves [seed t x y heading area [suffix-output]]
     check(argc==3||argc==9||argc==10);
@@ -62,7 +80,7 @@ int main(int argc,char**argv){
     Output out(emit?argv[9]:"");
     U suffix=(1ULL<<22)+128,cut=emit?n-suffix:n;
     check(!emit||n>suffix);
-    U *board=(U*)calloc(U(1)<<32,sizeof(U));check(board!=nullptr);
+    Board board(n);
     if(!seeded)board[slot(0,0)]=1;
     int dx[]={0,1,0,-1},dy[]={1,0,-1,0},turn[16]={},nextInk[16]={};
     for(int a=0;a<2*m;a++){
@@ -114,7 +132,7 @@ int main(int argc,char**argv){
         else{area+=!c;z=c;}
         if(emit)out.finish(z&15);
     }else if(!z)++area;
-    free(board);
+    board.clear();
     cout<<"end,"<<w<<','<<T<<','<<T+n<<','<<x<<','<<y<<','<<d<<','<<area<<','<<count
         <<','<<l<<','<<b<<','<<r<<','<<u;
     late.print(T);cout<<endl;
