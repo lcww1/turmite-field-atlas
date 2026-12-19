@@ -29,6 +29,13 @@
 <div class="controls">
 <label for="rule">Blank walk</label>
 <select id="rule"></select>
+<div id="options" hidden>
+<label for="trip-kind">LRL example</label>
+<select id="trip-kind">
+<option value="record">Widest trip before move 16,384</option>
+<option value="first">First trip reaching radius seven</option>
+</select>
+</div>
 <h2 id="headline"></h2>
 <p id="description"></p>
 <div class="key"><span>Departure cell</span><span>Farthest point</span></div>
@@ -43,7 +50,7 @@
 </div>
 </div>
 </div>
-<p class="detail">Each example maximises the radius among first returns with a nonzero read before move 16,384. Only the trip is drawn. North is up. The dashed square is centred on the departure cell. Its radius measures the larger of the horizontal and vertical distances.</p>
+<p class="detail">The default example for each walk maximises the radius among first returns with a nonzero read before move 16,384. For LRL you can also inspect the <a href="#LRL-first">first such return of radius seven</a>. Only the trip is drawn. North is up. The dashed square is centred on the departure cell. Its radius measures the larger of the horizontal and vertical distances.</p>
 </div>
 <noscript>See the <a href="../../../data/short-sweep/excursions/trips/trips.csv">trip coordinates and clocks</a> for all nine walks.</noscript>
 </section>
@@ -52,9 +59,9 @@
 <p>All nine walks leave a 7 × 7 square around a cell and return to read a nonzero colour there, infinitely often at distinct cells. The age bound below also holds infinitely often, possibly on different trips. These conclusions hold on any finite starting pattern.</p>
 <p id="bound"></p>
 <h3 id="rate">How often does LRL have to come back?</h3>
-<p>Every 280 consecutive moves from blank include a nonzero read after a trip of radius at least five. Every 105,850 include one of radius at least six. The earlier departure can predate the window. Select LRL and move the slider to count the radius-five examples in the preceding 280 moves of the full walk.</p>
-<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/induction">Check the time bounds</a> · <a href="https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction">Lean proof through radius four</a></p>
-<p>To prove unbounded ages, it would suffice to force trips beyond every radius. <a href="https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions">Lean proves this criterion</a>. The two time bounds use separate exhaustive computer searches. Whether one fixed cell is visited forever remains open for these nine blank starts.</p>
+<p>Every 280 consecutive moves from blank include a nonzero read after a trip of radius at least five. Every 105,850 include one of radius at least six. Every 3,636,021 include one of radius at least seven. LRLLRL inherits all three guarantees. The earlier departure can predate the window. Select LRL and move the slider to count the radius-five examples in the preceding 280 moves of the full walk.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/induction">Check the time bounds</a> · <a href="https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction">Lean proof through radius four</a></p>
+<p>To prove unbounded ages, it would suffice to force trips beyond every radius. <a href="https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions">Lean proves this criterion</a>. The three time bounds use external searches. For radius seven, a <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/induction/six">moving square and the turns at its boundary</a> bound the time between wide returns. Whether one fixed cell is visited forever remains open for these nine blank starts.</p>
 <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/excursions">Proofs and verification code</a> · <a id="register" href="https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds">Check a candidate period</a></p>
 </section>
 </div>

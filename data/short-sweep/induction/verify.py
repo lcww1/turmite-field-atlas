@@ -13,6 +13,8 @@ def check(name, *args):
     subprocess.run([sys.executable,"-B",root/name,*args],check=True)
 
 check("entrance/verify.py")
+check("six/verify.py")
+check("seven/verify.py")
 check("ages/certify.py")
 check("ages/quiet.py")
 check("graph/replay.py","--small")
@@ -28,5 +30,5 @@ with (root/"graph/quiet.csv").open() as stream:
 assert [(int(x[0]),int(x[3])) for x in tests]==list(enumerate((5,27,63,164,279)))
 with (root/"../excursions/bounds.csv").open() as stream:
     bound=next(r for r in csv.DictReader(stream) if r["rule"]=="LRL")
-assert [int(bound[k]) for k in ("radius","radius_slice","return_count","period_factor")]==[6,14,16,66]
+assert [int(bound[k]) for k in ("radius","radius_slice","return_count","period_factor")]==[7,16,16,66]
 print("Induction receipts and small checks passed")

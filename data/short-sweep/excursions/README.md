@@ -8,7 +8,7 @@ There is also an infinite sequence of nonzero reads at distinct cells whose ages
 
 | Rule | Age at least | Columns per age witness | Radius / columns per witness | Forced returns K | Period factor S | Diagonal span at least |
 |---|---:|---:|---:|---:|---:|---:|
-| LRL | 48 | 8 | 6 / 14 | 16 | 66 | 12 |
+| LRL | 48 | 8 | 7 / 16 | 16 | 66 | 12 |
 | LRR | 44 | 11 | 4 / 7 | 14 | 58 | 10 |
 | LRLL | 44 | 7 | 4 / 6 | 14 | 58 | 10 |
 | LRRR | 40 | 8 | 4 / 7 | 14 | 58 | 10 |
@@ -18,7 +18,7 @@ There is also an infinite sequence of nonzero reads at distinct cells whose ages
 | LRRLL | 36 | 9 | 4 / 6 | 14 | 58 | 10 |
 | LRRRL | 36 | 8 | 4 / 6 | 14 | 58 | 10 |
 
-For LRL the [last-entry search](../induction/) raises the radius from four in seven columns to six in fourteen columns. The two results both hold. It also gives a guarantee for every 105,850 consecutive blank-walk reads.
+For LRL the [boundary calculation](../induction/six/) forces radius at least seven within each fresh band of 16 columns and in every 3,636,021 moves from blank. The earlier [radius-six return in 14 columns or 105,850 moves](../induction/) and radius-four return in seven columns still hold.
 
 ## What the numbers mean
 

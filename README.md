@@ -1,6 +1,6 @@
 # Turmite Field Atlas
 
-[Induction on LRL return radius](data/short-sweep/induction/) proves that every 280 moves from blank include a nonzero read after a trip of radius at least five. The all-radius step remains open.
+[LRL returns](data/short-sweep/induction/six/) reach radius at least seven in every 3,636,021 moves from blank. [Inspect the first example](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first). The [next step](data/short-sweep/induction/seven/) requires at least 12 previously painted sites at every sufficiently distant last crossing.
 
 [How far before the next visit?](data/short-sweep/excursions/) Nine short rules force infinitely many returns after leaving a 7 × 7 square. [Inspect the path](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) at departure, peak and return.
 

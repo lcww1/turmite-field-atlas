@@ -4,8 +4,9 @@
     const fmt = n => n.toLocaleString("en-GB");
     const canvas = element("trip"), ctx = canvas.getContext("2d");
     const rule = element("rule"), timer = element("time");
-    const rows = async name => {
-        const response = await fetch("../../../data/short-sweep/excursions/" + name + ".csv");
+    const kind=element("trip-kind");
+    const rows = async (name, folder="excursions/") => {
+        const response = await fetch("../../../data/short-sweep/" + folder + name + ".csv");
         if (!response.ok) throw Error(response.status);
         const [fields, ...data] = (await response.text()).trim().split(/\r?\n/);
         const keys = fields.split(",");
@@ -14,7 +15,9 @@
             return Object.fromEntries(keys.map((k,i) => [k, isNaN(parts[i]) ? parts[i] : Number(parts[i])]));
         });
     };
-    const [trips,bounds] = await Promise.all([rows("trips/trips"),rows("bounds")]);
+    const [trips,bounds,early] = await Promise.all([
+        rows("trips/trips"),rows("bounds"),rows("first","induction/six/")
+    ]);
     for (const b of bounds) rule.add(new Option(b.rule,b.rule));
     let path, record, cumulative;
     const jumps = {depart:"departure",peak:"peak",finish:"return"};
@@ -54,7 +57,7 @@
         ctx.strokeStyle="#142b32";ctx.lineWidth=mark*.34;ctx.stroke();
         element("clock").textContent=fmt(t);
         element("position").textContent="Head at ("+x+", "+y+") · "+fmt(t-r.departure)+" moves since departure";
-        if (record.rule==="LRL") {
+        if (!element("window").hidden) {
             const first=t-280, count=cumulative[t]-cumulative[first];
             element("sample").textContent=fmt(count)+" qualifying reads from move "+fmt(first)+" through "+fmt(t-1)+
                 ". Each followed a trip of radius at least five.";
@@ -64,11 +67,13 @@
     function loadWord() {
         const w=rule.value;
         const b=bounds.find(row=>row.rule===w);
-        const r=record=trips.find(row=>row.rule===w && row.lo===0);
+        const first=w==="LRL" && kind.value==="first";
+        element("options").hidden=w!=="LRL";
+        const r=record=first ? early.find(row=>row.rule===w) : trips.find(row=>row.rule===w && row.lo===0);
         path=[];
         let x=0,y=0,d=0,previous;
         const board=new Map(), last=new Map();
-        element("window").hidden=w!=="LRL";
+        element("window").hidden=w!=="LRL" || first;
         cumulative=[0];
         for(let i=0;i<=r.return;i++) {
             const key=x+","+y, c=board.get(key)||0;
@@ -102,21 +107,31 @@
         element("description").textContent=w+" leaves ("+r.x+", "+r.y+") at move "+fmt(r.departure)+
             ", reaches a radius of "+r.radius+" cells, then returns at move "+fmt(r.return)+" to read colour "+r.colour+".";
         element("bound").textContent="For "+w+", infinitely many nonzero reads are at least "+b.age+
-            " moves old. Crossing each new band of "+b.age_slice+" columns forces one such read before the ant reaches the next band.";
+            " moves old. Crossing each new band of "+b.age_slice+" columns forces one such read before the ant reaches the next band. "+
+            "A separate guarantee forces a nonzero read after a trip of radius at least "+b.radius+
+            " in each fresh band of "+b.radius_slice+" columns.";
         element("register").href="https://lcww1.github.io/turmite-highway-atlas/open-problems.html?bound="+w+"#short-bounds";
         element("inspector").hidden=false;
         show();
     }
     function select() {
         const w=location.hash.slice(1);
+        kind.value=w==="LRL-first"?"first":"record";
         rule.value=bounds.some(row=>row.rule===w)?w:"LRL";
         loadWord();
     }
     for (const [id,key] of Object.entries(jumps))
         element(id).onclick=()=>{timer.value=record[key];show();};
     timer.addEventListener("input",show);
-    rule.onchange=()=>{history.replaceState(null,"","#"+rule.value);loadWord();};
-    window.addEventListener("hashchange",()=>{if(bounds.some(row=>row.rule===location.hash.slice(1)))select();});
+    rule.onchange=()=>{kind.value="record";history.replaceState(null,"","#"+rule.value);loadWord();};
+    kind.onchange=()=>{
+        history.replaceState(null,"",kind.value==="first"?"#LRL-first":"#LRL");
+        loadWord();
+    };
+    window.addEventListener("hashchange",()=>{if(location.hash==="#LRL-first" || bounds.some(row=>row.rule===location.hash.slice(1))) {
+            select();
+            element("inspector").scrollIntoView();
+        }});
     select();
 })().catch(error => {
     element("inspector").hidden=false;

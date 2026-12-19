@@ -1,8 +1,8 @@
 # How long can LRL avoid a wide return?
 
-**In every 280 consecutive moves from blank, at least one nonzero read follows a trip of radius at least five. In every 105,850 moves, at least one follows a trip of radius at least six.** These guarantees apply to LRLLRL too. The preceding departure can be earlier than the window. The site may change. The argument does not prove recurrence to the origin or unbounded memory ages.
+**In every 3,636,021 consecutive moves from blank, LRL reads a nonzero colour after a trip of radius at least seven.** This [boundary and moving-square result](six/) holds for LRLLRL too. The preceding departure can predate the window. [Inspect the first such trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first). The result leaves recurrence to a particular cell and unbounded ages open.
 
-[Lean criterion](https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction) · [Exact quiet windows](graph/QUIET.md) · [Radius-six proof](ages/QUIET.md) · [Inspect a blank trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL) · [Register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08)
+[Lean criterion](https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction) · [Exact quiet windows](graph/QUIET.md) · [Radius-six proof](ages/QUIET.md) · [Inspect a blank trip](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL) · [Register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08)
 
 At a departure, the ant reads the old colour, turns, advances the colour and takes one step. Between consecutive departures from a cell the elapsed moves give the age. The largest absolute change in either coordinate from that cell gives the radius. A read qualifies here only when the old colour is nonzero.
 
@@ -18,10 +18,11 @@ A window is **quiet at r** if each nonzero read is within radius r of every posi
 | 3 | 4 | 165 | Exact quiet maximum plus one |
 | 4 | 5 | 280 | Exact quiet maximum plus one |
 | 5 | 6 | 105,850 | Upper bound from induction on the window diameter |
+| 6 | 7 | 3,636,021 | [Parity at entry, boundary reversals and moving charges](six/) |
 
-Exact maxima allow an arbitrary initial pattern. Each has an [attaining finite seed](graph/quiet.py). The latest bound need not be sharp. For each threshold the first returns also occur arbitrarily late outside any fixed finite set of base cells. In a translating tail each fixed site is eventually left behind. In a non-translating walk the [general excursion theorem](https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/return-excursions) supplies that conclusion.
+Exact maxima allow an arbitrary initial pattern. Each has an [attaining finite seed](graph/quiet.py). The final two bounds need not be sharp. For each threshold the first returns also occur arbitrarily late outside any fixed finite set of base cells. In a translating tail each fixed site is eventually left behind. In a non-translating walk the [general excursion theorem](https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/return-excursions) supplies that conclusion.
 
-The [Lean checker](https://github.com/lcww1/turmite-lean/blob/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction/Search.lean) proves the last-entry method and verifies the barrier through r = 3. It gives infinitely many first returns of radius at least four. The time windows and the higher radii have separate mathematical arguments and executable checks outside Lean.
+The [Lean checker](https://github.com/lcww1/turmite-lean/blob/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction/Search.lean) proves the last-entry method and verifies the barrier through r = 3. It gives infinitely many first returns of radius at least four. The time windows and the higher radii have separate mathematical arguments and executable checks outside Lean.
 
 ## Why one entrance is enough
 
@@ -31,9 +32,11 @@ A uniform late radius bound would imply eventual translation. Take the last cros
 
 This last-entry test strengthens the [earlier fresh half-plane bound](../excursions/radius/). Crossing 14 new columns forces a radius-six read in those columns, even if the earlier excursion leaves the band. The older radius-four result in seven columns still holds.
 
+At r = 6 the [two checks](six/) restrict the initial colours by a conserved face parity. Lean proves that this restriction preserves the finite-seed test for all r. The external searches give maximum depth 15. The argument for a window starting anywhere needs one more step. Erase paint beyond distance six in the chosen direction at the start of the segment, where every first read has to be zero. This puts the initial parity defect behind the cut. A quiet interval now has diameter at most 22. [Counting turns at confirmed reversals](six/zigzag/) gives at most 2,640 shifts of the seven-by-seven square. [Summing charges while it moves](six/moving/) gives the duration bound.
+
 ## The open step
 
-A failure at the next radius would require a translating finite seed with no nonzero return beyond radius six and with **exactly** radius-six returns in every sufficiently late window of 105,850 reads. This is a necessary condition. A finite-seed counterexample would still need a reachability argument to settle the blank question.
+A hypothetical translating finite seed with all late nonzero returns bounded by seven must attain **exactly seven** in every sufficiently late window of 3,636,021 moves. At each sufficiently distant last entry it also needs [at least 12 previously painted sites in at least five rows and five columns](seven/). These necessary conditions leave the radius-seven cap open. A finite-seed counterexample would still need a reachability argument to settle the blank question.
 
 * [Moving squares](graph/) reduce the question at every radius to cycles with a check for future reads of discarded nonzero cells. At r = 4 all 17,433,922,005 states lead to just eight cycles. The one with nonzero drift [fails at read 64](graph/#why-the-apparent-116-move-translation-fails). The outer row and column describe exactly what must be restored on a reversal to invalidate a smaller-radius calculation.
 * [Ring crossings](graph/RINGS.md) bound the number of long trips from one centre that can be made without an old nonzero read at the intervening ring. [Signed edge sums](ages/) bound the age of a first return in terms of its radius at every scale.
@@ -42,4 +45,4 @@ A failure at the next radius would require a translating finite seed with no non
 
 ## Audit
 
-Run `python3 -B verify.py` from this directory for the quick checks. The component directories give full recomputation commands, including the expensive radius-five search and the independent graph enumeration. The two full entrance searches ran on the M5 Pro. The M2 and Ryzen also checked smaller cases. The Ryzen reproduced 63 selected radius-five subtrees under undefined-behaviour checks (job indices divisible by 67, plus 4095). The two Mac and Ryzen replays also agree on the diagonal tests. [Lean rebuild instructions](https://github.com/lcww1/turmite-lean/tree/65f63b42cd2a2a8880ad1e19f5f827fa7ec637d3/studies/radius-induction) include the source and axiom report.
+Run `python3 -B verify.py` from this directory for the quick checks. The component directories give full recomputation commands, including the expensive radius-five search and the independent graph enumeration. The two cap-six searches ran across the M2, M5 Pro and Ryzen. The two full cap-five entrance searches ran on the M5 Pro. The M2 and Ryzen also checked smaller cases. The Ryzen reproduced 63 selected radius-five subtrees under undefined-behaviour checks (job indices divisible by 67, plus 4095). The two Mac and Ryzen replays also agree on the diagonal tests. [Lean rebuild instructions](https://github.com/lcww1/turmite-lean/tree/2779a226f0f28e9bf6b8808dbb653abec9602576/studies/radius-induction) include the source and axiom report.

@@ -1,0 +1,3 @@
+rule,departure,peak,return,age,x,y,peak_x,peak_y,colour,radius,trace_sha256
+LRL,100,162,204,104,0,-2,1,5,2,7,f1e8254497a284ca94b9db4e955c34daefc9049e64be669cd10480ab0c1e06a3
+LRLLRL,100,162,204,104,0,-2,1,5,5,7,50266c4ef64256b12844388cb0d3b76c88a9324f932fbad4f9ebf090f573bd58

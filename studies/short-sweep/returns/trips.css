@@ -24,3 +24,7 @@
 #window {background:#e5ecdf;border-left:3px solid var(--leaf);padding:.8rem 1rem;font-size:.93rem;width:100%;box-sizing:border-box}
 #window p {margin:.2rem 0}
 #rate {font:normal 1.8rem/1.15 var(--serif);margin-top:2rem}
+
+#trip-kind {font-family:inherit;font-size:.94rem}
+#options {min-width:0;width:100%}
+@media(max-width:720px){#options {order:-2}}
