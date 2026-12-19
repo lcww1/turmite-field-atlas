@@ -13,6 +13,7 @@ Does a compact walk stay compact? At 100 billion moves the eight-letter rule `LR
 | Question | Experiment | Evidence |
 |---|---|---|
 | How often does a compact walk escape? | [Short-rule sweep](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) | [Original labels, stops and current classifications](data/short-sweep/current-evidence.md) |
+| Why did the walker take 34,188 extra moves? | [Three visits and a changed turn](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#mechanisms) | [Four studies and reproducible records](data/short-sweep/mechanisms/) · [Proofs](https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms) |
 | When does a good forecast break? | [Crossing-time predictions](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#decisions) | [Forecasts, controls and first failures](data/short-sweep/decisions/) |
 | What does a return to the origin look like? | [A mirrored LLRR lap](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) | [First-read clocks](data/llrr-mirrored-lap/) |
 | How does growth resume? | [300 trillion moves](https://lcww1.github.io/turmite-field-atlas/studies/300t/) | [Physical footprints and discovery bursts](data/300t/) |

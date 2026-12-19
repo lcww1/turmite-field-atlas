@@ -18,16 +18,16 @@
 </div></header>
 <main id="study">
   <div class="chapter-head"><div class="measure">
-    <p class="kicker">Field study · Words of length 1–8 · Updated 16 December 2026</p>
+    <p class="kicker">Field study · Words of length 1–8 · Updated 19 December 2026</p>
     <h1>What changed after<br> a billion moves?</h1>
     <p class="lede">At a billion moves, the ant following <code>LLRLRL</code> had explored almost two million cells in a compact patch. Just 76 million moves later, it entered a repeating path that takes it two cells west and two north every 220 moves.</p>
-    <nav aria-label="Study"><a href="#decisions">New comparisons ↓</a><a href="trillion/">One trillion →</a><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
+    <nav aria-label="Study"><a href="#mechanisms">New comparisons ↓</a><a href="trillion/">One trillion →</a><a href="#highways">Seven highways ↓</a><a href="#growth">Growth and shape</a><a href="#switches">Late switches</a><a href="#cycles">Starting colour</a></nav>
   </div></div>
   <div class="measure">
     <aside class="follow-up" aria-labelledby="new-sweep-link">
-      <div><h2 id="new-sweep-link">One rule can grow a triangle or follow a highway</h2>
-      <p>Starting colours decide which path the seven-letter rule <code>LLRLRRL</code> takes. A new proof explains the triangular path. The count for the original sweep remains 50 highways among 236 words.</p></div>
-      <a class="button dark" href="#decisions">See the new results <span aria-hidden="true">↓</span></a>
+      <div><h2 id="new-sweep-link">Why did the walk take 34,188 extra steps?</h2>
+      <p>Two visits changed the turn at column 135,608 in a longer rule. Follow the evidence, then compare six starting boards. The count for the original sweep remains 50 highways among 236 words.</p></div>
+      <a class="button dark" href="#mechanisms">See the new results <span aria-hidden="true">↓</span></a>
     </aside>
     <aside class="follow-up" aria-labelledby="new-results">
       <div><h2 id="new-results">The 50th highway began after 3.624 trillion moves</h2>
@@ -41,6 +41,17 @@
       <p><a href="two-trillion/#entry">Highway entry</a> · <a href="two-trillion/#families">Starting colours</a> · <a href="two-trillion/#square">Expanding squares</a> · <a href="#lookup">Look up a word</a></p></div>
       <a class="button dark" href="two-trillion/">Explore two trillion moves <span aria-hidden="true">→</span></a>
     </aside>
+    <section id="mechanisms" aria-labelledby="mechanism-title">
+      <p class="kicker">Four follow-up studies · 18 December 2026</p>
+      <h2 id="mechanism-title">Why the forecast broke</h2>
+      <p>Each time the walker leaves a cell, it advances that cell’s colour. In the crossing used for comparison, the walker changed one cell twice. In the later crossing those visits landed 49,152 rows apart. On returning, the walker turned north instead of south.</p>
+      <figure><a href="https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#crossing"><img src="../../data/short-sweep/mechanisms/columns/break.png" alt="The third departure reads colour 6 on one path and 5 on the other. The resulting excursion contains a 98,304-step descent." width="2080" height="960"></a>
+      <figcaption>One move became a 132,493-step excursion. The reconstruction accounts for all 34,188 moves beyond the shorter prediction. <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#crossing">Step through the three reads</a> or <a href="#decisions">review the original forecast</a>.</figcaption></figure>
+      <p><a href="https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#memory">How far back must a walker look?</a> Changing the starting colours of one rule can make the necessary history stay bounded, grow like the square root of time or grow in proportion to time.</p>
+      <p><a href="https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#discovery">The blank LLRR walk</a> now has 16,777,215 checked gaps between discoveries. The <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#edges">two open 21-letter walks</a> reached eight billion moves each. Their last 1,024 reads before selected edge arrivals follow a parity rule in the observations.</p>
+      <p><a href="https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html#entrance">56 prepared highway entrances</a> leave four important cells blank. They still use paint elsewhere. These experiments leave the original short-rule classifications unchanged.</p>
+      <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/06a4f642a058911fde0a5d2a0a92a03bbcd33b63/data/short-sweep/mechanisms">Research guide and data</a> · <a href="https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms">Lean proofs and assumptions</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-mechanisms-20261218">Download with checksum</a></p>
+    </section>
     <section id="decisions" aria-labelledby="decision-title">
       <p class="kicker">Following the sweep · 17 December 2026</p>
       <h2 id="decision-title">What can we predict before the walker arrives?</h2>
@@ -48,7 +59,7 @@
       <figure><a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#timing"><img src="../../data/short-sweep/decisions/breaktest/output/break.png" alt="Timing errors across the follow-up, including the first failure of both duration choices at column 135,608." width="1812" height="1203" loading="lazy"></a>
       <figcaption>The walker reached column 138,000 on move 189,374,153,779. The formula for the number of sites visited still held. <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#timing">Try both forecasts in the Highway Atlas</a>.</figcaption></figure>
       <p>The original sweep still has 50 verified highways among 236 short words. A separate experiment with 304 longer words started from blank and found 265 highways, 37 verified expansions and two open cases. <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#memory">A Lean theorem</a> connects highways to a finite window of earlier reads. <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-switches.html">Change the last turn that uses a spare colour</a> to see how a repeating path can give way to expansion.</p>
-      <p>For <code>LLRR</code> the audit now reaches <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#discovery">250 billion moves</a>. In the single-right family, <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#single">five further blank-start proofs</a> leave 26 unresolved lengths below 65. The long-run LLRR bound and the first-exception claim both remain open.</p>
+      <p>For <code>LLRR</code> the 17 December audit reached <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#discovery">250 billion moves</a>. In the single-right family, <a href="https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#single">five further blank-start proofs</a> leave 26 unresolved lengths below 65. The long-run LLRR bound and the first-exception claim both remain open.</p>
       <p><a href="https://github.com/lcww1/turmite-field-atlas/tree/aba673f8d781bb1646cca7c53b756be6e2bac657/data/short-sweep/decisions">Tables, source and verification</a> · <a href="https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions">Formal results</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-decisions-20261217">Offline package and SHA-256</a> · <a href="#advance">Previous study</a></p>
     </section>
 

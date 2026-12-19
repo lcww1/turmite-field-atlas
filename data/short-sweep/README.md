@@ -2,6 +2,10 @@
 
 [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Search by word or cycle](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Download the summary](rules.csv)
 
+**[Why the forecast broke · 18 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#mechanisms)**. Two visits to one cell became visits to cells 49,152 rows apart. The following turn changed. The [reconstruction](mechanisms/columns/) accounts for all 34,188 extra moves. Compare the [six prepared walks](mechanisms/memory/), [LLRR through 16,777,215 gaps](mechanisms/gaps/) and [56 prepared entrances](mechanisms/entrance/).
+
+[Interactive comparison](https://lcww1.github.io/turmite-highway-atlas/sweep-mechanisms.html) · [Evidence](mechanisms/) · [Lean proofs](https://github.com/lcww1/turmite-lean/tree/4b8b8e7e96eda1ac42ea5b54a083e0713ddb1173/studies/short-sweep/mechanisms) · [Download and checksum](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-mechanisms-20261218)
+
 **[Predicting crossings and choosing a highway · 17 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#decisions)**. A 19-letter walk matched 17,710 exact time predictions, then exposed the limits of the forecast. In a separate panel of 304 blank starts, 265 reached highways and 37 have verified expanding schedules. The two remaining starts are open. These longer words are outside the 236-word survey.
 
 [Explore the clock](https://lcww1.github.io/turmite-highway-atlas/sweep-decisions.html#timing) · [Compare 265 switches](https://lcww1.github.io/turmite-highway-atlas/sweep-switches.html) · [Evidence and reproduction](decisions/) · [Lean proofs](https://github.com/lcww1/turmite-lean/tree/b540e60e23b4f4d7cb036508c5cb5b643829d8e8/studies/short-sweep/decisions) · [Download and checksums](https://github.com/lcww1/turmite-field-atlas/releases/tag/sweep-decisions-20261217)
