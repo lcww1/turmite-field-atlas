@@ -55,7 +55,7 @@ The [local offset tests](pressure/) additionally constrain which columns supply 
 
 ## Verification and limits
 
-The [Lean proofs](https://github.com/lcww1/turmite-lean/tree/964bc27b2e70287212ce7acc43303e9db2afc887/studies/radius-induction/#replacement-between-last-crossings) check the balance, seven-gap turnover, pair of peaks, prefix feasibility and the conversion to a period rate and finite replacement window. They take the relevant bounds as premises. The finite search, its coverage, the specific constants and the applications to translating paths are external arguments. No physical walk has been constructed at these limits.
+The [Lean proofs](https://github.com/lcww1/turmite-lean/tree/7b2d756185a95b2b72863dd92c2e37f815b11ba5/studies/radius-induction/#replacement-between-last-crossings) check the balance, seven-gap turnover, pair of peaks, prefix feasibility and the conversion to a period rate and finite replacement window. They take the relevant bounds as premises. The finite search, its coverage, the specific constants and the applications to translating paths are external arguments. No physical walk has been constructed at these limits.
 
 Use Python 3 and a C++17 compiler. The default checks hashes, receipts, controls and selected jobs. The second command reruns both complete turnover searches. Run the other two to verify the additional studies.
 
@@ -64,4 +64,4 @@ Use Python 3 and a C++17 compiler. The default checks hashes, receipts, controls
     python3 -B pressure/verify.py --full
     python3 -B slab/verify.py --full --jobs 4
 
-The outstanding question is whether **one history of actual LRL colours** can sustain the required rate and placement of writes indefinitely. The [current ceilings](upper/) still allow combinations of short and long lifetimes that meet the required rate.
+The outstanding question is whether **one history of actual LRL colours** can sustain the required rate and placement of writes indefinitely. The [one- and two-entrance counts](upper/short/) force at least 59D/13 combined at constant stock 16. The [current ceilings](upper/) still allow combinations of short and long lifetimes that meet the required rate.

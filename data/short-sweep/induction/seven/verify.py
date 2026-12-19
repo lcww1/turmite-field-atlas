@@ -112,7 +112,7 @@ def main():
     with (HERE/"requirements.csv").open() as stream:
         next(stream)
         data, = csv.reader(stream)
-    assert data == "LRL,7,16,6,5,832,10,11,20,82,881,300,13,7,366,8,27,23,5,6,14,44,29,16,9".split(",")
+    assert data == "LRL,7,16,6,5,832,10,11,20,82,881,300,13,7,366,8,27,23,5,6,14,42,29,16,9,9,12,12,13,4,3,1,59,31,24".split(",")
     for case in ("quota14","columns","moments","clock","entries",
                  "renewal","renewal/pressure","renewal/slab","renewal/upper"):
         flags = ["--full"] if args.full else []
