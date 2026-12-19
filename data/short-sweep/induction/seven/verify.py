@@ -112,11 +112,11 @@ def main():
     with (HERE/"requirements.csv").open() as stream:
         next(stream)
         data, = csv.reader(stream)
-    assert data == "LRL,7,15,6,5,832,10,11,20,82,881,300,13,7,379,8,27,23".split(",")
+    assert data == "LRL,7,16,6,5,832,10,11,20,82,881,300,13,7,366,8,27,23,5,6,14,44,29,16,9".split(",")
     for case in ("quota14","columns","moments","clock","entries",
-                 "renewal","renewal/pressure","renewal/slab"):
+                 "renewal","renewal/pressure","renewal/slab","renewal/upper"):
         flags = ["--full"] if args.full else []
-        if args.parallel and case in ("quota14","columns","moments","renewal","renewal/slab"):
+        if args.parallel and case in ("quota14","columns","moments","renewal","renewal/slab","renewal/upper"):
             flags += ["--jobs","2"]
         subprocess.run([sys.executable,"-B","verify.py",*flags],cwd=HERE/case,check=True)
     for name in ("prefix.py","check.py"):

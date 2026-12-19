@@ -1,6 +1,6 @@
-# Can successive LRL crossings keep supplying fifteen sites?
+# How often must LRL replace active sites?
 
-**Still open.** A walk that maintains exactly fifteen active sites cannot get by replacing seven or fewer at each crossing. In every **13 consecutive gaps** at least one must replace **eight or more**. This rules out carrying eight writes intact at every transition, even if their identities change. The argument allows the walk to renew more sites, or to maintain a larger active set.
+**Still open.** An [independent extension of the stock test](upper/stock/) now excludes the fifteen-site configuration. At least sixteen active sites are needed. The argument below gives the minimum replacement rate. [The upper bounds](upper/) show that writes lasting five or more entrances cannot supply that rate on their own.
 
 These are necessary conditions for a finite-seed LRL walk whose sufficiently late nonzero reads all have return radius at most seven. Radius means the greatest maximum-norm distance from the site between consecutive departures there. The [earlier argument](../) forces a translating tail. Rotate a direction of greatest drift to the east and let D > 0 be the advance per period P. For a power such as LRLLRL apply the tests to colours reduced modulo three. All counts below concern the projected walk.
 
@@ -18,7 +18,7 @@ Untouched sites keep their paint and have the same future visits at both ends. A
 
     Sᵢ₊₁ = Sᵢ − Cᵢ + Bᵢ.
 
-By [the earlier tests](../), 15 ≤ Sᵢ ≤ 56. Active sites occupy offsets 0 through 6, with at most eight per column by the pairwise diameter bound. Every active site at tᵢ₊₇ was written during those seven gaps. Otherwise its return trip would include the point in column i−1 just before tᵢ, at least eight columns away. The same observation forces all sites active at tᵢ to be used within those seven gaps.
+By [the earlier tests](../), 16 ≤ Sᵢ ≤ 56. Active sites occupy offsets 0 through 6, with at most eight per column by the pairwise diameter bound. Every active site at tᵢ₊₇ was written during those seven gaps. Otherwise its return trip would include the point in column i−1 just before tᵢ, at least eight columns away. The same observation forces all sites active at tᵢ to be used within those seven gaps.
 
 ## A bound starting at every last entrance
 
@@ -43,8 +43,8 @@ For the sharper bound, recheck the **134 jobs** reaching offset 18 or beyond. Wi
 
 ## From consumption to replacement
 
-* **Exactly fifteen.** For any 13 consecutive gaps starting and ending each gap with 15 active sites, Bᵢ = Cᵢ throughout. Some gap supplies at least eight, so at most seven earlier writes survive it untouched. The eight-supply conclusion holds at any constant stock size. Even a starting stock of 15 alone suffices for the eight-supply conclusion, since the final stock cannot be smaller.
-* **Varying stock.** Any run in which every Bᵢ ≤ 7 loses at least one active site per successive over-budget block of length at most 13. After the first seven gaps the stock is at most 49, since every remaining active write was supplied within those gaps. This gives an eight-supply gap in every 462 gaps. The [local column argument](pressure/) shortens this to **379 gaps**. At least one of the first two gaps reaches offset six. At most 36 sites survive that gap untouched. With at most seven supplies, the next stock is at most 43. A further 29 blocks of at most 13 gaps would bring it below 15.
+* **Constant stock.** If the stock is constant throughout 13 consecutive gaps, Bᵢ = Cᵢ. Some gap supplies at least eight, so at stock 16 at most eight earlier writes survive it untouched. Even a starting stock of 16 alone suffices for the eight-supply conclusion, since the final stock cannot be smaller.
+* **Varying stock.** Any run in which every Bᵢ ≤ 7 loses at least one active site per successive over-budget block of length at most 13. The [local column argument](pressure/) forces an eight-supply gap in every **366 gaps**. At least one of the first two gaps reaches offset six. At most 36 sites survive that gap untouched. With at most seven supplies, the next stock is at most 43. A further 28 blocks of at most 13 gaps would bring it below 16.
 * **Mean over a period.** The counts repeat after D gaps. The last entrances translate by the period displacement once the cuts lie beyond the transient. At a late first contact the previous departure, if any, is determined by the repeating path. For a given phase only finitely many earlier period offsets can reach its cell because of the nonzero drift. The transient paint is eventually behind the cut. The old colour is then fixed by the number of preceding departures modulo three. Thus C repeats, and so does S by matching the finite set of sites used after each entrance. The balance equation gives ΣB = ΣC over a period. Rotate the periodic C sequence at a maximum of the centred cumulative sum. Every prefix there has average at most the period mean, while one such prefix costs at least 7n+1. Hence
 
       13 Σ Bᵢ = 13 Σ Cᵢ ≥ 92 D.
@@ -55,7 +55,7 @@ The [local offset tests](pressure/) additionally constrain which columns supply 
 
 ## Verification and limits
 
-The [Lean proofs](https://github.com/lcww1/turmite-lean/tree/1a33ff211901aa6b1bfc1f7285fb1ea393d6cc51/studies/radius-induction/#replacement-between-last-crossings) check the balance, seven-gap turnover, pair of peaks, prefix feasibility and the conversion to a period rate and finite replacement window. They take the relevant bounds as premises. The finite search, its coverage, the specific constants and the applications to translating paths are external arguments. No physical walk has been constructed at these limits.
+The [Lean proofs](https://github.com/lcww1/turmite-lean/tree/964bc27b2e70287212ce7acc43303e9db2afc887/studies/radius-induction/#replacement-between-last-crossings) check the balance, seven-gap turnover, pair of peaks, prefix feasibility and the conversion to a period rate and finite replacement window. They take the relevant bounds as premises. The finite search, its coverage, the specific constants and the applications to translating paths are external arguments. No physical walk has been constructed at these limits.
 
 Use Python 3 and a C++17 compiler. The default checks hashes, receipts, controls and selected jobs. The second command reruns both complete turnover searches. Run the other two to verify the additional studies.
 
@@ -64,4 +64,4 @@ Use Python 3 and a C++17 compiler. The default checks hashes, receipts, controls
     python3 -B pressure/verify.py --full
     python3 -B slab/verify.py --full --jobs 4
 
-The outstanding question is whether **one history of actual LRL colours** can sustain the required rate and placement of writes indefinitely. Neither the count of active sites nor the new lower bound on their turnover supplies an upper bound on what that history can write.
+The outstanding question is whether **one history of actual LRL colours** can sustain the required rate and placement of writes indefinitely. The [current ceilings](upper/) still allow combinations of short and long lifetimes that meet the required rate.
