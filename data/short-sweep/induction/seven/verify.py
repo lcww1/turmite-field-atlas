@@ -2,6 +2,8 @@
 """Check the support covers, receipts and, optionally, both complete searches."""
 import argparse
 import csv
+import sys
+from hashlib import sha256
 from concurrent.futures import ThreadPoolExecutor
 from itertools import combinations
 from pathlib import Path
@@ -101,6 +103,25 @@ def main():
             jobs = [pool.submit(rebuild, name, args, cases, temp) for name in ('columns', 'epochs')]
             for job in jobs:
                 job.result()
+
+
+    for line in (HERE/"SHA256SUMS").read_text().splitlines():
+        digest, name = line.split()
+        if sha256((HERE/name).read_bytes()).hexdigest()!=digest:
+            raise ValueError(f"changed receipt or checker {name}")
+    with (HERE/"requirements.csv").open() as stream:
+        next(stream)
+        data, = csv.reader(stream)
+    assert data == "LRL,7,15,6,5,832,10,11,19,78,801,220".split(",")
+    for case in ("quota14","columns","moments","clock","entries"):
+        flags = ["--full"] if args.full else []
+        if args.parallel and case in ("quota14","columns","moments"):
+            flags += ["--jobs","2"]
+        subprocess.run([sys.executable,"-B","verify.py",*flags],cwd=HERE/case,check=True)
+    for name in ("prefix.py","check.py"):
+        subprocess.run([sys.executable,"-B",name],cwd=HERE/"columns/collar",check=True)
+    witness = HERE/"columns/witness"
+    assert subprocess.check_output([sys.executable,"-B","replay.py"],cwd=witness)==(witness/"results.csv").read_bytes()
 
 
 if __name__ == '__main__':

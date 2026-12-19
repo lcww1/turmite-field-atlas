@@ -1,0 +1,2 @@
+rule,assumed_late_cap,last_entry_sites,columns,rows,window,old_sites,exact_radius_intervals,fresh_entries,period_factor,offset,density_divisor
+LRL,7,15,6,5,832,10,11,19,78,801,220

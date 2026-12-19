@@ -4,7 +4,7 @@ The middle columns reproduce the original [physical stops](rules.csv). Follow a 
 
 For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.
 
-[Induction on LRL return radius](induction/) forces radius at least seven in every 3,636,021 moves. [Boundary proof and receipts](induction/six/).
+[Induction on LRL return radius](induction/) forces radius at least seven in every 3,636,021 moves. [Boundary proof](induction/six/) · [What a cap of seven would require](induction/seven/).
 
 [First returns](excursions/) give age and width bounds that hold at arbitrarily late times.
 

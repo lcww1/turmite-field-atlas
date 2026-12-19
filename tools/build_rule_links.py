@@ -19,7 +19,7 @@ def index():
              "Follow a literal rule to see its current Highway Atlas classification. "
              "The link preserves the starting phase. A compact finish leaves later behaviour open.", "",
              "For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.", "",
-             "[Induction on LRL return radius](induction/) forces radius at least seven in every 3,636,021 moves. [Boundary proof and receipts](induction/six/).", "",
+             "[Induction on LRL return radius](induction/) forces radius at least seven in every 3,636,021 moves. [Boundary proof](induction/six/) · [What a cap of seven would require](induction/seven/).", "",
              "[First returns](excursions/) give age and width bounds that hold at arbitrarily late times.", "",
              "[Short powers and onset bounds](short-powers/) extend the four deep hunts and compare five slow phases.", "",
              "[Five subsequent exclusions](exclusions/) include a late column sweeper and four expanding walks.", "",
