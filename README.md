@@ -36,3 +36,7 @@ The first check covers the survey records and physical comparisons at C and P. T
 ## Follow a result
 
 This repository holds observations, dated cohorts and experiment files. An endpoint describes a particular run. The [Highway Atlas](https://github.com/lcww1/turmite-highway-atlas) maintains the current ledger of blank-start highways, exclusions and open cases. [TurmiteLean](https://github.com/lcww1/turmite-lean) indexes formal results and their precise assumptions. The [late-escape theorem](https://github.com/lcww1/turmite-lean/tree/311e11f12348f532ba13474dce2472d72ba96df5/studies/short-sweep/exit) takes the measured entrance as a hypothesis.
+
+## Licence and reuse
+
+Liam Welsh’s original code and Lean proofs use the [MIT licence](LICENSE). His original research text, figures and datasets use [CC BY 4.0](LICENSES/CC-BY-4.0.txt). [Scope, attribution and third-party material](REUSE.md)
