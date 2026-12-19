@@ -19,6 +19,8 @@ def index():
              "Follow a literal rule to see its current Highway Atlas classification. "
              "The link preserves the starting phase. A compact finish leaves later behaviour open.", "",
              "For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.", "",
+             "The [open-problem register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) "
+             "keeps the original unresolved cohort and the four repeated spellings omitted from this sweep.", "",
              "| Literal rule | Original label | Moves at stop |",
              "|---|---|---:|"]
     for r in sorted(rules, key=lambda z: (len(z["rule"]), z["rule"])):

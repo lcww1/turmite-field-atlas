@@ -8,6 +8,8 @@ Does a compact walk stay compact? At 100 billion moves the eight-letter rule `LR
 
 ## Explore by question
 
+[Browse the unresolved short rules](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) with their original observations and later physical stops. The [two open 21-letter walks](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-06) belong to a separate study.
+
 | Question | Experiment | Evidence |
 |---|---|---|
 | How often does a compact walk escape? | [Short-rule sweep](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) | [Original labels, stops and current classifications](data/short-sweep/current-evidence.md) |

@@ -4,6 +4,8 @@ The middle columns reproduce the original [physical stops](rules.csv). Follow a 
 
 For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.
 
+The [open-problem register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) keeps the original unresolved cohort and the four repeated spellings omitted from this sweep.
+
 | Literal rule | Original label | Moves at stop |
 |---|---|---:|
 | [L](https://lcww1.github.io/turmite-highway-atlas/coverage.html#L) | confined | 1,000,000 |
