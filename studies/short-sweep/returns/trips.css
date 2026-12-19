@@ -1,0 +1,22 @@
+.chapter-head {padding-block:clamp(25px,4vw,52px)}
+.chapter-head h1 {font-size:clamp(2.8rem,5vw,4.8rem)}
+.panel {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);gap:clamp(1rem,4vw,4rem);align-items:center}
+.plate-frame {background:#fffdf6;border:1px solid var(--line);padding:4px}
+#trip {display:block;width:100%;aspect-ratio:1;height:auto}
+.controls label {display:block;font-weight:600;color:var(--leaf)}
+.controls select,.marks button {background:#fffdf6;color:var(--ink);padding:.55rem .65rem;font:inherit;border:1px solid #93a69c;border-radius:4px;cursor:pointer}
+.controls select {width:100%;margin:.35rem 0 1.2rem;font-family:ui-monospace,monospace}
+.controls h2 {font-size:clamp(2.1rem,4vw,3.2rem)}
+.measure section p {margin:1rem 0;max-width:75ch}
+.measure section a {color:var(--leaf)}
+.measure .detail {font-size:.96rem;color:#445962}
+.key {display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;font-size:.86rem}
+.key span::before {content:"";display:inline-block;width:10px;height:10px;margin-right:.4rem;background:#ac3d19;border-radius:50%}
+.key span+span::before {border-radius:0;background:#142b32;transform:rotate(45deg)}
+#time {display:block;margin:.7rem 0;width:100%;accent-color:var(--leaf)}
+#clock {float:right;font-variant-numeric:tabular-nums}
+.marks {display:flex;gap:.3rem}
+.marks button {flex:1;font-size:.9rem}
+.marks button:hover, .marks button[aria-pressed=true] {background:var(--leaf);color:white}
+#position {font-size:.9rem;font-variant-numeric:tabular-nums;min-height:2.6em}
+@media(max-width:720px){.panel{display:flex;flex-direction:column}.controls,.plate-frame{width:100%}.controls{display:contents}.controls label[for=rule]{order:-3}.controls select{order:-2;margin:0}.controls h2{order:-1}.panel p,.panel .key{margin:0}.plate-frame{max-width:24rem}}

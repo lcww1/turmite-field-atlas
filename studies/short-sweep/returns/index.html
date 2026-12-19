@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How far before the next visit? · Turmite Field Atlas</title>
+<link rel="stylesheet" href="../../../atlas.css">
+<link rel="stylesheet" href="../../300t/chapter.css">
+<link rel="stylesheet" href="trips.css">
+<script defer src="trips.js"></script>
+</head>
+<body>
+<a class="skip" href="#study">Skip to the study</a>
+<header><div class="wrap bar">
+<a class="wordmark" href="../../../">Turmite Field Atlas</a>
+<nav aria-label="Atlas"><a href="../">Short sweep</a><a href="#limits">Proofs</a><a href="../../../data/short-sweep/excursions/trips/trips.csv">Data</a></nav>
+</div></header>
+<main id="study">
+<div class="chapter-head"><div class="measure">
+<p class="kicker">Field study · Nine short rules</p>
+<h1>How far before the next visit?</h1>
+<p class="lede">An ant leaves a cell and eventually comes back to read its colour. The time away measures the age of that memory. The farthest point on the trip tells us how much ground the ant had to cover to use it again.</p>
+</div></div>
+<div class="measure">
+<section aria-label="First returns">
+<div id="inspector" hidden>
+<div class="panel">
+<div class="plate-frame"><canvas id="trip" role="img" aria-describedby="description"></canvas></div>
+<div class="controls">
+<label for="rule">Blank walk</label>
+<select id="rule"></select>
+<h2 id="headline"></h2>
+<p id="description"></p>
+<div class="key"><span>Departure cell</span><span>Farthest point</span></div>
+<label for="time">Move <output id="clock" for="time"></output></label>
+<input type="range" id="time">
+<div class="marks"><button id="depart">Departure</button><button id="peak">Peak</button><button id="finish">Return</button></div>
+<p id="position"></p>
+</div>
+</div>
+<p class="detail">Each example maximises the radius among first returns with a nonzero read before move 16,384. Only the trip is drawn. North is up. The dashed square is centred on the departure cell. Its radius measures the larger of the horizontal and vertical distances.</p>
+</div>
+<noscript>See the <a href="../../../data/short-sweep/excursions/trips/trips.csv">trip coordinates and clocks</a> for all nine walks.</noscript>
+</section>
+<section id="limits">
+<h2>What keeps happening?</h2>
+<p>All nine walks leave a 7 × 7 square around a cell and return to read a nonzero colour there, infinitely often at distinct cells. The age bound below also holds infinitely often, possibly on different trips. These conclusions hold on any finite starting pattern.</p>
+<p id="bound"></p>
+<p>To prove unbounded ages, it would suffice to force trips beyond every radius. <a href="https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions">Lean proves this criterion</a>. The fixed bounds use separate exhaustive computer searches. Whether one fixed cell is visited forever remains open for these nine blank starts.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/data/short-sweep/excursions">Proofs and verification code</a> · <a id="register" href="https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-bounds">Check a candidate period</a></p>
+</section>
+</div>
+</main>
+<footer><div class="wrap bar"><a class="wordmark" href="../../../">Turmite Field Atlas</a><a href="../">Return to the short sweep</a></div></footer>
+</body>
+</html>

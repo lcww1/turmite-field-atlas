@@ -1,0 +1,6 @@
+word,phase,ordinary,terminal,min_column,predecessor_transfers_if_min,predecessor_tests_if_min,moves_per_unit
+LLLRR,0,949,176,36,15,40,38
+LLRRL,1,548,138,22,9,24,23
+LRRLL,2,246,84,10,1,,10
+LLRRR,3,69,31,6,1,,6
+LRRRL,4,69,32,4,1,,4

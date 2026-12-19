@@ -4,6 +4,8 @@ The middle columns reproduce the original [physical stops](rules.csv). Follow a 
 
 For example, [LRRLRLLR](replication/exit/) entered a highway after the original study ended.
 
+[First returns](excursions/) give age and width bounds that hold at arbitrarily late times.
+
 [Short powers and onset bounds](short-powers/) extend the four deep hunts and compare five slow phases.
 
 [Five subsequent exclusions](exclusions/) include a late column sweeper and four expanding walks.

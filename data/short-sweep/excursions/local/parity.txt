@@ -1,0 +1,2 @@
+Vulkan discrete GPU AMD Radeon RX 6700 XT (RADV NAVI22)
+Exact CPU/GPU comparisons 145090978, mismatches 0

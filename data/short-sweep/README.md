@@ -1,5 +1,7 @@
 # The short-rule sweep
 
+[How far before the next visit?](excursions/) Nine short rules force infinitely many returns after leaving a 7 × 7 square. [Inspect the path](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) at departure, peak and return.
+
 [How late could a short highway begin?](short-powers/) Four compact walks now have exact period tests at trillion-move checkpoints. Lean checks a smaller bound from blank on those four roots, their literal powers and five slow phases. All remain open.
 
 **[Five exclusions · 19 December 2026](exclusions/)**. Lean proves three expanding square walks and a widening westward strip from blank. Three independent runs establish the late entrance for `LRLRRR`, followed by a Lean continuation proof. The observations below describe the earlier sweep.

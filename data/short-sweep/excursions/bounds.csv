@@ -1,0 +1,10 @@
+rule,age,age_slice,radius,radius_slice,return_count,period_factor,axis_span,diagonal_span
+LRL,48,8,4,7,14,58,6,12
+LRR,44,11,4,7,14,58,6,10
+LRLL,44,7,4,6,14,58,6,10
+LRRR,40,8,4,7,14,58,6,10
+LLLRR,36,6,4,6,26,106,6,10
+LLRRL,36,6,4,6,21,86,6,10
+LLRRR,36,7,4,7,18,74,6,10
+LRRLL,36,9,4,6,14,58,6,10
+LRRRL,36,8,4,6,14,58,6,10
