@@ -1,6 +1,6 @@
 # Turmite Field Atlas
 
-[LRL returns](data/short-sweep/induction/six/) reach radius at least seven in every 3,636,021 moves from blank. [Inspect the first example](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first). A [cap of seven](data/short-sweep/induction/seven/) would require 15 earlier writes in at least six columns and five rows at every distant last entry. It would also require at least 78 moves per column of net drift.
+[LRL returns](data/short-sweep/induction/six/) reach radius at least seven in every 3,636,021 moves from blank. [Inspect the first example](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/#LRL-first). A [cap of seven](data/short-sweep/induction/seven/) would require 15 earlier writes in at least six columns and five rows at every distant last entry. The [replacement test](data/short-sweep/induction/seven/renewal/) forces an average of at least 92 useful new writes per 13 columns, and at least 82 moves per column of net drift. Whether one walk can sustain this remains open.
 
 [How far before the next visit?](data/short-sweep/excursions/) Nine short rules force infinitely many returns after leaving a 7 × 7 square. [Inspect the path](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) at departure, peak and return.
 

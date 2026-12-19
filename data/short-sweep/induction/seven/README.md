@@ -2,28 +2,31 @@
 
 **Open.** The [radius-six exclusion](../six/) forces radius at least seven. Excluding a cap of seven would require radius at least eight arbitrarily late. The new computations rule out several ways of maintaining the cap. They leave a class of slower, densely overlapping trajectories.
 
-Suppose that from some point on, every return to a cell that reads a nonzero colour has radius at most seven. The [memory criterion](https://github.com/lcww1/turmite-lean/tree/2857473da3ec147cc7ac5dfd15cba69a73f9355a/studies/radius-induction/) then forces a translating tail. Take the direction of greatest drift as east. Write P for its period and D for its advance in columns. These conclusions also hold for LRLLRL and all positive powers by projecting colours modulo three.
+Suppose that from some point on, every return to a cell that reads a nonzero colour has radius at most seven. The [memory criterion](https://github.com/lcww1/turmite-lean/tree/1a33ff211901aa6b1bfc1f7285fb1ea393d6cc51/studies/radius-induction/) then forces a translating tail. Take the direction of greatest drift as east. Write P for its period and D for its advance in columns. These conclusions also hold for LRLLRL and all positive powers by projecting colours modulo three.
 
 ## What the cap would require
 
 * **At each sufficiently distant last crossing**, reuse at least [15 sites](quota14/) in [six columns](columns/) and at least [five rows](#the-original-support-tests). The three minima concern the same set, though their deadlines differ. Only first reads of old, nonzero colours count. At least eight sites must lie in columns 2 through 6 and four in columns 3 through 6. The [weighted bounds](moments/) force at least 164 moves of total age, allowing overlapping trips.
 * **At every sufficiently late clock**, the next 832 departures must use at least [ten distinct earlier writes](clock/). This holds even during backtracking, with no restriction on heading or which side of a cut the head visits.
 * **Between consecutive last crossings**, write Hᵢ for the greatest eastward offset from column i before the next last crossing. For every sufficiently large j, either Hⱼ₋₁ ≥ 6 or Hⱼ₋₂ ≥ 7. At least one return has radius **exactly seven** in every [eleven consecutive crossing intervals](columns/). A [five-site test](columns/collar/) identifies a pattern of actual entry colours that cannot occur at two consecutive last crossings.
-* **In one period**, P ≥ 78 D. The [fresh-cut calculation](entries/) proves that the first 19 entries must return or force a nonzero return of radius at least eight. Without a radius cap the earlier factor 66 still applies. In particular a tail with 66 D ≤ P < 78 D must have radius-eight or wider nonzero returns.
+* **Across successive crossings**, [new writes](renewal/) supplying later nonzero reads must number at least 7D + ⌈D/13⌉ per period. If there are always exactly 15 active sites, at least eight must be replaced in one gap out of every 13. Even with a varying count some gap out of every 379 must supply eight or more.
+* **In one period**, P ≥ 82 D. The [twenty-entry calculation](renewal/slab/entries20/) strengthens the [original nineteen-entry bound](entries/). The earlier factor 66 still applies without a cap. A tail with 66 D ≤ P < 82 D must have nonzero returns of radius at least eight.
 
-A separate conclusion needs no cap. Take **any T-move segment of the blank walk**, with net displacement R in the maximum norm. Count the distinct cells V read nonzero after a trip of radius at least eight during the segment. The earlier departure may predate it. The [exit count](entries/#a-test-for-any-segment-of-a-blank-walk) gives
+A separate conclusion needs no cap. Take **any T-move segment of the blank walk**, with net displacement R in the maximum norm. Count the distinct cells V read nonzero after a trip of radius at least eight during the segment. The earlier departure may predate it. The [exit count](renewal/slab/entries20/#consequences) gives
 
-    78 R ≤ T + 1,347 + 800 V.
+    82 R ≤ T + 1,455 + 880 V.
 
 For example, a net advance of 100 columns in 6,000 moves would force at least one such cell. The inequality alone gives no positive count if progress is slow.
 
 ## Verification and remaining question
 
-The [Lean development](https://github.com/lcww1/turmite-lean/blob/2857473da3ec147cc7ac5dfd15cba69a73f9355a/studies/radius-induction/Supply.lean) proves the restrictions on where an earlier write can occur and how two finite entrance tests combine to force an exact-radius return. The numerical premises remain separate external calculations. Two implementations agreed across 245,760 five-column jobs and all 512 jobs with a fourteen-site allowance. The first 19 entries and the all-clock tests also have independent implementations. Two [prepared examples](columns/witness/) attain the limits of the five-column test. There is no assertion that these examples occur on a blank trajectory.
+The [Lean development](https://github.com/lcww1/turmite-lean/blob/1a33ff211901aa6b1bfc1f7285fb1ea393d6cc51/studies/radius-induction/Supply.lean) proves the restrictions on where an earlier write can occur and how two finite entrance tests combine to force an exact-radius return. The numerical premises remain separate external calculations. Two implementations agreed across 245,760 five-column jobs and all 512 jobs with a fourteen-site allowance. The first 20 entries, the all-clock tests and all 4,096 replacement jobs have independent implementations. The [Lean accounting and prefix arguments](https://github.com/lcww1/turmite-lean/tree/1a33ff211901aa6b1bfc1f7285fb1ea393d6cc51/studies/radius-induction/#replacement-between-last-crossings) take the finite bounds as hypotheses. Two [prepared examples](columns/witness/) attain the limits of the five-column test. There is no assertion that these examples occur on a blank trajectory.
 
 Run `python3 -B verify.py` here for the receipt checks and small replays. Each subdirectory documents its own full recomputation. See the [machine-readable summary](requirements.csv) and [open-problem register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08).
 
-The missing step is to decide whether a single walk can keep supplying all these sites at successive crossings. A viable candidate must explain the paint before entry and obey the nonzero return condition when a site leaves the moving square. The unrestricted cap-seven tree has not been exhausted.
+The missing step is to decide whether a single walk can produce enough useful writes in the required columns at the new rate. A viable candidate must explain the paint before entry and obey the nonzero return condition when a site leaves the moving square. The unrestricted cap-seven tree has not been exhausted.
+
+The [CSV](requirements.csv) records the fresh-seed constant 881 in the bound with initial extent B, and 300 in the asymptotic density estimate. The [derivation](renewal/slab/entries20/#consequences) distinguishes both from the arbitrary-segment constants above. The replacement rate is the integer floor plus the reciprocal of the excess-prefix length. The replacement window uses varying stock. The last two columns count [links between earlier excursions](renewal/slab/links/), first throughout the half-plane and then on the boundary column alone.
 
 ## The original support tests
 
