@@ -1,0 +1,3 @@
+12676237591  q=1 n=1  (ox,oy)=(-1552,-972)  rows=79  nonzero actual/expected 282922/1696  mismatch in/out 0/281226
+12676478447  q=2 n=107  (ox,oy)=(-1870,-1077)  rows=290  nonzero actual/expected 11667/11667  mismatch in/out 0/0
+Earlier control rejected. Later window and the full required exterior agree.

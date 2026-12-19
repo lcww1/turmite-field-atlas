@@ -1,0 +1,7 @@
+100000 head (0,4) vector (0,-1) departures 100000 nonzero 2838
+12676231656 head (1530,914) vector (0,-1) departures 12676231656 nonzero 7810235
+12676237591 head (1552,951) vector (1,0) departures 12676237591 nonzero 7811102
+window 1696 matched nonzero cells, exterior 281226 extra
+12676478447 head (1870,1057) vector (1,0) departures 12676478447 nonzero 7861779
+window 11667 matched nonzero cells, exterior 0 extra
+PASS

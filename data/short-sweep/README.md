@@ -1,5 +1,7 @@
 # The short-rule sweep
 
+**[Five exclusions · 19 December 2026](exclusions/)**. Lean proves three expanding square walks and a widening westward strip from blank. Three independent runs establish the late entrance for `LRLRRR`, followed by a Lean continuation proof. The observations below describe the earlier sweep.
+
 [Read the illustrated study](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/) · [Search by word or cycle](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#lookup) · [Download the summary](rules.csv)
 
 **[Why the forecast broke · 18 December 2026](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/#mechanisms)**. Two visits to one cell became visits to cells 49,152 rows apart. The following turn changed. The [reconstruction](mechanisms/columns/) accounts for all 34,188 extra moves. Compare the [six prepared walks](mechanisms/memory/), [LLRR through 16,777,215 gaps](mechanisms/gaps/) and [56 prepared entrances](mechanisms/entrance/).

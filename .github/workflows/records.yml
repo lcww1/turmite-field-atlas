@@ -12,3 +12,4 @@ jobs:
           python-version: "3.12"
       - run: python3 tools/verify.py
       - run: python3 tools/build_rule_links.py --check
+      - run: python3 -B data/short-sweep/exclusions/verify.py

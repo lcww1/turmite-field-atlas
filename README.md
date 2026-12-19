@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+[Five short exclusions](data/short-sweep/exclusions/) include a reproducible test of the complete half-plane required by the `LRLRRR` sweeper. The earlier candidate matches inside the window but fails outside it.
+
 Does a compact walk stay compact? At 100 billion moves the eight-letter rule `LRRLRLLR` still occupied a small region. Its path began translating at move **3,623,949,267,462**. [Watch the exit](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#exit) · [Read the measured evidence](data/short-sweep/replication/exit/) · [Check its current classification](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLRLLR)
 
 **[Browse the gallery](https://lcww1.github.io/turmite-field-atlas/) · [Read the illustrated atlas](editions/Turmite-Field-Atlas.pdf) · [Explore the data](data/) · [Download the films](https://github.com/lcww1/turmite-field-atlas/releases)**
