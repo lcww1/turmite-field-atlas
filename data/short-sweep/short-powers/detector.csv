@@ -1,0 +1,5 @@
+rule,opened,broken,max_reported_period,max_detector_interval
+LRL,373,373,36,1024
+LRR,12948,12948,60,2048
+LRLL,21745,21745,312,3072
+LRRR,24606,24606,88,2048
