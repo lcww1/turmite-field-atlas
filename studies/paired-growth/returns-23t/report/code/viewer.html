@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RLLLLRRRRR · Home trips</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6ef;color:#173744;margin:0;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:30px 24px}h1{font:normal 40px/1.15 Georgia,serif;letter-spacing:-1px;margin:10px 0 22px}header,.row,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,dt{font:bold 11px/1.4 system-ui;letter-spacing:1.4px;text-transform:uppercase;color:#41606a}
+.panel{padding:16px;background:white;border:1px solid #cad5d3;border-radius:14px}button,select{background:#fff;color:inherit;border:1px solid #a9bfbe;border-radius:8px;padding:9px 12px;font:inherit;cursor:pointer;max-width:100%}
+#badge{font-weight:650;background:#daf2ee;padding:5px 11px;border-radius:16px}#badge.alt{background:#fae2c8}
+#trips{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0 7px}#trips button{font-size:14px;padding:5px 8px;min-width:35px;border-color:transparent;background:#e9efee}
+#trips button.touch{background:#cce9e6;color:#154942}#trips button[aria-pressed=true]{background:#173744;color:white}
+#trips button:focus-visible,button:focus-visible{outline:3px solid #db6729}
+.layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(255px,1fr);gap:20px;margin-top:16px}svg{width:100%;height:clamp(300px,51vh,510px);display:block}
+#board{background:#fcfdfd;border-radius:9px;overflow:hidden}h2{font-size:24px;margin:2px 0 10px}
+dl{margin:0}dd{margin:3px 0 8px;font-variant-numeric:tabular-nums}#note{color:#31515c}#step{flex-grow:1;accent-color:#00756e}#event{font:14px/1.5 ui-monospace,monospace;margin:12px 0;min-height:22px}
+#clock{font-variant-numeric:tabular-nums}#key,.foot{font-size:13px;color:#48646c}.foot{margin-top:15px}button:disabled{opacity:.5;cursor:default}p{margin:12px 0}
+@media(max-width:700px){main{padding:15px 10px}.layout{grid-template-columns:1fr}h1{font-size:31px}svg{height:320px}.panel{padding:10px}}
+</style>
+<main>
+<header><small>Liam Welsh &nbsp; / &nbsp; RLLLLRRRRR</small><small>Through 23 trillion moves</small></header>
+<h1>Which routes survive to the next trip?</h1>
+<section class="panel">
+<div class="row"><select id="example" aria-label="Choose a walk"></select><span id="badge"></span></div>
+<nav id="trips" aria-label="Select trip"></nav>
+<div id="key">Green buttons mark trips reaching the shaded strip. Dark blue marks the selected trip.</div>
+<div class="layout">
+<div><div id="board"><svg id="path" role="img" aria-label="Walk from home and back"></svg></div>
+<div class="row"><button id="prev" aria-label="One move back">−1</button><input type="range" id="step" min="0" aria-label="Moves completed in trip"><button id="next" aria-label="One more move">+1</button><button id="all">Full trip</button></div>
+<div id="event" aria-live="polite"></div></div>
+<div><small id="clock"></small><h2 id="title"></h2>
+<dl><dt>Home and east digits · start → end</dt><dd id="digits"></dd>
+<dt id="boundary"></dt><dd id="contacts"></dd></dl>
+<p id="note"></p><p id="key2">The two outlined cells are home and its eastern neighbour. Orange marks the current position. The thin line shows the rest of the trip. North is up.</p></div>
+</div></section>
+<div class="foot"><span>Read the digit, turn left on 1–4 or right otherwise, increment modulo ten and move.</span><span>Home is (0, 0, N).</span></div>
+</main>
+<script>
+const list=@@DATA@@;
+const el=id=>document.getElementById(id);
+let example,trip;
+list.forEach((s,i)=>el("example").add(new Option(s.label,i)));
+function selectCase(){
+ example=list[Number(el("example").value)];
+ el("badge").textContent=example.kind;
+ el("badge").className=example.kind==="Constructed"?"alt":"";
+ el("note").textContent=example.note;
+ el("trips").replaceChildren();
+ example.runs.forEach((r,i)=>{
+ const b=document.createElement('button');b.textContent=i+1;
+ b.title=r.points.length+" moves";b.className=r.contacts.length?"touch":"";
+ b.onclick=()=>selectTrip(i);el("trips").appendChild(b)
+ });
+ selectTrip(example.pick-1)
+}
+function selectTrip(i){
+ trip=example.runs[i];
+ Array.from(el("trips").children).forEach((b,k)=>b.setAttribute("aria-pressed",String(k===i)));
+ el("clock").textContent=trip.start?"Home at "+trip.start.toLocaleString("en-GB"):"Controlled start";
+ el("title").textContent="Trip "+(i+1)+" · "+trip.points.length+" moves";
+ const pair=p=>"("+p.join(", ")+")";
+ el("digits").textContent=pair(trip.pre)+" → "+pair(trip.post);
+ el("boundary").textContent="Across y = "+example.level+" · inlet x → landing x";
+ el("contacts").textContent=trip.contacts.map(p=>p.join(" → ")).join("   /   ")||"No contact";
+ if(example.target){
+ const [x,y,h]=example.target;
+ el("boundary").textContent="Offsets at ("+x+", "+y+", "+"NESW"[h]+")";
+ el("key").textContent="Green marks trips reaching the pink target in the specified heading. Dark blue marks the selected trip.";
+ }else{el("key").textContent="Green marks trips reaching the shaded strip. Dark blue marks the selected trip."}
+ el("step").max=trip.points.length;el("step").value=example.target&&example.pick===i+1?Math.min(example.offset,trip.points.length):trip.points.length;draw()
+}
+function draw(){
+ const i=Number(el("step").value), points=trip.points.concat([[0,0,0,0]]);
+ const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+ const lo=Math.min(-3,...xs),hi=Math.max(example.target?example.target[0]+1:3,...xs),bottom=Math.min(-3,...ys),top=Math.max(example.target?example.target[1]+1:example.level+1,...ys);
+ const W=hi-lo+2,H=top-bottom+2,svg=el("path");
+ svg.setAttribute("viewBox",[lo-1,-top-1,W,H].join(" "));
+ let content='<rect x="'+(lo-.5)+'" y="'+(-top-.5)+'" width="'+(W-1)+'" height="'+(top-example.level+1)+'" fill="#d8f1ed"/>';
+ if(example.target){const [x,y]=example.target;content='<circle cx="'+x+'" cy="'+(-y)+'" r=".74" fill="#e04b80" stroke="#9e1049" stroke-width=".11"/>';}
+ function line(x1,y1,x2,y2,color){return '<path stroke="'+color+'" stroke-width=".027" d="M'+x1+' '+y1+'L'+x2+' '+y2+'"/>'}
+ function text(x,y,t){return '<text text-anchor="middle" x="'+x+'" y="'+y+'" font-size=".31" fill="#436573">'+t+'</text>'}
+ for(let x=lo;x<=hi;x++){content+=line(x-.5,-top-.5,x-.5,-bottom+.5,'#ccdeda');content+=text(x,-bottom+.85,x)}
+ for(let y=bottom;y<=top;y++){content+=line(lo-.5,-y+.5,hi+.5,-y+.5,'#ccdeda');content+=text(lo-.76,-y+.1,y)}
+ for(let a=0;a<=1;a++)content+='<rect x="'+(a-.45)+'" y="-.45" width=".9" height=".9" rx=".1" stroke="#143746" stroke-width=".055" fill="#fcf1d2"/>';
+ function route(end,stroke,width){return '<polyline fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="'+stroke+'" stroke-width="'+width+'" points="'+points.slice(0,end+1).map(p=>p[0]+','+(-p[1])).join(' ')+'"/>'}
+ content+=route(points.length-1,"#a9bdc3",.084)+route(i,"#006e69",.115);
+ const [x,y,h,c]=points[i];
+ content+='<path d="M0 -.36 L.26 .27 L0 .14 L-.26 .27 Z" fill="#db571e" stroke="white" stroke-width=".035" transform="translate('+x+' '+(-y)+') rotate('+(90*h)+')"/>';
+ svg.innerHTML=content;
+ el("prev").disabled=i===0;el("next").disabled=i===trip.points.length;
+ el("event").textContent=i===trip.points.length?"Back home after "+i+" moves.":(trip.start?(trip.start+i).toLocaleString("en-GB"):"Offset "+i)+"  ·  ("+x+", "+y+", "+"NESW"[h]+")  ·  read "+c+"  ·  turn "+(c>=1&&c<=4?"left":"right");
+}
+el("prev").onclick=()=>{el("step").stepDown();draw()};
+el("next").onclick=()=>{el("step").stepUp();draw()};
+el("all").onclick=()=>{el("step").value=trip.points.length;draw()};
+el("step").oninput=draw;el("example").onchange=selectCase;selectCase();
+</script></html>

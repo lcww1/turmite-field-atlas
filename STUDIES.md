@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[Twelve long trips and the return of a marker](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/returns-23t/)** · At 23 trillion moves, `RLLLLRRRRR` was still on side 152. A [sharp return bound](studies/paired-growth/returns-23t/publication/) and [two observed reconnections](studies/paired-growth/returns-23t/report/notes/connection.md) explain parts of the long wait. [Replay the trips](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/returns-23t/report/inspect.html) · [Paper](studies/paired-growth/returns-23t/publication/TwelveTrips.pdf)
+
 ## A lap in the mirror
 
 In a 5,058,492-move LLRR lap, the ant read 96 new cells north of the origin, then read all 96 reflected southern cells in reverse order. The playback slows at reads 96 and 97, which are 2,573,591 physical moves apart. [Watch the whole lap](https://lcww1.github.io/turmite-field-atlas/motion/LLRR-Mirrored-Discoveries-Player.html) · [Inspect the recorded turns and first-read clocks](data/llrr-mirrored-lap/)
