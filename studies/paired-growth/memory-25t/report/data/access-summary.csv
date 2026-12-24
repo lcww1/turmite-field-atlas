@@ -1,0 +1,9 @@
+target,interval,failures,closer,same,farther,cut,prefix,open
+marker,early,1,1,0,0,1,0,0
+marker,historical,47,34,13,0,37,10,0
+marker,new,0,0,0,0,0,0,0
+marker,combined,47,34,13,0,37,10,0
+centre,early,4,3,1,0,3,1,0
+centre,historical,203,175,27,1,185,11,7
+centre,new,0,0,0,0,0,0,0
+centre,combined,203,175,27,1,185,11,7

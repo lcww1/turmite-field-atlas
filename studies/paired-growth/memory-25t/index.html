@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a failed opening lose ground? · Turmite Field Atlas</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f6ef;color:#162f33;font:17px/1.58 system-ui;margin:0}main{max-width:836px;margin:auto;padding:30px 6% 68px}h1,h2,strong{font-family:Georgia,serif}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.04;letter-spacing:-.035em;margin:.32em 0}h2{font-size:1.8rem;line-height:1.2;margin:1.35em 0 .4em}a{color:#006258;text-underline-offset:.17em}p{margin:.6em 0 1em}nav,footer,figcaption,small{font-size:.88rem;color:#405856}nav,section,footer{border-top:1px solid #b8c7bd;margin-top:30px;padding-top:18px}nav{margin:0 0 36px;border:0}small{letter-spacing:.1em;text-transform:uppercase}figure{margin:1.3em 0}svg{width:100%;font:bold 15px system-ui;fill:#193d3b}.link{display:inline-block;padding:9px 16px;border-radius:5px;background:#006258;color:white;text-decoration:none;margin:5px 8px 5px 0}.lead{font:1.34rem/1.48 Georgia,serif}code{font-size:.95em}.scroll{overflow:auto}@media(max-width:520px){svg{min-width:520px}}
+svg text{text-anchor:middle}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c7d3cb;text-align:right;padding:.55em .4em;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+.chart {background:#eeeade;padding:1em 1.2em;border-radius:6px}.chart p{margin:.4em 0}.bar{display:flex;height:19px;margin:.4em 0 1em;border-radius:3px;overflow:hidden}.bar span{background:#00685f}.bar i{background:#aca488}.bar b{background:#a44425;min-width:3px}.chart strong{font-family:inherit}.bar span,.bar i,.bar b{flex-grow:var(--n)}
+</style>
+<main><nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 25 trillion</nav>
+<small>RLLLLRRRRR · 24 December 2026</small>
+<h1>Can a failed opening lose ground?</h1>
+<p>By Liam Welsh · Following <a href="https://github.com/timClicks/turmite-autoresearch">Tim McNamara’s slow-grower census</a></p>
+<p>Sometimes a route from home to a distant marker opens briefly, then breaks before the walker gets there. Freeze the turns and follow the circuit from the marker. How close to home does it come after the failure?</p>
+<figure class="chart">
+<p><strong>Marker (48, 10, N)</strong> · 47 failures</p>
+<p>34 closer · 13 unchanged · 0 farther</p>
+<div class="bar" aria-hidden="true"><span style="--n:34"></span><i style="--n:13"></i></div>
+<p><strong>Centre (44, 0, S)</strong> · 203 failures</p>
+<p>175 closer · 27 unchanged · 1 farther</p>
+<div class="bar" aria-hidden="true"><span style="--n:175"></span><i style="--n:27"></i><b style="--n:1"></b></div>
+<figcaption>All failed openings from a blank board through 25 trillion moves. The last trillion added no openings at either target. <a href="report/data/radius-tests.csv">Data</a></figcaption></figure>
+<p>For 37 of the marker failures, the last cut is already close enough. For the other ten, the turns up to the previous nearest point survive. <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/memory-25t/report/lean/Radius25.lean">Check the two tests in Lean</a>.</p>
+<h2>Same 588 moves, different outcome</h2>
+<p>On a copy of one measured board, changing two pairs of digits together and reflecting the edits makes the marker circuit retreat from radius 41 to 46. The walker makes exactly the same turns in exactly the same places. Neither change alone has this effect. The edited board is excluded through 25 trillion moves. A retreat on the original walk remains an open question.</p>
+<a class="link" href="report/inspect.html">Explore the two examples</a> <a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-memory-25t-20261224/two-tests.zip">Small replay ZIP</a>
+<h2>A fifth left turn is impossible</h2>
+<p>On trips 27 and 28 the walker enters the strip at +1 and lands at −4. On trip 33 a single cell has used up its four left turns. The paths turn differently at offset 2 and separate at offset 3. Reversing that turn alone still misses the landing.</p>
+<h2>When can the walker reach the strip again?</h2>
+<p>Twelve long trips require at least 18 visits to the two central cells combined. At exactly 18 visits, six short square trips must follow. Trip 19 is then the first opportunity. In the last trillion, 505 of 934 recorded runs used exactly 18 visits. The general question for other starting boards is open.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/memory-25t/report/lean/Traffic25.lean">Visit bound</a> · <a href="report/data/twelve.csv">Run data</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/memory-25t">Methods and verification</a></p>
+<p>The walk was at home on side 152 at 25 trillion moves. The predicted 570 moves between sides 153 and 154 await a natural crossing.</p>
+<footer><a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-memory-25t-20261224">Full release</a> · <a href="../reconnection-24t/">Earlier reconnection study</a> · <a href="../../../">Turmite Field Atlas</a></footer>
+</main></html>

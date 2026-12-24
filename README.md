@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[Can a failed opening lose ground?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/memory-25t/)** · At 25 trillion moves, two tests explain all 47 marker failures. An edited board preserves 588 moves yet pushes the circuit farther away.
+
 **[Forty identical moves before two distant returns](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/reconnection-24t/)** · The 24-trillion study explains the common ten squares and gives a conditional bound for reconnection.
 
 **[Twelve long trips and the return of a marker](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/returns-23t/)** · At 23 trillion moves, `RLLLLRRRRR` was still on side 152. A [sharp return bound](studies/paired-growth/returns-23t/publication/) and [two observed reconnections](studies/paired-growth/returns-23t/report/notes/connection.md) explain parts of the long wait. [Replay the trips](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/returns-23t/report/inspect.html) · [Paper](studies/paired-growth/returns-23t/publication/TwelveTrips.pdf)
