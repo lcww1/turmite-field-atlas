@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[Forty identical moves before two distant returns](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/reconnection-24t/)** · The 24-trillion study explains the common ten squares and gives a conditional bound for reconnection.
+
 **[Twelve long trips and the return of a marker](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/returns-23t/)** · At 23 trillion moves, `RLLLLRRRRR` was still on side 152. A [sharp return bound](studies/paired-growth/returns-23t/publication/) and [two observed reconnections](studies/paired-growth/returns-23t/report/notes/connection.md) explain parts of the long wait. [Replay the trips](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/returns-23t/report/inspect.html) · [Paper](studies/paired-growth/returns-23t/publication/TwelveTrips.pdf)
 
 ## A lap in the mirror
