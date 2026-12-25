@@ -1,0 +1,4 @@
+source,group,trial,at,home,end,length
+control,main,35,forecast,34230000001444,34230000001504,0
+control,main,35,solo,34230000006900,34230000007056,156
+control,main,86,forecast,34860072568420,34860072568448,0

@@ -1,0 +1,5 @@
+target,home,end,phase,moves,switches,before,after,radius_before,radius_after,change,joins,cuts,entry,read,physical,next_home,failed,last_cut,last_cut_radius,last_opening,outcome
+centre,34426230198792,34426230199372,0,580,96,4,8,43,43,0,1,1,,,0,0,1,"(44, 2, 0)",44,34426230198999,miss
+centre,34674517095072,34674517095452,0,380,64,8,380,43,0,-43,1,0,,,0,1,0,,,34674517095261,ready
+centre,34674517095452,34674517095832,4,380,100,380,12,0,43,43,0,1,188,6,1,0,0,"(45, -2, 1)",45,,hit
+western,34674517095452,34674517095832,4,380,100,828,844,43,42,-1,1,1,,,0,0,1,"(42, -1, 3)",42,34674517095638,miss

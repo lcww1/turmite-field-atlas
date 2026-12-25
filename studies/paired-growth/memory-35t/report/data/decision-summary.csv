@@ -1,0 +1,3 @@
+period,role,joins,survive,already,same_last,improves,any_same,counterexamples,any_counterexamples,median_fixed,median_any_read,median_last,median_lead,median_simple,fixed0,any_read0,simple0,open0,fixed6,any_read6,simple6,open6,fixed12,any_read12,simple12,open12,fixed24,any_read24,simple24,open24
+later,partner,244,12,11,244,0,163,233,241,6.0,8.0,6.0,171.5,6.0,11,3,11,244,124,104,124,241,162,151,162,238,189,184,189,235
+later,target,244,15,14,244,0,159,230,238,7.0,9.0,7.0,168.0,7.0,14,6,14,244,111,93,111,241,152,142,152,238,183,180,183,235
