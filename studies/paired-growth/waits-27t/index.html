@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ten visits and a new square · Turmite Field Atlas</title>
+<meta name="description" content="The first ten visits to two neighbouring cells, a six-trip theorem and a prospective test of waiting times for RLLLLRRRRR.">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/">
+<style>
+*{box-sizing:border-box}body{background:#f8f6ef;color:#162f33;font:17px/1.58 system-ui;margin:0}main{max-width:836px;margin:auto;padding:30px 6% 68px}h1,h2,strong{font-family:Georgia,serif}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.04;letter-spacing:-.035em;margin:.32em 0}h2{font-size:1.8rem;line-height:1.2;margin:1.35em 0 .4em}a{color:#006258;text-underline-offset:.17em}p{margin:.6em 0 1em}nav,footer,figcaption,small{font-size:.88rem;color:#405856}nav,section,footer{border-top:1px solid #b8c7bd;margin-top:30px;padding-top:18px}nav{margin:0 0 36px;border:0}small{letter-spacing:.1em;text-transform:uppercase}figure{margin:1.3em 0}svg{width:100%;font:bold 15px system-ui;fill:#193d3b}.link{display:inline-block;padding:9px 16px;border-radius:5px;background:#006258;color:white;text-decoration:none;margin:5px 8px 5px 0}.lead{font:1.34rem/1.48 Georgia,serif}code{font-size:.95em}.scroll{overflow:auto}@media(max-width:520px){svg{min-width:520px}}
+svg text{text-anchor:middle}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c7d3cb;text-align:right;padding:.55em .4em;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+section {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1em;margin:1.5em 0}article {border-top:3px solid #00685f;background:#eeeee6;padding:1em}article strong {font:normal 2.1em Georgia,serif;display:block;color:#00685f}article small {font-size:.85em}article p{margin-bottom:0}.cta{display:inline-block;background:#00594e;color:#fff;padding:.6em .95em;text-decoration:none;border-radius:.2em}.cta:hover{background:#194941;color:#fff}small{overflow-wrap:anywhere}
+
+figure{margin:1.6em 0;background:#eeeee6;padding:1em;border-radius:7px}
+figure svg{display:block;margin:auto;width:100%;max-width:510px;height:auto}
+figcaption{font-size:.93em;line-height:1.45}.cta{display:inline-block;text-decoration:none;background:#006357;color:white;padding:.55em 1em;border-radius:7px}
+</style></head><body><main>
+<nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 27 trillion</nav>
+<small>RLLLLRRRRR · 25 December 2026</small>
+<h1>Ten visits and a new square</h1>
+<p>By Liam Welsh · Following <a href="https://github.com/timClicks/turmite-autoresearch">Tim McNamara’s slow-grower census</a></p>
+<p>After 27 trillion moves, the walker had visited two neighbouring cells ten times each. Their digits were equal at every homecoming. They differed for only <strong>22 individual moves</strong> along the way.</p>
+<section><article><small>Four trips · A first</small><strong>1 move apart</strong>A turns the walker straight down into B.</article>
+<article><small>Six trips · B first</small><strong>3 moves apart</strong>The walker reaches A two turns after leaving B.</article></section>
+<p>We found all ten trips by combining the first ten million moves with six archived intervals of ten billion moves. Unchanged cumulative counts at both cells exclude further visits during the gaps. This is a finite observation. It does not establish permanent equality.</p>
+<h2>Why the next visit has to wait</h2>
+<p>On a 588-move trip starting at 26,738,158,958,220 both digits advanced from 9 to 0, retaining their right turns. Each western neighbour changed from 3 to 5, switching from left to right. The approach the walker had just used closed into a small square.</p>
+<figure><svg viewBox="0 0 440 230" role="img" aria-label="Clockwise circuit through A east, B south, western cell C west and D north. All four cells turn right.">
+<defs><marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#00685f"/></marker></defs>
+<g stroke="#00685f" stroke-width="4" marker-end="url(#tip)"><path d="M168 54H272"/><path d="M302 84V143"/><path d="M272 174H168"/><path d="M138 144V84"/></g>
+<g fill="#fff" stroke="#a85a2b" stroke-width="2"><circle cx="138" cy="54" r="24"/><circle cx="138" cy="174" r="24"/></g>
+<g fill="#00685f"><circle cx="302" cy="54" r="24"/><circle cx="302" cy="174" r="24"/></g>
+<g font-size="23" font-family="Georgia"><text x="138" y="62" fill="#843914">5</text><text x="138" y="182" fill="#843914">5</text><text x="302" y="62" fill="white">0</text><text x="302" y="182" fill="white">0</text></g>
+<g fill="#162f33" font-size="14"><text x="56" y="59">D (46,10)</text><text x="56" y="179">C (46,9)</text><text x="382" y="59">A (47,10)</text><text x="382" y="179">B (47,9)</text></g></svg>
+<figcaption>Digits at the next home. The new square takes one incoming direction at each cell. Two older circuits already occupy the other directions at A and B.</figcaption></figure>
+<p>Provided the two older circuits remain intact at successive homes, a visit to A or B requires at least six earlier trips using the same free western heading. Three visits on each side do not suffice. <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t/report/lean/Prepared27.lean">Read the Lean proof</a> or <a href="report/data/pair-history.csv">check the ten trips</a>.</p>
+<h2>Can we predict how long two digits stay equal?</h2>
+<p>We looked for the same pair of circuits elsewhere on the unedited walk. After the first switch we scored each exposed site by its earlier traffic divided by the visits still needed to change turn. The largest score predicted a shorter wait.</p>
+<section><article><small>Later, previously unseen placements</small><strong>94.6%</strong>of 1,405 comparable pairs ranked correctly, with half credit for one tie.</article><article><small>First unmatched passage</small><strong>47 of 47</strong>side calls correct, with two abstentions among 49 completed waits.</article></section>
+<p>The stricter sample had 70 placements. In 54 the initial switch occurred. Five of these were still waiting for a split at the last observed home. The windows share one deterministic walk and can overlap.</p>
+<p><a class="cta" href="report/waits.html">Explore the forecasts →</a></p>
+<h2>What the largest miss revealed</h2>
+<p>The worst estimate missed by a factor of 18.33. The two passages began on one circuit. In a retrospective follow-up, updating the forecast when the passages first separated improved the estimate of the remaining wait in 20 of 22 completed cases. <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t/report/notes/restart.md">Read the proposed next test</a>.</p>
+<p>The walk reached the centre target four times. Side 152 held throughout. The natural 570-move crossing still awaits side 153.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-waits-27t-20261225/five-examples-27t.zip">Five small Python examples</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t/report/examples/check.py">Read the checker first</a></p>
+<footer><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t">Full research note</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-waits-27t-20261225">Evidence and replay files</a> · <a href="../retreats-26t/">Previous study</a></footer>
+</main></body></html>

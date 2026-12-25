@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[Ten visits and a new square](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/)** · At 27 trillion moves the two digits differed for only 22 states. [Explore the waiting times](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/report/waits.html) or [read the six-trip proof and check the evidence](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t).
+
 **[Two natural retreats](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/retreats-26t/)** · At 26 trillion moves we found the eight-pose retreat twice on the unedited walk. [Step through the trips](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/retreats-26t/report/retreats.html) or [check the two small witnesses](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/retreats-26t).
 
 **[Can a failed opening lose ground?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/memory-25t/)** · At 25 trillion moves, two tests explain all 47 marker failures. An edited board preserves 588 moves yet pushes the circuit farther away.
