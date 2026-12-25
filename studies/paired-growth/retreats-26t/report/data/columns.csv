@@ -1,0 +1,13 @@
+test,case,changed_reads,moves,joins,cuts,start_radius,end_radius,certificate,start_size,end_size,first_broken_turn,bad_columns,home_charge,upper,lower,north
+original,measured,,588,2,2,41,41,prefix,772,772,,{},3,7,7,8
+original,A,,588,4,4,41,41,open,780,796,"(46, 9, 3)",{28: 4},3,1,7,8
+original,B,269 318,588,4,4,41,41,prefix,772,796,,{50: 2},3,7,7,0
+original,both,269 318,588,1,1,41,46,open,780,8,"(46, 9, 3)","{28: 4, 50: 2}",3,1,7,0
+repair,measured,,588,2,2,41,41,prefix,772,772,,{},3,7,7,8
+repair,A,,588,4,4,41,41,open,780,796,"(46, 9, 3)",{},3,1,7,8
+repair,B,269 318,588,4,4,41,41,prefix,772,796,,{},3,7,7,0
+repair,both,269 318,588,1,1,41,46,open,780,8,"(46, 9, 3)",{},3,1,7,0
+all-columns,measured,,588,2,2,41,41,prefix,772,772,,{},3,7,7,8
+all-columns,A,,588,4,4,41,41,open,780,796,"(46, 9, 3)",{},3,3,7,8
+all-columns,B,269 318,588,4,4,41,41,prefix,772,796,,{},3,7,7,0
+all-columns,both,269 318,588,1,1,41,46,open,780,8,"(46, 9, 3)",{},3,3,7,0

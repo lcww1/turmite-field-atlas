@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four moves either way · Turmite Field Atlas</title>
+<style>
+:root{color-scheme:light;--ink:#132e36;--slate:#435c64;--line:#ccd3c8;--teal:#006355;--brick:#a83d1a;--pale:#f2f2e9}
+*{box-sizing:border-box}body{background:#f8f7f1;color:var(--ink);font:17px/1.52 system-ui,sans-serif;margin:0}
+main{max-width:965px;margin:auto;padding:36px clamp(16px,5vw,54px) 65px}h1,h2,h3{font:normal clamp(35px,6vw,60px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:.4em 0}
+h2{font-size:clamp(30px,4vw,40px)}h3{font-size:25px;margin-top:0}p{margin:.5em 0 1em}header,footer{color:var(--slate);font-size:14px}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-weight:650}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin:24px 0 12px}
+button,select{font:inherit;font-size:15px;background:#fffef8;color:var(--ink);padding:9px 14px;border:1px solid #9eaca5;border-radius:6px;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dc762b;outline-offset:2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.sheet{border:1px solid var(--line);background:var(--pale);padding:16px;border-radius:10px}
+svg{width:100%;display:block}svg text{fill:var(--ink);font:14px system-ui}
+svg .number{font-size:22px;font-weight:600}svg .bad{fill:var(--brick)}
+input{width:100%;accent-color:var(--teal)}label,.muted,figcaption{font-size:14px;color:var(--slate)}
+#status,#verdict{font-size:19px;line-height:1.38;font-weight:600}
+.num{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#clock,#interval{font-size:15px;margin-top:.8em}
+.sep,footer{border-top:1px solid var(--line);margin-top:34px;padding-top:19px}
+.rule{font-family:ui-monospace,monospace;letter-spacing:.03em}
+#jump{display:block;margin:8px 0 14px}
+@media(max-width:680px){.pair{grid-template-columns:1fr;gap:12px}.sheet{padding:12px}main{padding-top:20px}svg{max-height:280px}button{padding:9px}nav{gap:5px}}
+</style></head>
+<body><main>
+<header class="eyebrow">Turmite Field Atlas &nbsp; / &nbsp; <span class="rule">RLLLLRRRRR</span></header>
+<h1>Four moves either way</h1>
+<p>On three visits the walker enters (41, 1) facing south and leaves at (41, −1) facing south. Two digits determine whether it goes round the west or east side. The east path opens a route to the centre.</p>
+<nav id="visits" aria-label="Choose a crossing"><button>1 · Prepare</button><button>2 · Open</button><button>3 · Enter</button></nav>
+<div class="pair">
+<div class="sheet">
+<svg id="box" role="img" aria-label="Cells and route of the selected crossing" viewBox="0 0 348 267"></svg>
+<label for="step">Moves completed in the crossing</label>
+<input type="range" min="0" max="4" step="1" value="1" id="step">
+<div id="clock" class="num"></div>
+</div>
+<article>
+<h3 id="which"></h3><p id="summary"></p>
+<div id="status" aria-live="polite"></div>
+<p id="caption" class="muted"></p>
+<p class="muted">Numbers show the current digits. L and R give the next turn. The outlined cells have already been read on this crossing. The dot marks the current position.</p>
+</article></div>
+<p>The first two westward detours are separated by <strong>405,072,024,572 moves</strong> at the upper cell. The next eastward detour starts just 432 moves later. The route to (44, 0, S) stays open for 22 moves, then closes before the walker arrives.</p>
+<section class="sep">
+<h2>Could the marker make this loop?</h2>
+<p>On an edited board a 588-move trip pushes the marker circuit from radius 41 to 46. Its final eight poses use seven cells. Compare their required turns with every recorded state of those cells on the blank walk.</p>
+<div class="pair"><div class="sheet">
+<svg id="grid" role="img" aria-label="Seven cells of the edited loop, with differing turns in rust" viewBox="0 0 348 320"></svg>
+<label for="states">Index of the last local write, starting at zero</label>
+<input type="range" id="states" min="0" value="0" step="1">
+<div id="interval" class="num"></div>
+</div><article>
+<h3>Look for a wrong turn</h3>
+<label for="jump">Jump to a telling comparison</label>
+<select id="jump"><option value="7989408">One turn wrong</option><option value="7988598">First fleeting match of the pair</option><option value="9388238106279">Second match of the pair</option><option value="15585995663488">Measured 588-move return</option><option value="-1">Last checkpoint</option></select>
+<div id="verdict" aria-live="polite"></div><p id="why"></p>
+<p class="muted">Every box shows the physical digit and turn, with the required turn beneath it. Rust highlights a mismatch. The slider advances one local write at a time, irrespective of the wait between writes.</p>
+</article></div>
+<p id="paircount"></p>
+</section>
+<footer>Liam Welsh (lcww1) · 24 December 2026 · Tim McNamara identified the rule in the slow-grower census. All clocks count physical moves before the next read. North is up. This page works offline.</footer>
+</main>
+<script>
+'use strict';
+const data=__PAYLOAD__;
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-GB'),turn=d=>d>0&&d<5?'L':'R';
+const teal='#006355',ink='#132e36',brick='#a83d1a';
+const word=(x,y,s,c='')=>'<text text-anchor="middle" class="'+c+'" x="'+x+'" y="'+y+'">'+s+'</text>';
+const rect=(x,y,c,stroke)=>'<rect x="'+(x-42)+'" y="'+(y-39)+'" width="84" height="78" rx="8" fill="'+c+'" stroke="'+stroke+'" stroke-width="2"/>';
+let visit=2;
+function show(){
+ const q=data.cases[visit],j=+$('step').value;
+ Array.from($('visits').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===visit)));
+ const pos=(x,y)=>[78+(x-40)*96,74+(1-y)*93],track=q.route.map(p=>pos(p[0],p[1])),g=q.digits.map(row=>row.slice());
+ for(let m=0;m<j;m++){let [x,y,h,c]=q.route[m];g[1-y][x-40]=(c+1)%10;}
+ let raw='';
+ for(let i=0;i<3;i++){
+    raw+=word(78+96*i,20,'x '+(40+i));
+    for(let k=0;k<2;k++){
+     const x=78+i*96,y=74+k*93,d=g[k][i],seen=q.route.slice(0,j).some(p=>p[0]===i+40&&p[1]===1-k);
+     raw+=rect(x,y,seen?'#c7e3d8':'#fffef8',seen?teal:'#d9dfd3')+word(x,y+7,d+' '+turn(d),'number');
+    }
+ }
+ raw+=word(19,80,'1')+word(19,173,'0')+word(19,248,'−1');
+ const path=track.map(([x,y])=>[x,y-26]);
+ raw+='<polyline fill="none" stroke="#7a9289" stroke-dasharray="5 4" stroke-width="3" points="'+path.join(' ')+'"/>';
+ raw+='<polyline fill="none" stroke="'+teal+'" stroke-width="4" points="'+path.slice(0,j+1).join(' ')+'"/>';
+ raw+='<circle cx="'+path[j][0]+'" cy="'+path[j][1]+'" r="7" stroke="white" stroke-width="2" fill="'+brick+'"/>';
+ $('box').innerHTML=raw;
+ $('clock').textContent=fmt(q.at+j)+' moves · '+j+' of 4';
+ $('which').textContent=['9 becomes 0','0 becomes 1','The route goes east'][visit];
+ $('summary').textContent=['Both cells in column 41 turn right and write 0. The route goes west.','Both turn right once more, writing 1. This opens the four-pose circuit through (42, 1, E). It stays connected at home.','Both now turn left. The walker enters the watched cell, reads 0 and temporarily joins the centre circuit.'][visit];
+ const [x,y,h,c]=q.route[j];
+ $('status').textContent=j===4?'The two paths meet again.':'At ('+x+', '+y+'), read '+c+' and turn '+(turn(c)==='L'?'left.':'right.');
+ $('caption').textContent='Trip length '+q.length+' moves · Centre radius '+q.old+' → '+q.new+'.';
+}
+function inspect(){
+ let i=+$('states').value,s=data.intervals[i],raw='';
+ const target='LLRLLLL';
+ for(let k=0;k<3;k++){raw+=word(78+96*k,21,'x '+(46+k))+word(17,82+k*94,10-k);}
+ data.sites.forEach(([x,y],k)=>{
+    const u=78+96*(x-46),v=76+94*(10-y),c=+s.digits[k],a=turn(c),ok=a===target[k];
+    raw+=rect(u,v,ok?'#d8e9df':'#f9dcc9',ok?'#9fbaac':brick)+word(u,v-1,c+' '+a,ok?'number':'number bad')+word(u,v+23,'needs '+target[k]);
+ });
+ $('grid').innerHTML=raw;
+ $('interval').textContent='Write '+i+' · '+fmt(s.start)+(s.start===s.through?'':' to '+fmt(s.through))+' moves';
+ $('verdict').textContent=s.wrong===1?'One cell differs.':s.wrong+' cells differ.';
+ const a=turn(+s.digits[1]),b=turn(+s.digits[2]);
+ $('why').textContent=s.upper_left_lower_right?'The upper cell turns left and the middle cell turns right, as required. The lower cell at (47, 8) reads '+s.lower_gate+' and turns right. The loop needs a left turn there.':a===b?'At (47, 10) and (47, 9) both turns are '+(a==='L'?'left':'right')+'. The edited loop needs a left above a right.':'The turns at (47, 10) and (47, 9) are reversed relative to the edited loop.';
+}
+function jump(){let t=+$('jump').value;$('states').value=t<0?data.intervals.length-1:data.intervals.findIndex(r=>r.start<=t&&r.through>=t);inspect();}
+$('states').max=data.intervals.length-1;
+$('states').oninput=()=>{$('jump').selectedIndex=-1;inspect()};
+$('jump').onchange=jump;
+Array.from($('visits').children).forEach((b,j)=>b.onclick=()=>{visit=j;$('step').value=1;show()});
+$('step').oninput=show;
+$('paircount').textContent='Through '+fmt(data.intervals.at(-1).through)+' moves, the two neighbouring cells in column 47 were visited together on '+data.groups.length+' trips. They never differed at home. This excludes this loop over the measured interval. Other ways for a circuit to retreat remain possible.';
+show();jump();
+</script></body></html>

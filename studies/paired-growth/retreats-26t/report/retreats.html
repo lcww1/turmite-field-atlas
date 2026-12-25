@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two natural retreats · RLLLLRRRRR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f9f8f2;color:#142e36;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:34px clamp(16px,4vw,48px) 55px}
+h1,h2{font:normal clamp(34px,5vw,56px)/1.06 Georgia,serif;letter-spacing:-.035em;margin:12px 0}
+h2{font-size:24px;letter-spacing:-.015em}
+.kicker{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;color:#006355}
+p{margin:.5em 0 1em;max-width:74ch}
+.controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer;border:1px solid #98aba4;border-radius:7px;padding:7px 13px;background:#fffefa;color:inherit}
+button:hover{border-color:#006355}button[aria-pressed=true]{background:#006355;color:white;border-color:#006355}button:focus-visible,input:focus-visible{outline:3px solid #c55724;outline-offset:2px}
+.view{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin:20px 0}
+section{min-width:0;background:#fffefa;border:1px solid #ced6cb;padding:14px 16px;border-radius:10px}
+svg{width:100%;display:block}svg text{font:13px ui-monospace,monospace;fill:#334e50}svg .num{font-size:18px;font-weight:bold}
+.sm{color:#486264;font-size:14px}.green{color:#006355}.rust{color:#ad401d}b{font-weight:650}#clock{font-variant-numeric:tabular-nums;color:#43575b}
+.timeline{display:flex;align-items:center;gap:10px;margin:10px 0}input{flex:1;min-width:40px;accent-color:#006355}#step{min-width:8ch;text-align:right;font-variant-numeric:tabular-nums}
+hr{border:0;border-top:1px solid #ced6cb;margin:22px 0}#status{font-size:20px;font-weight:650}
+@media(max-width:720px){.view{grid-template-columns:1fr}button{font-size:14px;padding:7px 9px}main{padding-top:20px}}
+</style></head>
+<body><main>
+<div class="kicker">Liam Welsh · Field notes · RLLLLRRRRR</div>
+<h1>How a circuit retreats</h1>
+<p>For a few moves the circuit through the marked pose reaches home. A second write cuts the connection before the walker reaches that pose. Both examples come from the unedited walk.</p>
+<div class="controls"><button id="c0">364 moves · 11 → 13</button><button id="c1">148 moves · 7 → 8</button></div>
+<div class="view">
+<section><div class="kicker">Frozen paths</div><h2 id="status"></h2>
+<svg id="map" viewBox="0 0 460 380" role="img" aria-label="Original and current circuits, walker and home"></svg>
+<div class="sm"><b class="green">Green</b> shows the current circuit. Grey shows the original. The dashed square marks its former minimum radius. <b class="rust">Orange</b> locates the walker. The diamond marks the target.</div>
+</section>
+<section><div class="kicker">Near the target</div><h2 id="target"></h2>
+<svg id="zoom" viewBox="0 0 370 314" role="img" aria-label="Current digits and turns near the marked position"></svg>
+<div id="pose"></div><div class="sm" id="clock"></div>
+<p class="sm">North points up. Digits 1–4 turn left. A write changes the turn only on a read of 0 or 4. Empty cells here have no supplied digit.</p></section>
+</div>
+<div class="controls"><button id="start">Before</button><button id="join">Join</button><button id="cut">Cut</button><button id="end">Next home</button></div>
+<div class="timeline"><button id="minus" aria-label="Previous move">−</button><input id="slider" aria-label="Moves since home" type="range" min="0" value="0" step="1"><button id="plus" aria-label="Next move">+</button><span id="step"></span></div>
+<div id="detail" aria-live="polite"></div>
+<hr><p class="sm">The slider counts completed moves. A jump to a join or cut shows the board immediately after the write. On that board the green path follows the turns without making further writes. The distance of a cell is max(|x|, y, −1−y). At home the ant has position (0, 0) and heading north.</p>
+</main><script>
+const sources=[{"start":25310647906424,"end":25310647906788,"marker":[-13,13,2],"initial":[[-16,13,7],[-16,14,9],[-16,15,7],[-16,16,0],[-15,13,0],[-15,14,3],[-15,15,7],[-15,16,3],[-15,17,0],[-14,13,8],[-14,14,9],[-14,15,3],[-14,16,1],[-14,17,9],[-13,12,5],[-13,13,3],[-13,14,1],[-13,15,1],[-13,16,1],[-13,17,5],[-12,-17,6],[-12,-16,0],[-12,-15,8],[-12,-14,0],[-12,11,5],[-12,12,3],[-12,13,0],[-12,14,8],[-12,15,0],[-12,16,6],[-12,17,8],[-11,-17,5],[-11,-16,1],[-11,-15,1],[-11,-14,8],[-11,11,6],[-11,12,7],[-11,13,8],[-11,14,1],[-11,15,1],[-11,16,5],[-10,-17,7],[-10,-16,3],[-10,-15,1],[-10,-14,0],[-10,9,0],[-10,10,6],[-10,12,9],[-10,13,0],[-10,14,1],[-10,15,3],[-10,16,7],[-9,-17,7],[-9,-16,3],[-9,-15,5],[-9,-14,3],[-9,-13,8],[-9,6,8],[-9,7,8],[-9,8,8],[-9,9,1],[-9,10,0],[-9,12,8],[-9,13,3],[-9,14,5],[-9,15,3],[-9,16,7],[-8,-16,9],[-8,-15,6],[-8,-14,6],[-8,-13,3],[-8,-12,9],[-8,6,6],[-8,7,3],[-8,8,1],[-8,9,6],[-8,11,9],[-8,12,3],[-8,13,6],[-8,14,6],[-8,15,9],[-7,-14,8],[-7,-13,5],[-7,-12,3],[-7,-11,9],[-7,-10,7],[-7,-9,0],[-7,4,0],[-7,5,0],[-7,6,6],[-7,7,5],[-7,8,0],[-7,9,7],[-7,10,9],[-7,11,3],[-7,12,5],[-7,13,8],[-6,-15,7],[-6,-14,3],[-6,-13,1],[-6,-12,7],[-6,-11,1],[-6,-10,9],[-6,-9,1],[-6,-8,0],[-6,3,8],[-6,4,7],[-6,5,1],[-6,6,5],[-6,7,0],[-6,8,1],[-6,9,9],[-6,10,1],[-6,11,7],[-6,12,1],[-6,13,3],[-6,14,7],[-5,-16,5],[-5,-15,1],[-5,-14,1],[-5,-12,4],[-5,-11,2],[-5,-10,2],[-5,-9,3],[-5,-8,3],[-5,-7,0],[-5,-4,8],[-5,-3,5],[-5,0,0],[-5,1,8],[-5,2,5],[-5,3,8],[-5,4,3],[-5,5,1],[-5,6,0],[-5,7,3],[-5,8,3],[-5,9,2],[-5,10,2],[-5,11,4],[-5,12,4],[-5,13,1],[-5,14,1],[-5,15,5],[-4,-16,9],[-4,-15,9],[-4,-14,1],[-4,-9,4],[-4,-8,5],[-4,-7,9],[-4,-6,6],[-4,-5,8],[-4,-4,3],[-4,-3,9],[-4,-2,0],[-4,0,0],[-4,1,0],[-4,2,9],[-4,3,3],[-4,4,8],[-4,5,6],[-4,6,9],[-4,7,5],[-4,8,4],[-4,9,7],[-4,10,1],[-4,11,9],[-4,12,4],[-4,13,1],[-4,14,9],[-4,15,9],[-3,-15,9],[-3,-14,3],[-3,-9,2],[-3,-8,7],[-3,-7,1],[-3,-6,1],[-3,-5,3],[-3,-4,3],[-3,-3,1],[-3,-2,7],[-3,1,7],[-3,2,1],[-3,3,3],[-3,4,3],[-3,5,1],[-3,6,1],[-3,7,7],[-3,8,2],[-3,9,5],[-3,10,5],[-3,11,4],[-3,13,3],[-3,14,9],[-2,-14,9],[-2,-13,1],[-2,-9,4],[-2,-8,1],[-2,-4,1],[-2,-3,5],[-2,2,5],[-2,3,1],[-2,7,1],[-2,8,4],[-2,10,8],[-2,11,4],[-2,12,1],[-2,13,9],[-1,-14,7],[-1,-13,1],[-1,-12,4],[-1,-4,2],[-1,-3,5],[-1,-2,5],[-1,-1,5],[-1,0,5],[-1,1,5],[-1,2,5],[-1,3,2],[-1,7,4],[-1,8,5],[-1,9,6],[-1,10,8],[-1,11,4],[-1,12,1],[-1,13,7],[0,-14,8],[0,-13,7],[0,-12,2],[0,-8,4],[0,-7,3],[0,-3,1],[0,-2,3],[0,-1,3],[0,0,3],[0,1,3],[0,2,1],[0,6,3],[0,7,4],[0,8,9],[0,9,3],[0,10,9],[0,11,2],[0,12,7],[0,13,8],[1,-13,8],[1,-12,4],[1,-11,4],[1,-10,4],[1,-9,4],[1,-8,5],[1,-7,4],[1,6,4],[1,7,5],[1,8,4],[1,9,4],[1,10,4],[1,11,4],[1,12,8],[2,-12,7],[2,-11,3],[2,-10,7],[2,-9,9],[2,-8,4],[2,-4,1],[2,-3,1],[2,2,1],[2,3,1],[2,7,4],[2,8,9],[2,9,7],[2,10,3],[2,11,7],[3,-11,7],[3,-10,8],[3,-9,0],[3,-8,4],[3,-7,4],[3,-6,1],[3,-5,1],[3,-4,8],[3,-3,0],[3,-2,1],[3,1,1],[3,2,0],[3,3,8],[3,4,1],[3,5,1],[3,6,4],[3,7,4],[3,8,0],[3,9,8],[3,10,7],[4,-9,6],[4,-8,4],[4,-7,2],[4,-6,7],[4,-5,0],[4,-3,0],[4,-2,4],[4,1,4],[4,2,0],[4,4,0],[4,5,7],[4,6,2],[4,7,4],[4,8,6],[5,-10,6],[5,-9,7],[5,-8,4],[5,-7,4],[5,-6,3],[5,-5,6],[5,-3,8],[5,-2,2],[5,1,2],[5,2,8],[5,4,6],[5,5,3],[5,6,4],[5,7,4],[5,8,7],[5,9,6],[6,-11,8],[6,-10,1],[6,-9,1],[6,-8,1],[6,-7,5],[6,-6,7],[6,-5,0],[6,-2,6],[6,-1,3],[6,0,3],[6,1,6],[6,4,0],[6,5,7],[6,6,5],[6,7,1],[6,8,1],[6,9,1],[6,10,8],[7,-11,7],[7,-10,1],[7,-9,5],[7,-8,7],[7,-1,7],[7,0,7],[7,7,7],[7,8,5],[7,9,1],[7,10,7],[8,-10,6],[8,-9,9],[8,8,9],[8,9,6]],"before":11,"after":13,"changes":[[59,-12,13,3,0,"join"],[63,-12,15,3,0,"cut"]],"loop":[[-13,13,2],[-12,13,1],[-12,14,0],[-11,14,1],[-11,15,0],[-12,15,3],[-12,14,2],[-13,14,3]]},{"start":25760044104076,"end":25760044104224,"marker":[-5,10,3],"initial":[[-7,8,0],[-7,9,6],[-6,7,0],[-6,8,9],[-6,9,1],[-6,10,6],[-5,7,8],[-5,8,1],[-5,9,3],[-5,10,3],[-5,11,6],[-4,-9,0],[-4,-8,5],[-4,7,5],[-4,8,0],[-4,9,7],[-4,10,3],[-4,11,6],[-3,-10,0],[-3,-9,1],[-3,-8,3],[-3,-7,8],[-3,6,8],[-3,7,3],[-3,8,1],[-3,9,0],[-3,10,6],[-2,-10,8],[-2,-9,5],[-2,-8,3],[-2,-7,1],[-2,-6,8],[-2,-5,8],[-2,-4,9],[-2,3,9],[-2,4,8],[-2,5,8],[-2,6,1],[-2,7,3],[-2,8,5],[-2,9,8],[-1,-10,0],[-1,-9,9],[-1,-8,6],[-1,-7,8],[-1,-6,1],[-1,-5,3],[-1,-4,3],[-1,-3,6],[-1,2,6],[-1,3,3],[-1,4,3],[-1,5,1],[-1,6,8],[-1,7,6],[-1,8,9],[-1,9,0],[0,-10,0],[0,-9,1],[0,-8,8],[0,-7,8],[0,-6,1],[0,-5,3],[0,-4,9],[0,-3,1],[0,-2,8],[0,-1,8],[0,0,8],[0,1,8],[0,2,1],[0,3,9],[0,4,3],[0,5,1],[0,6,8],[0,7,8],[0,8,1],[0,9,0],[1,-10,0],[1,-9,4],[1,-8,2],[1,-7,3],[1,-6,9],[1,-5,9],[1,-4,8],[1,-3,8],[1,-2,1],[1,-1,3],[1,0,3],[1,1,1],[1,2,8],[1,3,8],[1,4,9],[1,5,9],[1,6,3],[1,7,2],[1,8,4],[1,9,0],[2,-10,6],[2,-9,2],[2,-7,4],[2,-6,3],[2,-5,0],[2,-2,5],[2,-1,8],[2,0,8],[2,1,5],[2,4,0],[2,5,3],[2,6,4],[2,8,2],[2,9,6],[3,-9,7],[3,-8,4],[3,-7,4],[3,-6,7],[3,5,7],[3,6,4],[3,7,4],[3,8,7],[4,-8,9],[4,-7,5],[4,6,5],[4,7,9]],"before":7,"after":8,"changes":[[16,-4,8,0,0,"join"],[18,-3,9,0,0,"cut"]],"loop":[[-5,10,3],[-5,9,2],[-4,9,1],[-4,8,2],[-3,8,1],[-3,9,0],[-4,9,3],[-4,10,0]]}]
+, $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'), H=[0,0,0];
+const label=([x,y,h])=>'('+x+', '+y+', '+ 'NESW'[h]+')',key=p=>p.slice(0,2).join(),same=(a,b)=>a.join()==b.join();
+function move([x,y,h],c){if(c===undefined)throw Error('Missing digit');h=(h+(c>=1&&c<=4?3:1))%4;return [x+(h==1)-(h==3),y+(h==0)-(h==2),h]}
+function frozen(f,z){let q=z,r=[];do{r.push(q);q=move(q,f[key(q)]);if(r.length>2000)throw Error('Path too long')}while(!same(q,z));return r}
+let cur,f0,old,total,id;
+function pick(i){
+ id=i;cur=sources[i];total=cur.end-cur.start;f0=Object.fromEntries(cur.initial.map(([x,y,c])=>[[x,y].join(),c]));
+ old=frozen(f0,cur.marker);$('slider').max=total;
+ for(let j=0;j<2;j++)$('c'+j).setAttribute('aria-pressed',j===i);
+ $('target').textContent='Marker '+label(cur.marker);draw(0)
+}
+function draw(n){
+ n=Math.max(0,Math.min(total,+n));$('slider').value=n;
+ let f={...f0},p=H;
+ for(let j=0;j<n;j++){const c=f[key(p)];f[key(p)]=(c+1)%10;p=move(p,c)}
+ const q=frozen(f,cur.marker),joined=q.some(v=>same(v,H)),radius=Math.min(...q.map(([x,y])=>Math.max(Math.abs(x),y,-1-y)));
+ $('step').textContent=n+' / '+total;$('status').textContent=(joined?'Connected':'Radius '+radius)+' · '+q.length+' poses';
+ $('clock').textContent='Move '+fmt(cur.start+n);$('pose').textContent='Walker '+label(p)+(n<total?' · reads '+f[key(p)]:' · back home');
+ const [a,b]=cur.changes;
+ $('detail').textContent='The join at offset '+a[0]+' lasts '+(b[0]-a[0])+' moves. The cut at '+b[0]+' leaves the marker on an eight-pose circuit. Its minimum radius at the next home is '+cur.after+'.';
+ function page(zoom){
+ let r=cur.before,x0=zoom?cur.marker[0]:-3,y0=zoom?cur.marker[1]:0,s=zoom?39:(id===0?8.5:11.3);
+ let X=x=>(zoom?195:230)+(x-x0)*s,Y=y=>(zoom?147:190)-(y-y0)*s;
+ let path=(q,c,w)=>'<polyline points="'+[...q,q[0]].map(([x,y])=>[X(x),Y(y)].join()).join(' ')+'" fill="none" stroke="'+c+'" stroke-linejoin="round" stroke-width="'+w+'"/>';
+ let html='';
+ if(zoom){
+ for(let x=x0-3;x<=x0+3;x++)for(let y=y0-3;y<=y0+3;y++){
+ let u=X(x),v=Y(y);
+ html+='<rect x="'+(u-19)+'" y="'+(v-19)+'" width="38" height="38" fill="'+(x==p[0]&&y==p[1]?'#f7d4b8':'#f0f1e9')+'"/>';
+ if(x===x0-3)html+='<text x="35" y="'+(v+4)+'" text-anchor="end">'+y+'</text>';
+ if(y===y0-3)html+='<text x="'+u+'" y="303" text-anchor="middle">'+x+'</text>';
+ }}else{
+ html+='<rect x="'+X(-r)+'" y="'+Y(r)+'" width="'+2*r*s+'" height="'+(2*r+1)*s+'" stroke="#8d9e9c" stroke-dasharray="5 4" fill="none"/>'+path(old,'#b4c0bc',5);
+ }
+ html+=path(q,'#007363',zoom?5:2.8);
+ let xx=X(cur.marker[0]),yy=Y(cur.marker[1]);
+ if(zoom){
+ for(const [x,y] of cur.initial)if(Math.abs(x-x0)<=3&&Math.abs(y-y0)<=3)html+='<text class="num" text-anchor="middle" x="'+X(x)+'" y="'+(Y(y)+6)+'" stroke="#fffefa" stroke-width="5" paint-order="stroke">'+f[[x,y].join()]+'</text>';
+ html+='<circle cx="'+xx+'" cy="'+yy+'" r="16" fill="none" stroke="#132e36" stroke-width="2"/>';
+ }else{
+ html+='<circle cx="'+X(0)+'" cy="'+Y(0)+'" r="6" fill="#132e36"/><text x="'+(X(0)+10)+'" y="'+(Y(0)-8)+'">Home</text><path d="M'+xx+' '+(yy-7)+'l7 7 -7 7 -7 -7Z" fill="#172b37" stroke="white"/>';
+ html+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="5" stroke="white" fill="#b94113"/>';
+ }
+ return html
+ }
+ $('map').innerHTML=page(false);$('zoom').innerHTML=page(true);
+ return [radius,joined,q.length,p];
+}
+$('slider').oninput=()=>draw($('slider').value);
+$('minus').onclick=()=>draw(+$('slider').value-1);$('plus').onclick=()=>draw(+$('slider').value+1);
+$('c0').onclick=()=>pick(0);$('c1').onclick=()=>pick(1);
+$('start').onclick=()=>draw(0);$('end').onclick=()=>draw(total);
+$('join').onclick=()=>draw(cur.changes[0][0]+1);$('cut').onclick=()=>draw(cur.changes[1][0]+1);pick(0)
+</script></body></html>
