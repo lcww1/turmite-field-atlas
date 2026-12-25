@@ -1,0 +1,11 @@
+# Why the eight-pose rule remains a diagnostic
+
+These cases were already separate at opening. Neither has an observed transition from a shared circuit. The correction was fixed in [the supplementary test](eight.md) before the first separation in the new replays. These controls are retrospective. Their observed outcomes were not used to design the correction.
+
+**Main 70** at (−12,22), facing east, is a counterexample to the idea that the changed side always loses on forming a detached eight. P was favoured. Its length went from 4 to 352 to 8. At 28,900,270,514,611 the site (−12,21) read 0. One move later (−12,20) read 4. The home connection was lost. Two one-heading sites (−11,21) and (−11,22) both held 0 after the change. They switched at 28,900,346,075,382 and 28,900,346,075,385. P expanded from 8 to 100 poses at this home and eventually won on trip 13,396,559. The eight-pose correction called Q, spoiling a correct P call.
+
+**Supplementary 231** at (15,24), facing south, also favoured P. Its length went from 4 to 608 to 8. At 28,565,388,957,942, (15,23) read 0. Three moves later (15,22) read 4. In this case P still occupied the same eight-pose circuit at the start of the solo trip. Neither of the two outer cells that began at 0 had changed turn. Q won on trip 46,991,691. The correction repaired a P error.
+
+In both cases the control starts without an observed separation, and the four-to-eight change and losing the home connection look very similar. The first difference to investigate is whether a new approach actually reaches a cheap outer cell on the eight-pose circuit. Simply counting such cells is insufficient. A start at digit 0 costs one visit to change a turn. Whether the ant makes that visit depends on the rest of the walk. The high cost of the freshly cut site by itself does not settle the race.
+
+See [switches](../data/control-first-trace.csv), [home histories](../data/control-changes.csv), [site readings](../data/eight-exits.csv), [trigger boards](../data/triggers.csv) and the [vector replay ledger](../data/vector-blocks.txt). The first, last and intermediate clocks in the first two paragraphs are measured from the blank start. Trip counts in this comparison start at the opening home.

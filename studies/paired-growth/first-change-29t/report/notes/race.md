@@ -1,0 +1,36 @@
+# A temporary connection can disappear before the next return
+
+The walker is a single RLLLLRRRRR ant. Index the colours 0 through 9. A home is the full pose (0,0,N). A trip ends on the next visit to that pose. At a chosen home hold all colours fixed and follow the successor of a pose. The closed path so obtained is its **frozen circuit**. This is an inspection of an instant in the walk. Every physical departure increments the digit, even when the inspection suggests a loop.
+
+Choose a rotated axis e and adjacent sites A and B = A−e. We watch P, the pose at A+e facing e, and Q, the pose at B facing e. The equal-digit invariant for this geometry says that on a completed trip the digits remain equal exactly when both passages occur or neither does. A **solo** uses exactly one. At that home the digits have split. The passages can belong to different circuits for a long time before a solo.
+
+Each complete trip from a reachable home follows the home circuit frozen at its start. What changes within it can determine a later trip. A temporary connection to the home pose after a write can disappear before the end of the current trip. The relevant question is whether the connection persists at the next home.
+
+## Two side errors in the earlier study
+
+The [previous release](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/separation-28t/) included 22 separations, 21 completed solos, and 19 correct side predictions. In 20 cases just one circuit changed first. It won in 16. In two of the four exceptions the forecast had already favoured the eventual winner. In the other two, recomputing traffic at the changed home still chose the wrong side. The two losing circuits in those misses each had eight poses at that home. These observations motivated the [length test](eight.md).
+
+All clocks below are completed moves before the specified read. All trip numbers count from the separated home.
+
+* **Supplementary 174** at (16,20), west. On trip 336,166, P changed from 32 poses through 388, 36 and 368 to eight. Starting at 27,539,277,479,883, four writes at offsets 0, 2, 9 and 10 joined, cut, rejoined and again cut it off from home. All six single-heading sites then had digit 1. P stayed at eight through the start of the solo trip. Q first changed on trip 3,650,632 and won on 3,708,295.
+* **Supplementary 177** at (6,14), east. On trip 5,512, Q grew from four poses to 324 at (4,13) on read 0, clock 27,542,000,683,199. Two moves later (3,12) read 4 and became 5. The home connection vanished. Q had eight poses. The circuits reunited on trip 17,534. Both were used on trip 41,607, which separated the circuits again. P won on 44,340. Reunion here made a genuine difference to the count of intervening trips.
+
+See the [complete switch traces](../reference/last/first-trace.csv), [home changes](../reference/last/changes.csv) and [four standalone replays](../examples/README.md).
+
+## What the proofs guarantee
+
+The three new modules use Lean 4.35.0. The hypotheses concern legal poses, reachability from the specified initial state, the paired geometry where applicable, actual completed trips and the indicated finite frozen paths. They assume neither perpetual returns nor a finite global board.
+
+1. [Race29](../lean/Race29.lean). If an initially detached circuit changes during a trip, a departure on it must have been approached in the other heading when its digit was 0 or 4. The two label classes used in the earlier proofs put the passage opposite home before this trip. After a separation the first such change while both stay unused must occur on an even-numbered trip. If both circuits were detached before the change and are still detached at the following home, both passages are absent from the **next two complete trips**. Their new frozen paths survive the first of those two unchanged. The first possible solo is therefore the third subsequent trip. A one-sided connection at home instead forces that passage on the next completed trip.
+2. [Eight29](../lean/Eight29.lean). The kernel checks every eight-turn word for each of four initial headings. A closed, cell-consistent frozen tour with eight distinct poses occupies seven sites. Six have one heading and make the same turn. The joint site has opposite headings, both turning the other way. The separate joint lemma rules out a departure there on any complete trip starting with that circuit detached. This does not rule out a change elsewhere.
+3. [Reset29](../lean/Reset29.lean). Start on the old and replacement circuits at the watched pose. Their first different successor has a common departure pose. Since the old circuit was detached, that departure site received one visit from the opposite heading. The change is exactly 0→1 or 4→5. Four or six further visits to this site, respectively, are needed to change its turn again. This bound applies to the site. A different departure may connect the circuit sooner. See [reset-sites.csv](../data/reset-sites.csv). The first different successor in path order need not be the last physical cut.
+
+These theorems do not predict which side will win or prove that an eight-pose circuit loses. The [single-cell experiments](copies.md) show why the starting paths alone cannot decide the outcome for arbitrary stored digits.
+
+## Reading the tables
+
+* **Opening** is the first home after the specified turn change. **Separation** is the first home with distinct frozen circuits following a shared opening. **Change** is the first later home where an ordered pose sequence differs. Changes are compared through the solo trip. If the first change is on the solo trip, it is recorded as such and cannot supply a new forecast.
+* Forecasts are fixed in **replay order**. The Ryzen can already have completed a physical block when the Mac pauses its replay. The earlier traffic table, scale and choices in [the protocol](../input/protocol.md) are held fixed. The opening, separation and change records are written before the paused replay advances. The control group starts already separate and its change forecasts are reconstructed retrospectively.
+* [forecast.csv](../data/forecast.csv) covers opening forecasts and the first update at separation. [stats.csv](../data/stats.csv) covers the separate comparison between separation and first change. Each comparison scores the same remaining wait twice. The older estimate is carried forward unchanged. An error factor is the larger of predicted/observed and observed/predicted. Lower is better. Do not compare medians across different starting clocks as a paired test.
+* [race.csv](../data/race.csv) uses +1 for P and −1 for Q. In [changes.csv](../data/changes.csv) and [first-trace.csv](../data/first-trace.csv), bit 1 is P and bit 2 is Q. A zero after-mask means both are detached. A first change on both sides is not a single-side call. A missing winner is censored. A pre-split reunion can cause abstention. [Control tables](../data/control-stats.csv) and [longer follow-up](longer.md) stay separate from the main scores.
+* A primary case is in the main search and its oriented placement was absent from every sampled set in 21–28T. The inclusive main row contains all primary cases. Supplemental windows exclude historical and main placements. They overlap in time. All results concern one trajectory.

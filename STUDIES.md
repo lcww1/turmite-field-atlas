@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[When the first circuit to change loses](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/first-change-29t/)** · At 29 trillion moves, three new proofs explain why a connection can fail. [Explore the one-digit experiment](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/first-change-29t/report/explore.html) or [replay it and check the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t).
+
 **[When the circuits separate](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/separation-28t/)** · At 28 trillion moves, updating the waiting-time estimate helped in three new primary cases. [Explore the 22 separations](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/separation-28t/report/separation.html) or [check the two proofs and examples](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/separation-28t).
 
 **[Ten visits and a new square](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/)** · At 27 trillion moves the two digits differed for only 22 states. [Explore the waiting times](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/report/waits.html) or [read the six-trip proof and check the evidence](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t).

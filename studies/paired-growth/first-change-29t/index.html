@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the first circuit to change loses · Turmite Field Atlas</title>
+<meta name="description" content="Two paths agree for 84,845 moves after a one-digit edit. The next turn changes which passage wins. Natural results and Lean proofs for RLLLLRRRRR.">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/first-change-29t/"><style>
+*{box-sizing:border-box}body{background:#f8f6ef;color:#162f33;font:17px/1.58 system-ui;margin:0}main{max-width:836px;margin:auto;padding:30px 6% 68px}h1,h2,strong{font-family:Georgia,serif}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.04;letter-spacing:-.035em;margin:.32em 0}h2{font-size:1.8rem;line-height:1.2;margin:1.35em 0 .4em}a{color:#006258;text-underline-offset:.17em}p{margin:.6em 0 1em}nav,footer,figcaption,small{font-size:.88rem;color:#405856}nav,section,footer{border-top:1px solid #b8c7bd;margin-top:30px;padding-top:18px}nav{margin:0 0 36px;border:0}small{letter-spacing:.1em;text-transform:uppercase}figure{margin:1.3em 0}svg{width:100%;font:bold 15px system-ui;fill:#193d3b}.link{display:inline-block;padding:9px 16px;border-radius:5px;background:#006258;color:white;text-decoration:none;margin:5px 8px 5px 0}.lead{font:1.34rem/1.48 Georgia,serif}code{font-size:.95em}.scroll{overflow:auto}@media(max-width:520px){svg{min-width:520px}}
+svg text{text-anchor:middle}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #c7d3cb;text-align:right;padding:.55em .4em;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+section {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1em;margin:1.5em 0}article {border-top:3px solid #00685f;background:#eeeee6;padding:1em}article strong {font:normal 2.1em Georgia,serif;display:block;color:#00685f}article small {font-size:.85em}article p{margin-bottom:0}.cta{display:inline-block;background:#00594e;color:#fff;padding:.6em .95em;text-decoration:none;border-radius:.2em}.cta:hover{background:#194941;color:#fff}small{overflow-wrap:anywhere}
+
+figure{margin:1.6em 0;background:#eeeee6;padding:1em;border-radius:7px}
+figure svg{display:block;margin:auto;width:100%;max-width:510px;height:auto}
+figcaption{font-size:.93em;line-height:1.45}.cta{display:inline-block;text-decoration:none;background:#006357;color:white;padding:.55em 1em;border-radius:7px}
+
+figure svg{max-width:650px;width:100%;height:auto}figcaption{font-size:.95rem} .minor{font-size:.95em}
+</style></head><body><main>
+<nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 29 trillion</nav>
+<small>RLLLLRRRRR · 25 December 2026</small>
+<h1>When the first circuit to change loses</h1>
+<p>By Liam Welsh · Following <a href="https://github.com/timClicks/turmite-autoresearch">Tim McNamara’s slow-grower census</a></p>
+<p>Each time the ant returns to the origin facing north, we can freeze the colours and trace the circuits that the current turns would produce. We watch two nearby passages, P and Q. Which one will the ant use alone first?</p>
+<p>In two earlier forecasts, the circuit we picked changed first and briefly connected to home. Another write cut the connection before the next return. The other passage eventually won.</p>
+<h2>One digit, three visits</h2>
+<p>We replayed a saved board from the earlier study. At (3,12), a recent cut had left a 5. On a copy we changed it to 9. Both digits are odd and turn right, so every frozen path was initially identical. Then the ant made 84,845 identical moves.</p>
+<figure><svg viewBox="0 0 650 176" role="img" aria-label="The unmodified board reads 5, 6, 7 and turns right each time. The copy reads 9, 0, 1 and turns left on the third visit." xmlns="http://www.w3.org/2000/svg">
+<g font-family="system-ui" font-size="17" fill="#183e39"><text x="6" y="69">Natural</text><text x="6" y="140">Copy</text>
+<g text-anchor="middle"><text x="160" y="19">Visit 1</text><text x="317" y="19">Visit 2</text><text x="474" y="19">Visit 3</text></g></g>
+<g fill="none" stroke-width="3"><path d="M160 63H575V88l-7-8m7 8l7-8" stroke="#15594e"/><path d="M160 134H575V109l-7 8m7-8l7 8" stroke="#994222"/></g>
+<g fill="#15594e"><circle cx="160" cy="63" r="25"/><circle cx="317" cy="63" r="25"/><circle cx="474" cy="63" r="25"/></g>
+<g fill="#994222"><circle cx="160" cy="134" r="25"/><circle cx="317" cy="134" r="25"/><circle cx="474" cy="134" r="25"/></g>
+<g text-anchor="middle" font-size="23" fill="white" font-family="system-ui"><text x="160" y="71">5</text><text x="317" y="71">6</text><text x="474" y="71">7</text><text x="160" y="142">9</text><text x="317" y="142">0</text><text x="474" y="142">1</text></g>
+<g font-family="system-ui" font-size="16"><text x="585" y="87" fill="#15594e">South</text><text x="585" y="122" fill="#994222">North</text></g></svg>
+<figcaption>The third arrival faces east. The natural board sends the ant south and P wins after 38,828 trips from the edited home. The copy sends it north and Q wins after 6,213.</figcaption></figure>
+<p>Of 76 single-digit edits on four selected boards, nine changed the winner. These tests isolate the effect of stored colour. The edited boards may never arise from a blank start.</p>
+<p><a class="cta" href="report/explore.html">Inspect the three visits and all 17 separations →</a></p>
+<h2>What can we prove?</h2>
+<p>If both passages were detached before a change and remain detached when the ant comes home, neither can occur on the next two complete trips. A connection to just one at home instead forces that passage on the next completed trip.</p>
+<p>The old and replacement circuits share a departure where a turn has just changed. That cell needs four or six more visits to change turn again. Another cell may open the way sooner.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t/report/lean/Race29.lean">Two-trip delay</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t/report/lean/Eight29.lean">Eight-pose circuits</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t/report/lean/Reset29.lean">Turn memory</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t/report/data/proof.log">Kernel check</a></p>
+<h2>The natural walk</h2>
+<p>Only one of two new primary separations finished within the original billion-move window. The forecast named its winner correctly. The second finished later, also as predicted. In the separate supplementary search the forecast called 15 of 15 winners and 14 of 15 first changes. Those overlapping observations come from one trajectory.</p>
+<p>At 29 trillion moves the walk was still on side 152. The 570-move prediction matched on all 101 copies given the specified approach. The natural crossing has yet to occur.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t/report/examples/contrast.py">Inspect the Python replay</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-first-change-29t-20261225/reconnection-examples.zip">Small witness pack</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t/release-sha256.txt">Checksums</a></p>
+<footer><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t">Full research note</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-first-change-29t-20261225">Evidence and replay files</a> · <a href="../separation-28t/">Previous study</a></footer>
+</main></body></html>

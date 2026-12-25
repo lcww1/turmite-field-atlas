@@ -1,0 +1,3 @@
+# Extended observation of unfinished separation cases
+
+The one-billion-move analysis stays fixed. An unfinished case at (−24,7), facing south, motivated a separate follow-up. Include each separation recorded by the original deadline with no digit split by that deadline. Observe up to ten billion moves from its original home, truncated at the physical endpoint. Use only completed trips. Both opening and separation forecasts must reproduce their original bytes. If the first change already occurred, its record must match too. Use the same first-change rule and carry the original traffic forward. Compare the new endpoints separately. These observations are selected by survival past the original deadline and must never be pooled with the forecast test.
