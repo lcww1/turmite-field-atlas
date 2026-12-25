@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[When the circuits separate](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/separation-28t/)** · At 28 trillion moves, updating the waiting-time estimate helped in three new primary cases. [Explore the 22 separations](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/separation-28t/report/separation.html) or [check the two proofs and examples](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/separation-28t).
+
 **[Ten visits and a new square](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/)** · At 27 trillion moves the two digits differed for only 22 states. [Explore the waiting times](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/waits-27t/report/waits.html) or [read the six-trip proof and check the evidence](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/waits-27t).
 
 **[Two natural retreats](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/retreats-26t/)** · At 26 trillion moves we found the eight-pose retreat twice on the unedited walk. [Step through the trips](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/retreats-26t/report/retreats.html) or [check the two small witnesses](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/retreats-26t).

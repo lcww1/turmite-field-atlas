@@ -1,0 +1,2 @@
+target,home,end,phase,moves,switches,before,after,radius_before,radius_after,change,joins,cuts,entry,read,physical,next_home,failed,last_cut,last_cut_radius,last_opening,outcome
+centre,27261814163380,27261814163720,4,340,96,8,44,42,40,-2,3,3,,,0,0,1,"(41, -3, 0)",41,27261814163555,miss

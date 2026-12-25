@@ -1,0 +1,2 @@
+start,clock,home,rank,completed,pose,read,initial,visits,predicted_phase,actual_phase,cycle,partner,first_loss,duration,loss_at,at_next_home,next_home,centre,marker
+26999999999996,27261814163544,27261814163380,19178509198,19178509198,"(42, 2, 2)",0,9,2,4,4,8,"(42, 2, 0)",27261814163545,1,"(41, 2, 3)",0,27261814163720,0,0
