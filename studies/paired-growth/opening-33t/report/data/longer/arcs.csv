@@ -1,0 +1,2 @@
+group,trial,strict,x,y,rotation,home,end,matched,length,level_before,level_after,old,pq,qp,pq_changes,qp_changes,distinct,common,pq_sites,qp_sites,both_sites,after_p,after_q,all_switches,bridges
+extra,101,1,18,24,3,32798713286412,32798713286968,0,556,0,1,28,16,12,1,1,2,0,17/24,17/23,,4,44,114,"[(0, 26, 2), (25, 1, 20)]"

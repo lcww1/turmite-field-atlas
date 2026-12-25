@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 346" font-family="system-ui,sans-serif" font-size="15" fill="#1d343a">
+<title>Actual wait until the next centre opening, measured in home trips</title>
+<rect width="790" height="346" fill="#fffef9"/>
+<text x="22" y="29" font-weight="600">Radius</text>
+<text x="103" y="29" font-weight="600">Trips to next opening · log scale</text>
+<path d="M105 43 v260" stroke="#d6dcd2"/><text x="105" y="327" text-anchor="middle">1</text>
+<path d="M201 43 v260" stroke="#d6dcd2"/><text x="201" y="327" text-anchor="middle">100</text>
+<path d="M297 43 v260" stroke="#d6dcd2"/><text x="297" y="327" text-anchor="middle">10k</text>
+<path d="M393 43 v260" stroke="#d6dcd2"/><text x="393" y="327" text-anchor="middle">1m</text>
+<path d="M489 43 v260" stroke="#d6dcd2"/><text x="489" y="327" text-anchor="middle">100m</text>
+<path d="M585 43 v260" stroke="#d6dcd2"/><text x="585" y="327" text-anchor="middle">10bn</text>
+<text x="75" y="66" text-anchor="end">38</text><path d="M105 61 H576.1483700756554" stroke="#38746f" stroke-width="8"/><circle cx="576.1483700756554" cy="61" r="5" fill="#1d484a"/><text x="757" y="66" text-anchor="end">6,540,200,210</text>
+<text x="75" y="98" text-anchor="end">34</text><path d="M105 93 H441.836397428232" stroke="#38746f" stroke-width="8"/><circle cx="441.836397428232" cy="93" r="5" fill="#1d484a"/><text x="757" y="98" text-anchor="end">10,409,382</text>
+<text x="75" y="130" text-anchor="end">29</text><path d="M105 125 H463.6022551530832" stroke="#38746f" stroke-width="8"/><circle cx="463.6022551530832" cy="125" r="5" fill="#1d484a"/><text x="757" y="130" text-anchor="end">29,571,974</text>
+<text x="75" y="162" text-anchor="end">27</text><path d="M105 157 H460.16590781771305" stroke="#38746f" stroke-width="8"/><circle cx="460.16590781771305" cy="157" r="5" fill="#1d484a"/><text x="757" y="162" text-anchor="end">25,077,818</text>
+<text x="75" y="194" text-anchor="end">23</text><path d="M105 189 H415.20236284084984" stroke="#38746f" stroke-width="8"/><circle cx="415.20236284084984" cy="189" r="5" fill="#1d484a"/><text x="757" y="194" text-anchor="end">2,901,010</text>
+<text x="75" y="226" text-anchor="end">12</text><path d="M105 221 H272.13674766963413" stroke="#38746f" stroke-width="8"/><circle cx="272.13674766963413" cy="221" r="5" fill="#1d484a"/><text x="757" y="226" text-anchor="end">3,034</text>
+<text x="75" y="258" text-anchor="end">10</text><path d="M105 253 H280.10253400142267" stroke="#38746f" stroke-width="8"/><circle cx="280.10253400142267" cy="253" r="5" fill="#1d484a"/><text x="757" y="258" text-anchor="end">4,446</text>
+<text x="75" y="290" text-anchor="end">1</text><path d="M105 285 H148.3483193756133" stroke="#38746f" stroke-width="8"/><circle cx="148.3483193756133" cy="285" r="5" fill="#1d484a"/><text x="757" y="290" text-anchor="end">8</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "start": 31797232740224,
+  "limit": 65536,
+  "trips": 8,
+  "through": 31797232740288,
+  "moves": 64,
+  "batches": 5,
+  "inspected": 44,
+  "arrival": 31797232740540,
+  "digit": 9,
+  "end_sha256": "de6a48e3b96904526217b2ea111ecbaafc03d60270a2363ae822b8ed291fa0cc",
+  "events": [
+    {
+      "trip": 8,
+      "home": 31797232740276,
+      "clock": 31797232740278,
+      "site": [
+        1,
+        1,
+        0
+      ],
+      "join": 1,
+      "opened": 1,
+      "closing": 31797232740288
+    }
+  ]
+}

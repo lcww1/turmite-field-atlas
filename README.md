@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[Which trip opens the way?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/opening-33t/)** · A centre opening forecast 58 billion moves ahead and two 301-move passages to the west, through 33 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/opening-33t).
+
 **[Why the 21st connection reached the centre](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/contact-32t/)** · Through 32 trillion moves, one board explains an arrival 262 moves after a switch. [Replay nine examples and inspect the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/contact-32t).
 
 **[When a link to home lasts](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/links-31t/)** · At 31 trillion moves, three connections to the same target led to one arrival. [Replay four examples and inspect the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t).

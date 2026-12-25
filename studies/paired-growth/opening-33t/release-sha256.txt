@@ -1,0 +1,2 @@
+a841846ea469bdc823c73cdde7c441093466f47eab4c327f03754aa7afdcc963  opening-examples.zip
+24e84f99366157bef73504658620b82f3bca08080fcc10994f8a07015315ff0e  ryzen-thirty-three-trillion.tar.gz

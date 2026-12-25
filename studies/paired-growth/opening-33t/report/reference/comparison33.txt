@@ -1,0 +1,13 @@
+Exploratory extension following the first 37-block score, locked ahead of the second half.
+Restrict second-half comparison to starting homes at or after 32,500,000,000,000.
+Among complete windows classify opening on or before trip 4,096. For all cases, first
+eligible case per placement and the second half, compare positives vs negatives
+at identical integer radius, separately for pair and reopening. Pool comparisons,
+giving a half for ties. Larger peak historical traffic, larger peak traffic per
+required departure and lower relaxed price predict earlier opening. Include the
+rank of the actual opening site by traffic per required departure to distinguish
+success in ranking cases from success in locating a switch. Treat ties explicitly.
+Use 26–27 trillion traffic only. Also report actual centre failures after 27T
+separately. No refitting. No independent sample or statistical inference implied.
+Fri Dec 25 16:21:59 UTC 2026
+2026-12-25T16:21:50+00:00 C,32430000000000,152,2,-2,0,-55,76,-76,75,20064,13804032,321024,31498504589,31999999999992,32429999999952

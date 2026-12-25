@@ -1,0 +1,13 @@
+Extra prospective test motivated by the two new transient connections.
+Begin on the preceding home at the 32.74 trillion checkpoint. From that one
+board use the six-digit upper process to predict the next change on the
+centre circuit or a quiet window through the home group containing each of
+32.80, 32.85, 32.90, 32.95 and 32.99 trillion physical moves. Stop at the first change.
+Record forecast times, last mirrored checkpoints, predicted trip counts and
+SHA-256 of every ending upper half. Compare against incoming physical
+checkpoints with no retuning. The first result may arrive too late. Report
+timing against the local mirror and Ryzen walk.csv separately.
+Fri Dec 25 16:37:52 UTC 2026
+2026-12-25T16:37:34+00:00 C,32720000000000,152,4,2,0,-55,76,-76,75,20064,23113728,321024,52741693324,31999999999992,32719999999988
+2ef700ad4e720f2b2e8fff8edbb31fe1a37ba6cd256c24b4deabcfeab7043e04  code/ahead33.cpp
+b80a1cca6aadd7a53093e4cfe97f80a8a75233543b5727d99eaaafe4f7d4bd57  code/ahead33.py
