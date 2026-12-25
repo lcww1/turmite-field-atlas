@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/links-31t/"><meta name="description" content="A turmite links to home three times. Only one link lasts long enough for the ant to reach its target. Four replays and Lean proofs from 31 trillion moves."><title>When a link to home lasts · RLLLLRRRRR</title>
+<style>
+*{box-sizing:border-box} body{font:17px/1.57 system-ui,sans-serif;color:#1d343a;background:#faf9f4;margin:0}
+main{max-width:1080px;margin:auto;padding:3.5em 5vw}h1,h2{line-height:1.1;font-family:Georgia,serif;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);margin:.3em 0 .4em}h2{font-size:2em;margin:1.45em 0 .7em}
+p{max-width:76ch}.top,small{font:600 .8rem/1.7 ui-monospace,monospace;letter-spacing:.05em;color:#226b68}.intro{font:1.35rem/1.42 Georgia,serif}
+a{color:#11635d;text-underline-offset:.18em}.panel{border-top:2px solid #154648;padding:1em 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.3em;margin-top:1.8em}
+big{font:2.2rem/1.25 Georgia,serif;display:block;color:#963e26}.bar{display:grid;grid-template-columns:minmax(8em,1fr) 2fr 4em;gap:.6em;align-items:center;font-size:.91em;margin:.5em 0}
+.bar span{background:#e6e9e1}i{display:block;background:#287575;height:.85em}strong,td{font-variant-numeric:tabular-nums;text-align:right}
+.scroll{overflow-x:auto;margin-top:1em}table{border-collapse:collapse;width:100%;font-size:.88em}td,th{padding:.58em;border-bottom:1px solid #ced7d3;text-align:right}
+th:first-child,caption{text-align:left;white-space:nowrap}caption{color:#155753;font-weight:650;padding:.8em 0}footer{border-top:1px solid #819a9a;margin-top:3em;padding:1.2em 0}
+</style></head><body><main>
+<nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 31 trillion</nav><br><div class="top">RLLLLRRRRR &nbsp; / &nbsp; 30–31 TRILLION MOVES &nbsp; / &nbsp; 25 DEC 2026</div>
+<h1>When a link to home lasts</h1>
+<p class="intro">The first change on a path must occur at its earliest minimum. This tells us where a connection can open. Subsequent writes decide how long it stays open.</p>
+<p>The physical run ended on side 152. Across 352 gates there were 16 departures, including 4 outward turns. The saved reverse route was unchanged in 101 checks. The predicted 570 moves worked on all 101 copies given a forced approach. A natural crossing from side 153 to 154 is still unobserved.</p>
+<h2>Four short replays</h2>
+<div class="grid">
+<div class="panel"><small>30.010 TRILLION</small><big>1 move</big>Two cells were ready to switch together. The first linked both tracked headings to home. The second isolated one on a four-pose loop.</div>
+<div class="panel"><small>30.047 TRILLION</small><big>354 moves</big>The connection survived the return home. On the next trip the ant reached (44,0,S) and read 8. This is the delay to arrival.</div>
+<div class="panel"><small>30.410 TRILLION</small><big>11 moves</big>A second link to (44,0,S) was still present after six moves. The outward departure at (45,1,S) then isolated the target on eight poses.</div>
+<div class="panel"><small>30.434 TRILLION</small><big>2 moves</big>Three successive switches expanded the same eight-pose circuit to 408, then 416 poses. The last switch left it detached with 20 poses.</div>
+</div><p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/examples/README.md">Step through the four examples</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/examples/check.py">Python replay</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/lean/Eight31.lean">Seven-cell proof</a></p>
+<h2>Two clocks on the same trip</h2>
+<p>At move 30,409,573,240,015 a turn change linked both headings to home. The local partner broke away after three moves. The target remained connected for eight more. The ant missed the target on this trip.</p>
+<figure style="margin:1.5em 0;max-width:760px">
+<svg viewBox="0 0 660 175" role="img" aria-labelledby="caption explanation" xmlns="http://www.w3.org/2000/svg">
+<title id="caption">Two losses at offsets three and eleven</title>
+<desc id="explanation">The partner link lasts three moves. The target link lasts eleven. The target is still connected after six moves.</desc>
+<rect x="0" y="0" width="660" height="175" rx="10" fill="#ebeee6"/>
+<g font-family="system-ui" font-size="17" fill="#1d343a">
+<text x="18" y="53">Partner (42,1,W)</text><text x="18" y="102">Target (44,0,S)</text>
+<path stroke="#963e26" stroke-width="14" d="M190 47H301"/><path stroke="#287575" stroke-width="14" d="M190 96H597"/>
+<path stroke="#466265" stroke-dasharray="4 4" d="M412 16V129"/>
+<text x="419" y="30" font-size="15">Six-move check</text>
+<path d="M190 125H634M190 121v9M301 121v9M412 121v9M597 121v9" stroke="#395458"/>
+<text x="18" y="151">Moves elapsed</text>
+<g text-anchor="middle"><text x="190" y="151">0</text><text x="301" y="151">3</text><text x="412" y="151">6</text><text x="597" y="151">11</text></g>
+</g></svg>
+<figcaption>The bars show how long each heading stayed on the home circuit. <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/examples">Reproduce these clocks</a>.</figcaption></figure>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-links-31t-20261225/forced-chain-examples.zip">Download the four short replays</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-links-31t-20261225">Full archive and proofs</a></p>
+<h2>Which cells could switch first?</h2>
+<p>The initial outer set fell from 205 candidates to 114 with the earlier rule and 112 using the whole path. The smaller local set fell from 18 to 14 to 13. The following totals count candidates separately on 460 eligible placement and stage combinations.</p>
+<div class="bar"><div>Eligible site records</div><span><i style="width:100.000%"></i></span><strong>15,684</strong></div><div class="bar"><div>Upstream only</div><span><i style="width:72.800%"></i></span><strong>11,418</strong></div><div class="bar"><div>Whole path</div><span><i style="width:65.831%"></i></span><strong>10,325</strong></div><div class="bar"><div>Relaxed routes</div><span><i style="width:58.117%"></i></span><strong>9,115</strong></div><div class="bar"><div>Capacity test</div><span><i style="width:58.117%"></i></span><strong>9,115</strong></div>
+<p>The observed first visit was at a root in 455 cases. The first switch was an earliest minimum in 446. Overlapping samples can count the same physical event several times.</p>
+<h2>What the earlier board predicts</h2>
+<p>Given which path won, the reduced circuit predicted the full sequence of immediate memberships in 313/313 later cases, covering 313 distinct first-switch times. Only 21 had multiple switches on that pass. It matched 21 of those. Simply keeping the initially connected side after every switch would have scored 313/313. The last predicted membership differed from membership at the closing home in 289 cases.</p>
+<div class="scroll"><table><caption>Exact hits at the first circuit change (C)</caption><thead><tr><th scope="col">Cohort</th><th scope="col">Eligible</th><th scope="col">Visit</th><th scope="col">Switch · original</th><th scope="col">Upstream</th><th scope="col">Whole path</th><th scope="col">Survival</th><th scope="col">Always lost</th></tr></thead><tbody><tr><th scope="row">Separated · primary</th><td>1</td><td>1/1</td><td>0/1</td><td>1/1</td><td>1/1</td><td>1/1</td><td>1/1</td></tr><tr><th scope="row">Separated · inclusive</th><td>4</td><td>4/4</td><td>1/4</td><td>2/4</td><td>2/4</td><td>4/4</td><td>4/4</td></tr><tr><th scope="row">Separated · additional</th><td>13</td><td>11/13</td><td>8/13</td><td>8/13</td><td>8/13</td><td>12/13</td><td>12/13</td></tr><tr><th scope="row">Apart · primary</th><td>11</td><td>5/11</td><td>4/11</td><td>4/11</td><td>4/11</td><td>9/11</td><td>9/11</td></tr><tr><th scope="row">Apart · inclusive</th><td>48</td><td>34/48</td><td>24/47</td><td>25/47</td><td>25/47</td><td>39/47</td><td>42/47</td></tr><tr><th scope="row">Apart · additional</th><td>150</td><td>110/149</td><td>80/147</td><td>84/147</td><td>84/147</td><td>132/147</td><td>133/147</td></tr></tbody></table></div>
+<p>Visits and switches are exact cell calls. Survival asks whether the observed switching side remains linked at the next home. The primary rows exclude earlier placements. The inclusive rows include primary. Additional placements come from the denser search. A dash means no scored outcome.</p>
+<div class="scroll"><table><caption>Additional ranking tests from 30.50 trillion</caption><thead><tr><th scope="col">Target</th><th scope="col">Observed</th><th scope="col">Path hits</th><th scope="col">New hits</th><th scope="col">Changed</th><th scope="col">Gained</th><th scope="col">Lost</th></tr></thead><tbody><tr><th scope="row">First visit</th><td>230</td><td>171</td><td>171</td><td>0</td><td>0</td><td>0</td></tr><tr><th scope="row">First switch</th><td>224</td><td>131</td><td>136</td><td>5</td><td>5</td><td>0</td></tr><tr><th scope="row">Switch by mean traffic</th><td>224</td><td>131</td><td>135</td><td>18</td><td>9</td><td>5</td></tr></tbody></table></div>
+<p>These exploratory tests pool stages with overlapping windows. A changed call can move from one wrong choice to another. For mean traffic the ranking uses the whole path's average prior traffic divided by its minimum cost.</p>
+<footer><a href="../outer-cells-30t/">Previous study</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t">Study</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/notes/methods.md">Methods and scope</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/input/protocol.md">Original protocol</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/data/chain-cases.csv">Case data</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t/report/data/proof.log">Lean log</a>
+<p>Liam Welsh (lcww1) · Inspired by <a href="https://github.com/timClicks/turmite-autoresearch">Tim McNamara’s census</a>.</p></footer>
+</main></body></html>

@@ -1,0 +1,13 @@
+cohort,sample,stage,boards,eligible,attached,shared,contacts,switches,same_site,same_side,cut,median_cut,retained,no_link,both,one,next_solo,winners,switch_won,last_side_calls,same_as_last,visit_gains,visit_losses,switch_gains,switch_losses
+apart,all,C,56,48,6,2,48,47,15,44,43,6,5,42,0,5,5,47,46,47,46,10,1,4,6
+apart,all,O,61,59,2,0,58,56,24,54,51,5,6,50,0,6,6,53,51,0,0,10,3,10,7
+apart,extra,C,159,150,9,0,149,147,46,143,135,4,14,133,0,14,14,147,146,144,141,33,14,18,23
+apart,extra,O,166,164,2,0,161,159,52,150,152,6.0,8,150,0,9,9,156,149,0,0,41,11,15,24
+apart,primary,C,13,11,2,0,11,11,3,9,9,2,2,9,0,2,2,11,11,11,11,0,0,1,0
+apart,primary,O,14,14,0,0,13,13,5,13,11,5,2,11,0,2,2,13,13,0,0,2,2,2,3
+separated,all,C,4,4,0,0,4,4,0,4,4,6.5,0,4,0,0,0,4,4,4,4,2,0,1,0
+separated,all,S,5,5,0,0,5,4,2,4,4,16.5,0,4,0,0,0,4,4,0,0,3,0,1,0
+separated,extra,C,16,13,2,1,13,13,2,13,12,14.5,1,12,0,1,1,13,13,13,13,2,2,4,3
+separated,extra,S,18,17,1,0,17,16,11,16,15,6,2,14,0,2,2,16,16,0,0,4,1,2,1
+separated,primary,C,1,1,0,0,1,1,0,1,1,16,0,1,0,0,0,1,1,1,1,1,0,0,0
+separated,primary,S,2,2,0,0,2,1,0,1,1,1,0,1,0,0,0,1,1,0,0,1,0,0,0

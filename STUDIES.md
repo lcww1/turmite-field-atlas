@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[When a link to home lasts](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/links-31t/)** · At 31 trillion moves, three connections to the same target led to one arrival. [Replay four examples and inspect the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/links-31t).
+
 **[Which exposed cell changes first?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/outer-cells-30t/)** · At 30 trillion moves, a compulsory predecessor rules out some first switches. [Explore the cases](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/outer-cells-30t/report/explore.html) or [replay six examples and check the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t).
 
 **[When the first circuit to change loses](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/first-change-29t/)** · At 29 trillion moves, three new proofs explain why a connection can fail. [Explore the one-digit experiment](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/first-change-29t/report/explore.html) or [replay it and check the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/first-change-29t).

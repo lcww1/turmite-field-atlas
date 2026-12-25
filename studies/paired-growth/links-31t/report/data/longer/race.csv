@@ -1,0 +1,3 @@
+group,trial,strict,x,y,rotation,reset,forecast,solo,complete,wait,instant,reunions,paired,estimate,first,first_clock,change_mask,first_side,pre_split,after_mask,change_correct,solo_correct,changed_length,used_eight,eight_call,eight_correct,rejoined,remaining,new_estimate,new_call,new_correct,old_error,new_error,better
+main,59,1,-10,24,1,30490514213872,1,1,1,42812685,0,0,0,33591556.8982,42483398,30491094150856,1,1,1,0,1,1,68,0,1,1,0,329287,620835.477,1,1,102.01300658149273,1.8853932192889484,1
+extra,95,1,6,24,3,30432729892912,1,-1,1,38535513,0,0,0,37051585.1449,34943748,30433206941712,2,-1,1,0,0,0,20,0,1,0,0,3591765,9960611.358,-1,1,10.31570415795577,2.7731801378987764,1
