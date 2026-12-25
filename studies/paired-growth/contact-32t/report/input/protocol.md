@@ -1,0 +1,19 @@
+# RLLLLRRRRR · 31 to 32 trillion physical moves
+
+Liam Welsh (lcww1) · 25 December 2026
+
+Start at (0,−2,S), eight moves after home at 30,999,999,999,992. Stop at 32 trillion. Checkpoint every ten billion moves. Monitor both side landings, the 352 gates, the reverse route and all 570 moves, original colours, turns and endpoint if a natural 153→154 crossing occurs. Keep the forced approach on copies separate.
+
+Test the original 193 outer ports and 18 local ports independently until their respective first switch. The smallest outer bound is 33 trips at (48,10,S), visit three, read 0, home phase 4. The smallest local bound is 30 at (45,12,E), visit two, read 0, phase 4. A lower bound gives no deadline or order of arrival. Test the earliest-minimum and first-root exclusions and the route filter, including compulsory predecessors and returns. At (48,10) distinguish the exposed southern and tracked northern headings.
+
+## Survival, the main question
+
+Keep the earlier O, S and C forecast calls, chain-minimum comparisons and immediate membership predictions unchanged. Use first qualifying visits and switches as before. Keep the forecast of survival based on zero access cost and the comparison with always predicting loss. Test whether the improved route filter repeats its gain over whole-path ranking for exact switches. Compare observed outcomes only. Record the first eligible change C after a separation on new main placements separately. Keep the already-apart controls separate. Report pooled cases at all stages as overlapping.
+
+For each eligible switch also perform a later, conditional calculation using only the board at the home beginning the switching trip, the exposed port and the two tracked poses. Keep this separate from predicting the winning site on the earlier O, S or C board. Trace the frozen home path on that board. Count same-cell departures in path order. If a later departure on the trip could have a different turn than the frozen itinerary, abstain from the full-trip prediction. Otherwise determine all turn changes by their initial colours and ordinals. On the original frozen circuits, exchange the outgoing arcs of opposite headings in the predicted order. Compress unchanged stretches between possible exchanges and queries. Do not use the actual ending board, end length, switch clock, future reads or recorded outcome to make the calculation.
+
+For both the opposite heading at the opening and the actual tracked target, predict first disconnection offset, any reconnection and membership at the closing home. Distinguish cases where the two loss clocks differ. Replay all actual writes separately, counting any wrong answers and abstentions. Compare with keeping the status immediately after the first switch and after 6, 12 and 24 additional moves, for trips still open then. Measure how often a detached target is on a four- or eight-pose loop at first loss. Keep physical centre and marker joins separate from the placement sample. Earlier examples from 30–31 trillion are development data.
+
+## Search and validation
+
+Use the existing search at the preceding or exact home on each ten-billion checkpoint from 31 to 31.99 trillion, four rotations, first instance per key (x,y,rotation), one billion moves each. Primary placements exclude all main and supplementary keys used from 21 to 31 trillion. Inclusive main includes primary. Supplementary billion checkpoints exclude previous keys and all current main keys. Keep longer follow-up of incomplete separations separate, limited to ten billion or the endpoint. Keep the same traffic from 26–27 trillion, scale 150036688885.75, side and eight-pose rules. The physical walk may be ahead of the blinded replay calculations. One trajectory, overlapping windows, shared boards. Check the archived boards against an independent stepper.
