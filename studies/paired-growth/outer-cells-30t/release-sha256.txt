@@ -1,0 +1,2 @@
+cc1362c0a06c477dfc3bc22efb7ca7e2844427095dffd52603fa19529195e8c8  outer-cell-examples.zip
+0f1de973eaca44550be29ebfc1ae5438db272912938b80983e5c18b3805f416c  ryzen-thirty-trillion.tar.gz

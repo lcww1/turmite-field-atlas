@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which cell changes first? · RLLLLRRRRR</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1050px;background:#faf9f4;color:#153634;padding:36px 5%;font:17px/1.5 system-ui,sans-serif}
+header{border-top:5px solid #126a63;padding-top:14px}small,.label{font:600 13px/1.5 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#126a63}
+h1,h2{font:600 clamp(34px,5vw,56px)/1.08 Georgia,serif;margin:.5em 0 .3em}h2{font-size:32px;margin-top:1.3em}
+p{max-width:78ch}header p{font-size:20px}a{color:#08655a;text-underline-offset:3px}section{padding:16px 0;border-top:1px solid #b8c6be}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:8px;margin:10px 0}
+.step{background:white;border-left:4px solid #1a7168;padding:12px}.loss{border-color:#aa451c}
+b{display:block;font-size:21px}.time{font-size:13px;font-variant-numeric:tabular-nums}
+table{width:100%;font-size:15px;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-bottom:1px solid #c7d5cc;padding:9px}td:first-child,th:first-child{text-align:left}
+th{background:#e2eee7}tr:first-child td{font-weight:650}.scroll{overflow-x:auto}footer{border-top:1px solid #adbdb4;padding:18px 0;margin-top:32px}
+@media print{section,.scroll{break-inside:avoid}body{padding:0}table{font-size:11px}}
+</style>
+<nav><a href="../">Study overview</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-outer-cells-30t-20261225">Reproduction archive</a></nav><header><small>Liam Welsh · RLLLLRRRRR · 29–30 trillion moves</small>
+<h1>Which cell changes first?</h1>
+<p>A visit, a change of turn and a lasting connection to home can occur at three different times. The first two can even happen on opposite circuits.</p></header>
+<p>Follow two passages, P and Q. A trip leaves the origin facing north and ends on the next return in that pose. At a home called C, one or both of the circuits have changed while the two tracked digits still match. Freeze the board there. Which exposed site will the ant visit first? Which will it leave on digit 0 or 4, changing the turn for the next reader? And will that connection last until home?</p>
+<h2>Five continuations from C</h2><p>Times below are moves since C. The switch uses the old digit. The final card records the first home after a trip using just one passage.</p>
+<section><strong>49 · New primary case</strong><br><span class="time">C at 29,380,000,118,248 · 32 candidates</span><div class="grid">
+<div class="step"><span class="label">First visit</span><b>Q (−6, 7)</b><span class="time">+2,151 · read 7</span></div>
+<div class="step"><span class="label">First switch</span><b>P (1, 7)</b><span class="time">+2,522 · read 0</span></div>
+<div class="step"><span class="label">Connection</span><b>Held</b><span class="time">through the next home</span></div>
+<div class="step"><span class="label">Solo passage</span><b>P</b><span class="time">+2,956</span></div>
+</div>The route forecast found the first visit on Q. Traffic per visit required found the first switch on P. The two events were 371 moves apart.</section>
+<section><strong>94 · New primary case</strong><br><span class="time">C at 29,900,000,015,636 · 18 candidates</span><div class="grid">
+<div class="step"><span class="label">First visit</span><b>P (−2, 3)</b><span class="time">+91 · read 6</span></div>
+<div class="step"><span class="label">First switch</span><b>P (−1, 3)</b><span class="time">+198 · read 0</span></div>
+<div class="step"><span class="label">Connection</span><b>Held</b><span class="time">through the next home</span></div>
+<div class="step"><span class="label">Solo passage</span><b>P</b><span class="time">+388</span></div>
+</div>The traffic rule called the switch correctly. The first visit was one cell west and 107 moves earlier.</section>
+<section><strong>45 · Previously sampled pair</strong><br><span class="time">C at 29,330,236,176,956 · 34 candidates</span><div class="grid">
+<div class="step"><span class="label">First visit</span><b>P (−2, 16)</b><span class="time">+781,284 · read 9</span></div>
+<div class="step"><span class="label">First switch</span><b>P (−4, 16)</b><span class="time">+1,234,548 · read 0</span></div>
+<div class="step loss"><span class="label">Connection</span><b>Cut</b><span class="time">34 moves after switch</span></div>
+<div class="step"><span class="label">Solo passage</span><b>P</b><span class="time">+1,264,996</span></div>
+</div>Both methods found both cells. The initial link failed on the way home. P still won later.</section>
+<section><strong>72 · Previously sampled pair</strong><br><span class="time">C at 29,620,003,777,868 · 10 candidates</span><div class="grid">
+<div class="step"><span class="label">First visit</span><b>Q (0, 15)</b><span class="time">+53,679 · read 0</span></div>
+<div class="step"><span class="label">First switch</span><b>Q (0, 15)</b><span class="time">+53,679 · read 0</span></div>
+<div class="step loss"><span class="label">Connection</span><b>Cut</b><span class="time">6 moves after switch</span></div>
+<div class="step"><span class="label">Solo passage</span><b>Q</b><span class="time">+164,540</span></div>
+</div>The first visit immediately changed a turn. The route forecast found the switch on Q. Traffic per visit required favoured P.</section>
+<section><strong>44 · Already separate at opening</strong><br><span class="time">C at 29,310,000,006,608 · 76 candidates</span><div class="grid">
+<div class="step"><span class="label">First visit</span><b>Q (0, 0)</b><span class="time">+0 · read 3</span></div>
+<div class="step"><span class="label">First switch</span><b>Q (0, 0)</b><span class="time">+4 · read 4</span></div>
+<div class="step"><span class="label">Connection</span><b>Held</b><span class="time">through the next home</span></div>
+<div class="step"><span class="label">Solo passage</span><b>Q</b><span class="time">+132</span></div>
+</div>The historical counts differed by one departure. Both methods missed the starting cell. The four-move home circuit certifies the first two reads there.</section>
+<h2>What repeated across cases?</h2>
+<p>The first row is the main test. Each inclusive row contains its new cases. Supplementary windows can overlap. All rows come from one walk. At C we require separate circuits detached from home.</p>
+<div class="scroll"><table><thead><tr><th scope="col">At C</th><th scope="col">Eligible</th><th scope="col">Switches</th><th scope="col">Same site</th><th scope="col">Same circuit</th><th scope="col">Retained</th><th scope="col">Circuit won</th></tr></thead><tbody>
+<tr><td>Split observed · new</td><td>2/4</td><td>2</td><td>0/2</td><td>1/2</td><td>2/2</td><td>2/2</td></tr>
+<tr><td>Split observed · inclusive</td><td>4/6</td><td>4</td><td>1/4</td><td>3/4</td><td>2/4</td><td>4/4</td></tr>
+<tr><td>Split observed · supplementary</td><td>9/11</td><td>8</td><td>1/8</td><td>8/8</td><td>0/8</td><td>8/8</td></tr>
+<tr><td>Separate at opening · new</td><td>23/24</td><td>23</td><td>13/23</td><td>23/23</td><td>2/23</td><td>22/23</td></tr>
+<tr><td>Separate at opening · inclusive</td><td>51/58</td><td>51</td><td>24/51</td><td>50/51</td><td>3/51</td><td>49/51</td></tr>
+<tr><td>Separate at opening · supplementary</td><td>209/228</td><td>205</td><td>67/205</td><td>199/205</td><td>18/205</td><td>201/205</td></tr>
+</tbody></table></div>
+<p>Same site and same circuit compare the first visit with the first switch. Retained means the circuit that switched was still linked at home. The last column compares that circuit with the eventual solo winner where observed.</p>
+<h2>How often did we name the cell?</h2>
+<p>Traffic uses departures during 26–27 trillion moves, divided for a switch by visits needed to change turn. Route adds the cost of reaching the exposed heading on the frozen board. Entries count correct first choices. Each comparison ends at the original deadline.</p>
+<div class="scroll"><table><thead><tr><th scope="col">First visit</th><th scope="col">Observed</th><th scope="col">Traffic</th><th scope="col">Route</th><th scope="col">Gained</th><th scope="col">Lost</th><th scope="col">Route top 3</th></tr></thead><tbody>
+<tr><td>Split observed · new</td><td>2</td><td>0</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
+<tr><td>Split observed · inclusive</td><td>4</td><td>1</td><td>2</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>Split observed · supplementary</td><td>9</td><td>1</td><td>6</td><td>5</td><td>0</td><td>6</td></tr>
+<tr><td>Separate at opening · new</td><td>23</td><td>6</td><td>11</td><td>6</td><td>1</td><td>19</td></tr>
+<tr><td>Separate at opening · inclusive</td><td>51</td><td>16</td><td>22</td><td>10</td><td>4</td><td>40</td></tr>
+<tr><td>Separate at opening · supplementary</td><td>208</td><td>92</td><td>111</td><td>41</td><td>22</td><td>182</td></tr>
+</tbody></table></div>
+<br>
+<div class="scroll"><table><thead><tr><th scope="col">First switch</th><th scope="col">Observed</th><th scope="col">Traffic</th><th scope="col">Route</th><th scope="col">Gained</th><th scope="col">Lost</th><th scope="col">Route top 3</th></tr></thead><tbody>
+<tr><td>Split observed · new</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>Split observed · inclusive</td><td>4</td><td>3</td><td>3</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>Split observed · supplementary</td><td>8</td><td>5</td><td>0</td><td>0</td><td>5</td><td>5</td></tr>
+<tr><td>Separate at opening · new</td><td>23</td><td>9</td><td>12</td><td>4</td><td>1</td><td>21</td></tr>
+<tr><td>Separate at opening · inclusive</td><td>51</td><td>20</td><td>26</td><td>9</td><td>3</td><td>38</td></tr>
+<tr><td>Separate at opening · supplementary</td><td>205</td><td>90</td><td>126</td><td>52</td><td>16</td><td>172</td></tr>
+</tbody></table></div>
+<br>
+<h2>Resolving a tie</h2><p>For the second half only, a supplementary rule preferred fewer moves among paths with equal cost. This was fixed after case 44. A gain means an error was corrected. A loss means a correct call was spoiled.</p>
+<div class="scroll"><table><thead><tr><th scope="col">At C · second half</th><th scope="col">Event</th><th scope="col">Trials</th><th scope="col">Route</th><th scope="col">Fewer steps</th><th scope="col">Gained</th><th scope="col">Lost</th></tr></thead><tbody>
+<tr><td>Split observed · new</td><td>switch</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Split observed · new</td><td>visit</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>Split observed · inclusive</td><td>switch</td><td>2</td><td>2</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>Split observed · inclusive</td><td>visit</td><td>2</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>Split observed · supplementary</td><td>switch</td><td>5</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>Split observed · supplementary</td><td>visit</td><td>6</td><td>4</td><td>5</td><td>1</td><td>0</td></tr>
+<tr><td>Separate at opening · new</td><td>switch</td><td>10</td><td>6</td><td>7</td><td>1</td><td>0</td></tr>
+<tr><td>Separate at opening · new</td><td>visit</td><td>10</td><td>3</td><td>7</td><td>4</td><td>0</td></tr>
+<tr><td>Separate at opening · inclusive</td><td>switch</td><td>22</td><td>11</td><td>12</td><td>2</td><td>1</td></tr>
+<tr><td>Separate at opening · inclusive</td><td>visit</td><td>22</td><td>8</td><td>15</td><td>7</td><td>0</td></tr>
+<tr><td>Separate at opening · supplementary</td><td>switch</td><td>96</td><td>62</td><td>59</td><td>6</td><td>9</td></tr>
+<tr><td>Separate at opening · supplementary</td><td>visit</td><td>99</td><td>60</td><td>82</td><td>25</td><td>3</td></tr>
+</tbody></table></div>
+<h2>When the answer is exact</h2>
+<p>Trace one circuit from home without writing. Every cell can be used a known number of times before its stored turn changes. The first later read of any such changed cell still has the right arrival pose. The following position differs. This gives a short exact forecast and otherwise abstains. We developed this check after inspecting cases.</p>
+<div class="scroll"><table><thead><tr><th scope="col">At C</th><th scope="col">Eligible</th><th scope="col">Visit certified</th><th scope="col">Switch certified</th></tr></thead><tbody>
+<tr><td>Split observed · new</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>Split observed · inclusive</td><td>4</td><td>0</td><td>0</td></tr>
+<tr><td>Split observed · supplementary</td><td>9</td><td>2</td><td>0</td></tr>
+<tr><td>Separate at opening · new</td><td>23</td><td>3</td><td>1</td></tr>
+<tr><td>Separate at opening · inclusive</td><td>51</td><td>6</td><td>1</td></tr>
+<tr><td>Separate at opening · supplementary</td><td>209</td><td>26</td><td>4</td></tr>
+</tbody></table></div>
+<h2>Which cells can we rule out?</h2><p>On the western side of the square two exposed cells have a forced order. Here are four consecutive departures on a 732-move trip. Each time the ant arrives eastbound at (46,11) on a right turn, the next departure is southbound from (46,10).</p>
+<div class="scroll"><table><thead><tr><th scope="col">Move</th><th scope="col">Site</th><th scope="col">Heading</th><th scope="col">Read</th><th scope="col">New digit</th></tr></thead><tbody>
+<tr><td>29,783,697,461,882</td><td>(45, 11)</td><td>N</td><td>0</td><td>1</td></tr>
+<tr><td>29,783,697,461,883</td><td>(46, 11)</td><td>E</td><td>6</td><td>7</td></tr>
+<tr><td>29,783,697,461,884</td><td>(46, 10)</td><td>S</td><td>6</td><td>7</td></tr>
+<tr><td>29,783,697,461,885</td><td>(45, 10)</td><td>W</td><td>4</td><td>5</td></tr>
+</tbody></table></div>
+<p>Both middle cells now need four further visits to switch. While the exposed headings hold, the second must always wait for the first. This eliminates four of the original 18 local candidates and 88 of the 191 registered outer approaches for the first switch, applying the same argument to each set separately. These exclusions were derived after observation. <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t/report/notes/predecessors.md">Read the argument</a> or <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t/report/lean/Forced30.lean">inspect the Lean proof</a>.</p>
+<footer><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t">Research note</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t/report/examples/README.md">Replay the examples</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t/report/input/protocol.md">Protocol</a> · <a href="data/site-cases.csv">Full table</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/outer-cells-30t/report/lean/Frozen30.lean">Lean proof</a>
+<p>Based on the slow-grower census by Tim McNamara. The local cases concern reconnection inside side 152. The natural passage to the next side is a separate question.</p></footer></html>
