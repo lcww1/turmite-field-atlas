@@ -1,0 +1,3 @@
+group,trial,t,offset,x,y,h,read,before,after,oldP,oldQ,P,Q,joined,on_P,on_Q
+main,13,33042440205393,149,-15,22,1,0,0,2,36,4,36,532,0,0,1
+main,13,33042440205394,150,-15,21,2,4,2,0,36,532,36,8,0,0,1

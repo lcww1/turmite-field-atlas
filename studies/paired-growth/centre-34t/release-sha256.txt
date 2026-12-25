@@ -1,0 +1,2 @@
+4747175b096514d20d438068d7b72b7f2a659ff70c5c091c7a9441f4a3e75945  passage-examples.zip
+48d77e84faa7a94e5fb5d974cecb6fe85af073e52795475e7624a2d82b4b74c9  ryzen-thirty-four-trillion.tar.gz

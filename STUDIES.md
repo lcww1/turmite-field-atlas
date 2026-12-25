@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[When the centre connected](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/centre-34t/)** · An exact arrival forecast after 25 short-lived connections, and why two western passages took 301 moves. Through 34 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/centre-34t).
+
 **[Which trip opens the way?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/opening-33t/)** · A centre opening forecast 58 billion moves ahead and two 301-move passages to the west, through 33 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/opening-33t).
 
 **[Why the 21st connection reached the centre](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/contact-32t/)** · Through 32 trillion moves, one board explains an arrival 262 moves after a switch. [Replay nine examples and inspect the proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/contact-32t).
