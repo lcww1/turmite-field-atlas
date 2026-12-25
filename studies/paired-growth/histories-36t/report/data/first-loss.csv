@@ -1,0 +1,9 @@
+role,size,losses,no_digit,no_meeting,contact_only,returned,delayed
+target,4,1,0,0,0,1,0
+target,8,0,0,0,0,0,0
+target,other,196,6,115,34,47,11
+target,all,197,6,115,34,48,11
+partner,4,17,13,7,6,4,0
+partner,8,4,2,1,1,2,0
+partner,other,181,7,107,32,42,9
+partner,all,202,22,115,39,48,9

@@ -1,0 +1,2 @@
+target,home,end,phase,moves,switches,before,after,radius_before,radius_after,change,joins,cuts,entry,read,physical,next_home,failed,last_cut,last_cut_radius,last_opening,outcome
+western,35581028190820,35581028191168,4,348,90,844,860,42,41,-1,4,4,,,0,0,1,"(41, -4, 3)",41,35581028190999,miss

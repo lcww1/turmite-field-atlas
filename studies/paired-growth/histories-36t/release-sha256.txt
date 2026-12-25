@@ -1,0 +1,2 @@
+9182ff05cf9938716820c16594bf5105109a727559539652bb4e99b36b1c34bd  gate-examples.zip
+af90ae6fc3bf9f7770bcae3b8f4d44868338d4eb43fbaf98470736eb5b51b0c2  ryzen-thirty-six-trillion.tar.gz

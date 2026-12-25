@@ -1,0 +1,17 @@
+*{box-sizing:border-box} body{font:17px/1.57 system-ui,sans-serif;color:#1d343a;background:#faf9f4;margin:0}
+main{max-width:1080px;margin:auto;padding:3.5em 5vw}h1,h2{line-height:1.1;font-family:Georgia,serif;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);margin:.3em 0 .4em}h2{font-size:2em;margin:1.45em 0 .7em}
+p{max-width:76ch}.top,small{font:600 .8rem/1.7 ui-monospace,monospace;letter-spacing:.05em;color:#226b68}.intro{font:1.35rem/1.42 Georgia,serif}
+a{color:#11635d;text-underline-offset:.18em}.panel{border-top:2px solid #154648;padding:1em 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.3em;margin-top:1.8em}
+big{font:2.2rem/1.25 Georgia,serif;display:block;color:#963e26}.bar{display:grid;grid-template-columns:minmax(8em,1fr) 2fr 4em;gap:.6em;align-items:center;font-size:.91em;margin:.5em 0}
+.bar span{background:#e6e9e1}i{display:block;background:#287575;height:.85em}strong,td{font-variant-numeric:tabular-nums;text-align:right}
+.scroll{overflow-x:auto;margin-top:1em}table{border-collapse:collapse;width:100%;font-size:.88em}td,th{padding:.58em;border-bottom:1px solid #ced7d3;text-align:right}
+th:first-child,caption{text-align:left;white-space:nowrap}caption{color:#155753;font-weight:650;padding:.8em 0}footer{border-top:1px solid #819a9a;margin-top:3em;padding:1.2em 0}
+figure{margin:1.5em 0;max-width:850px}svg{width:100%;height:auto}figcaption{font-size:.89em;max-width:79ch;color:#345558}td:first-child{text-align:left}td{white-space:nowrap} @media(max-width:520px){main{padding-top:2em}figure{overflow:auto}svg{min-width:570px}}
+#lab{background:#edf3ed;padding:1.4rem;border:1px solid #baccc0;margin:1.5rem 0}
+#inputs36{display:flex;gap:1.1rem;flex-wrap:wrap}#lab fieldset{border:0;padding:0;margin:0;flex:1 1 260px;min-width:0}
+#lab label{display:block;line-height:1.85}#lab input{accent-color:#125653;width:1.1rem;height:1.1rem;vertical-align:middle;margin:0 .45em 0 0}
+legend{font-weight:bold;margin-bottom:.3rem}#lab button{font:inherit;cursor:pointer;color:white;border:none;padding:.48em .9em;background:#145c59}
+#lab rect{fill:#d4dfda}#lab .lit{fill:#17675d}#lab [data-row=western] .lit{fill:#a44722}
+#lab figure{margin:1rem 0}#lab text{font:15px system-ui;fill:#26474a}
+#out36{margin-bottom:1em;display:block;font-weight:600;font-variant-numeric:tabular-nums}
