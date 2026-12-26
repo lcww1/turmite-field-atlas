@@ -1,0 +1,3 @@
+home,end,target,original,claim,cut,nearest,extra,observed,change,joins,offsets
+43168028516216,43168028516660,centre,43,next,,"(43, 0, 3)",0,0,-43,1,221
+43168028516660,43168028517056,centre,0,hit,,"(0, -1, 3)",0,43,43,0,201

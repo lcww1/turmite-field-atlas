@@ -1,0 +1,3 @@
+26cdb038ce5e58b6254e4e7e78d26d132713e7681189d4b471ed810714b6bd2b  history-examples.zip
+54984891321d4c49eeb943e224fd1b5abb835bf11288a58d8c8c94dcf2e829a7  ryzen-forty-four-trillion.tar.gz
+0ec79c3be2906ba24abc9a2ce41736dd8fbdbbdf16647f55616f52e6557e9bfb  two-move-openings-44T.zip

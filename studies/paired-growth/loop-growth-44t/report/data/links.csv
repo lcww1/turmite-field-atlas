@@ -1,0 +1,3 @@
+target,home,clock,offset,site,read,event,site_radius,before,after,radius_before,radius_after,home_offset,duration
+centre,43168028516216,43168028516437,221,"(43, 0, 1)",0,join,43,12,420,43,0,196,
+centre,43168028516660,43168028516861,201,"(45, -2, 1)",0,cut,45,452,12,0,43,,

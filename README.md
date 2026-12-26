@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[Why a route to column 48 lasted two moves](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/loop-growth-44t/)** · A four-cell test identified all 36 matching cases in the second half of the run. A later formula explains the size of all 104 two-move losses. Through 44 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/loop-growth-44t).
+
 **[How many turn changes reconnect home?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/reconnection-43t/)** · A shortest-path proof works across any number of circuits. Eight different minimum repairs restore the route to column 48. Through 43 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/reconnection-43t).
 
 **[Which switches keep home connected?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/order-42t/)** · A two-colour test predicts where the middle switches act. A separate 26-circuit example explains a return to a distant site. Through 42 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/order-42t).
