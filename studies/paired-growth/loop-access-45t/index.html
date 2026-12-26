@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/loop-access-45t/"><meta name="description" content="A test of 832 loop openings, two Lean proofs and the route to column 45 in a 45-trillion-move ant walk."><title>Does a growing loop get harder to reach?</title>
+<link rel="stylesheet" href="reader.css"></head>
+<body><main><nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 45 trillion</nav>
+<header><p class="tag">TURMITE FIELD ATLAS · RLLLLRRRRR · 45 TRILLION</p>
+<h1>Does a growing loop get harder to reach?</h1>
+<p class="lead">On 85 matched boards, enlarging the loop never raised the minimum number of alternative turns. In 46 cases, making those turns became more expensive in visits.</p>
+<p>Liam Welsh · 26 December 2026 · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/loop-access-45t">Research report</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/notes/price.md">Methods</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/examples/README45.md">Small replays</a></p></header><p><a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-loop-access-45t-20261226/loop-access-45T.zip">Short replays and proofs</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-loop-access-45t-20261226">Full archive and checksums</a></p>
+<section><h2>One trillion moves, 832 openings</h2>
+<p>A write can connect a detached loop to the circuit through home. The ant may be moving away when that connection opens. Can we tell when every pose on the inserted loop will lose contact just two moves later?</p>
+<p>The formula from <a href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/loop-growth-44t/">44 trillion</a> called 104 such detachments. All 104 happened, with the exact size and order. The other 728 openings had different outcomes. All 100 forecast files were recorded on the Ryzen before their blocks started.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/test45.csv">Score</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/receipts45.csv">Registration times and digests</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/calls45.csv">Individual predictions</a></p></section>
+<section><h2>How the ant reached column 45</h2>
+<p>On an earlier trip, the loop containing (45,8,E) grew from 8 to 28 to 36 poses. Two later reads of (39,8,E), first 8 and then 9, prepared an opening. The third read was 0. Use move 44,841,265,011,917 as the starting clock.</p>
+<ol class="trace">
+<li><strong>+0</strong><div><b>36 poses connect</b><br>At (39,8,E) the ant reads 0 and writes 1. The opening is behind it.</div></li>
+<li><strong>+12</strong><div><b>All 36 disconnect</b><br>A read of 4 at (37,4,W) leaves them on a 60-pose loop.</div></li>
+<li><strong>+14</strong><div><b>All 36 return</b><br>A read of 0 at (38,3,E) joins that loop. The connection survives to home.</div></li>
+<li><strong>+484</strong><div><b>Physical arrival</b><br>On its next trip the ant reads 5 at (45,8,E) and turns south.</div></li>
+</ol>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/column45.csv">Exact switches</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/examples/column45.py">Replay code</a></p></section>
+<section><h2>Two ways to price the same route</h2>
+<p>Keep the original targets fixed. At the next home compare the actual board with a copy undoing only the opening and cutting sites. Nineteen loops changed again before home, leaving 85 eligible comparisons.</p>
+<div class="scroll"><table><thead><tr><th>Cost after growth</th><th>Lower</th><th>Equal</th><th>Higher</th></tr></thead>
+<tbody><tr><td>Alternative turns</td><td>10</td><td>75</td><td>0</td></tr>
+<tr><td>Visit cost</td><td>21</td><td>18</td><td>46</td></tr></tbody></table></div>
+<p>Following the current turn costs zero. Charge a different turn either one unit or the visits needed to change the digit’s turn. Each choice is priced independently. A route to the original poses can use a paid entrance opposite the cut or avoid it.</p>
+<p>At 44,131,880,505,936 the loop grew from 8 to 12. The minimum stayed at four alternative turns. Visit cost rose from 9 to 14. The route via the cut cost 8 + 6, compared with 16 to avoid its paid edge.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/paired45.csv">All pairs</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/entrances45.csv">Entrance prices</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/lean/Barrier45.lean">Unit bound</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/lean/Price45.lean">Price formula</a></p></section>
+<section><h2>Reconnection has its own timing</h2>
+<p>Six openings were followed by another qualifying enlargement at the next connection. In the wider 40–45 trillion sample, the combined effect of two enlargements raised visit cost in 25 of 30 consecutive pairs. Changes elsewhere could outweigh both increases.</p>
+<p>Among 77 cases with a full 100 billion moves to observe, 61 reconnected. Comparing disjoint windows at equal turn count, the cheaper loop connected sooner 73 times and the dearer loop 82 times. Seven pairs saw neither connect. These comparisons reuse openings. They give little support for using the price as a clock.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/chains45.csv">Repeated growth</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/direction45.csv">Equal observation windows</a></p></section>
+<section><h2>Still on side 152</h2>
+<p>The walk ended at home facing north. None of the 352 gates or the reverse path saw a departure. All 101 copies reproduced the 570 moves from the imposed side-153 entry to side 154. The natural crossing remains untested.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/checks.csv">Physical checkpoints</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/conditional.csv">Imposed tests</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/loop-access-45t/report/data/eastNext45.csv">Eastern candidates</a></p></section>
+<footer>Research by Liam Welsh (lcww1). Thanks to Tim McNamara for the <a href="https://github.com/timClicks/turmite-autoresearch">slow-grower census</a>. See the <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/loop-access-45t">full report</a> for scope, exclusions, code and timing evidence.</footer>
+</main></body></html>

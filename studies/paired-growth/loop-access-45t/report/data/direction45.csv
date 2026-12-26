@@ -1,0 +1,9 @@
+era,event,price,match,openings,observed,cheaper_first,pricier_first,tied,both_censored
+40-44,join,visits,turns,319,246,1965,1868,0,245
+40-44,join,turns,visits,319,246,1129,1001,0,182
+40-44,read,visits,turns,319,217,1680,1870,0,528
+40-44,read,turns,visits,319,217,1137,901,0,274
+44-45,join,visits,turns,77,61,73,82,0,7
+44-45,join,turns,visits,77,61,49,45,0,5
+44-45,read,visits,turns,77,53,62,85,0,15
+44-45,read,turns,visits,77,53,49,40,0,10

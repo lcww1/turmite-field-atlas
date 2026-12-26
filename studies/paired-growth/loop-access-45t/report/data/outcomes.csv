@@ -1,0 +1,8 @@
+cohort,sample,stage,boards,eligible,attached,shared,contacts,switches,same_site,same_side,cut,median_cut,retained,no_link,both,one,next_solo,winners,switch_won,last_side_calls,same_as_last,visit_gains,visit_losses,switch_gains,switch_losses
+apart,all,C,49,46,2,1,45,45,10,43,43,9,2,43,0,2,2,45,45,44,42,16,2,6,8
+apart,all,O,52,50,2,0,50,49,10,43,47,4,2,47,0,2,2,47,44,0,0,11,5,9,10
+apart,extra,C,1,0,1,0,0,0,0,0,0,,0,0,0,0,0,0,0,0,0,0,0,0,0
+apart,extra,O,2,2,0,0,1,1,1,1,0,,1,0,0,1,1,1,1,0,0,0,0,1,0
+apart,primary,O,1,1,0,0,1,0,0,0,0,,0,0,0,0,0,0,0,0,0,1,0,0,0
+separated,all,C,5,4,0,1,4,4,2,4,3,2,1,3,0,1,1,4,4,4,4,0,1,0,0
+separated,all,S,6,5,1,0,5,5,2,4,5,22,0,5,0,0,0,5,4,0,0,1,0,0,1

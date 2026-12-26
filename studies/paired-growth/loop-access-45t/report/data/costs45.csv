@@ -1,0 +1,5 @@
+cost,paired,homes,lower,equal,higher,minimum,maximum,total,trips_lower,trips_equal,trips_higher
+turns,85,81,10,75,0,-1,0,-10,10,71,0
+visits,85,81,21,18,46,-1,5,99,20,18,43
+exit_turns,85,81,0,79,6,0,1,6,0,75,6
+exit_visits,85,81,0,70,15,0,5,23,0,66,15

@@ -1,0 +1,4 @@
+sample,openings,tp,fp,fn,tn,sizes,orders,squares,four,square_errors
+all,832,104,0,0,728,104,104,63,63,0
+prior,832,104,0,0,728,104,104,63,63,0
+late,0,0,0,0,0,0,0,0,0,0
