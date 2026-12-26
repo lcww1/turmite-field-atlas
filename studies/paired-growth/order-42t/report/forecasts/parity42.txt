@@ -1,0 +1,10 @@
+Secondary hypothesis, recorded after the 10-million-move pilot and before scoring the ten samples.
+
+Let s count all physical switches, including the middle two. Let c count intermediate circuits on the original union after the other switches only. Require the paired, closed, reflected geometry and protection of the b-to-a path. The two upper paths either keep their original ends or exchange them. Any extra upper loop has a reflected lower mate. If p counts upper loops and k counts upper secondary switches, then c = 2+2p and s = 2+2k. Closing both upper paths back to their original starts should give 2+p cycles for the original pairing and 1+p for the exchanged pairing. Each secondary switch reverses permutation sign. Thus predict
+
+1. Home and a remain on different circuits.
+2. c is even, with home on A's circuit exactly when c and s agree modulo four.
+3. Preparation succeeds exactly for c=2 and s congruent to 2 modulo four.
+
+These predictions concern the stated closed multi-switch cases only. The ten new samples use an earlier binary-label forecast, plus direct intermediate cycle traversal for comparison. The pilot informed this refinement.
+Sat Dec 26 14:04:32 UTC 2026

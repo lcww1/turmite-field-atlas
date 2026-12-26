@@ -1,0 +1,7 @@
+Proposed conditional routes from the 41.72 trillion board, after the visits in the eastern strip. The reduced run has completed. Its remaining transcript shows no further upper arrivals in columns 45 to 48. A conditional drive always starts with the next entry into column 45 heading east. Stop each passage on return to column 44 or first entry at column 48. Require no other changes inside the strip. Try every word of 1 to 3 arrivals at any even row from 0 to 18. These routes forecast no physical arrival date.
+Sat Dec 26 14:43:15 UTC 2026
+Row 4 reads 95 06 183915 ends (48, 7, 1)
+Row 10 reads 90 018052 17092391310002 ends (48, 9, 1)
+Row 6 reads 88 99 00 1830318902 ends (48, 9, 1)
+Row 12 reads 57 68 79 80 910992 031610 ends (48, 13, 1)
+Unique shortest words at 41720000000000 [((4, 4, 4), (48, 7, 1)), ((10, 10, 10), (48, 9, 1))]

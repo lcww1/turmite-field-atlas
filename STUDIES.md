@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[Which switches keep home connected?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/order-42t/)** · A two-colour test predicts where the middle switches act. A separate 26-circuit example explains a return to a distant site. Through 42 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/order-42t).
+
 **[Why the arc stays intact](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/arc-41t/)** · A parity argument explains how an arc stays protected. Two 60-move trips each exchanged 59 poses. Through 41 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/arc-41t).
 
 **[Two ways back to home](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/return-40t/)** · Two circuits reconnected to home. A twelve-move trip exchanged eleven poses while preserving both lengths. Through 40 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/return-40t).

@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/order-42t/"><meta name="description" content="Test the order of switches on a home trip and replay a reconnection. Follow the walk through 42 trillion moves."><title>Which switches keep home connected? · Turmite Field Atlas</title>
+<link rel="stylesheet" href="reader.css"></head><body><main><nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 42 trillion</nav>
+<header><div class="tag">RLLLLRRRRR · 41 TO 42 TRILLION MOVES</div>
+<h1>Which switches keep home connected?</h1><p class="lead">On a closed pair of circuits, first count the upper switches outside the middle pair. The numbers reading 0 and 4 must agree. Then the order of their endpoints on the original home path decides whether an exchange can take place at home.</p>
+<a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/order-42t">Full report</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/examples/README42.md">Small replays</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/input/protocol.md">Protocol</a></header>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-order-42t-20261226/order-42T.zip">Short replays</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-order-42t-20261226">Full archive and checksums</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/order-42t/report/lean">Lean proofs</a></p><h2>Count first, then check the order</h2>
+<p>Each switch has two endpoints, the opposite headings at one cell. In two trips of length 20 both patterns had one upper switch reading 0 and another reading 4 outside the middle pair. Both involved the same second length, 108. What changed was the position of the link to that second circuit.</p>
+<div class="scroll"><table><thead><tr><th>Home clock</th><th>Internal endpoints</th><th>Link</th><th>Home keeps exit</th></tr></thead>
+<tbody><tr><td>41,000,000,205,036</td><td>2 and 6</td><td>7</td><td>No</td></tr>
+<tr><td>41,000,001,166,244</td><td>3 and 7</td><td>4</td><td>Yes</td></tr></tbody></table></div>
+<p>For this configuration the link must lie strictly between the other two endpoints. In larger cases these comparisons form a binary matrix. It must be square and have full rank. A separate <a href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/arc-41t/">arc test</a> decides whether the lengths trade places.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/notes/order.md">Two-path argument</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/notes/colours.md">Two-colour reduction</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/lean/Colour42.lean">Formal inference</a></p>
+<h2>Ten systematic samples</h2>
+<p>We took one block in ten and analysed complete trips between the corresponding home cuts. These counts cover the sampled blocks only.</p>
+<div class="scroll"><table><thead><tr><th>Successive filters</th><th>Trips</th></tr></thead><tbody>
+<tr><td>Complete trips in sample</td><td>7,325,209,014</td></tr>
+<tr><td>Both middle switches, extra switches, closed pair</td><td>124,412,062</td></tr>
+<tr><td>Equal upper counts of 0 and 4 outside middle</td><td>2,635,868</td></tr>
+<tr><td>Two circuits, correctly connected</td><td>2,455,886</td></tr>
+<tr><td>Lengths preserved</td><td>252,982</td></tr>
+</tbody></table></div><p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/data/totals42.csv">Sample totals</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/data/balance42.csv">Colour counts</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/data/controls42.csv">Five examples</a></p>
+<h2>Why the west-facing pose came back</h2>
+<p>The first opening at (41,0) lasted one move. A later release at (42,0) did not keep the west-facing pose connected. The decisive switch came much closer to home, at (2,0). The physical visit followed 181 moves later.</p>
+<p>This example involved 26 original circuits. We checked it separately. <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/notes/opening.md">Follow the return</a> or inspect the <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/lean/Rejoin42.lean">minimum restoration proof</a>.</p>
+<h2>Still at side 152</h2>
+<p>The walk reached 42 trillion moves. Two [gate exits](data/crossing42.csv) led to column 46. Neither reached the perimeter or the reverse path. The walk passed the conditional 570-move test on 101 checkpoint copies. Neither natural landing occurred. A measurement still requires sides 153 and 154.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/data/checks.csv">Physical checks</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/data/conditional.csv">Conditional tests</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/forecasts/drive42.txt">Next routes</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/order-42t/report/verify.sh">Verification</a></p>
+<footer>Liam Welsh (lcww1) · 26 December 2026<br>With thanks to Tim McNamara for the <a href="https://github.com/timClicks/turmite-autoresearch">slow-grower census</a>.</footer></main></body></html>
