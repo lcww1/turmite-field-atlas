@@ -1,0 +1,212 @@
+cohort,group,trial,strict,stage,clock,excluded,cost,how,via,other_cost
+separated,main,43,0,S,40800074555804,"(-13, 17, 2)",1,unreachable,,
+separated,main,43,0,S,40800074555804,"(-11, 17, 2)",3,unreachable,,
+separated,main,43,0,S,40800074555804,"(-11, 19, 0)",3,unreachable,,
+separated,main,43,0,S,40800074555804,"(-10, 18, 0)",1,unreachable,,
+separated,main,43,0,S,40800074555804,"(-9, 17, 0)",1,unreachable,,
+separated,main,43,0,C,40800074985004,"(-13, 17, 2)",1,unreachable,,
+separated,main,43,0,C,40800074985004,"(-11, 17, 2)",3,unreachable,,
+separated,main,43,0,C,40800074985004,"(-11, 19, 0)",3,unreachable,,
+separated,main,43,0,C,40800074985004,"(-10, 18, 0)",1,unreachable,,
+separated,main,43,0,C,40800074985004,"(-9, 12, 1)",2,unreachable,,
+separated,main,43,0,C,40800074985004,"(-9, 17, 0)",1,unreachable,,
+separated,main,43,0,C,40800074985004,"(-8, 13, 1)",1,unreachable,,
+separated,main,43,0,C,40800074985004,"(-5, 14, 1)",5,before,"(-6, 13, 3)",5
+apart,main,10,0,O,40100000246620,"(5, 8, 1)",6,before,"(4, 9, 1)",4
+apart,main,10,0,O,40100000246620,"(5, 10, 3)",1,unreachable,,
+apart,main,10,0,O,40100000246620,"(6, 11, 3)",4,unreachable,,
+apart,main,10,0,O,40100000246620,"(7, 10, 1)",2,unreachable,,
+apart,main,10,0,O,40100000246620,"(7, 12, 3)",2,unreachable,,
+apart,main,10,0,O,40100000246620,"(8, 10, 2)",2,unreachable,,
+apart,main,10,0,C,40100000246996,"(5, 8, 1)",6,before,"(4, 9, 1)",4
+apart,main,10,0,C,40100000246996,"(5, 10, 3)",1,unreachable,,
+apart,main,10,0,C,40100000246996,"(6, 11, 3)",4,unreachable,,
+apart,main,10,0,C,40100000246996,"(7, 10, 1)",2,unreachable,,
+apart,main,10,0,C,40100000246996,"(7, 12, 3)",2,unreachable,,
+apart,main,10,0,C,40100000246996,"(8, 10, 2)",2,unreachable,,
+apart,main,11,0,C,40100001734072,"(13, 10, 3)",4,after,"(15, 10, 1)",1
+apart,main,20,0,O,40320005783940,"(11, 10, 3)",6,after,"(13, 10, 1)",3
+apart,main,20,0,O,40320005783940,"(11, 13, 2)",1,unreachable,,
+apart,main,20,0,O,40320005783940,"(12, 15, 3)",2,unreachable,,
+apart,main,20,0,O,40320005783940,"(13, 12, 3)",4,before,"(16, 11, 3)",3
+apart,main,20,0,O,40320005783940,"(14, 14, 0)",3,before,"(16, 11, 3)",3
+apart,main,20,0,O,40320005783940,"(15, 6, 3)",2,unreachable,,
+apart,main,20,0,O,40320005783940,"(15, 11, 2)",1,before,"(17, 11, 2)",1
+apart,main,20,0,O,40320005783940,"(16, 13, 1)",1,before,"(17, 11, 2)",1
+apart,main,20,0,O,40320005783940,"(17, 7, 0)",2,unreachable,,
+apart,main,20,0,O,40320005783940,"(17, 10, 3)",2,unreachable,,
+apart,main,20,0,O,40320005783940,"(17, 11, 2)",1,before,"(18, 12, 2)",1
+apart,main,20,0,O,40320005783940,"(17, 13, 0)",5,before,"(18, 12, 2)",1
+apart,main,20,0,O,40320005783940,"(18, 6, 0)",2,unreachable,,
+apart,main,20,0,O,40320005783940,"(19, 10, 1)",2,unreachable,,
+apart,main,20,0,C,40320005818564,"(11, 10, 3)",6,after,"(13, 10, 1)",3
+apart,main,20,0,C,40320005818564,"(11, 13, 2)",1,unreachable,,
+apart,main,20,0,C,40320005818564,"(12, 15, 3)",2,unreachable,,
+apart,main,20,0,C,40320005818564,"(13, 12, 3)",4,before,"(16, 11, 3)",3
+apart,main,20,0,C,40320005818564,"(14, 14, 0)",3,before,"(16, 11, 3)",3
+apart,main,20,0,C,40320005818564,"(15, 6, 3)",2,unreachable,,
+apart,main,20,0,C,40320005818564,"(15, 11, 2)",1,before,"(17, 11, 2)",1
+apart,main,20,0,C,40320005818564,"(16, 13, 1)",1,before,"(17, 11, 2)",1
+apart,main,20,0,C,40320005818564,"(17, 7, 0)",2,unreachable,,
+apart,main,20,0,C,40320005818564,"(17, 10, 3)",2,unreachable,,
+apart,main,20,0,C,40320005818564,"(17, 11, 2)",1,before,"(18, 12, 2)",1
+apart,main,20,0,C,40320005818564,"(17, 13, 0)",5,before,"(18, 12, 2)",1
+apart,main,20,0,C,40320005818564,"(18, 6, 0)",2,unreachable,,
+apart,main,20,0,C,40320005818564,"(19, 10, 1)",2,unreachable,,
+apart,main,26,0,O,40500001319860,"(13, 9, 2)",2,unreachable,,
+apart,main,26,0,O,40500001319860,"(14, 11, 3)",4,unreachable,,
+apart,main,26,0,O,40500001319860,"(15, 9, 2)",3,unreachable,,
+apart,main,26,0,O,40500001319860,"(16, 10, 0)",3,unreachable,,
+apart,main,26,0,O,40500001319860,"(16, 11, 1)",2,unreachable,,
+apart,main,26,0,O,40500001319860,"(17, 9, 0)",1,unreachable,,
+apart,main,26,0,C,40500001393220,"(13, 9, 2)",2,unreachable,,
+apart,main,26,0,C,40500001393220,"(14, 11, 3)",4,unreachable,,
+apart,main,26,0,C,40500001393220,"(15, 9, 2)",3,unreachable,,
+apart,main,26,0,C,40500001393220,"(16, 10, 0)",3,unreachable,,
+apart,main,26,0,C,40500001393220,"(16, 11, 1)",2,unreachable,,
+apart,main,26,0,C,40500001393220,"(17, 9, 0)",1,unreachable,,
+apart,main,48,0,O,40870038358696,"(1, 21, 0)",6,after,"(1, 19, 2)",4
+apart,main,48,0,O,40870038358696,"(3, 18, 3)",2,unreachable,,
+apart,main,48,0,O,40870038358696,"(5, 18, 1)",2,unreachable,,
+apart,main,48,0,C,40870040971592,"(1, 21, 0)",6,after,"(1, 19, 2)",4
+apart,main,48,0,C,40870040971592,"(3, 18, 3)",2,unreachable,,
+apart,main,48,0,C,40870040971592,"(5, 18, 1)",2,unreachable,,
+apart,main,54,0,C,40950001053876,"(7, 13, 0)",1,unreachable,,
+apart,main,54,0,C,40950001053876,"(8, 11, 1)",1,unreachable,,
+apart,main,54,0,C,40950001053876,"(9, 12, 1)",3,unreachable,,
+apart,main,55,0,C,40950022369252,"(-14, 6, 0)",2,before,"(-15, 5, 0)",1
+apart,main,58,0,O,40980000595740,"(5, 11, 2)",1,unreachable,,
+apart,main,58,0,O,40980000595740,"(5, 13, 0)",1,unreachable,,
+apart,main,58,0,O,40980000595740,"(6, 14, 2)",1,unreachable,,
+apart,main,58,0,O,40980000595740,"(7, 13, 2)",3,unreachable,,
+apart,main,58,0,O,40980000595740,"(9, 14, 1)",1,unreachable,,
+apart,main,58,0,C,40980000603028,"(5, 11, 2)",1,unreachable,,
+apart,main,58,0,C,40980000603028,"(5, 13, 0)",1,unreachable,,
+apart,main,58,0,C,40980000603028,"(6, 14, 2)",1,unreachable,,
+apart,main,58,0,C,40980000603028,"(7, 13, 2)",3,unreachable,,
+apart,main,58,0,C,40980000603028,"(9, 14, 1)",1,unreachable,,
+apart,extra,1,1,O,40079001457580,"(-2, 8, 2)",1,unreachable,,
+apart,extra,1,1,O,40079001457580,"(-1, 7, 2)",3,unreachable,,
+apart,extra,1,1,O,40079001457580,"(-1, 10, 3)",3,unreachable,,
+apart,extra,1,1,O,40079001457580,"(1, 9, 0)",4,unreachable,,
+apart,extra,1,1,O,40079001457580,"(1, 10, 1)",2,unreachable,,
+apart,extra,1,1,O,40079001457580,"(2, 7, 1)",2,unreachable,,
+apart,extra,1,1,O,40079001457580,"(4, 9, 3)",2,unreachable,,
+apart,extra,1,1,O,40079001457580,"(6, 8, 2)",1,unreachable,,
+apart,extra,1,1,C,40079001458012,"(-2, 8, 2)",1,unreachable,,
+apart,extra,1,1,C,40079001458012,"(-1, 7, 2)",3,unreachable,,
+apart,extra,1,1,C,40079001458012,"(-1, 10, 3)",3,unreachable,,
+apart,extra,1,1,C,40079001458012,"(1, 9, 0)",4,unreachable,,
+apart,extra,1,1,C,40079001458012,"(1, 10, 1)",2,unreachable,,
+apart,extra,1,1,C,40079001458012,"(2, 7, 1)",2,unreachable,,
+apart,extra,1,1,C,40079001458012,"(4, 9, 3)",2,unreachable,,
+apart,extra,1,1,C,40079001458012,"(6, 8, 2)",1,unreachable,,
+apart,extra,4,1,O,40238092884916,"(15, 8, 1)",1,unreachable,,
+apart,extra,4,1,O,40238092884916,"(15, 10, 3)",1,unreachable,,
+apart,extra,4,1,O,40238092884916,"(16, 7, 1)",4,before,"(14, 6, 0)",4
+apart,extra,4,1,O,40238092884916,"(16, 8, 2)",3,unreachable,,
+apart,extra,4,1,O,40238092884916,"(16, 11, 3)",1,unreachable,,
+apart,extra,4,1,O,40238092884916,"(18, 7, 1)",1,unreachable,,
+apart,extra,4,1,O,40238092884916,"(18, 12, 0)",1,unreachable,,
+apart,extra,4,1,O,40238092884916,"(19, 8, 1)",3,unreachable,,
+apart,extra,4,1,O,40238092884916,"(19, 11, 0)",1,unreachable,,
+apart,extra,4,1,C,40238093006612,"(15, 8, 1)",1,unreachable,,
+apart,extra,4,1,C,40238093006612,"(15, 10, 3)",1,unreachable,,
+apart,extra,4,1,C,40238093006612,"(16, 7, 1)",3,before,"(14, 6, 0)",2
+apart,extra,4,1,C,40238093006612,"(16, 8, 2)",3,unreachable,,
+apart,extra,4,1,C,40238093006612,"(16, 11, 3)",1,unreachable,,
+apart,extra,4,1,C,40238093006612,"(18, 7, 1)",1,unreachable,,
+apart,extra,4,1,C,40238093006612,"(18, 12, 0)",1,unreachable,,
+apart,extra,4,1,C,40238093006612,"(19, 8, 1)",3,unreachable,,
+apart,extra,4,1,C,40238093006612,"(19, 11, 0)",1,unreachable,,
+apart,extra,10,1,C,40435002509152,"(19, 0, 3)",4,unreachable,,
+apart,extra,10,1,C,40435002509152,"(20, -2, 2)",2,unreachable,,
+apart,extra,10,1,C,40435002509152,"(20, 1, 3)",2,unreachable,,
+apart,extra,10,1,C,40435002509152,"(22, -1, 1)",2,unreachable,,
+apart,extra,12,1,C,40482000009984,"(5, 6, 3)",2,unreachable,,
+apart,extra,12,1,C,40482000009984,"(7, 6, 1)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(12, -8, 0)",4,after,"(13, -9, 2)",2
+apart,extra,13,1,O,40542135427728,"(12, 7, 3)",4,before,"(13, 8, 1)",2
+apart,extra,13,1,O,40542135427728,"(14, -9, 3)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(14, 9, 3)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, -11, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, -8, 3)",3,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, -6, 3)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, -5, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, 4, 3)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, 5, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, 7, 2)",3,unreachable,,
+apart,extra,13,1,O,40542135427728,"(15, 10, 3)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(16, -12, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(16, 11, 3)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, -13, 2)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, -9, 0)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, -8, 1)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, -6, 1)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, 5, 0)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, 6, 1)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, 8, 1)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(17, 12, 3)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, -14, 2)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, -12, 0)",4,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, -11, 1)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, -5, 1)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, 4, 0)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, 10, 0)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, 11, 1)",4,unreachable,,
+apart,extra,13,1,O,40542135427728,"(18, 13, 3)",2,unreachable,,
+apart,extra,13,1,O,40542135427728,"(19, -15, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(19, -13, 0)",4,unreachable,,
+apart,extra,13,1,O,40542135427728,"(19, 12, 1)",4,unreachable,,
+apart,extra,13,1,O,40542135427728,"(19, 14, 3)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(20, -16, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(20, 12, 2)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(21, -13, 0)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(21, 15, 0)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(22, -14, 0)",1,unreachable,,
+apart,extra,13,1,O,40542135427728,"(22, 13, 1)",1,unreachable,,
+apart,extra,13,1,C,40542135503456,"(12, -8, 0)",4,after,"(13, -9, 2)",2
+apart,extra,13,1,C,40542135503456,"(12, 7, 3)",4,before,"(13, 8, 1)",2
+apart,extra,13,1,C,40542135503456,"(14, -9, 3)",2,after,"(17, -8, 1)",1
+apart,extra,13,1,C,40542135503456,"(14, 9, 3)",2,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(15, -8, 3)",3,before,"(15, -7, 2)",3
+apart,extra,13,1,C,40542135503456,"(15, 7, 2)",3,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(15, 10, 3)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(16, 11, 3)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(17, -13, 2)",2,before,"(16, -12, 2)",1
+apart,extra,13,1,C,40542135503456,"(17, 8, 1)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(17, 12, 3)",2,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(18, -14, 2)",2,before,"(16, -12, 2)",1
+apart,extra,13,1,C,40542135503456,"(18, -12, 0)",4,before,"(15, -8, 3)",3
+apart,extra,13,1,C,40542135503456,"(18, -5, 1)",2,before,"(17, -6, 1)",2
+apart,extra,13,1,C,40542135503456,"(18, 10, 0)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(18, 11, 1)",4,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(18, 13, 3)",2,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(19, -15, 2)",1,before,"(16, -12, 2)",1
+apart,extra,13,1,C,40542135503456,"(19, -13, 0)",4,before,"(15, -8, 3)",3
+apart,extra,13,1,C,40542135503456,"(19, 12, 1)",4,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(19, 14, 3)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(20, -16, 2)",1,before,"(16, -12, 2)",1
+apart,extra,13,1,C,40542135503456,"(20, 12, 2)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(21, -13, 0)",1,before,"(16, -12, 2)",1
+apart,extra,13,1,C,40542135503456,"(21, 15, 0)",1,before,"(17, 6, 1)",1
+apart,extra,13,1,C,40542135503456,"(22, -14, 0)",1,before,"(16, -12, 2)",1
+apart,extra,13,1,C,40542135503456,"(22, 13, 1)",1,before,"(17, 6, 1)",1
+apart,extra,15,1,O,40647343623456,"(27, 13, 0)",5,after,"(27, 11, 2)",3
+apart,extra,16,1,O,40652000064508,"(-6, 7, 3)",1,unreachable,,
+apart,extra,16,1,O,40652000064508,"(-4, 7, 1)",1,unreachable,,
+apart,extra,16,1,C,40652000066364,"(-6, 7, 3)",1,unreachable,,
+apart,extra,16,1,C,40652000066364,"(-4, 7, 1)",1,unreachable,,
+apart,extra,17,1,O,40674104925560,"(8, 19, 3)",2,unreachable,,
+apart,extra,17,1,O,40674104925560,"(10, 17, 1)",1,unreachable,,
+apart,extra,17,1,O,40674104925560,"(10, 20, 0)",4,unreachable,,
+apart,extra,17,1,O,40674104925560,"(11, 18, 1)",3,unreachable,,
+apart,extra,17,1,O,40674104925560,"(11, 20, 3)",1,unreachable,,
+apart,extra,17,1,C,40674104933616,"(8, 19, 3)",2,unreachable,,
+apart,extra,17,1,C,40674104933616,"(10, 17, 1)",1,unreachable,,
+apart,extra,17,1,C,40674104933616,"(10, 20, 0)",4,unreachable,,
+apart,extra,17,1,C,40674104933616,"(11, 18, 1)",3,unreachable,,
+apart,extra,17,1,C,40674104933616,"(11, 20, 3)",1,unreachable,,
+apart,extra,23,1,C,40871129383340,"(24, 16, 0)",4,unreachable,,
+apart,extra,23,1,C,40871129383340,"(25, 14, 1)",2,unreachable,,
+apart,extra,23,1,C,40871129383340,"(26, 16, 0)",2,unreachable,,

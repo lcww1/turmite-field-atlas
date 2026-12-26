@@ -1,0 +1,4 @@
+sample,n,solo,instant,changes,missed,simultaneous,on_split,change_calls,change_correct,solo_calls,solo_correct,decisive,first_won,failed_links,immediate_solo_links,reunions,common_calls,old_correct,new_correct,eight_eligible,eight_unfinished,repairs,cost,scored,better,worse,fixed,updated
+primary,1,0,0,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,,
+all,31,29,1,30,0,1,1,30,30,29,28,27,26,27,2,1,27,26,26,0,0,0,0,28,22,5,4.298589077702796,1.6012509323770496
+extra,16,12,0,13,3,0,0,13,13,12,12,12,12,13,0,0,12,12,12,0,0,0,0,12,8,3,2.9518480267647567,1.4241416124100754

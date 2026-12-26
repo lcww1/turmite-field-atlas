@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[Why the arc stays intact](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/arc-41t/)** · A parity argument explains how an arc stays protected. Two 60-move trips each exchanged 59 poses. Through 41 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/arc-41t).
+
 **[Two ways back to home](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/return-40t/)** · Two circuits reconnected to home. A twelve-move trip exchanged eleven poses while preserving both lengths. Through 40 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/return-40t).
 
 **[Three counts rule out 103 alternative histories](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/traffic-39t/)** · Three traffic counts exclude the remaining edits. Seven temporary connections break before the ant gets home. Through 39 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/traffic-39t).

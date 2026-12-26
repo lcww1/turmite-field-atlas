@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="reader.css">
+<link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/arc-41t/"><meta name="description" content="A lattice boundary protects the measured arc in a circuit exchange. Follow the walk through 41 trillion moves."><title>Why the arc stays intact · Turmite Field Atlas</title></head>
+<body><main><nav><a href="../../../">Turmite Field Atlas</a> / <a href="../">Paired growth</a> / 41 trillion</nav>
+<header><span class="tag">RLLLLRRRRR · 41 TRILLION MOVES</span>
+<h1>Why the arc stays intact</h1>
+<p class="lead">Two switches detach one home pose and part of another circuit. The length of that piece can be measured before any of the other turns change.</p>
+<p>Liam Welsh (lcww1) · 26 December 2026</p></header>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/releases/download/r10-arc-41t-20261226/exchange-41T.zip">Short replays</a> · <a href="https://github.com/lcww1/turmite-field-atlas/releases/tag/r10-arc-41t-20261226">Full archive and checksums</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/arc-41t/report/lean">Lean proofs</a></p><h2>A boundary between the paths</h2>
+<p>The two adjacent turns at the middle of a home trip have opposite headings on another circuit. Follow that second circuit between the opposite headings. Close the complementary path with the edge between the two middle sites. The home path and the measured arc are now on opposite sides of a boundary. Other switches on the home path cannot reach the arc’s interior.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/notes/barrier.md">Geometric proof and hypotheses</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/lean/Barrier41.lean">Lean proof</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/examples/barrier41.py">Check eight boards</a></p>
+<h2>Fourteen switches, one decisive pair</h2>
+<p>At 40,009,252,425,044, the two circuits had lengths 36 and 84. Applying the other twelve switches first to the frozen map gives lengths 4 and 116. The middle pair detaches 35 poses plus one. That leaves exactly 84 at home. This calculation factors the final permutation. Every physical read stays in its original order.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/data/examples41.csv">Examples</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/notes/exchange.md">Length criterion</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/examples/README41.md">Replay instructions</a></p>
+<h2>How often were both lengths preserved?</h2>
+<p>The complete two-switch comparison covers 73,252,210,528 trips. Of these, 2,652,623,639 qualified. The table shows every original home length with a preservation.</p>
+<div class="scroll"><table><thead><tr><th>Home length</th><th>Eligible</th><th>Preserved</th></tr></thead><tbody><tr><th scope='row'>4</th><td>2,564,541,924</td><td>2,030,855,158</td></tr><tr><th scope='row'>12</th><td>79,156,260</td><td>7,442,080</td></tr><tr><th scope='row'>20</th><td>7,314,318</td><td>101,502</td></tr><tr><th scope='row'>28</th><td>1,246,004</td><td>4,769</td></tr><tr><th scope='row'>36</th><td>273,953</td><td>286</td></tr><tr><th scope='row'>44</th><td>66,734</td><td>36</td></tr><tr><th scope='row'>52</th><td>17,686</td><td>1</td></tr><tr><th scope='row'>60</th><td>4,873</td><td>2</td></tr></tbody></table></div>
+<p>Separate full-board samples found 48,768,923 trips with additional switches and a paired arc. None of the extra switches touched the arc’s interior. Only 491,899 also met the intermediate conditions for the length calculation. Of these 50,991 preserved both lengths.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/data/sizes41.csv">Complete census</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/data/multiple41.csv">Two samples</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/data/arc41.csv">Arc checks</a></p>
+<h2>Column 45 was the limit</h2>
+<p>Five upper eastbound arrivals reached column 45, on rows 6, 6, 0, 2 and 0. The ant did not reach column 46. Four further undisturbed arrivals on row 6 would suffice to reach column 48 at row 9. No arrival time is predicted.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/notes/entry.md">Conditional routes</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/data/strip41.csv">Physical departures</a></p>
+<h2>Still at side 152</h2>
+<p>Six departures from four gates produced no outward exit. The reverse path stayed intact. The prescribed approach reproduced the 570 moves at every checkpoint. We still need natural arrivals at 153 and 154 to test the gap.</p>
+<p>The primary calculation had 19 of 126 records ahead of the later physical sample. The separate site calculation had 70 of 335. Both matched their recorded comparisons.</p>
+<p><a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/arc-41t">Full methods, results and checks</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/studies/paired-growth/arc-41t/report/data/checks.csv">Physical measurements</a></p>
+<footer>Thanks to Tim McNamara for the <a href="https://github.com/timClicks/turmite-autoresearch">slow-grower census</a>.</footer>
+</main></body></html>
