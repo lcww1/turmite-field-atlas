@@ -1,0 +1,4 @@
+After the 39,680,744,585,436 trip, two arrivals from the west at (46,11,E) suffice to reach (48,13,E) provided the two cells (46,11), (46,10) are unchanged up to the first arrival and there are no other departures at (46,11), (46,12), (47,12), (47,13) until the second local passage. The first visit leaves the strip west after two moves, the second reaches column 48 after four. This conditional strip calculation supplies neither the return from the west nor a date. From entry rows 11,13,15,17, the two-visit minimum is unique. Other entry rows may be faster.
+Sat Dec 26 11:27:13 UTC 2026
+C,39730000000000,152,0,0,2,-55,76,-76,75,20064,23434752,321024,53474138101,38999999999944,39729999999976
+67371008,39718624845435,38,-3,1,5,R,39701392132907,39718624845216

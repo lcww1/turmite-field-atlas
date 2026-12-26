@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[Two ways back to home](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/return-40t/)** · Two circuits reconnected to home. A twelve-move trip exchanged eleven poses while preserving both lengths. Through 40 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/return-40t).
+
 **[Three counts rule out 103 alternative histories](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/traffic-39t/)** · Three traffic counts exclude the remaining edits. Seven temporary connections break before the ant gets home. Through 39 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/traffic-39t).
 
 **[One turn decides the gate](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/gate-38t/)** · The two observed turns resolve the earlier history. A single older turn does the work of 36 recent comparisons in a bounded test. Through 38 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/gate-38t).
