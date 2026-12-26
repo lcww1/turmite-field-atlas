@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[Two reads and a bypass](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/bypass-37t/)** · Why two nearby cells were read 839 moves apart, and how two symmetric histories still fit the walk through 37 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/bypass-37t).
+
 **[One walk, 46 histories, then 10](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/histories-36t/)** · Two later reads narrow the possible histories of four predicted connections. Interactive experiment through 36 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/histories-36t).
 
 **[A shared cell on two circuits](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/memory-35t/)** · Four starting fields give the same trillion moves. Two gate colours decide how the circuits reconnect. Through 35 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/memory-35t).

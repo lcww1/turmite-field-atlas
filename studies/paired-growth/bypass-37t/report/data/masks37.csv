@@ -1,0 +1,17 @@
+observed,assignments,histories,survivors
+0000,100,10,-/- -/C -/CW -/W C/- C/C CW/- CW/CW W/- W/W
+1000,50,6,C/- C/C CW/- CW/CW W/- W/W
+0100,50,6,-/C -/CW -/W C/C CW/CW W/W
+1100,25,3,C/C CW/CW W/W
+0010,20,7,-/- -/CW -/W CW/- CW/CW W/- W/W
+1010,10,4,CW/- CW/CW W/- W/W
+0110,10,4,-/CW -/W CW/CW W/W
+1110,5,2,CW/CW W/W
+0001,20,7,-/- -/CW -/W CW/- CW/CW W/- W/W
+1001,10,4,CW/- CW/CW W/- W/W
+0101,10,4,-/CW -/W CW/CW W/W
+1101,5,2,CW/CW W/W
+0011,4,4,-/- -/W W/- W/W
+1011,2,2,W/- W/W
+0111,2,2,-/W W/W
+1111,1,1,W/W

@@ -1,0 +1,5 @@
+name,seed,before,after,identical,visits
+upper,"(47, 10, 3)",4,4,1,0
+lower,"(47, 9, 0)",12,16,0,15
+square,"(47, 10, 1)",4,16,0,1
+north,"(47, 11, 2)",20,20,1,0

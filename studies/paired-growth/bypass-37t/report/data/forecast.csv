@@ -1,0 +1,4 @@
+sample,placements,homes,switches,splits,pairwise,wins,loss,ties,concordance,calls,correct,shared,separated,joint,completed,scored,better,same,worse,fixed_median,updated_median,calls_after,correct_after,within_two
+primary,20,17,8,7,28,27,1,0,0.9642857142857143,7,7,0,0,0,0,0,0,0,0,,,0,0,0
+all,102,64,77,71,2875,2639,236,0,0.9179130434782609,68,64,4,3,2,3,3,3,0,0,15.79244935901367,1.3913539221628966,3,3,3
+extra,46,45,36,30,600,567,33,0,0.945,28,27,2,2,2,2,2,2,0,0,6.804413096446445,1.6003712303263438,2,1,2
