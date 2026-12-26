@@ -1,0 +1,11 @@
+period,cohort,sample,stage,boards,both,chain,changed,correct,cut,different_by_home,entry,exit,first,graph,loss,multiple,multiple_ok,ports,regained,swaps,switches
+held,apart,all,C,49,0,1179,0,48,1066,43,0,0,1023,1066,0,2,2,1794,0,50,48
+held,apart,all,O,57,1,965,1,53,918,51,0,0,917,918,0,6,6,1396,0,59,53
+held,apart,extra,C,18,0,495,0,18,381,14,0,0,347,381,0,1,1,744,0,19,18
+held,apart,extra,O,22,1,371,1,20,349,19,0,0,336,349,0,3,3,524,0,23,20
+held,apart,primary,C,5,0,97,0,4,89,4,0,0,88,89,0,0,0,148,0,4,4
+held,apart,primary,O,5,0,72,0,5,70,5,0,0,70,70,0,0,0,108,0,5,5
+held,separated,all,C,1,0,27,0,1,24,1,0,0,24,24,0,0,0,56,0,1,1
+held,separated,all,S,2,1,19,1,2,19,2,0,0,19,19,0,1,1,30,0,3,2
+held,separated,extra,C,2,0,25,0,2,25,2,0,0,25,25,0,0,0,38,0,2,2
+held,separated,extra,S,2,0,18,0,2,18,2,0,0,18,18,0,0,0,24,0,2,2
