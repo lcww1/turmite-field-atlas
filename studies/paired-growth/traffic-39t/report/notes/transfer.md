@@ -1,0 +1,11 @@
+# How often does a home trip exchange three poses?
+
+The previous study described a four-step circuit that handed a 388-pose circuit to home. We tested how much of that example recurs, independently of the two remote gate cells.
+
+At a return home let s be +1 for a right turn and −1 for a left turn. In the first case the home digit is 5 through 9, the neighbour (1,0) reads 0 and (2,0) turns left. In the second, the home digit is 1 through 3, the neighbour (−1,0) reads 4 and (−2,0) turns right. These are the two tested patterns. The restrictions keep the turn at the origin unchanged. The paired cells one step away both switch. The two cells two steps away supply the opposite turn. The lower half uses the reflected digits.
+
+The short orbit initially visits H, E, D, L in that order. In the original right-turn example these are (0,0,N), (1,0,E), (1,−1,S), (0,−1,W). The adjacent circuit has a four-pose end Q, X, Y, Z. The two changed turns put H, E in front of the old untouched arc and Q, L at its end. D, X, Y, Z become a new four-cycle. Hence three poses in each circuit change membership and the lengths remain fixed. Reflect the coordinates horizontally and exchange left and right in the turn argument for the other handedness. This describes the local turns, not a symmetry of the ten-digit word under colour exchange.
+
+[The enumerator](../code/exchange39.cpp) examines every complete trip starting at the preceding home, including the one already underway at 38 trillion. It checks the upper digit board and trip count at each successive home cut. The following length is read from the next trip. For a final transfer at a block edge the code follows the resulting frozen circuit. The test counts this specific pair of local switches. It does not count every possible mechanism for exchanging circuits.
+
+A separate full-grid, off-home replay finds the first rightward 388 case with reads 8,0,0,8 at 38,000,243,087,956. [Three literal examples](../examples/swap39.py) verify the old and new circuit lists, the three lost poses and the ensuing physical trip. Their starting digits include 3,4,4,3 to the left and 9,0,0,9 to the right. Length 388 and even the four digits do not identify the remaining arc or show that it visits a particular distant site.

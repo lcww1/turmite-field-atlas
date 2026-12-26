@@ -1,0 +1,10 @@
+cohort,sample,stage,boards,visit,visit_rescued,switch,switch_rescued
+apart,all,C,51,6,5,1,1
+apart,all,O,53,6,5,0,0
+apart,extra,C,18,3,2,1,0
+apart,extra,O,28,4,1,0,0
+apart,primary,C,5,0,0,0,0
+apart,primary,O,5,0,0,0,0
+separated,all,C,1,0,0,0,0
+separated,all,S,2,0,0,0,0
+separated,primary,S,1,0,0,0,0
