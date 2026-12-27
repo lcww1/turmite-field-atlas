@@ -1,0 +1,5 @@
+# Strict prefixes · separate forward score
+
+The first implementation applied a site's switch before emitting its own first-loss forecast. That contradicts the word “strictly” in the protocol. The first discrepancies at openings 46,022,129,516,211 and 46,030,404,392,345 each place a boundary one pose early. Preserve all initial receipts, calls and errors. The two-move decision, size and order fields are unchanged.
+
+Recalculate from the 46 trillion state alone. Emit the current minimum *before* including each pose's own site. Record full files and SHA-256 with nanosecond time on the same host as the physical walk, then sample the number of started blocks. Treat blocks 1–40 as reconstruction. In blocks 41–100 credit advance predictions only if the file was flushed and hashed before the corresponding physical block started and the sample still showed fewer than that many starts. Report skipped blocks and call counts. This second timing method is separate from the original integrated receipts. Uninterrupted membership ends at the first loss, even for poses reconnected by home.

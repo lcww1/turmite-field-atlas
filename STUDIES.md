@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[What determines how long a connection lasts?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/connection-duration-47t/)** · The corrected forecast matched all 546 openings in a reserved test. [Compare two walks](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/connection-duration-47t/report/examples/duration.html) whose initial turns agree everywhere but whose connections last 114 and 413 moves. Through 47 trillion moves. [Measurements and proofs](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/connection-duration-47t).
+
 **[How a detached loop came home](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/eastern-return-46t/)** · After 34 failed connections, an eastern loop reached the origin. [Step through 23 trips](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/eastern-return-46t/eastern.html) and see how two cells changed the first opening. Through 46 trillion moves. [Replays, proof and measurements](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/eastern-return-46t).
 
 **[Does a growing loop get harder to reach?](https://lcww1.github.io/turmite-field-atlas/studies/paired-growth/loop-access-45t/)** · All 104 two-move losses in 832 openings were predicted before their blocks began. Two Lean proofs explain why a longer loop can cost more visits without needing more alternative turns. Through 45 trillion moves. [Replays, proofs and timing records](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/paired-growth/loop-access-45t).

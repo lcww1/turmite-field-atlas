@@ -1,0 +1,5 @@
+1301903d3645587d64b47b482eace38bc62df8ff2de65c4f8195732b63ea1e36  47T-report.html
+3502fd2495d680c7b6cd11c136480e057d274751ff482a034305ad44a6897976  connection-duration-47T.html
+fd93273b2b422c57685e04eee94f78c973de7ebccb5981593ff8dc6a2a00663b  connection-duration-47T.zip
+227e164c4382645faedeb210eef65bf6523bd511a0eb65ee4c268bb87a83aa2e  four-move-witness-47T.zip
+3de0ab6f0b6e5cd6c6ad1ee6146545866cd2f291c79bb77dade7e421b5b2a9b2  ryzen-forty-seven-trillion.tar.gz
