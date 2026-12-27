@@ -1,0 +1,7 @@
+name,bound,crossings,recrossings,last_in,wait_moves,wait_trips,skip,arrival
+probe,27,0,0,,,,1,51048314475308
+probe,10,0,0,,,,1,51048314475308
+entry,27,0,0,,,,1,52503311908884
+entry,10,0,0,,,,1,52503311908884
+gate,27,0,0,,,,1,51048314475308
+gate,10,0,0,,,,1,51048314475308

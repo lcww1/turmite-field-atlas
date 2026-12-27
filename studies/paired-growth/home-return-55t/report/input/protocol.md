@@ -1,0 +1,17 @@
+# From 50 to 55 trillion physical moves · RLLLLRRRRR
+
+Liam Welsh (lcww1). Start on the physical 50 trillion board, 60 moves into a home trip. Rewind those 60 moves for the separate reduced predictor only. Use 500 ten-billion-move blocks. File each digest before the walker starts the corresponding block. Report missing or late calls separately. Stop rectangle-dependent inference if the first natural landing occurs, and score the 153 to 154 crossing on physical clocks. On copies only, test the 152-step approach and the 570 reads and turns at every checkpoint.
+
+## Can we predict a usable route before the opening write?
+
+Sample every opening into a detached circuit through an upper departure with y ≥ 0 and max(|x|,y) ≥ 35. Use the pose at zero-based index floor((size−1)/4) in the fresh order. Separately monitor the same five poses as the previous run, including trips wholly inside radius 27, for every join and rejoin. They are (46,6,S), (45,4,E), (46,5,E), (48,7,E) and (−6,46,N). Do not pool these two populations. Do not pool separate targets as independent trials.
+
+On the pre-write board, use the remaining home suffix and digit quotas to forecast the earliest switch at a site shared with the strict prefix. No such switch predicts uninterrupted survival. A switch predicts the first loss time and pose. Then trace the closing permutation by switching the corresponding exit pairs on the old map. Predict the route length at home, if connected, and the next trip length. Distinguish intact, cut then reconnected at close, and cut then absent. Count reopening after a cut separately. The next-trip read is a forecast for each route present at close. Verify against physical data and independently recovered frames. No credit for a read beyond the fixed horizon. Check every opening in each block and any surplus or missing rows. Report separately any incomplete tail. This is a local forecast based on the board reached by prior exact steps. It does not eliminate the cost of predicting those steps.
+
+## How does a distant circuit reach home?
+
+For each monitored pose, compare the length, minimum radius and home membership before and after every trip with a site switch on its initial circuit or an initial connection. Radius is max(|x|,y,−1−y). Use changes at closing home, including jumps inward or outward, without fitting thresholds. Test the specific hypothesis that each first connection surviving to home must start its trip on a detached loop already at radius 9 or less. Retain every counterexample. Report the last inward approach, recrossings of 27 and 10, skips, minimum radius, time and number of completed trips from last entry below each threshold until arrival. Distinguish rapid multi-trip cascades from long gaps and simultaneous joins of distinct poses on a single circuit. Check how many connections, including ones cut quickly, an outer-only recorder would have missed. Count the next-trip effect of each transition. Link length changes to the separate loop splices and splits that made them.
+
+## Verification
+
+Use two separate full block replays with endpoint ledgers, a five-pose full-radius scan selected by physical counters and a literal writing replay of recovered trip boards. Record all failures. The 38 earlier eastern cases are historical regression cases only. Preserve the input hashes and pre-block receipts. The companion Lean result applies to a reachable home field and the specified prefix and remaining suffix. A new connection after first loss does not contradict that theorem.

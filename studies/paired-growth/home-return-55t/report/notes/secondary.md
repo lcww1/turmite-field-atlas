@@ -1,0 +1,1 @@
+As a secondary check after deriving the sharper static theorem, compare the literal first cut against the first 0 or 4 on an overlapping site of the two frozen intervals. Test on blocks 51–500. This is a fixed algorithm without separate pre-block calls. Native and primary prospective code unchanged.
