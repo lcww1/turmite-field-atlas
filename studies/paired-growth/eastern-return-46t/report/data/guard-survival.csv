@@ -1,0 +1,3 @@
+clock,home,tracked,original,partner_fixed,target_fixed,made,correct,length,retained_nodes,swaps,open_offset,port,partner,target,same_loss,same_end,remaining,target_loss,target_at,target_size,target_back,target_final,target_closing_size,partner_loss,partner_at,partner_size,partner_back,partner_final,partner_closing_size,seen0,seen6,seen12,seen24
+45218309932807,45218309932580,"(44, 0, 2)",12,10,38,1,1,476,214,106,227,"(44, 1, 1)","(44, 1, 3)","(44, 0, 2)",1,1,248,2,"(43, 2, 3)",16,5,0,140,2,"(43, 2, 3)",16,5,0,20,1,1,1,1
+45222645723709,45222645723580,"(44, 0, 2)",140,1,16,1,1,260,182,90,129,"(35, 0, 1)","(35, 0, 3)","(44, 0, 2)",0,1,130,16,"(29, -2, 3)",196,,0,196,1,"(35, -1, 2)",4,,0,4,1,1,1,0

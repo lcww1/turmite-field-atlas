@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The eastern loop, trip by trip · RLLLLRRRRR</title>
+<style>
+*{box-sizing:border-box}body{background:#fcfaf3;color:#122f38;margin:auto;max-width:63rem;padding:1.8rem 1.2rem;font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+a{color:#006c60}h1{font:500 clamp(2.1rem,5vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.5em 0}p{max-width:49rem}.tag{font:700 .84rem/1.5 monospace;color:#006c60;letter-spacing:.07em;border-top:5px solid;padding-top:1rem}
+nav,.controls{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}button{font:inherit;background:white;color:#006c60;border:1px solid #006c60;padding:.32rem .66rem;border-radius:.28rem;cursor:pointer}button:hover,button.active{background:#006c60;color:white}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #c15226}
+input{accent-color:#006c60}input[type=range]{flex:1 1 10rem;margin:0;width:100%}svg{width:100%;margin-top:.6rem;border:1px solid #cededa;background:#fffefb;display:block}svg text{font:700 24px Arial;paint-order:stroke;stroke:#fffefb;stroke-width:8;fill:#122f38}
+label{font-size:.93rem;display:inline-block;padding:.25rem .45rem .25rem 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));background:#e6efe9;padding:.7rem 1rem;gap:.7em}.stats b{display:block;font-size:1.2rem}.stats span{font-size:.85rem}pre{white-space:pre-wrap;font-size:.9rem;line-height:1.65;font-variant-numeric:tabular-nums}summary{cursor:pointer}footer{margin-top:1rem;border-top:1px solid #cededa;padding-top:1rem;font-size:.92em}#story{min-height:3.1em}#caption{font-weight:600;margin:.8rem 0 .2rem}#counter{margin-right:auto}button.jump{font-size:.88rem}
+@media(max-width:520px){body{padding:1rem;font-size:16px}.stats{grid-template-columns:1fr 1fr}#counter{width:100%}nav button{flex-grow:1}input[type=range]{order:3;flex-basis:100%}svg text{font-size:32px}}
+</style>
+<main>
+<div class="tag">RLLLLRRRRR &nbsp; / &nbsp; 45–46 TRILLION MOVES</div>
+<h1>How a loop came home</h1>
+<p>After 34 short-lived connections, the eastern loop reached the origin facing south. The ant starts each trip there facing north. A write at this shared cell finally linked the two routes long enough for the ant to reach (48, 7) heading east.</p>
+<noscript>Use the accompanying eastern46.csv and home46.py to follow the same trips without JavaScript.</noscript>
+<nav aria-label="Selected trips"><strong id="counter"></strong><button id="back" type="button">← Previous</button><input id="slide" aria-label="Affected trip" type="range" min="1" max="23" value="20"><button id="next" type="button">Next →</button></nav>
+<div class="controls" id="jump"></div>
+<p id="caption" aria-live="polite"></p>
+<label style="color:#006c60"><input id="loop" type="checkbox" checked> Eastern loop</label>
+<label style="color:#a14211"><input id="trip" type="checkbox" checked> Physical trip</label>
+<label><input id="before" type="checkbox"> Show loop before the trip</label>
+<svg viewBox="0 0 1120 540" role="img" aria-labelledby="title desc">
+<title id="title">Eastern loop and the physical walk</title><desc id="desc"></desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" fill="none" stroke="#e2e9e7" stroke-width="1.5"/></pattern></defs>
+<rect width="1120" height="540" fill="url(#grid)"/>
+<path d="M0 260H1120 M100 0V540" stroke="#a2bbb5" fill="none" stroke-dasharray="5 5"/>
+<path id="orbit" fill="none" stroke="#007566" stroke-width="7.5" stroke-linejoin="round"/>
+<path id="path" fill="none" stroke="#cf5c21" stroke-width="4" stroke-linejoin="round" stroke-dasharray="8 3"/>
+<g stroke="#122f38" stroke-width="4" fill="white"><circle cx="100" cy="260" r="8"/><circle cx="1060" cy="120" r="8"/></g>
+<text x="100" y="31" text-anchor="middle">Home</text><text x="1088" y="68" text-anchor="end">(48, 7)</text>
+<path d="M100 44V246 M1060 80V104" fill="none" stroke="#122f38" stroke-width="2" stroke-dasharray="4 6"/>
+</svg>
+<div class="stats"><span>Loop poses<b id="length"></b></span><span>Nearest radius<b id="radius"></b></span><span>Joins / cuts<b id="changes"></b></span><span>Eastbound reads<b id="hits"></b></span></div>
+<p id="story"></p>
+<details open><summary>Departure clocks on this trip</summary><pre id="log"></pre></details>
+<footer>Each grid interval is one move. North is up. Corners are rounded to distinguish turns. Paths at the same cell can have different headings. The teal circuit contains the eastbound pose, and includes home when connected. The dashed line follows the physical walk from home to home. These 23 trips are selected from the first eastern episode. Unequal gaps separate them. The last 12-move gap contains three quiet trips. <a href="examples/eastern46.csv">Trip table</a> · <a href="examples/home46.py">Check the arrival</a> · <a href="index.html">Study</a></footer>
+</main>
+<script>
+const rows=@@DATA@@;
+const el=id=>document.getElementById(id);
+const n=x=>x.toLocaleString('en-US');
+function show(i){
+ i=Math.max(1,Math.min(i,23));const r=rows[i-1],before=el('before').checked;
+ el('slide').value=i;el('counter').textContent='Trip '+i+' of 23';
+ el('back').disabled=i===1;el('next').disabled=i===23;
+ for(const b of el('jump').children)b.classList.toggle('active',Number(b.value)===i);
+ el('caption').textContent=n(r.home)+' · '+n(r.end-r.home)+' moves · '+(r.connected?'connected at return':'detached at return');
+ el('orbit').setAttribute('d',before?r.starting:r.closing);
+ el('path').setAttribute('d',r.walk);
+ el('orbit').style.display=el('loop').checked?'':'none';el('path').style.display=el('trip').checked?'':'none';
+ el('length').textContent=r.prior+' → '+r.after;el('radius').textContent=r.radius_before+' → '+r.radius_after;
+ el('changes').textContent=r.joins+' / '+r.cuts;el('hits').textContent=r.reads;
+ el('story').textContent=i<21?(i===20?'The loop now passes through home facing south. Three quiet laps leave the four digits 0, 8, 8, 0. ':'All 32 original poses remain on the detached loop. ')+'The next connection comes '+n(r.gap)+' moves after this return.':i===21?'The first write joins 380 poses to four. The last write cuts off 36. The target stays at offset 143 on the new route.':i===22?'The ant reads 1 at the target, then reads the same cell heading west four moves later and finds 2. The connection closes and reopens before home.':'The ant reads 3 heading east, then 4 heading west. It leaves the target on a detached loop of 36 poses.';
+ el('log').textContent=r.marks.join('\n');
+ el('desc').textContent='Trip '+i+'. Eastern loop '+(before?'before':'after')+' the physical trip. '+el('story').textContent;
+}
+for(const [i,title]of [[1,'First join'],[12,'Loop shrinks'],[20,'At the origin'],[21,'Four moves'],[22,'First read'],[23,'Second read']]){
+ const b=document.createElement('button');b.type='button';b.className='jump';b.value=i;b.textContent=title;b.onclick=()=>show(i);el('jump').appendChild(b);
+}
+el('back').onclick=()=>show(Number(el('slide').value)-1);
+el('next').onclick=()=>show(Number(el('slide').value)+1);
+for(const name of ['slide','before','loop','trip'])el(name).oninput=()=>show(Number(el('slide').value));
+show(20);
+</script></html>

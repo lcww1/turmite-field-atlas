@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One turn decides the gate · RLLLLRRRRR</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193833;background:#f8f6ee;font:17px/1.58 system-ui,sans-serif}main{max-width:940px;margin:auto;padding:3em max(5vw,1.1rem)}a{color:#065c5a;text-underline-offset:.2em}h1,h2{font-family:Georgia,serif;letter-spacing:-.036em;font-weight:500;line-height:1.07}h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:.32em 0}h2{font-size:2rem;margin:1.7em 0 .3em}header{border-bottom:1px solid #a0b6a8;padding-bottom:.7rem}small,.label{font-size:.8rem;text-transform:uppercase;font-weight:650;letter-spacing:.1em}p{max-width:72ch}section{border:1px solid #b7cbbf;background:#fffef8;border-radius:12px;padding:1.3rem;margin:1.5rem 0}button,select{font:inherit;background:white;border:1px solid #45736e;padding:.45rem .85rem;border-radius:6px;cursor:pointer;color:#193833}button[aria-pressed=true]{background:#075c57;color:white}button:focus-visible,select:focus-visible{outline:3px solid #c67337}#choices,.controls{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}#choices{gap:.4rem;flex-wrap:nowrap}#choices div{flex:1;text-align:center;font-size:.8rem;background:#e3f2e9;color:#004c49;border-radius:.3rem;padding:.55rem 0}#choices strong{display:block;font:2.1rem Georgia,serif}#choices .off{color:#665f58;background:#f3ede6}#choices .off strong{text-decoration:line-through;text-decoration-color:#ac4725}output{display:block;font-weight:600;margin:1rem 0 .2rem}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid #b7cbbf;padding:.65rem .5rem .65rem 0}th{font-size:.85rem}figure{margin:1rem 0}svg{display:block;width:100%;max-width:620px;margin:0 auto}svg text{font:16px system-ui;fill:#193833;text-anchor:middle}.aside{font-size:.93rem;color:#3a5c54}.wide{overflow-x:auto}footer{margin-top:3rem;border-top:1px solid #aac4b5;padding-top:1rem}
+</style>
+<main>
+<header><small>RLLLLRRRRR &nbsp; / &nbsp; Liam Welsh &nbsp; / &nbsp; 26 Dec 2026</small>
+<h1>One turn decides the gate</h1>
+<p>Which target shared the home circuit for six instants on an earlier trip? The answer was the western target W. Two later positions tell us this. An earlier right turn could have told us too.</p></header>
+<p>The earlier trip began at 35,581,028,190,820. At offsets 169, 172, 173, 177, 180 and 181, both gates pointing left connect home to W. Both pointing right connect it to the centre C. Mixed turns connect both. A connection describes what would happen if the colours stopped changing. It does not mean the ant visited the target.</p>
+<h2>Which digits fit?</h2>
+<p>At 34 trillion, either gate could have held a digit from 5 to 9. All five would produce the next two observed right turns. Choose how many earlier turns to keep, or use the next left turn instead.</p>
+<section><span class="label">Earlier right turns retained</span>
+<div class="controls" id="buttonset" aria-label="Evidence">
+<button data-k="0">0</button><button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button><button data-k="4">4</button><button data-k="5">Fourth alone</button><button data-k="6">Next left</button></div>
+<div id="choices"></div><output id="result" aria-live="polite"></output>
+<p class="aside" id="note"></p></section>
+<p>The fourth most recent pre-cut right turns were at moves 31,797,232,740,538 and 31,797,232,740,545. Their visit counts establish that no other gate visits intervened beyond the three listed for each. Knowing those ordinals matters. The first gate alone suffices with home reflection.</p>
+<h2>Read the later evidence</h2>
+<div class="wide"><table><thead><tr><th>Read site</th><th>First separating position at</th><th>Measured</th><th>Right control</th></tr></thead><tbody>
+<tr><td>(45, 1)</td><td>37,036,964,576,711</td><td>(46, 1)</td><td>(44, 1)</td></tr>
+<tr><td>(45, −2)</td><td>37,036,964,576,718</td><td>(45, −3)</td><td>(45, −1)</td></tr>
+</tbody></table></div>
+<p>Both reads were digit 1. Each next position eliminates all alternatives for that gate. Without the home assumption the number of compatible histories falls from three to two to one.</p>
+<h2>The last four moves</h2>
+<p>Twenty-six connections broke before a return home. On the final four-move trip, the ant changed the turns at (1, 0) and (1, −1). Each switch alone makes a circuit of 392 poses. Together they swap three poses in and three out, leaving a circuit of 388 that now goes through home.</p>
+<section>
+<div class="controls" id="circuit"><button data-mode="0">Before</button><button data-mode="1">Upper only</button><button data-mode="2">Lower only</button><button data-mode="3">Both switches</button></div>
+<figure>
+<svg viewBox="0 0 530 300" role="img" aria-label="Local path and the returning 384-pose arc. Green shows the home circuit. The other circuit is amber.">
+<defs><marker id="head" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="context-stroke"/></marker></defs>
+<g id="lines" fill="none" stroke-width="4" stroke-linecap="round"></g>
+<g id="points"></g><text x="411" y="138">384 poses</text><text x="411" y="159">on the outer arc</text>
+<text x="68" y="60">Home</text><text x="207" y="57">(1, 0)</text><text x="208" y="280">(1, −1)</text></svg>
+<figcaption id="cirtext" aria-live="polite"></figcaption>
+</figure>
+<p class="aside">Green marks the path from home. Amber marks the detached loop. Opposite incoming headings at a single cell are drawn slightly apart. Single-switch cases are algebraic controls. The upper switch occurred first.</p>
+</section>
+<footer><a href="README.md">Replay instructions</a> · <a href="switches38.csv">112 switches</a> · <a href="study37.html">Earlier experiment</a> · <a href="https://github.com/timClicks/turmite-autoresearch">Tim McNamara’s census</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), left=d=>d>=1&&d<=4;
+function choose(k){
+  let digits=[5,6,7,8,9], allowed=d=>k===6?left((d+2)%10):k===5?!left(d-4):Array.from({length:k},(_,i)=>!left(d-1-i)).every(Boolean);
+  el('choices').innerHTML=digits.map(d=>'<div class="'+(allowed(d)?'':'off')+'"><strong>'+d+'</strong>'+(allowed(d)?'fits':'out')+'</div>').join('');
+  let n=digits.filter(allowed).length;
+  el('result').textContent=n===1?'Only 9 fits. Two read updates take it to 1, a left turn.':n+' digits fit. Both gate turns are possible.';
+  el('note').textContent=k>=4?'For starting digits 5–9, four visits back gives 1–5. Only 5 turns right. Two visits forward gives 7, 8, 9, 0, 1. Only 1 turns left.':'The nearest three earlier right turns cannot separate starting digits 8 and 9.';
+  document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.k===k)));
+}
+function view(k){
+  const pts=[[70,92],[192,92],[192,220],[70,220],[222,220],[326,220],[326,110],[222,110],[222,25]];
+  let next=[1,2,3,0,5,6,7,8,4];
+  if(k&1)[next[1],next[7]]=[next[7],next[1]];
+  if(k&2)[next[2],next[4]]=[next[4],next[2]];
+  let active=new Set(),j=0;while(!active.has(j)){active.add(j);j=next[j]}
+  let lines='',dots='';
+  pts.forEach(([x,y],i)=>{
+    let [a,b]=pts[next[i]],c=active.has(i)?'#006f61':'#bc6526',len=Math.hypot(a-x,b-y);
+    let arc=i===8?'M222 25 H422 C524 25 524 254 422 254 H244 Q222 254 222 232':'M'+x+' '+y+' L'+(a-11*(a-x)/len)+' '+(b-11*(b-y)/len);
+    lines+='<path stroke="'+c+'" d="'+arc+'" marker-end="url(#head)"/>';
+    dots+='<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+c+'"/>';
+  });
+  el('lines').innerHTML=lines;el('points').innerHTML=dots;
+  let n=active.size+(active.has(8)?383:0);
+  el('cirtext').textContent='Home circuit · '+n+' poses. '+(active.has(8)?'Both gates reachable on the frozen path.':'Both gates remain separate.');
+  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.mode===k)));
+}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>choose(+b.dataset.k));
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>view(+b.dataset.mode));
+choose(3);view(3)
+</script></html>

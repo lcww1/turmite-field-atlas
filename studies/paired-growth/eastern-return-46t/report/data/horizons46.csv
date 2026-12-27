@@ -1,0 +1,9 @@
+stage,measure,category,cases,joined
+fixed,all,all,67,54
+fixed,price,1-5,8,7
+fixed,price,6+,59,47
+after10,all,all,47,34
+after10,contact,early,24,21
+after10,contact,none,23,13
+after10,price,1-5,4,3
+after10,price,6+,43,31

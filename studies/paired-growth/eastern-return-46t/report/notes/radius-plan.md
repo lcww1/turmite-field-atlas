@@ -1,0 +1,7 @@
+# Additional forward comparison after the eastern return
+
+The eastern circuit came closer to home on 17 of its 20 failed trips, with three ties. Its next contact tended to arrive faster as its radius shrank. That pattern is exploratory and one episode cannot establish a rule. Test whether it carries over to other enlarged loops in the original two-move cohort. Do not change inclusion, the existing clocks or the forecast score.
+
+Use closures from 45.60 trillion through 45.90 trillion inclusive, when 100 billion moves remain. Keep fully tracked loops only. Compare the first subsequent turn-changing departure on the enlarged loop within the next 100 billion moves. Treat an unresolved case as later than an observed one. Discard double censoring and exact ties when ordering. Give all remaining pairs with disjoint windows one vote each. Also report how many were excluded on each count.
+
+Predict faster contact for a smaller minimum radius, defined on the enlarged poses by min max(|x|, y, −1−y). Compare with cheaper initial visit price, fewer alternative turns and larger pose count, scoring ties separately. For a fair head-to-head score use just the comparable pairs untied on both radius and price. Repeat descriptively on the 40–45 trillion historical sample, within each trillion and without pooling time across intervals. Report uncertainty from small samples and reuse of observations. No claim of statistical independence.
