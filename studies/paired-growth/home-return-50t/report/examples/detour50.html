@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When can a route gain four poses? · Field notes</title>
+<style>
+:root{--ink:#132e36;--och:#b54222;--green:#02756b;--edge:#cad6d4;--gray:#506675}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f6f5ef;font:16px/1.52 system-ui,sans-serif}
+main{width:min(960px,95%);margin:28px auto 40px}header{border-top:4px solid;padding-top:15px}
+h1{font:clamp(26px,4.5vw,46px)/1.12 Georgia,serif;margin:10px 0 14px;letter-spacing:-.03em}small,.caps{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--gray)}
+p{max-width:82ch;margin:.6em 0}button,input{cursor:pointer;accent-color:var(--green)}button{padding:8px 13px;border-radius:5px;border:1px solid #aec3c4;background:white;color:var(--ink);font:600 14px system-ui}
+button:hover,button.on{background:var(--ink);color:white}nav,.bar{display:flex;gap:7px;align-items:center;flex-wrap:wrap}nav{margin:20px 0 10px}input{flex:1;min-width:90px}
+.box{padding:15px;background:white;border:1px solid var(--edge);border-radius:9px}
+#msg{font-size:16px;min-height:3.1em;margin:12px 0 0}#msg b{color:var(--green)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+svg{width:100%;max-height:278px;display:block}h2{margin:4px 0 2px;font-size:20px}
+b.num{font-variant-numeric:tabular-nums;display:inline-block;min-width:5.4em}
+.state{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;font:600 14px/1.5 ui-monospace,monospace}
+#left{border-top:4px solid var(--och)}#right{border-top:4px solid var(--green)}
+#legend{font-size:14px;color:var(--gray)}footer{border-top:1px solid var(--edge);margin:20px 0 0;padding:16px 0}
+@media(max-width:630px){.pair{grid-template-columns:1fr}main{margin-top:12px}nav button{flex:auto}svg{max-height:202px}.box{padding:11px}}
+</style><main><header><small>RLLLLRRRRR  /  Liam Welsh  /  move 47,000,376,599,939</small>
+<h1>When can a route gain four poses?</h1>
+<p>A natural opening connects home to (−39, 6, W). Its first cut comes seven moves later. Compare two edited boards below. Both delay that cut by changing the digit at (−35, 11) from 4 to 3. They differ at just one other cell, marked B.</p></header>
+<nav><button data-i="7">7 · Stay linked</button><button data-i="10">10 · Write B</button><button data-i="11">11 · Route splits</button><button data-i="14">14 · Turn splits</button><button data-i="15">15 · Positions split</button><button data-i="19">19 · Cut</button></nav>
+<section class="box"><div class="bar"><b class="num" id="time"></b><button aria-label="Back one move" id="prev">−</button><input id="tick" type="range" min="1" max="20" step="1" value="11" aria-label="Departure offset"><button aria-label="Forward one move" id="next">+</button></div>
+<div id="msg" aria-live="polite"></div></section>
+<div class="pair"><section class="box" id="left"></section><section class="box" id="right"></section></div>
+<p id="legend">The line shows the ant’s past positions. The arrow marks its incoming heading at this departure. Route length counts departures from home to the target if the board were frozen immediately after the write.</p>
+<footer><small>Why the detour cannot occur naturally here</small><p>Immediately after opening, the remaining walk to home visits B&nbsp;=&nbsp;(−33, 12) twice. A reachable trip requires an odd digit there. The zero in the right panel fails this test. An odd digit on the left passes this one test. It cannot by itself establish reachability.</p>
+<p>For any reachable trip, when the target is behind the ant on the joined circuit, the original route to that target stays intact until a cut or the return home. A later reconnection can follow a different route. The Lean companion proves this distinction.</p>
+<small>Edited copies · same initial turns · physical departures 1–20</small></footer></main>
+<script>
+const records=[[4, 9, 1, -36, 12, 0, 0, "R", 137], [4, 9, 2, -35, 12, 1, 3, "L", 137], [4, 9, 3, -35, 13, 0, 8, "R", 137], [4, 9, 4, -34, 13, 1, 5, "R", 137], [4, 9, 5, -34, 12, 2, 5, "R", 137], [4, 9, 6, -35, 12, 3, 4, "L", 137], [4, 9, 7, -35, 11, 2, 4, "L", 0], [4, 9, 8, -34, 11, 1, 2, "L", 0], [4, 9, 9, -34, 12, 0, 6, "R", 0], [4, 9, 10, -33, 12, 1, 9, "R", 0], [4, 9, 11, -33, 11, 2, 4, "L", 0], [4, 9, 12, -32, 11, 1, 2, "L", 0], [4, 9, 13, -32, 12, 0, 2, "L", 0], [4, 9, 14, -33, 12, 3, 0, "R", 0], [4, 9, 15, -33, 13, 0, 9, "R", 0], [4, 9, 16, -32, 13, 1, 2, "L", 0], [4, 9, 17, -32, 14, 0, 9, "R", 0], [4, 9, 18, -31, 14, 1, 9, "R", 0], [4, 9, 19, -31, 13, 2, 4, "L", 0], [4, 9, 20, -30, 13, 1, 2, "L", 0], [4, 0, 1, -36, 12, 0, 0, "R", 137], [4, 0, 2, -35, 12, 1, 3, "L", 137], [4, 0, 3, -35, 13, 0, 8, "R", 137], [4, 0, 4, -34, 13, 1, 5, "R", 137], [4, 0, 5, -34, 12, 2, 5, "R", 137], [4, 0, 6, -35, 12, 3, 4, "L", 137], [4, 0, 7, -35, 11, 2, 4, "L", 0], [4, 0, 8, -34, 11, 1, 2, "L", 0], [4, 0, 9, -34, 12, 0, 6, "R", 0], [4, 0, 10, -33, 12, 1, 0, "R", 0], [4, 0, 11, -33, 11, 2, 4, "L", 0], [4, 0, 12, -32, 11, 1, 2, "L", 0], [4, 0, 13, -32, 12, 0, 2, "L", 0], [4, 0, 14, -33, 12, 3, 1, "L", 0], [4, 0, 15, -33, 11, 2, 5, "R", 0], [4, 0, 16, -34, 11, 3, 3, "L", 0], [4, 0, 17, -34, 10, 2, 7, "R", 0], [4, 0, 18, -35, 10, 3, 7, "R", 0], [4, 0, 19, -35, 11, 0, 5, "R", 0], [4, 0, 20, -34, 11, 1, 4, "L", 0], [3, 9, 1, -36, 12, 0, 0, "R", 137], [3, 9, 2, -35, 12, 1, 3, "L", 137], [3, 9, 3, -35, 13, 0, 8, "R", 137], [3, 9, 4, -34, 13, 1, 5, "R", 137], [3, 9, 5, -34, 12, 2, 5, "R", 137], [3, 9, 6, -35, 12, 3, 4, "L", 137], [3, 9, 7, -35, 11, 2, 3, "L", 137], [3, 9, 8, -34, 11, 1, 2, "L", 137], [3, 9, 9, -34, 12, 0, 6, "R", 137], [3, 9, 10, -33, 12, 1, 9, "R", 137], [3, 9, 11, -33, 11, 2, 4, "L", 0], [3, 9, 12, -32, 11, 1, 2, "L", 0], [3, 9, 13, -32, 12, 0, 2, "L", 0], [3, 9, 14, -33, 12, 3, 0, "R", 141], [3, 9, 15, -33, 13, 0, 9, "R", 141], [3, 9, 16, -32, 13, 1, 2, "L", 141], [3, 9, 17, -32, 14, 0, 9, "R", 141], [3, 9, 18, -31, 14, 1, 9, "R", 141], [3, 9, 19, -31, 13, 2, 4, "L", 141], [3, 9, 20, -30, 13, 1, 2, "L", 141], [3, 0, 1, -36, 12, 0, 0, "R", 137], [3, 0, 2, -35, 12, 1, 3, "L", 137], [3, 0, 3, -35, 13, 0, 8, "R", 137], [3, 0, 4, -34, 13, 1, 5, "R", 137], [3, 0, 5, -34, 12, 2, 5, "R", 137], [3, 0, 6, -35, 12, 3, 4, "L", 137], [3, 0, 7, -35, 11, 2, 3, "L", 137], [3, 0, 8, -34, 11, 1, 2, "L", 137], [3, 0, 9, -34, 12, 0, 6, "R", 137], [3, 0, 10, -33, 12, 1, 0, "R", 137], [3, 0, 11, -33, 11, 2, 4, "L", 141], [3, 0, 12, -32, 11, 1, 2, "L", 141], [3, 0, 13, -32, 12, 0, 2, "L", 141], [3, 0, 14, -33, 12, 3, 1, "L", 141], [3, 0, 15, -33, 11, 2, 5, "R", 141], [3, 0, 16, -34, 11, 3, 3, "L", 141], [3, 0, 17, -34, 10, 2, 7, "R", 141], [3, 0, 18, -35, 10, 3, 7, "R", 141], [3, 0, 19, -35, 11, 0, 4, "L", 0], [3, 0, 20, -36, 11, 3, 1, "L", 0]]
+const get=id=>document.getElementById(id),tick=get("tick"),anchors=Array.from(document.querySelectorAll("[data-i]"))
+const key=[
+[1,"Both heads follow the original path. The target is 137 departures from home."],
+[7,"A read of 3 replaces the natural 4 at (−35, 11). Both still turn left. The new digit 4 keeps that exit pointing left."],
+[10,"At B both turn right. The 9 becomes 0, keeping a right turn. The 0 becomes 1, changing the next turn at B to left."],
+[11,"Both read 4 and turn left at (−33, 11). The same write now cuts the left route. The right route gains four departures, passing through (−32, 11), (−32, 12), B and (−33, 11)."],
+[14,"First different turn. The two heads are still together at B. A 0 turns right, a 1 turns left. On the left this write reconnects the target."],
+[15,"First different position. One head went north from B to (−33, 13), the other south to (−33, 11)."],
+[16,"The heads are following different paths. The target is still reachable on both frozen boards."],
+[19,"The right walk reaches (−35, 11) a second time and reads 4. Its first cut comes eight departures after the insertion."]]
+const X=x=>48+(x+36)*48,Y=y=>30+(14-y)*46
+function panel(name,b,c,t){
+const batch=records.filter(q=>q[0]==3&&q[1]==b&&q[2]<=t)
+const [_,__,n,x,y,h,d,turn,len]=batch.at(-1)
+let lines='',points=[[X(-36),Y(11)],...batch.map(r=>[X(r[3]),Y(r[4])])].map(a=>a.join(',')).join(' ')
+for(let j=-36;j<=-30;++j)lines+='<path d="M'+X(j)+' 30v184"/><text x="'+X(j)+'" y="239">'+j+'</text>'
+for(let j=10;j<=14;++j)lines+='<path d="M48 '+Y(j)+'h288"/><text x="20" y="'+(Y(j)+4)+'">'+j+'</text>'
+get(name).innerHTML='<div class="caps">Edited board · B starts at '+b+'</div><h2 style="color:'+c+'">'+(len?len+' departures':'Disconnected')+'</h2>'+
+'<svg viewBox="0 0 377 248" role="img" aria-label="Physical path at offset '+t+'"><g stroke="#d4dedb" fill="#51696b" stroke-width="0.6" text-anchor="middle" font-family="monospace" font-size="13">'+lines+'</g>'+
+'<rect x="174" y="104" width="36" height="36" rx="5" fill="#ffebbe"/><text x="214" y="109" font-weight="700" fill="#796223">B</text>'+
+'<polyline stroke="'+c+'" points="'+points+'" fill="none" opacity=".72" stroke-width="4" stroke-linejoin="round"/><circle cx="'+X(x)+'" cy="'+Y(y)+'" r="13" fill="'+c+'"/><path fill="white" transform="translate('+X(x)+' '+Y(y)+') rotate('+(90*h)+')" d="M0,-10 L7,7 L0,4 L-7,7 Z"/></svg>'+
+'<div class="state"><span>('+x+', '+y+', '+("NESW"[h])+')</span><span>'+d+' → '+((d+1)%10)+' · '+(turn=="L"?"Left":"Right")+'</span></div>'
+}
+function render(i){tick.value=i;let t=+tick.value;get("time").textContent="Offset "+t
+get("msg").textContent=key.filter(a=>a[0]<=t).at(-1)[1]
+anchors.forEach(b=>b.classList.toggle('on',+b.dataset.i===t))
+panel('left',9,'#b54222',t);panel('right',0,'#02756b',t)}
+tick.oninput=()=>render(tick.value);get("prev").onclick=()=>render(+tick.value-1);get("next").onclick=()=>render(+tick.value+1)
+anchors.forEach(b=>b.onclick=()=>render(b.dataset.i));render(11)
+</script></html>

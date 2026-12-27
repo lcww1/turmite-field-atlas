@@ -1,0 +1,5 @@
+# Application of the two natural-trip lemmas
+
+Use blocks 1–60 for development and blocks 61–300 as later checks. Compare the fixed test to the independently replayed actions. This is a consequence of the trip invariant, with no per-block forecast receipts of its own.
+
+For each arm, after the opening, count sites that occur twice on the directed remainder to the first return home. Verify that the target and its prefix lie before this remainder on the simple home orbit. Count even digits on the doubled sites, and the subset whose initial digit is 0 or 4. These tests need no future steps. On the natural arms expect zero even digits on those pairs and no insertions or shortenings as first changes. On an edited arm, an even digit on a pair refutes reachability in this phase. Passing does not imply reachability. Check whether the weaker exclusion of just 0 and 4 on such pairs also excludes all first insertions. Distinguish controls with unchanged digits from true edits. Count repeated control cases by opening as well as by arm.
