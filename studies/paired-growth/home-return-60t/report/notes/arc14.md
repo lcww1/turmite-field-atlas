@@ -1,0 +1,3 @@
+# Follow-up observation at 56.47 trillion
+
+The trip starting at 56,435,459,718,080 closed at 56,435,459,718,596 with the two eastern markers on a single detached 108-pose circuit. The short frozen path goes from (46,5,E) to (45,4,E) in 14 moves. This was noticed during the run, after the relevant five-pose forecasts. If the short path stays unchanged up to a home board that connects it, the two poses must be read 14 moves apart in that order on the next trip. Both visits to (46,4) are in that path. While its digit remains 3 the second will read 4 and break the current two-heading routing. Track continuity until the first turn change and give the result as censored if still intact at 60 trillion. Treat this as a diagnostic, not as an independent pre-block forecast.
