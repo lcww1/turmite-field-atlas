@@ -1,0 +1,13 @@
+111 old words, 118587 runs, 3363 at least 1000
+Maximum (5550, 98828844847, -4276, 1641, 3)
+Literal 92 526 distinct lengths 71 (1, 14169038) (5155, 57753276094)
+129426 43-turn preparations, 3940 censored
+Literal {'ready': 89370, 'port': 43400, 'positive': 32430, 'copies': 2347608, 'same': 39911, 'loss': 3238, 'gain': 251, 'censored': 2437}
+Stencil {'ready': 94038, 'port': 45753, 'positive': 34336, 'copies': 2542080, 'same': 41955, 'loss': 3434, 'gain': 364, 'censored': 2951}
+Equal changes of the nearer limit and the forecast 328
+Contact strips {'222222222': 54, '222222223': 2} from this preparation 12
+At the predicted clock {'record': 55, 'interior': 15, 'base': 54, 'exterior': 41, 'preempted': 1, 'variant': 2}
+Added blocks 32111 full sweeps {'111111222': 29081, '222221111': 3024}
+Projected 570474 observed 570554 extra {8: 71, 0: 7, 'tip': 4} missing {556424020: 1, 58888473465: 1}
+Ordered 0/1 exceptions [556424020, 11113252572, 58888473465]
+All finite checks passed

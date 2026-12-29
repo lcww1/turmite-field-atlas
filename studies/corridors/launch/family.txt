@@ -1,0 +1,22 @@
+0 R [1, 2, 3, 6] [0]
+1 RR [1, 2] [1, 41]
+2 RRLL [2] [4, 24, 40, 44]
+3 RRLLRLR [2] [5, 25, 37, 45, 65, 69, 81]
+4 RRLLRLRRRL [2] [8, 32, 36, 48, 60, 64, 68, 72, 80, 112]
+5 RRLLRLRRRL [2] [9, 33, 49, 53, 61, 73, 77, 101, 105, 113]
+6 RRLLR [2] [10, 34, 54, 58, 62]
+7 RR [1, 2] [13, 57]
+8 R [1, 2, 3, 6] [14]
+1 ['LLRLR', 'LRLRRR', 'RRL'] ['RLRRRLL', 'RRLLRLRRRL']
+2 ['LLRLRRRL', 'RRLLRLRRR'] ['RLRRRLL', 'RRLLRLRRRL']
+3 ['RRLLRLRRRL'] ['RLRRRLL', 'RRLLRLRRRL']
+4 ['RRLLRLRRRL'] ['RLRRRLL', 'RRLLRLRRRL']
+length   named   primitive cycles   direct cycles   named with LR prefix
+7 7 1 1 2
+10 10 1 0 3
+11 22 2 2 6
+12 48 4 2 13
+13 104 8 5 28
+14 217 15 8 58
+15 480 32 19 128
+16 1024 64 38 272

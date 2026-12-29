@@ -146,6 +146,8 @@ At level 6,943 the first re-entry is from the left at (−1277,−1251), time **
 
 At level 6,944 this site is (−1264,−1264). The full square matches K through radius 1,263 and this cell prevents 1,264. Thus the displacement of the diagonal by 28 explains the loss of 14 in the view. The later 2-move pass is unnecessary for that first loss because colour 3 already disagrees with K.
 
+**[Follow-up · Field note 46](https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/)** shows how the ant prepares this 42-move passage, why a corridor can extend its supply and how a change of starting phase turns it into a highway.
+
 ## What remains open
 
 The 16-letter result settles the finite-view question for general maximal corridors. For the seven-letter rule we have a mechanism for widening and a separate mechanism for placing an obstruction. The next question is what initiates a 42-move passage at a particular diagonal. The eight overlap colours and the nine incoming 2s provide a finite test for that launch. The long-term problem is to bound which diagonals the exterior can reach before the next bottom return.

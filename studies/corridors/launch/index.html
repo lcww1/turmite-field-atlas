@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/"><meta name="description" content="How one 42-move path can exhaust a painted strip or repeat forever from a blank start. Explore the crossings and check 128 rule certificates."><title>How a corridor prepares its own obstruction · 46</title>
+<style>
+.intro,.answers,.chooser{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}section{font-variant-numeric:tabular-nums}.intro{margin-bottom:12px}.intro strong,#rv{color:#ffcf87;font-size:17px}.answers{margin:20px 0 0;border-top:1px solid #466767;padding-top:14px}.answers>div{flex:1;color:var(--m)}.answers .amber{color:#ffbc76}.answers b{font-size:13px;letter-spacing:.055em}.answers span{display:block;font-size:16px;font-weight:600}#chart{width:100%;display:block;margin:7px 0 10px}.chooser{padding-top:13px;border-top:1px solid #466767}.chooser>div{flex:1}#event{text-align:right}.chooser input{margin:8px 0}output{font-weight:700}
+@media(max-width:610px){.intro,.answers,.chooser{flex-direction:column;align-items:stretch}.answers span{font-size:15px}#event{text-align:left}.intro{gap:0}#chart{min-width:0}section{overflow-x:auto}}
+:root{--ink:#113b40;--a:#21695c;--paper:#faf9f3;--h:#faaf5b;--m:#88dcc3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.57 system-ui,sans-serif}
+main,header{width:min(890px,92vw);margin:auto}header{margin-top:25px;padding:0 0 12px;display:flex;justify-content:space-between;border-bottom:1px solid #90ada7;text-transform:uppercase;font-size:12px;letter-spacing:.15em;font-weight:700}
+main{padding-bottom:70px}a{color:var(--a)}h1,h2,h3{font:normal 2.05em/1.1 Georgia,serif;letter-spacing:-.024em}h1{font-size:clamp(36px,5vw,56px);margin:30px 0 15px}h2{margin-top:1.55em;border-top:1px solid #9eb7b3;padding-top:.8em}h3{font-size:1.55em;margin-top:1.2em}
+h1+p{font-size:.83em;color:var(--a)}code,pre{font:14px/1.6 monospace;background:#e8eeea}pre{padding:15px;border-left:4px solid #278f76;overflow:auto}li{margin:.6em 0}table{border-collapse:collapse;width:100%;font-size:.91em;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto;margin:1.4em 0}th,td{text-align:left;padding:.65em;border-bottom:1px solid #b9cdca}th{background:#dcebe4}tr:nth-child(even){background:#f0f2e9}
+section{font-size:14px;background:#10383b;border-radius:14px;color:#f3f8eb;padding:24px;margin:26px 0}
+.duo{display:grid;grid-template-columns:250px 1fr;gap:32px;align-items:center}canvas{display:block;width:100%;image-rendering:pixelated;background:#0a2528;border-radius:4px}
+section h3{margin:0;color:#fff;font-size:27px}section p{margin:9px 0 12px}label{display:block;font-variant-numeric:tabular-nums}input{width:100%;accent-color:var(--h);cursor:pointer}button{border:1px solid #729b96;border-radius:15px;background:transparent;color:inherit;cursor:pointer;padding:5px 12px;margin:5px 4px 0 0;font:inherit;font-size:13px}button:hover,button[aria-pressed=true]{background:#dcf3e9;color:#123b3b}button:focus-visible,input:focus-visible{outline:2px solid orange}
+.kicker{color:var(--m);text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:700;margin-bottom:6px}.track{height:8px;background:#36585a;border-radius:4px;position:relative;margin:7px 0 4px}.track b{display:block;height:100%;border-radius:4px;background:var(--m)}.track i{position:absolute;height:16px;top:-4px;width:3px;background:var(--h)}.leg{font-variant-numeric:tabular-nums;margin:14px 0}.leg strong{float:right;color:var(--m)}.muted{font-size:13px;color:#c1dbd5}.orange{color:#ffbc76}#tick{font-weight:bold;color:#ffcf87}#summary{min-height:3em}.read{font-size:13px}#maphead{display:flex;align-items:center;justify-content:space-between;margin:0 0 8px}.sides{display:flex;flex-wrap:wrap}
+@media(max-width:770px){.duo{grid-template-columns:1fr;gap:18px}.map{max-width:290px;justify-self:center}section{padding:16px}body{font-size:16px}header{letter-spacing:.06em;font-size:10px}h1{font-size:37px}th,td{min-width:108px;padding:.42em}}
+@media print{section{print-color-adjust:exact;break-inside:avoid}h2,h3{break-after:avoid}button,input{display:none}body{font-size:12pt}pre{white-space:pre-wrap}}
+code{overflow-wrap:anywhere}details{margin-top:45px}summary{cursor:pointer;font-weight:bold}h2{font-size:1.86em}button:disabled{opacity:.45}#clock{min-height:34px}svg text{font-family:system-ui,sans-serif}pre code{overflow-wrap:normal}</style></head><body><header><span><a href="https://lcww1.github.io/turmite-field-atlas/">Turmite Field Atlas</a> &nbsp; / &nbsp; Corridors</span><span>Field note 46</span></header>
+<main><h1 id="how-a-corridor-prepares-its-own-obstruction">How a corridor prepares its own obstruction</h1>
+<p><strong>Liam Welsh · Field note 46 · 29 December 2026 · LRRRLLR · Prepared with OpenAI Codex</strong></p>
+<p>An ordinary LLRR corridor can lay the colours that carry a diagonal passage. The diagonal passage can then cut short the growth of a square of identical corridor entrances. We can now calculate both processes from the tape.</p>
+<p><strong>The same 42 turns have two global outcomes.</strong> On LRRRLLR any such passage exhausts finite paint. Rotate the rule by two positions to RRLLRLR and the blank ant enters an infinite 42-move highway. The itinerary also persists from blank for every rule beginning with RRLLRLRRRLLRRR. The finite calculation below identifies 124 of 128 eligible literal rules through length 16 that choose this highway.</p>
+<p><strong>The blank-start observation for LRRRLLR</strong> is that a single local operation accounts for all 364 measured length increases at one kind of entrance. Across 32,111 added diagonal blocks, 32,105 have a complete 20-move corridor crossing in the right place. The other six occur in two matching groups of three. Each group leaves one cell short of a second visit. The diagonal passage accepts either value there on its final block.</p>
+<p><strong>What this settles.</strong> Lean checks an exact supply test for any number of blocks, a 92-move launch and two local operations that increase the supply. The census and its exceptions are finite replay results. A separate argument below proves a return law when the contact is deep enough inside the known square. Recurrence at unbounded scales from blank for this seven-letter rule remains open.</p>
+<p><a href="https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/">Read online</a> · <a href="https://github.com/lcww1/turmite-field-atlas/tree/main/studies/corridors/launch/">Proofs and replay files</a> · <a href="https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/highways.csv">128-rule table</a> · <a href="https://github.com/lcww1/turmite-field-atlas/blob/main/REUSE.md">Reuse</a></p>
+<p><a href="https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/">Previous note on returns</a> · <a href="https://lcww1.github.io/turmite-field-atlas/studies/corridors/">The entrance square K</a> · <a href="#check">Reproduction and evidence</a></p>
+<h2 id="1-how-much-diagonal-travel-is-available">1 · How much diagonal travel is available?</h2>
+<p>Start at the origin facing north on the zero lattice. At each site read the old digit, turn according to <code>LRRRLLR</code>, add one to the digit modulo 7 and move. All times count completed moves. At the beginning of a diagonal block use u along the heading and v to its right. The 42 turns are</p>
+<pre><code>RRLLRRLLRRRLLRRRLRRRRRLRRRRLLLRLRRRRLLRRLR
+</code></pre>
+<p>They move the ant by (1,1) with the same heading. One sequence of old digits producing them is <code>225522542225422352666306331044203331443143</code>. The distinction matters. The <a href="https://github.com/lcww1/turmite-lean-interop/tree/786c6e50677276f6c4b04949a76c7950b96816a1/studies/diagonal-highways">parallel Lean study of repeated rules</a> separates a path from its observed colours. The seven-letter rule is primitive. Here the ambiguity arises because some cells are read only a few times.</p>
+<p>Let R mean any of 1,2,3,6 and L any of 0,4,5. Write B for either 1 or 2. Test the following <strong>initial</strong> digits, before the first move.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Sites in order</th>
+<th>Allowed digits</th>
+<th style="text-align: right;">Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core at (−3,4), (−2,2…4), (−1,1…4)</td>
+<td><code>R L 2 4 L 5 5 4</code></td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr>
+<td>Every layer before the last</td>
+<td><code>R B 2 2 2 2 2 B R</code></td>
+<td style="text-align: right;">64</td>
+</tr>
+<tr>
+<td>Last layer</td>
+<td><code>R B 2 2 2 B B R R</code></td>
+<td style="text-align: right;">512</td>
+</tr>
+</tbody>
+</table></div>
+<p>Layer i is (i,i) plus (0,0…5), (−1,5), (−2,5), (−3,5) in that order. Its slots k = 0,…,8 lie on v−u = k. These layers are disjoint. A site belongs to layer max(u,v−5) whenever it lies in the strip and that index is nonnegative. The core lies behind layer zero.</p>
+<p><strong>Exact test.</strong> At least N ≥ 1 blocks occur if and only if the core passes, layers 0 through N−2 pass the middle row and layer N−1 passes the last row. One block reads 17 sites. After the writes, the eight sites shared with the next block must satisfy its core constraints. Intersecting these with the single-block conditions gives precisely the middle row. All later layers are untouched. Induction proves the test. See <code>Launch.physical</code>, <code>link</code> and <code>exact_test</code> in <code>proof/Constraints.lean</code>, where the parameter n denotes N−1.</p>
+<p>To forecast the exact length when the core is ready, stop at the first layer that fails the middle row. Count that layer once if it passes the last row. For instance <code>111111222</code> contributes zero further blocks and <code>222221111</code> contributes one. This distinction shifts the position of the second kind of front by one.</p>
+<p>There are <strong>18,432 × 64^(N−1)</strong> assignments on the 8+9N sites. They describe local tapes with no reachability assumption. The minimum digit sums of the three rows are 21, 14 and 12 respectively. Starting from blank therefore costs at least <strong>14N+19 earlier departures</strong>. Every additional layer needs nine distinct previously painted sites. This passage must eventually run out on any finitely painted tape.</p>
+<p>Through 100,000,000,000 moves, the whole blank orbit contains 10,794,145 matching blocks, 111 old-digit words and 118,587 runs maximal at stride 42. The literal word accounts for 10,539,314 blocks. The longest run has 5,550 blocks starting at move 98,828,844,847. The test on initial digits agrees with every run length, including its first failure.</p>
+<h2 id="1a-which-rules-admit-this-passage">1a · Which rules admit this passage?</h2>
+<p>First specify a turn itinerary with a nonzero translation D after b moves and the original heading restored. For each visited cell, record the turns made there in chronological order. A finite itinerary is possible on some initial tape exactly when each of these local words occurs as a consecutive factor of the cyclic rule, allowing wraparound. Indeed a cell advances one position per departure. Choose each initial phase independently and then follow the itinerary by induction. No information about the blank start enters this argument.</p>
+<p>For the 42 moves above, each supply lane has a particularly simple local word. Here are <strong>all</strong> the departure times at one site of layer i, relative to 42i. To obtain the times, take phase t of the block at coordinates (u,v) and set j = max(u,v−5). That departure reads the layer-i site at relative time t−42j. Sort these times within each lane.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Lane k</th>
+<th>Departure offsets</th>
+<th>Required turns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td>0</td>
+<td>R</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td>1,41</td>
+<td>RR</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>4,24,40,44</td>
+<td>RRLL</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>5,25,37,45,65,69,81</td>
+<td>RRLLRLR</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>8,32,36,48,60,64,68,72,80,112</td>
+<td>RRLLRLRRRL</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>9,33,49,53,61,73,77,101,105,113</td>
+<td>RRLLRLRRRL</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>10,34,54,58,62</td>
+<td>RRLLR</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>13,57</td>
+<td>RR</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>14</td>
+<td>R</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Classification.</strong> All nine words are prefixes of <strong>A = RRLLRLRRRL</strong>. The core sites have truncated histories. Thus the following conditions are sharp.</p>
+<ul>
+<li>Three consecutive copies already require A as a cyclic factor. Conversely, that factor permits arbitrarily many copies on suitably prepared finite tapes. Initialise each lane at the occurrence of A and the core at the phases obtained by skipping departures at negative times.</li>
+<li>For the 92-turn approach of section 2 followed by at least three copies, the two necessary and sufficient cyclic factors are A and <strong>RLRRRLL</strong>. Grouping the combined 218 departures by site and discarding words contained in longer ones leaves precisely those two. Every later layer carries only prefixes of A.</li>
+<li>Infinite continuation on <strong>some finitely painted tape</strong> requires A at <strong>phase zero</strong>. Eventually each new site was initially blank. Conversely a zero-phase occurrence supplies every future layer from blank, leaving only the eight initial core sites to set. Reaching the correct core from a blank start is a separate question.</li>
+<li>Even one complete block requires the factors LLRLR, LRLRRR and RRL. The literal 16-letter rule LRRRRRRLLLLLRRLR lacks LLRLR. It shares the corridor mechanism but cannot execute these exact 42 turns on any tape.</li>
+</ul>
+<p>Through length 16, A occurs in 127 primitive cycles up to rotation, 75 of which also admit the 92-turn approach. Reflections are separate. There is one primitive cycle of length seven, represented by LRRRLLR, and no shorter one. A different blank-start behaviour is two phases away on the same cycle — start at index 2 of LRRRLLR to obtain <strong>RRLLRLR</strong>. The phase is decisive on blank input.</p>
+<h3 id="which-eligible-phases-actually-reach-the-highway">Which eligible phases actually reach the highway?</h3>
+<p>There are 128 literal words of length at most 16 whose cyclic reading begins with A, including powers. I replayed each from blank and checked the whole future by the finite test below.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Literal rule or group</th>
+<th>Blank-start result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RRLLRLR</td>
+<td>Period 42 southeast, observations repeat from move 301. Our chosen block starts at 327.</td>
+</tr>
+<tr>
+<td>RRLLRLRRRLLRRR followed by any finite L/R suffix, including empty</td>
+<td>Period 42 southeast from move 297. Our block starts at 323.</td>
+</tr>
+<tr>
+<td>124 of the 128 eligible words</td>
+<td>This same 42-turn cycle up to cyclic shift, in one of four directions</td>
+</tr>
+<tr>
+<td>RRLLRLRRRLLLRL</td>
+<td>Period 34 southwest from 12,089</td>
+</tr>
+<tr>
+<td>RRLLRLRRRLLLRLL</td>
+<td>Period 34 northwest from 30,413</td>
+</tr>
+<tr>
+<td>RRLLRLRRRLLLRRLR</td>
+<td>Period 34 southwest from 13,547</td>
+</tr>
+<tr>
+<td>RRLLRLRRRLLLRRRL</td>
+<td>Period 34 southeast from 15,006</td>
+</tr>
+</tbody>
+</table></div>
+<p>Times refer to the first repetition cut for the joint translated position, heading and old colour. A heading can settle earlier. The first two rows illustrate the general result and overlap the count. These are proofs by finite calculation using <code>highways.py</code> and the argument that follows. No step bound is being extrapolated.</p>
+<p><strong>Certificate.</strong> Take the board after the proposed onset a. Let g(z) count all earlier departures at z without reduction, C(z) count departures in one proposed period, and e count earlier departures in that period at the particular phase site z. On repetition q, the raw number of prior departures is</p>
+<pre><code>g(z+qD) + e + C(z+D) + … + C(z+qD).
+</code></pre>
+<p>The sum is empty at q = 0. This formula assumes only that the itinerary has been followed so far. The finite test requires the predicted old colour modulo the word length at each phase. For the diagonal unit displacements here, once z+qD has passed both finite supports along the signed horizontal coordinate, the first term is zero and the sum has stabilised. Checking up to and including that translate closes the induction. In every case the turns have no shorter cyclic period. Comparing earlier moves identifies the first valid cut. The 40,000 simulated moves in the script locate candidate cycles. Only the finite induction certifies their futures.</p>
+<p><strong>An infinite class from blank.</strong> For the 14-letter prefix in the table, the largest raw count before any departure, including the whole transient and the stabilised sums, is 13. The ant therefore consults only the first 14 letters on its entire orbit. Appending any suffix leaves all turns, read digits and positions unchanged, by induction on time. This is a sufficient family. Other literal words reach the same cycle.</p>
+<p>As an independent check, Golly 5.0 matched the complete nonzero board and pose for RRLLRLR at moves 327, 369 and 42,327. The last endpoint is (1004,−1001) facing east.</p>
+<p>The test uses the chronological-visit method discussed in <a href="https://timclicks.github.io/turmite-autoresearch/experiments/2026-12-highway-exact-footprint/">McNamara’s exact footprint study</a> and the <a href="https://github.com/lcww1/turmite-lean-interop/blob/786c6e50677276f6c4b04949a76c7950b96816a1/studies/diagonal-highways/Related-work.md">parallel review of earlier highway criteria</a>. The <a href="https://timclicks.github.io/turmite-autoresearch/2026/10/21/a-highway-needs-almost-nothing/">earlier common-prefix study</a> already discusses RRLLRLR families. The focus here is the link with finite passages in the other phase.</p>
+<h3 id="a-primitive-rule-can-carry-independent-observations">A primitive rule can carry independent observations</h3>
+<p>Allow infinite initial paint for this paragraph only. On LRRRLLR, the continuing row permits independent choices in lanes 0,1,7,8 of sizes 4,2,2,4. Write c(i,k) for the initial value. Every infinite sequence on that 64-symbol alphabet gives the same head path. For any cut a ≥ 29, the full read trace translates with lag 42d, d positive, <strong>if and only if</strong></p>
+<pre><code>c(i,k) = c(i+d,k) whenever 42i + last(k) ≥ a,
+for i ≥ 0 and k = 0,1,7,8, with last = 0,41,57,14 respectively.
+</code></pre>
+<p>The variable core values have their final reads at offsets 2,15,28. Corresponding reads of a lane differ by exactly the initial phase difference modulo seven. Its last visit is therefore a necessary test, and equality there guarantees all other surviving reads of that site. All remaining phases are fixed. The 42-turn word is primitive, so an eventual positional lag must be a multiple of 42. Periodic codes of least period d give least eventual observation lag 42d. An aperiodic code, for example changing lane 0 only at square indices, gives no eventual observation lag. Unlike the repeated-rule example in the parallel work, this uses a primitive word. All that information is supplied on the initial infinite strip.</p>
+<h2 id="2-how-a-launch-forms">2 · How a launch forms</h2>
+<p>Two west-side obstructions from note 45 share the following preparation. Orient u west and v north. These are <strong>old digits</strong>, in time order.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Old digits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prepare in 43 moves</td>
+<td><code>2225422461255266630633104420333144314402554</code></td>
+</tr>
+<tr>
+<td>Short connection, when present</td>
+<td><code>3551000246</code></td>
+</tr>
+<tr>
+<td>Enter in 39 moves</td>
+<td><code>522542225422352666306331054203331443142</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Starting at (−2,2) facing west, the first part uses 19 sites and ends at (−3,0) facing south. It prepares seven of the 15 sites used by the entry. The other eight need colour 2. The prepared patch has value 2 except for (−4,3) = 3, (−3,1) = 5, (−3,3) = 4, (−2,1) = 5 and (−2,2) = 5. The exact domain is <code>seed</code> in <code>Bridge.lean</code>.</p>
+<p>If the first return to that patch is at (−2,1) facing north, the final 39 moves end at (0,0) facing west, with core <code>34245554</code>. Both the preparation and this entry avoid <strong>every</strong> supply layer. Any interval between them can change the supply while the 15 sites remain protected. In the short connection, adding just three initial zeros at (−3,−2), (−4,−2) and (−4,−1) suffices. <code>Launch.direct</code> in <code>Direct.lean</code> proves the whole 92-move route and preservation of all layers from a 30-site condition.</p>
+<p>This gives an arbitrary-length family on prepared tapes. Use that fixed 30-site condition, N layers of 2s and zero thereafter. The launch is unchanged and exactly N blocks follow. As N grows, different lengths can agree on arbitrarily large finite squares at the preparation. Realising this family or an equivalent one at unbounded scales on the blank orbit is a further problem.</p>
+<p><strong>Blank witnesses.</strong> The exact 92 digits immediately precede 526 maximal runs, with 71 lengths from 1 to 5,155. At move 57,753,276,002 the short preparation starts. At 57,753,276,094 the ant starts the 5,155 blocks at (1185,3893) facing north. The longer connections in the two original west examples take 174 and 110 moves respectively.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Start of 43</th>
+<th style="text-align: right;">Gap</th>
+<th style="text-align: right;">Launch</th>
+<th style="text-align: right;">Forecast after 43</th>
+<th style="text-align: right;">Actual blocks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">23,646,870,669</td>
+<td style="text-align: right;">174</td>
+<td style="text-align: right;">23,646,870,925</td>
+<td style="text-align: right;">2,804</td>
+<td style="text-align: right;">2,804</td>
+</tr>
+<tr>
+<td style="text-align: right;">25,396,602,517</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">25,396,602,709</td>
+<td style="text-align: right;">3,764</td>
+<td style="text-align: right;">3,764</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-a-corridor-adds-one-block">3 · A corridor adds one block</h2>
+<p>Set d = v−u. Consider two possible profiles across d = 0,…,8, using the following stripe function.</p>
+<pre><code>H(a,b) = 2 for a &lt; b,    1 for a = b,    0 for a &gt; b
+</code></pre>
+<p>The <strong>U profile</strong> is H(u,j). The <strong>V profile</strong> is H(v,j+4). For j ≥ 1 both forecast j blocks. U first fails on layer j. V admits layer j−1 as the last layer only.</p>
+<p>The following 20 moves replace j by j+1. Subtract (j,j) from the coordinates in the table. The one extra lane on each route also needs its indicated stripe colours.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Starting pose</th>
+<th>Digits</th>
+<th>Written sites</th>
+<th>Ending pose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U</td>
+<td>(1,9) along +u</td>
+<td><code>0011</code> five times</td>
+<td>u = 0,1 and −1 ≤ d ≤ 8</td>
+<td>(1,−1) along +u</td>
+</tr>
+<tr>
+<td>V</td>
+<td>(−5,4) along −v</td>
+<td><code>1100</code> five times</td>
+<td>v = 4,5 and 0 ≤ d ≤ 9</td>
+<td>(5,4) along −v</td>
+</tr>
+</tbody>
+</table></div>
+<section id="demo"><div class="kicker">Interactive proof example</div>
+<h3>One more layer</h3>
+<p>Each column shows one lane. Read down the two rows to see the old and new fronts. The gold outline marks the next departure.</p>
+<button id="u" type="button">U crossing</button>
+<button id="v" type="button">V crossing</button>
+<svg id="trace" role="img" viewBox="0 0 600 161" style="width:100%;display:block;margin:.6rem 0" aria-label="Ten lanes of two colours"></svg>
+<label for="clock" id="status"></label><input id="clock" type="range" min="0" max="20" value="8">
+<button id="start">Start</button><button id="back">−1</button><button id="next">+1</button><button id="end">Finish</button>
+<p>Both crossings change the old front from 1 to 2 and the next one from 0 to 1. Lane −1 or 9 lies outside the nine lanes needed by the passage.</p>
+</section><script>
+(()=>{
+const paths={"U": [[1, 9, 8, 0, 0], [1, 8, 7, 3, 0], [0, 8, 8, 2, 1], [0, 7, 7, 3, 1], [1, 7, 6, 0, 0], [1, 6, 5, 3, 0], [0, 6, 6, 2, 1], [0, 5, 5, 3, 1], [1, 5, 4, 0, 0], [1, 4, 3, 3, 0], [0, 4, 4, 2, 1], [0, 3, 3, 3, 1], [1, 3, 2, 0, 0], [1, 2, 1, 3, 0], [0, 2, 2, 2, 1], [0, 1, 1, 3, 1], [1, 1, 0, 0, 0], [1, 0, -1, 3, 0], [0, 0, 0, 2, 1], [0, -1, -1, 3, 1]], "V": [[-5, 4, 9, 3, 1], [-4, 4, 8, 0, 1], [-4, 5, 9, 1, 0], [-3, 5, 8, 0, 0], [-3, 4, 7, 3, 1], [-2, 4, 6, 0, 1], [-2, 5, 7, 1, 0], [-1, 5, 6, 0, 0], [-1, 4, 5, 3, 1], [0, 4, 4, 0, 1], [0, 5, 5, 1, 0], [1, 5, 4, 0, 0], [1, 4, 3, 3, 1], [2, 4, 2, 0, 1], [2, 5, 3, 1, 0], [3, 5, 2, 0, 0], [3, 4, 1, 3, 1], [4, 4, 0, 0, 1], [4, 5, 1, 1, 0], [5, 5, 0, 0, 0]]},el=id=>document.getElementById(id),s=el('clock')
+let mode='U'
+function show(){
+const n=Number(s.value),p=paths[mode],q=p[n]
+el('u').setAttribute('aria-pressed',mode==='U')
+el('v').setAttribute('aria-pressed',mode==='V')
+let svg='<g fill="#dcfaf0" font-size="15"><text x="0" y="22">Lane</text><text x="0" y="69">Old</text><text x="0" y="124">Next</text></g>'
+p.forEach(([u,v,k,h,c],i)=>{
+const x=52+53*(mode==='U'?8-k:9-k), y=c?39:94
+const val=c+Number(i<n)
+if(c)svg+='<text x="'+(x+23)+'" y="22" text-anchor="middle" fill="#dcfaf0" font-size="16">'+k+'</text>'
+svg+='<rect rx="6" x="'+x+'" y="'+y+'" width="46" height="46" fill="'+['#f2f1df','#92dfc6','#379580'][val]+'" stroke="'+(i===n?'#ffb75b':'#10383b')+'" stroke-width="'+(i===n?5:1)+'"/>'
+svg+='<text x="'+(x+23)+'" y="'+(y+30)+'" text-anchor="middle" font-size="21" font-weight="bold" fill="'+(val===2?'white':'#10383b')+'">'+val+'</text>'
+})
+el('trace').innerHTML=svg
+el('status').textContent=n+' of 20 moves completed'+(q?' · Next cell ('+q[0]+', '+q[1]+') · '+(q[4]?'R':'L'):' · The stripe has advanced by one')
+el('back').disabled=n===0
+el('next').disabled=n===20
+}
+s.oninput=show
+for(const m of ['U','V'])el(m.toLowerCase()).onclick=()=>{mode=m;show()}
+for(const [id,f] of [['start',()=>0],['back',n=>n-1],['next',n=>n+1],['end',()=>20]])el(id).onclick=()=>{s.value=f(Number(s.value));show()}
+show()
+})()
+</script>
+
+<p>Each route visits each of its 20 sites once, changing 1 to 2 on the old front and 0 to 1 on the next one. <code>Launch.unitU</code> and <code>unitV</code> in <code>Sweep.lean</code> check the two physical walks on arbitrary surrounding tapes. The profile identity and the exact test give the following induction on paper.</p>
+<p><strong>Conditional growth law.</strong> If the front starts at j and successive crossings occur at j,…,j+q−1, with the required side cells and no interfering writes to the profile or the protected patch, the entry can use j+q blocks. This applies to a finite strip extending through the final test. It does not require the ant to follow the same exterior path between crossings. If other moves leave the tested colours equivalent, the test still applies. The issue is how the orbit supplies the crossings and then returns to the patch.</p>
+<h2 id="4-every-measured-increase">4 · Every measured increase</h2>
+<p>The search starts at every occurrence of the <strong>43 turns</strong>, whether or not a diagonal passage follows. It counts the first return to any one of the 15 sites, including returns across a checkpoint. The 129,426 candidates include 94,038 that leave the exact prepared patch. Among those, 2,951 have no recorded first return by the endpoint and 45,753 have the required returning pose.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>After 43 versus at return</th>
+<th style="text-align: right;">Exact 43 digits and patch</th>
+<th style="text-align: right;">Same turns and exact patch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Required returning pose</td>
+<td style="text-align: right;">43,400</td>
+<td style="text-align: right;">45,753</td>
+</tr>
+<tr>
+<td>Forecast stayed the same</td>
+<td style="text-align: right;">39,911</td>
+<td style="text-align: right;">41,955</td>
+</tr>
+<tr>
+<td>Forecast decreased</td>
+<td style="text-align: right;">3,238</td>
+<td style="text-align: right;">3,434</td>
+</tr>
+<tr>
+<td>Forecast increased</td>
+<td style="text-align: right;">251</td>
+<td style="text-align: right;">364</td>
+</tr>
+<tr>
+<td>Positive run at the predicted time</td>
+<td style="text-align: right;">32,430</td>
+<td style="text-align: right;">34,336</td>
+</tr>
+</tbody>
+</table></div>
+<p>The left column is a subset of the right. At all 45,753 returns the forecast on the returning tape agrees with the run starting 39 moves later, counting zero if absent. These launches account for 2,542,080 blocks. No zero forecast after preparation became positive. This is an observed restriction. The proof of the entry alone permits arbitrary exterior changes to the strip.</p>
+<p>All 364 gains began at <code>111111222</code> (338 cases) or <code>222221111</code> (26). Let A and B be the largest u and v coordinates the ant has reached relative to the fixed launch site so far. The quantity min(A,B−4) increased in all 364 intervals. Its change equals the gain in 328. Even when it increases there can be closer defects. The record coordinates alone do not determine the length.</p>
+<p><strong>Crossings.</strong> For each gain n → m we checked all intervening departures on the nine lanes and the two neighbouring lanes, through four layers past m. For each j from n to m−1 we looked for the specified 20 consecutive moves at the specified coordinates, with the required headings and old digits. There were 29,081 U crossings and 3,024 V crossings, in order and at distinct starting clocks. The six absent crossings are the final three in each of two U cases.</p>
+<p><strong>An independent test of the proposed replacement.</strong> Restrict attention to the 9m sites the entry can use. Reverse the actual departures from their independently sampled launch colours to recover the tape at preparation. Now apply only the ideal crossings projected onto those sites. Every required old digit agrees and all 364 resulting strips support at least m blocks. This calculation tests the effect of the crossings. It uses the measured m and cannot predict how many crossings the exterior will supply.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Actual departures compared with 570,474 projected departures</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Additional 2 → 3 on slot 8 or 0 of early layers</td>
+<td style="text-align: right;">78</td>
+</tr>
+<tr>
+<td>Additional 1 → 2 on slots 5…8 of one final layer</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Absent 1 → 2 on slot 5 of a final layer</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Actual total, summed over trials</td>
+<td style="text-align: right;">570,554</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ordered lists coincide after these edits, including headings and colours. The 78 early changes are at the two slots that accept any R. The four extra writes belong to the largest gain, 1,087 → 2,779, prepared at 11,113,252,572. They change the V endpoint to a layer that also passes the continuation test. The following layer then fails.</p>
+<p><strong>The two missing writes.</strong> At 556,424,020 the forecast grows 161 → 169. At 58,888,473,465 it grows 1,461 → 1,476. Relative to (m,m), restrict the used sites to u = −3,−2,−1. Both excursions have exactly the same 41 departures there. The ideal sequence has 42. Both omit the departure from (−1,4) along −v reading 1. This is slot 5 of layer m−1. The layer becomes <code>222221222</code>. A 1 is legal on the final layer but prevents another repetition. The exception explains why the same observed length can have a different stopping mechanism.</p>
+<h2 id="5-what-happens-when-the-diagonal-reaches-k">5 · What happens when the diagonal reaches K?</h2>
+<p>Now put the old record at (0,0) and rotate its outward direction to east, with y north. Denote the matching radius by r. The pattern K is zero for x ≥ 0. Column −1 is zero below row 0, two at row 1 and one otherwise. Farther left, the lower half has 1 in column −2 and 2 elsewhere. The upper half including row 0 has 1 on x+y = −2, 3 on x+y = 0 and 2 elsewhere.</p>
+<p>After the outgoing 2r+1 moves, mark the square of radius r+1 about (1,−1). Take its first re-entry anywhere. Suppose the ant starts a complete 42-block at that moment T, facing east at (−r,r−2p). A block advances (1,−1) in these axes. Its leading diagonal is x+y = −2p.</p>
+<p><strong>Interior return law, on paper.</strong> Suppose p ≥ 2, r ≥ 2p+4 and the first three blocks succeed from this contact. Then precisely r−2 blocks occur from T. The ant reaches (1,−1) heading east at</p>
+<pre><code>T + 42(r−2) + 4p + 50
+</code></pre>
+<p>and the largest matching K radius there is <strong>max(2,p−1)</strong>. The visit may have been preceded by another record elsewhere.</p>
+<ol>
+<li>Each successive layer is relative to (−r+i,r−2p−i) with its slots extending at most three cells left and five down. Through i = r−3, its part inside the old square is 2. Indeed x ≤ −3, x+y ≤ −4 and the minimum y is −2p−2. The outgoing path misses these sites. At i = 2 only slot 8 can still be outside. Its last and continuation conditions coincide. So three blocks force the rest through i = r−3 by the exact test. At x = −2 the old 1s fail the test at slot 2.</li>
+<li>The last three whole layers have all 2s. They determine all the overlap colours at the end since tracing any core site backward by at most three diagonal shifts meets a layer. The head is at (−2,2−2p). The terminal cells lie at x = −5,…,−1 with −4 ≤ y+2p ≤ 3. They are inside the known square. Reading the remaining core, the 2s and the two lower columns gives the 54 digits below. Then read <code>0011</code> exactly p−2 times and finally <code>0110</code>. The 54 moves reach (−1,3−2p) facing east. Each four-move repeat rises by two and the last four moves finish the return. The total after the blocks is 54+4(p−2)+4.</li>
+<li>For p ≥ 4 all block departures satisfy x+y ≤ −2p, outside the radius p−1 square about (1,−1). The 54-move part stays at or below 3−2p. Inside the smaller square the outgoing path and remaining rail visits make exactly the K translation of <a href="https://lcww1.github.io/turmite-field-atlas/studies/corridors/">note 44</a>. In particular, each required negative row receives one write each at −2 and −1, and the final three departures at (−1,0), (0,0), (0,−1) complete the translation. Block i = r+1−p leaves 3 at (1−p,−1−p). No other block reaches it and the terminal route misses it. This gives the sharp defect at (−p,−p) in the new frame.</li>
+<li>For p = 3 the 54-move turn sequence itself leaves 3 at the new (−3,−3). For p = 2 it leaves 4 there. In both cases the radius-two square uses only x ≥ −1 in the old frame and the correct single writes in column −1 below zero. Thus its radius is exactly two.</li>
+</ol>
+<p>The 54 digits in step 2 are</p>
+<pre><code>115511541125422352666306221044202231334223524300320021
+</code></pre>
+<p><strong>The census tests more than the interior case.</strong> I selected entries by first contact and alignment with an actual 42-block, before looking at the next record. There are 56. All 56 have exactly the predicted number of blocks, arrival time, pose and radius. Fifteen satisfy the interior inequality. The other 41 need additional exterior colours. The replay measures those outcomes, so the interior proof alone does not cover them. Twelve of the 56 come from the specific preparation in section 2.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Old record</th>
+<th style="text-align: right;">r</th>
+<th style="text-align: right;">p</th>
+<th>Result at the predicted visit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>West 1,750</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">11</td>
+<td>Radius 10 at move 724,086,281. Another west record occurred first.</td>
+</tr>
+<tr>
+<td>North 2,034</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">2</td>
+<td>Radius 2. The projected corner falls on the return route.</td>
+</tr>
+<tr>
+<td>East 2,630</td>
+<td style="text-align: right;">170</td>
+<td style="text-align: right;">171</td>
+<td>Radius 170. An aligned entry need not cause a loss.</td>
+</tr>
+<tr>
+<td>West 6,943</td>
+<td style="text-align: right;">1,277</td>
+<td style="text-align: right;">1,264</td>
+<td>Radius 1,263 at move 25,396,765,903.</td>
+</tr>
+</tbody>
+</table></div>
+<p>At west 6,943 the long passage has already used 2,489 of its 3,764 blocks when it enters at T = 25,396,707,247. Exactly 1,275 remain. The diagonal predicts the 14-cell loss and the clock. This is one of the 41 exterior cases.</p>
+<p><strong>Interaction between passages.</strong> A leading site originally 2 is left at 3. In a later parallel crossing, an intact line of these marks obstructs every interior slot 1 through 7. Slot 8 permits 3. Thus an overlapping passage shifted toward larger u−v past such a line needs displacement at least 8, provided the overlap is on nonfinal layers and the marks have survived. This bound is sharp as a compatibility test. It allows a four-unit change in p. At North 1,965 → 1,967 the two p values are 20 and 16. At South 4,275 → 4,277 they are 322 and 318. The later crossings use <code>222222223</code> for 17 and 319 layers respectively from contact. The other 54 use all 2s. This checks compatibility with the earlier line, without assuming there were no intervening writes.</p>
+<h2 id="6-the-outstanding-global-question">6 · The outstanding global question</h2>
+<p>The full launch, supply, refill and return can now be treated separately. The two west examples already had their supply at preparation. The 364 gains are a different phenomenon. None of the twelve identified launches that later hit a measured K square required an increase during the protected interval. A proof that all long passages require those increases would therefore miss a real source of obstructions.</p>
+<p>The next useful experiment starts with <strong>all</strong> preparations blocked by either stripe, including failed returns. Stop at the first of three events — a completed crossing, a write that invalidates the next crossing, or an arrival at the patch. Track which event can repeat while the ant still has a route back. In parallel, trace the already present 2s backward for the long direct launches. That separates supply made before the 43 moves from supply added during the absence. The aim is a return condition stated on the current tape that survives a whole circuit.</p>
+<p>For <code>LRRRRRRLLLLLRRLR</code> the <a href="https://github.com/lcww1/turmite-lean/tree/764a3c617c38149d0c51793cbf034d2f296c6066/studies/four-edges">four-edge argument</a> and note 45 give unbounded finite corridor lengths at identical views of each fixed radius under the published computation. Unbounded square growth and absence of an infinite highway in that analysis are consistent with the mechanism here. Its certificate concerns a different rule and does not imply a seven-letter recurrence theorem.</p><details id="check"><summary>Reproduction and evidence</summary><h1 id="reproducing-field-note-46">Reproducing field note 46</h1>
+<p>The package has three independent parts. The finite classification and blank highway certificates start from the rule words. The proof modules use Lean 4.34.1 and its standard library. The large LRRRLLR study uses compressed tables from a 100-billion-move orbit.</p>
+<h2 id="quick-checks">Quick checks</h2>
+<p>Use Bash, Python 3.10 or later and the zstd command. From the unzipped folder run</p>
+<pre><code>bash check.sh
+bash check.sh --lean
+</code></pre>
+<p>The second command includes the first and needs Lean 4.34.1 on PATH or via elan. It copies the proof sources to temporary storage, compiles them and replays the five exact modules through LeanChecker. See verification.log. The module FortyTwo is the original lemma of <a href="https://github.com/lcww1/turmite-field-atlas/tree/8f3292df3df11dd3342226927f6e7ef5b86193b1/studies/corridors/returns">note 45</a>. Constraints proves the necessary and sufficient layer test and checks its physical realisation. Bridge proves the preparation and conditional entry. Sweep proves two 20-step operations. Direct proves the 92-step launch. The axioms reported are standard. No empirical rows are imported into the proofs.</p>
+<p>The Python scripts are intentionally separate from Lean. Run them with assertions enabled.</p>
+<ul>
+<li>family.py computes the local turn words, the last reads and the counts of compatible rules. The two words for the direct approach refer to matching <strong>turns</strong>. Identical old digits across different rules are a stronger condition.</li>
+<li>highways.py starts each of the 128 literal rules on a zero lattice, identifies a candidate then evaluates the finite translated-visit sums of section 1a. It also checks that the turn periods are primitive and that the designated 42-turn word is a cyclic shift in the 124 positive cases. The resulting highways.csv records displacement with y north, onset for the heading and for the joint read trace, alignment and maximum prior departures over infinite time. The last number uses unreduced visits. Only heights that the ant actually reads enter the maximum.</li>
+<li>geometry.py checks the 54-move return and exact square colours on 158 constructed interior examples. The general argument in the text is on paper. The 56 actual contacts are checked separately.</li>
+<li>audit.py recomputes the study counts, initial forecasts, first-return matches, single-crossing windows and ordered lists of edits. It checks the effect of replacing actual writes by the projected sweeps. The quick check depends on the supplied finite tables. It does not recompute the 100-billion-move walk.</li>
+</ul>
+<h2 id="full-seven-letter-replay">Full seven-letter replay</h2>
+<p>On a 64-bit Linux host with a C++17 compiler, libzstd headers, Python, Bash and zstd, use an unused scratch directory on a disk with 6 GiB free or more. The replay is deliberately serial. The regular check above is much quicker.</p>
+<pre><code>bash rebuild.sh /path/to/new-directory
+</code></pre>
+<p>Optionally pass the absolute path to the existing note 44 snap directory as argument two. The raw snapshot format includes native size_t and should stay on the same platform. The scratch directory is retained. The two original input tables views and cuts are supplied unchanged from <a href="https://github.com/lcww1/turmite-field-atlas/tree/8f3292df3df11dd3342226927f6e7ef5b86193b1/studies/corridors">notes 44 and 45</a>. Use their rebuild scripts to regenerate those tables independently. The native experiments here used the previous even-billion snapshots and ran individual intervals in parallel. The single serial wrapper is provided to reproduce those passes in order.</p>
+<p>The clocks program checks the finite grid margin and every billionth pose from blank before exporting snapshots. The blocks and watch programs overlap adjacent chunks by 41 and 42 moves respectively. Each pattern start belongs to one chunk. The pending and late passes resolve first contacts across boundaries. Only the earliest eligible later contact is retained. The extended pass records all relevant departures on gains. The impact pass checks the predicted clocks against the actual poses and all sites through the first differing square. These native programs and the reference clocks use world y north and headings N,E,S,W = 0,1,2,3. In the run frame u points forward and v right. Side codes 0,1,2,3 mean E,N,W,S.</p>
+<h2 id="file-guide">File guide</h2>
+<p>The tables in data with extension .zst are whitespace-separated UTF-8 text compressed using zstd. All digit strings include leading zeros.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Table</th>
+<th>Fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>words</td>
+<td>frequency, 42 old digits</td>
+</tr>
+<tr>
+<td>turns</td>
+<td>clock, x, y, heading, number of blocks, first and last words, number of literal matching blocks</td>
+</tr>
+<tr>
+<td>history</td>
+<td>launch clock and preceding 92 digits</td>
+</tr>
+<tr>
+<td>strips</td>
+<td>launch clock, eight core digits, concatenated nine-digit layers through one beyond the last block</td>
+</tr>
+<tr>
+<td>watch.tsv</td>
+<td>S rows give preparation time, prospective origin x,y and heading, 43 digits, patch, forecast and first layer failing continuation. R rows give preparation time, first return time, patch index, relative heading, patch, forecast and first failing layer</td>
+</tr>
+<tr>
+<td>late.tsv</td>
+<td>first R rows across chunk boundaries</td>
+</tr>
+<tr>
+<td>gains.txt</td>
+<td>time of preparation, x, y, heading, initial forecast, time of first contact, final forecast</td>
+</tr>
+<tr>
+<td>sweep</td>
+<td>time of preparation, 11i + slot, departure clock, old digit, relative heading and length of the local LLRR match ending at this departure clipped to the chunk. The last diagnostic field is unused. Slot 10 means lane −1 and slot 9 means lane 9</td>
+</tr>
+<tr>
+<td>views</td>
+<td>record time, side, level, tangent coordinate, radius, first mismatch x,y and digit</td>
+</tr>
+<tr>
+<td>cuts</td>
+<td>old time, side, level, tangent coordinate, radius, incoming error count, rail errors, first mismatch x,y,digit, first contact time, x,y and heading in record frame</td>
+</tr>
+<tr>
+<td>contacts.txt</td>
+<td>contact time, side, level, tangent coordinate, radius, p and start of diagonal run</td>
+</tr>
+<tr>
+<td>landings</td>
+<td>contact and arrival times, predicted pose matched, radius, mismatch x,y,digit and all old digits after the repeated blocks</td>
+</tr>
+</tbody>
+</table></div>
+<p>The .txt lists are the two native input lists reproduced by audit.py --lists DIR. Sweep events in overlapping intervals are attributed to their own trial. A measured difference in the launch forecast counts blocks of 42. LLRR corridor length is a separate quantity. The 364 gains are selected by comparison of initial and returning tape forecasts. A sweep that occurs and is then undone would not necessarily be represented there.</p>
+<p>The HTML is a standalone reading copy. Its step control illustrates the two formal local operations. The Markdown source, source code, tables and verification log are included in the archive.</p>
+<h2 id="independent-golly-check">Independent Golly check</h2>
+<p>The frozen Turmite Golly bridge with Golly 5.0 RuleLoader independently ran the literal seven-letter RRLLRLR from blank. I compared the complete nonzero substrate, head, heading and clock with the scalar walk in highways.py at three endpoints. All matched.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Move</th>
+<th style="text-align: right;">x</th>
+<th style="text-align: right;">y north</th>
+<th>Heading</th>
+<th style="text-align: right;">Nonzero cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">327</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">−1</td>
+<td>East</td>
+<td style="text-align: right;">63</td>
+</tr>
+<tr>
+<td style="text-align: right;">369</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">−2</td>
+<td>East</td>
+<td style="text-align: right;">71</td>
+</tr>
+<tr>
+<td style="text-align: right;">42,327</td>
+<td style="text-align: right;">1,004</td>
+<td style="text-align: right;">−1,001</td>
+<td>East</td>
+<td style="text-align: right;">8,063</td>
+</tr>
+</tbody>
+</table></div>
+<p>This is an endpoint check. Golly visited history was unmeasured. The bridge supports words up to length eight, so the longer rules rely on the finite certificates in highways.py. A copy of the bridge was used on the M5 research volume. Its raw results are separate from the archive.</p>
+<p>To regenerate the optional page, install Python Markdown and run python3 page.py. The page embeds the display and uses no external scripts.</p></details><script>document.querySelectorAll('a[href="#check"]').forEach(a=>a.onclick=()=>document.querySelector("#check").open=true)</script></main></body></html>

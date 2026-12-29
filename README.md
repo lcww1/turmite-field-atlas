@@ -1,5 +1,7 @@
 # Turmite Field Atlas
 
+**[How a corridor prepares its own obstruction](https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/)** · The same 42 turns exhaust finite paint in `LRRRLLR` and repeat forever from blank in `RRLLRLR`. [Field note 46](studies/corridors/launch/) gives an exact supply test, five Lean modules and blank-start certificates for 128 rules.
+
 **[Identical entrances with no bound on corridor length](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/)** · For the 16-letter ant, the same heading, phase and full colour square recur with arbitrarily long finite passages at every fixed radius. [Lean proof and computational premise](studies/corridors/returns/). A separate 42-move passage explains how the seven-letter ant limits a growing view.
 
 **[How much can a corridor entrance hide?](https://lcww1.github.io/turmite-field-atlas/studies/corridors/)** · A blank-start `LRRRLLR` ant reaches 590 identical 3,001 × 3,001 colour squares. Each corridor has a different length. Compare the same pattern in `LRRRRRRLLLLLRRLR` and [check the two-row growth law in Lean](studies/corridors/).
