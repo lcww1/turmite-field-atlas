@@ -8,6 +8,8 @@ A turmite reads the symbol under its head, turns left or right, writes the next 
 
 [![Overview of the Turmite Field Atlas](editions/Turmite-Gallery-Overview.jpg)](plates/)
 
+**[When a replenished corridor fails to launch](https://lcww1.github.io/turmite-field-atlas/studies/corridors/competition/)** · Of 608 gains from blank, 18 reach the diagonal from the opposite heading alone. [Field note 47](studies/corridors/competition/) follows 1,785 preparations, compares two kinds of damage and proves the reversed entry in Lean.
+
 **[How a corridor prepares its own obstruction](https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/)** · The same 42 turns exhaust finite paint in `LRRRLLR` and repeat forever from blank in `RRLLRLR`. [Field note 46](studies/corridors/launch/) gives an exact supply test, five Lean modules and blank-start certificates for 128 rules.
 
 **[Identical entrances with no bound on corridor length](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/)** · For the 16-letter ant, the same heading, phase and full colour square recur with arbitrarily long finite passages at every fixed radius. [Lean proof and computational premise](studies/corridors/returns/). A separate 42-move passage explains how the seven-letter ant limits a growing view.

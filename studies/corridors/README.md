@@ -2,6 +2,8 @@
 
 [Explore the entrances](https://lcww1.github.io/turmite-field-atlas/studies/corridors/) · [Read the argument](theorem.md) · [Lean proofs](work/Wave.lean) · [Radius table](data/radii.csv) · [Reuse](../../REUSE.md)
 
+**[When a replenished corridor fails to launch](https://lcww1.github.io/turmite-field-atlas/studies/corridors/competition/)** · Of 608 gains from blank, 18 reach the diagonal from the opposite heading alone. [Field note 47](competition/) follows 1,785 preparations, compares two kinds of damage and proves the reversed entry in Lean.
+
 **[How a corridor prepares its own obstruction](https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/)** · The same 42 turns exhaust finite paint in `LRRRLLR` and repeat forever from blank in `RRLLRLR`. [Field note 46](launch/) gives an exact supply test, five Lean modules and blank-start certificates for 128 rules.
 
 **[Follow-up · Identical entrances with no bound on corridor length](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/)** · The 16-letter result now holds for every radius at general maximal entrances, conditional on the published four-edge computation. The recurring squares need not have the pattern K studied below.

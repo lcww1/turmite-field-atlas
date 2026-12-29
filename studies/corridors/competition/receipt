@@ -1,0 +1,29 @@
+Completed {'flat': 77563, 'gain': 608, 'loss': 12916}
+First incompatible writes [((0, 2, 3), 2332), ((2, 2, 2), 272), ((4, 2, 2), 346), ((5, 3, 2), 5252), ((6, 0, 2), 2788), ((7, 3, 3), 1), ((8, 0, 3), 1925)] edge event at any time 8107
+Exceptional last lane 7 [8131039682]
+Wrong contacts 696 [('core', 204), ('empty', 50), ('launch', 433), ('unseen', 9)] later success after failed first pose 0
+Later launch after empty port 1
+Wrong contacts 45334 [('core', 23714), ('empty', 6580), ('launch', 14286), ('unseen', 754)] later success after failed first pose 39
+Later launch after empty port 47
+First frontier event [(('cross', 'gain'), 607), (('cross', 'loss'), 93), (('other', 'gain'), 1), (('other', 'loss'), 5), (('return', 'flat'), 1047), (('return', 'loss'), 32)]
+First event including damage [(('cross', 'gain'), 607), (('cross', 'loss'), 76), (('damage', 'loss'), 49), (('other', 'gain'), 1), (('other', 'loss'), 5), (('return', 'flat'), 1047)]
+Damaged after prior gain 81 largest transient gain on a loss (1331, 19714950471, 3523, 8)
+Prior hits and recovery of the one site [((0, False), 2), ((0, True), 1), ((1, False), 108), ((1, True), 19)] paired at lag 24 63
+Positions in a competing 42-block {(None, None): 69, (9, 33): 48, (14, None): 10}
+Other 30 preparations [('flat', 25), ('gain', 3), ('loss', 2)]
+Wrong and later same-pose use [(('flat', False), 99), (('flat', True), 256), (('gain', False), 78), (('gain', True), 166), (('loss', False), 86), (('loss', True), 11)] [('less', 4), ('more', 45), ('same', 384)]
+Alternative entries [(('53a', False), 2), (('53a', True), 131), (('53b', False), 2), (('53b', True), 3), (('62a', False), 1), (('62a', True), 98), (('62b', True), 1)]
+Site 12 gains 25 first lanes [(0, 3), (2, 2), (8, 20)] unchanged at first layer-zero touch 22 empty and failed core at home 24
+Direct histories 586729 [(('U+', 'detour'), 1), (('U+', 'extra'), 2), (('U+', 'full'), 315), (('U+', 'short'), 7), (('U-', 'full'), 15), (('V+', 'extra'), 1), (('V+', 'full'), 16), (('V-', 'extra'), 1), (('V-', 'full'), 168)]
+Long direct histories [(9873432594, 1505, 'U+', 'full'), (12049026914, 1727, 'U+', 'full'), (23142303630, 1422, 'U+', 'short'), (31524207241, 2954, 'U-', 'full'), (49615774352, 3604, 'U+', 'full'), (57753276002, 5155, 'U+', 'full'), (90279110404, 3912, 'U+', 'full')]
+Reversed entries 3620 Counter({'4': 1889, '5': 1417, '0': 314}) [52878131993, -3961, 2468, 3, '5', 4852]
+Missed ordinary launches 263 [('absent', 223), ('equal', 25), ('longer', 13), ('shorter', 2)]
+Gains [('absent', 60), ('equal', 15), ('longer', 3)]
+Empty port [('absent', 11)]
+Missed ordinary launches 31009 [('absent', 30004), ('equal', 805), ('longer', 148), ('shorter', 52)]
+Gains [('absent', 60), ('equal', 15), ('longer', 3)]
+Empty port [('absent', 11339), ('longer', 31)]
+Reversed gains by site [((0, 'absent'), 12), ((0, 'equal'), 14), ((0, 'longer'), 2), ((10, 'absent'), 8), ((10, 'longer'), 1), ((12, 'absent'), 24), ((12, 'equal'), 1), ((13, 'absent'), 16)]
+Site 12 parallel runs 8 shared departures 8447 length minus capacity [(-4, 2), (4, 6)]
+Site 12 first damage 25 [((0, 2, 3), 2), ((2, 0, 2), 2), ((7, 1, 2), 7), ((8, 0, 3), 14)]
+First damage before opposite entry [((0, 0, 2, 3), 18)]

@@ -12,7 +12,7 @@ An ordinary LLRR corridor can lay the colours that carry a diagonal passage. The
 
 [Read online](https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/) · [Proofs and replay files](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/corridors/launch/) · [128-rule table](https://lcww1.github.io/turmite-field-atlas/studies/corridors/launch/highways.csv) · [Reuse](https://github.com/lcww1/turmite-field-atlas/blob/main/REUSE.md)
 
-[Previous note on returns](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/) · [The entrance square K](https://lcww1.github.io/turmite-field-atlas/studies/corridors/) · [Reproduction and evidence](CHECKS.md)
+[Next · Field note 47 on replenishment and premature return](https://lcww1.github.io/turmite-field-atlas/studies/corridors/competition/) · [Previous note on returns](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/) · [The entrance square K](https://lcww1.github.io/turmite-field-atlas/studies/corridors/) · [Reproduction and evidence](CHECKS.md)
 
 ## 1 · How much diagonal travel is available?
 

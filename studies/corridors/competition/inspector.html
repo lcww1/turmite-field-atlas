@@ -1,0 +1,90 @@
+<section aria-labelledby="explorer">
+<style>
+#explorer{font-size:1.8em}
+#view,#pick{background:#eaf3e7;color:#123b3b;border:0;border-radius:5px;font:inherit;padding:7px;margin:5px 0;width:100%;min-width:0}
+#selection{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 3px}
+#selection label{min-width:0}
+#counter{margin-left:12px;color:var(--m)}
+#bars{display:grid;gap:6px;margin:20px 0}
+#bars div{display:grid;grid-template-columns:83px 1fr 58px;gap:10px;align-items:center}
+#bars i{background:#295154;border-radius:3px;height:12px}
+#bars b{height:100%;display:block;background:#8ed5bf;border-radius:3px}
+#bars div:last-child b{background:#ffd496}
+#bars span{text-align:right}
+#status{border-top:1px solid #608485;padding-top:14px}
+#verdict{color:#ffd496;font-weight:600}
+#timing{color:#bce5d8}
+@media(max-width:595px){#selection{grid-template-columns:1fr;gap:6px}#counter{display:block;margin:8px 0}}
+</style>
+<div class="kicker">Blank orbit &nbsp; / &nbsp; 1,785 preparations</div>
+<h3 id="explorer">Follow a preparation</h3>
+<div id="selection">
+<label>Show cases<select id="view">
+<option value="transient">Gained first, then lost</option>
+<option value="loss">All losses</option>
+<option value="opposite">Gains used from opposite heading</option>
+<option value="miss">Gains with neither entry seen</option>
+<option value="parallel">Site 12 parallel passages</option>
+<option value="site">Site 12 contacts</option>
+<option value="gain">All gains</option>
+<option value="flat">Unchanged capacity</option>
+<option value="all">Every preparation</option>
+</select></label>
+<label>Preparation starts at move<select id="pick"></select></label>
+</div>
+<button type="button" id="prev">← Previous</button><button type="button" id="next">Next →</button>
+<span id="counter"></span>
+<div aria-live="polite">
+<div id="bars">
+<div>Initial<i><b id="bi"></b></i><span id="vi"></span></div>
+<div>Peak<i><b id="bp"></b></i><span id="vp"></span></div>
+<div>At contact<i><b id="bf"></b></i><span id="vf"></span></div>
+</div>
+<p id="status"></p><p id="timing"></p><p id="post"></p><p id="verdict"></p>
+</div>
+<noscript>Enable JavaScript to explore individual records, or use competition.csv from the study directory.</noscript>
+</section>
+<script>
+const raw=DATA,detail=DETAIL;
+const fields=raw.shift();
+const records=raw.map(r=>Object.fromEntries(fields.map((k,i)=>[k,r[i]])));
+const el=id=>document.getElementById(id),fmt=x=>Number(x).toLocaleString('en-GB');
+const view=el('view'),pick=el('pick');
+let subset=[];
+function refresh(first) {
+  const key=view.value;
+  subset=records.filter(a=>({
+    transient:a.outcome==='loss' && +a.peak>+a.initial,
+    opposite:a.outcome==='gain' && !!a.reversed_start,
+    miss:a.outcome==='gain' && !a.launch && !a.reversed_start,
+    parallel:!!detail[a.start]?.parallel_length,site:a.site==='12',all:true
+  }[key] || key===a.outcome));
+  pick.replaceChildren(...subset.map(a=>new Option(fmt(a.start),a.start)));
+  pick.selectedIndex=Math.max(0,subset.findIndex(a=>a.start===first));
+  draw();
+}
+function draw() {
+  const i=pick.selectedIndex,a=subset[i];
+  el('counter').textContent=fmt(i+1)+' of '+fmt(subset.length);
+  el('prev').disabled=i===0;el('next').disabled=i===subset.length-1;
+  for(const [key,value] of [['i',a.initial],['p',a.peak],['f',a.final]]) {
+    el('b'+key).style.width=(100*value/Math.max(+a.peak,1))+'%';
+    el('v'+key).textContent=fmt(value);
+  }
+  const stage={other:'a different approach to the strip',cross:'a complete crossing',damage:'damage to the original supply',return:'return to the patch'}[a.first_event];
+  el('status').textContent='Stripe '+a.stripe+' · First event was '+stage+'. The ant returned to site '+a.site+' facing '+['+u','+v','−u','−v'][+a.heading]+' at move '+fmt(a.contact)+'.';
+  el('timing').textContent=[a.marker_time?'First probe visit at '+fmt(a.marker_time)+'.':'No probe visit.',a.damage_time?'First damage before contact at '+fmt(a.damage_time)+' on layer '+fmt(a.damage_layer)+', lane '+a.damage_lane+'.':'Original supply held until contact.'].join(' ');
+  const b=detail[a.start];
+  el('post').textContent=b?[
+    b.parallel_length?'A parallel passage used '+fmt(b.parallel_length)+' blocks, leaving capacity '+fmt(b.capacity_after)+'.':'',
+    'After contact, the first violation was on layer '+fmt(b.layer)+', lane '+b.lane+' at '+fmt(b.damage)+' ('+b.old+' → '+(+b.old+1)+').',
+    b.gap?'The opposite entry followed '+fmt(b.gap)+' moves later.':''
+  ].filter(Boolean).join(' '):'';
+  el('post').hidden=!b;
+  el('verdict').textContent=a.launch?'Ordinary start at '+fmt(a.launch)+' · '+fmt(a.length)+' blocks':a.reversed_start?'Opposite start at '+fmt(a.reversed_start)+' · '+fmt(a.reversed_length)+' blocks':'Neither qualifying start observed through move 100,000,000,000.';
+}
+view.onchange=()=>refresh('');pick.onchange=draw;
+el('prev').onclick=()=>{pick.selectedIndex--;draw()};
+el('next').onclick=()=>{pick.selectedIndex++;draw()};
+refresh('19714950471');
+</script>
