@@ -1,0 +1,6 @@
+'TurmiteLean.Highways.Islands.Edge.Corridor.from_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Islands.Edge.Corridor.long_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TurmiteLean.Highways.Islands.Edge.Corridor.indistinguishable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exact replay Corridor

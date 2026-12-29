@@ -2,6 +2,8 @@
 
 [Explore the entrances](https://lcww1.github.io/turmite-field-atlas/studies/corridors/) · [Read the argument](theorem.md) · [Lean proofs](work/Wave.lean) · [Radius table](data/radii.csv) · [Reuse](../../REUSE.md)
 
+**[Follow-up · Identical entrances with no bound on corridor length](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/)** · The 16-letter result now holds for every radius at general maximal entrances, conditional on the published four-edge computation. The recurring squares need not have the pattern K studied below.
+
 Can a walker tell how far its next straight passage will go from the colours around its head? A blank-start `LRRRLLR` ant reaches 590 rotated copies of the same 3,001 × 3,001 square. **Every passage has a different length.** The 16-letter ant `LRRRRRRLLLLLRRLR` also reaches the same pattern through radius 1,311. The samples cover 100,000,000,000 and 10,652,305,407 moves respectively.
 
 A corridor here is a segment of repeated LLRR turns. The head zigzags between two lines. A corridor can be very long even though an eventual translating highway never forms. The [four-edge proof](https://github.com/lcww1/turmite-lean/tree/764a3c617c38149d0c51793cbf034d2f296c6066/studies/four-edges) establishes permanent expansion and rules out highways for the 16-letter ant, conditional on a separately evaluated finite test. It does not supply the entrance colours measured here.

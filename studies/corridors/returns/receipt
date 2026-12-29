@@ -1,0 +1,25 @@
+7 letters
+clean 16122 0 0
+one 0 12411 0
+several 0 48 407
+miss 0 74 174
+other launch 586
+preempted gate 535
+preempted clean gate 215
+censored 3
+single defects [(3, 6398), (4, 6013)]
+16 letters
+clean 4125 0 0
+one 0 29908 0
+several 0 11 69
+miss 0 76 167
+other launch 129
+preempted gate 81
+preempted clean gate 33
+censored 4
+single defects [(3, 29880), (4, 17), (5, 7), (6, 3), (7, 1)]
+Departures inside future supply region 1023882
+Incoming cells counted with multiplicity 1923292
+Four visits to each of 335 sites
+Recurring word 225522542225422352666306331044203331443143
+First corner hit at 25396707835 after 14 repeats

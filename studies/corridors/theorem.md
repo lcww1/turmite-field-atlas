@@ -10,6 +10,8 @@ A turmite reads a cyclic word such as `LRRRLLR`. Each lattice cell holds a colou
 
 [Proofs, data and replay instructions](https://github.com/lcww1/turmite-field-atlas/tree/main/studies/corridors) · [Four-edge expansion of the 16-letter rule](https://github.com/lcww1/turmite-lean/tree/764a3c617c38149d0c51793cbf034d2f296c6066/studies/four-edges)
 
+**[Follow-up · Identical entrances with no bound on corridor length](https://lcww1.github.io/turmite-field-atlas/studies/corridors/returns/)** · The 16-letter result now holds for every radius at general maximal entrances, conditional on the published four-edge computation. The recurring squares need not have the pattern K studied below.
+
 <!-- inspector -->
 
 ## 1 · One pattern on two blank orbits
