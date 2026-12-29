@@ -1,0 +1,9 @@
+'Wave.tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave.stitch' depends on axioms: [propext, Quot.sound]
+'Wave.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave.cone' depends on axioms: [propext, Quot.sound]
+'Wave.plateau' depends on axioms: [propext, Quot.sound]
+'Wave.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave.four_visits' depends on axioms: [propext, Quot.sound]
+exact replay Wave

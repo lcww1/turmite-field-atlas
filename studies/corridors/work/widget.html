@@ -1,0 +1,45 @@
+<section>
+<div class="kicker">Blank orbits &nbsp; / &nbsp; Maximal LLRR corridors</div>
+<h3>How much can the same entrance hide?</h3>
+<div class="intro"><span>Every entrance matches the same complete colour square.</span><strong id="size"></strong></div>
+<label for="radius">Radius &nbsp; <output id="rv"></output></label>
+<input type="range" id="radius" min="103" max="1874" step="1" value="1250">
+<div id="choices"></div>
+<div class="answers"><div><b>LRRRLLR</b><span id="ct7"></span></div><div class="amber"><b>LRRRRRRLLLLLRRLR</b><span id="ct16"></span></div></div>
+<svg id="chart" viewBox="0 0 790 235" role="img" aria-label="Distribution of lengths by rule, with length in turns on the horizontal axis and number of entrances in each bin on the vertical axis"></svg>
+<div id="shared" class="muted"></div>
+<div class="chooser">
+<div><label for="rank">Inspect an entrance, ordered by length</label>
+<input id="rank" type="range" min="0" value="0" step="1"></div>
+<div id="event"></div></div>
+</section>
+<script>
+const data=ENTRANCEDATA;
+const el=id=>document.getElementById(id),nf=n=>n.toLocaleString('en-GB'),palette=['#87dfca','#ffbc76'];
+const tabs=[103,500,1000,1250,1311,1500,1800,1874];
+el('choices').innerHTML=tabs.map(n=>'<button onclick="show('+n+')" id="b'+n+'">'+nf(n)+'</button>').join('');
+let list=[];
+function pick(){
+ const [k,t,d,x,r,len]=list[Number(el('rank').value)];
+ el('event').innerHTML='<b style="color:'+palette[k===7?0:1]+'">'+nf(len)+' turns</b> · '+k+' letters · '+d+' '+nf(x)+'<br>Start '+nf(t)+' · radius '+nf(r);
+}
+function show(r){
+ el('radius').value=r;el('rv').textContent=nf(r);el('size').textContent=nf(2*r+1)+' × '+nf(2*r+1);
+ for(const n of tabs)el('b'+n).setAttribute('aria-pressed',r===n);
+ list=data.filter(e=>e[4]>=r);el('rank').max=list.length-1;el('rank').value=0;pick();
+ const a=[7,16].map((k,j)=>{const b=list.filter(w=>w[0]===k).map(w=>w[5]),v=new Set(b);
+ el('ct'+k).textContent=nf(v.size)+' lengths · '+nf(b.length)+' entrances';return [b,v]});
+ const overlap=[...a[0][1]].filter(x=>a[1][1].has(x)).length;
+ el('shared').textContent=nf(overlap)+' distinct lengths occur in both samples. Each bar counts entrances within a length interval. Both rules use the same scale.';
+ const maxLen=list.at(-1)[5],minLen=list[0][5],width=Math.max(1,Math.ceil((maxLen-minLen+1)/90)),N=Math.ceil((maxLen-minLen+1)/width),w=650/N;
+ let series=a.map(([b])=>{let c=Array(N).fill(0);b.forEach(t=>c[Math.floor((t-minLen)/width)]++);return c}),M=Math.max(...series.flat());
+ let svg='',txt=(x,y,s,fill='#c1dbd5',anchor='middle')=>'<text x="'+x+'" y="'+y+'" fill="'+fill+'" text-anchor="'+anchor+'" font-size="13">'+s+'</text>';
+ for(let j=0;j<2;j++){const y=90+95*j;svg+=txt(10,y-35,j?'16 letters':'7 letters',palette[j],'start');
+ svg+='<path d="M100 '+y+'H750" stroke="#6d9090"/>';
+ series[j].forEach((n,i)=>{if(n){const x=100+i*w,h=Math.max(2,n*74/M),lo=minLen+width*i;
+ svg+='<rect x="'+x+'" y="'+(y-h)+'" width="'+Math.min(w*.87,38)+'" height="'+h+'" fill="'+palette[j]+'"><title>'+nf(lo)+'–'+nf(lo+width-1)+' turns · '+nf(n)+' entrances</title></rect>'}})}
+ const labels=Math.min(5,N);for(let i=0;i<labels;i++){let q=Math.round((N-1)*i/Math.max(1,labels-1));svg+=txt(100+q*w,206,nf(minLen+q*width))}
+ svg+=txt(424,230,'Matching turns before the first error');el('chart').innerHTML=svg;
+}
+el('radius').oninput=e=>show(Number(e.target.value));el('rank').oninput=pick;show(1250);
+</script>

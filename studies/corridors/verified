@@ -1,0 +1,14 @@
+393 exact colour pairs and 394 movement pairs. First changed turn at 24901084376
+Contact classes [(('all', 'foot'), 53898), (('all', 'open'), 7), (('all', 'other'), 130252), (('all', 'outer'), 2720), (('all', 'unready'), 147217), (('grown', 'foot'), 35801), (('grown', 'other'), 1039), (('grown', 'outer'), 1165), (('short', 'foot'), 99), (('short', 'other'), 1286), (('short', 'outer'), 14)]
+West chain 3025 secondary 158 width at last 3026
+Radius [103, 21751, 5780, 422, 24718, 21563, 6772, 434, 27546, 5769]
+Radius [500, 5150, 2842, 2010, 13374, 4277, 4277, 2382, 27546, 1712]
+Radius [1000, 1839, 1782, 4014, 11146, 1211, 1211, 4386, 9766, 1209]
+Radius [1250, 1309, 1309, 5026, 11038, 961, 961, 5386, 9766, 787]
+Radius [1311, 779, 779, 5270, 8742, 900, 900, 5630, 9766, 689]
+Radius [1500, 590, 590, 6026, 8742, 0, 0, None, None, 0]
+Radius [1800, 76, 76, 7226, 7526, 0, 0, None, None, 0]
+Radius [1874, 2, 2, 7522, 7526, 0, 0, None, None, 0]
+North 9259 stops 7522 (-1, 3761) W 0
+North 9260 stops 7526 (-1, 3763) W 0
+Local replays, schedules, arrival costs, views and independent Golly inputs agree.
