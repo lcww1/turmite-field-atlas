@@ -1,10 +1,12 @@
 # The short-rule sweep
 
-[Induction on LRL return radius](induction/) proves that every 280 moves from blank include a nonzero read after a trip of radius at least five. The all-radius step remains open.
+[Induction on LRL return radius](induction/) forces a nonzero return of radius at least five in every 280 moves from blank, six in 105,850 and [seven in 3,636,021](induction/six/). The [all-radius question](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08) remains open.
 
 [How far before the next visit?](excursions/) Nine short rules force infinitely many returns after leaving a 7 × 7 square. [Inspect the path](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) at departure, peak and return.
 
-[How late could a short highway begin?](short-powers/) Four compact walks now have exact period tests at trillion-move checkpoints. Lean checks a smaller bound from blank on those four roots, their literal powers and five slow phases. All remain open.
+[How late could a short highway begin?](short-powers/) The four shortest open roots, their doubles and four five-letter phases still lack a highway classification. For the thirteenth spelling, [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr), logarithmic growth rules out a highway and implies unbounded first-return ages and radii. The [latest observations](https://github.com/lcww1/turmite-lean/tree/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read) reach 24 trillion moves for `LLRRL` and 48 trillion for `LRRLL`.
+
+**[31 December review](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-01).** Of the original 157 spellings, 148 remain open. The [logarithmic growth theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) covers `LLLRR`, `LLLLLRR`, `LLLLRRL` and `LLLRRLL`. These four exclusions join the five from 19 December. The original sweep labels and stops are preserved.
 
 **[Five exclusions · 19 December 2026](exclusions/)**. Lean proves three expanding square walks and a widening westward strip from blank. Three independent runs establish the late entrance for `LRLRRR`, followed by a Lean continuation proof. The observations below describe the earlier sweep.
 

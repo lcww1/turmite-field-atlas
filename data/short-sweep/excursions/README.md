@@ -4,7 +4,9 @@
 
 All nine rules below and every exact positive power force **infinitely many first returns to distinct cells after leaving the 7 × 7 square around the cell**. Each ends by reading a nonzero colour. The theorem holds from any finite initial colouring, including blank. It gives no fixed recurrent site.
 
-There is also an infinite sequence of nonzero reads at distinct cells whose ages meet the lower bounds below. Age counts moves since the immediately previous departure from the cell. The two sequences need not coincide. Neither result yet forces arbitrarily large ages on these nine blank walks.
+There is also an infinite sequence of nonzero reads at distinct cells whose ages meet the lower bounds below. Age counts moves since the immediately previous departure from the cell. The two sequences need not coincide. These finite lower bounds alone do not force arbitrarily large ages.
+
+**Update, 31 December 2026.** For [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr) a separate proof from every valid finite seed gives arbitrarily late first returns with age and radius exceeding any prescribed thresholds together. Some fixed site also recurs. The other eight roots in the table are [still open from blank](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08).
 
 | Rule | Age at least | Columns per age witness | Radius / columns per witness | Forced returns K | Period factor S | Diagonal span at least |
 |---|---:|---:|---:|---:|---:|---:|
@@ -29,7 +31,7 @@ For LRL the [boundary calculation](../induction/six/) forces radius at least sev
 
 ## Where an unbounded proof could enter
 
-The Lean criterion allows the return site to vary. To rule out a highway it suffices to force a first return with unbounded radius somewhere in arbitrarily late parts of the walk. One concrete target is to show that for **each** radius r the half-plane search in [radius](radius/) must stop or return before some depth W(r). This would give unbounded ages even outside any finite exceptional region. For LRL the last-entry calculation reaches r = 5, forcing exits from the radius-five square. Search exhaustion at a larger r would be inconclusive. Even a counterexample to that stronger half-plane statement might depend on re-entries unreachable from blank.
+The Lean criterion allows the return site to vary. To rule out a highway it suffices to force a first return with unbounded radius somewhere in arbitrarily late parts of the walk. One concrete target is to show that for **each** radius r the half-plane search in [radius](radius/) must stop or return before some depth W(r). This would give unbounded ages even outside any finite exceptional region. For LRL the [radius-six calculation](../induction/six/) forces excursions beyond the radius-six square. The [next step](../induction/seven/) is to exclude an eventual cap of seven. Search exhaustion at a larger r would be inconclusive. Even a counterexample to that stronger half-plane statement might depend on re-entries unreachable from blank.
 
 The table uses mathematical arguments and external finite searches. The [Lean development](https://github.com/lcww1/turmite-lean/tree/a74e6c8a26c4624b93f7ce435c37ad01c7f6cac1/studies/return-excursions) proves the general equivalences and a quantitative test for diverging turn histories. It does not check these exhaustive state spaces.
 

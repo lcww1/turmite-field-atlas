@@ -60,9 +60,9 @@
 
 [How far before the next visit?](data/short-sweep/excursions/) Nine short rules force infinitely many returns after leaving a 7 × 7 square. [Inspect the path](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/returns/) at departure, peak and return.
 
-[How late could a short highway begin?](data/short-sweep/short-powers/) Four compact walks now have exact period tests at trillion-move checkpoints. Lean checks a smaller bound from blank on those four roots, their literal powers and five slow phases. All remain open.
+[How late could a short highway begin?](data/short-sweep/short-powers/) The four shortest open roots, their doubles and four five-letter phases still lack a highway classification. For the thirteenth spelling, [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr), logarithmic growth rules out a highway and implies unbounded first-return ages and radii. The [latest observations](https://github.com/lcww1/turmite-lean/tree/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read) reach 24 trillion moves for `LLRRL` and 48 trillion for `LRRLL`.
 
-[Five short exclusions](data/short-sweep/exclusions/) include a reproducible test of the complete half-plane required by the `LRLRRR` sweeper. The earlier candidate matches inside the window but fails outside it.
+The [five original exclusions](data/short-sweep/exclusions/) include a test of the complete half-plane required by the `LRLRRR` sweeper. The [finite-seed theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) covers four more short starts, `LLLRR`, `LLLLLRR`, `LLLLRRL` and `LLLRRLL`. The [31 December register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-01) leaves **148 of 157 spellings open**, representing 144 primitive roots.
 
 Does a compact walk stay compact? At 100 billion moves the eight-letter rule `LRRLRLLR` still occupied a small region. Its path began translating at move **3,623,949,267,462**. [Watch the exit](https://lcww1.github.io/turmite-field-atlas/studies/short-sweep/replication/#exit) · [Read the measured evidence](data/short-sweep/replication/exit/) · [Check its current classification](https://lcww1.github.io/turmite-highway-atlas/coverage.html#LRRLRLLR)
 

@@ -22,9 +22,12 @@ def index():
              "[Induction on LRL return radius](induction/) forces radius at least seven in every 3,636,021 moves. [Boundary proof](induction/six/) · [What a cap of seven would require](induction/seven/) · [How often earlier writes must be replaced](induction/seven/renewal/) · [Lifetime and upper bounds](induction/seven/renewal/upper/) · [One to four crossings](induction/seven/renewal/upper/short/).", "",
              "[First returns](excursions/) give age and width bounds that hold at arbitrarily late times.", "",
              "[Short powers and onset bounds](short-powers/) extend the four deep hunts and compare five slow phases.", "",
-             "[Five subsequent exclusions](exclusions/) include a late column sweeper and four expanding walks.", "",
+             "[Five earlier exclusions](exclusions/) include a late column sweeper and four expanding walks. "
+             "The [finite-seed theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) "
+             "adds logarithmic growth for LLLRR, LLLLLRR, LLLLRRL and LLLRRLL.", "",
              "The [open-problem register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) "
-             "keeps the original unresolved cohort and the four repeated spellings omitted from this sweep.", "",
+             "keeps all 157 original entries, including the four repeated spellings omitted from this sweep. "
+             "On 31 December 2026, 148 spellings representing 144 primitive roots remain open.", "",
              "| Literal rule | Original label | Moves at stop |",
              "|---|---|---:|"]
     for r in sorted(rules, key=lambda z: (len(z["rule"]), z["rule"])):

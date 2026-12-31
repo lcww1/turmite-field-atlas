@@ -10,9 +10,9 @@ For example, [LRRLRLLR](replication/exit/) entered a highway after the original 
 
 [Short powers and onset bounds](short-powers/) extend the four deep hunts and compare five slow phases.
 
-[Five subsequent exclusions](exclusions/) include a late column sweeper and four expanding walks.
+[Five earlier exclusions](exclusions/) include a late column sweeper and four expanding walks. The [finite-seed theorem](https://github.com/lcww1/turmite-lean/tree/a6182cffaedc56688d76156540d62d51bbbc6fb7/studies/delayed) adds logarithmic growth for LLLRR, LLLLLRR, LLLLRRL and LLLRRLL.
 
-The [open-problem register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) keeps the original unresolved cohort and the four repeated spellings omitted from this sweep.
+The [open-problem register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules) keeps all 157 original entries, including the four repeated spellings omitted from this sweep. On 31 December 2026, 148 spellings representing 144 primitive roots remain open.
 
 | Literal rule | Original label | Moves at stop |
 |---|---|---:|

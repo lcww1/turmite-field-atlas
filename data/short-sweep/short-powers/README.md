@@ -2,7 +2,9 @@
 
 **19 December 2026** · [Results](summary.csv) · [Return comparisons](returns.csv) · [Lean statements and proofs](https://github.com/lcww1/turmite-lean/tree/2f9e597075ba7234190c3e9b0aa0c8505f4b1632/studies/short-powers) · [Open register](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#short-rules)
 
-All four primitive words and their four doubles remain open. A finite test gives a sharper constraint on any putative highway. If a nonzero translation begins at move A and repeats every P moves, with **1 ≤ P ≤ 17,179,869,184**, then A + P must exceed the threshold below. A longer period is outside this checkpoint test.
+**Update, 31 December 2026.** Of the 13 spellings tested, [LLLRR](https://github.com/lcww1/turmite-lean/tree/9b4d631c229ab18913abc1131300162fc13b6da5/studies/lllrr) now has a proof excluding every period. The [other 12](https://lcww1.github.io/turmite-highway-atlas/open-problems.html#OP-08) remain open. The [later studies](https://github.com/lcww1/turmite-lean/tree/031e0adfe74ab3852f39f6e265264e25cd15580e/studies/before-read) of LLRRL and LRRLL measure home trips and layer visits. Their longer runs leave the period scan thresholds below unchanged.
+
+All four primitive words in the table and their four doubles remain open. A finite test gives a sharper constraint on any putative highway. If a nonzero translation begins at move A and repeats every P moves, with **1 ≤ P ≤ 17,179,869,184**, then A + P must exceed the threshold below. A longer period is outside this checkpoint test.
 
 | Root | Same head path | Last move T | A + P must exceed | Longest matching suffix | Returns to origin in extension | Longest nonzero read age |
 |---|---|---:|---:|---:|---:|---:|
